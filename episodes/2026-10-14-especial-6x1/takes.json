@@ -1,0 +1,18 @@
+{
+ "s03l0": {
+  "say": "Dois meses após a promulgação, a jornada cai para 42 horas e as duas folgas passam a valer.",
+  "take": 1
+ },
+ "s04l1": {
+  "say": "E quem tem diploma e ganha a partir de duas vezes e meia o teto da Previdência fica fora da redução de horas.",
+  "take": 1
+ },
+ "s05l1": {
+  "say": "E as regras de 44 horas nos acordos coletivos perdem a validade em dois meses.",
+  "take": 1
+ },
+ "s07l0": {
+  "say": "Segundo o Ministério do Trabalho, quase 15 milhões de vínculos ainda estão na escala 6x1.",
+  "take": 1
+ }
+}

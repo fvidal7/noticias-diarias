@@ -1,0 +1,17 @@
+{
+  "_doc": "Como a voz clonada deve ler palavras que ela erra. Chave = palavra como está escrita na fala (maiúsculas importam); valor = o que a voz recebe. A legenda continua com a grafia normal. Valor igual à chave (\"PT\": \"PT\") quer dizer: testado, a voz lê bem sozinha. Só entra aqui o que foi ouvido e aprovado: soletrar pode piorar (\"pê tê\" ficou pior que \"PT\"). voice.mjs avisa quando acha uma sigla que não está aqui; mudar uma entrada regrava só as falas que a usam.",
+  "TSE": "tê ésse é",
+  "PT": "PT",
+  "X": "xis",
+  "EUA": "Estados Unidos",
+  "UE": "União Europeia",
+  "Coreia": "Coréia",
+  "Corinthians": "Corintians",
+  "Lyon": "Liôn",
+  "DOPS": "Dópis",
+  "PM": "pê ême",
+  "TV": "tevê",
+  "Limoges": "Limôje",
+  "Macron": "Macrôn",
+  "Athletico": "Atlético"
+}

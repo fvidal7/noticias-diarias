@@ -1,0 +1,390 @@
+{
+  "_doc": "Edição 003, quarta 14/10. Roteiro escrito às 11h a partir de news.json (coleta das 9h30) e conferência na web; pauta aprovada pelo usuário (selecao.md). Antes de publicar: se a votação da 6x1 terminar, trocar a notícia 01 e a capa pelo resultado; conferir se saiu novo boletim do papa e o aviso do Inmet; se o STJ decidir o local de Vasco x Boca, atualizar a segunda fala da notícia 03.",
+  "date": "2026-10-14",
+  "edition": 3,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "theme": "oliva",
+  "cover": {
+    "story": 1,
+    "headline": "Senado vota|o fim da 6x1",
+    "stamp": "Votação hoje"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Quarta-feira, 14 de outubro de 2026",
+      "items": [
+        "Senado vota hoje o fim da 6x1",
+        "Papa tem câncer retirado do pulmão",
+        "Vasco vence o Boca na Bombonera",
+        "Tempestade hoje, ciclone amanhã",
+        "Petróleo passa de 106 dólares"
+      ],
+      "lines": [
+        {
+          "say": "A 6x1 no Senado, o câncer do papa e a vitória do Vasco. Os recortes desta quarta.",
+          "key": "recortes"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Brasil",
+      "headline": "Senado vota hoje o fim da 6x1",
+      "sources": [
+        "Agência Senado",
+        "CNN Brasil",
+        "g1",
+        "O Tempo"
+      ],
+      "lines": [
+        {
+          "say": "O Senado vota hoje a proposta que acaba com a escala 6x1.",
+          "key": "escala 6x1",
+          "show": [
+            {
+              "type": "note",
+              "label": "Plenário do Senado · hoje",
+              "text": "Votação em dois turnos",
+              "icon": "building-bank",
+              "at": "Senado"
+            },
+            {
+              "type": "circle",
+              "word": "6x1",
+              "at": "escala"
+            }
+          ]
+        },
+        {
+          "say": "Se for aprovada, a jornada cai de 44 para 40 horas por semana, sem corte de salário.",
+          "key": "40 horas",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Jornada máxima por semana",
+              "value": "40 horas",
+              "note": "44 h → 42 h em 2 meses → 40 h",
+              "icon": "clock",
+              "at": "jornada"
+            },
+            {
+              "type": "stamp",
+              "text": "Votação hoje",
+              "on": "last",
+              "at": "salário"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Mundo",
+      "headline": "Papa tem câncer retirado do pulmão",
+      "sources": [
+        "Vatican News",
+        "Folha",
+        "CNN Brasil",
+        "g1"
+      ],
+      "lines": [
+        {
+          "say": "A cirurgia do papa Leão 14 retirou parte do pulmão direito, e o exame confirmou um câncer.",
+          "key": "câncer",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "Pope Leo XIV 2.jpg",
+              "variant": "portrait",
+              "focus": [
+                0.45,
+                0.22
+              ],
+              "at": "papa"
+            },
+            {
+              "type": "note",
+              "label": "Hospital Gemelli · Roma",
+              "text": "Adenocarcinoma, o tipo mais comum",
+              "icon": "lungs",
+              "at": "exame"
+            }
+          ]
+        },
+        {
+          "say": "Segundo o Vaticano, ele teve uma noite tranquila, e a recuperação deve levar cerca de uma semana.",
+          "key": "uma semana",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Noite tranquila",
+              "on": "last",
+              "at": "noite"
+            },
+            {
+              "type": "ticket",
+              "label": "Recuperação prevista",
+              "value": "1 semana",
+              "note": "agenda suspensa até 20/10",
+              "icon": "calendar-pause",
+              "at": "recuperação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Esporte",
+      "headline": "Vasco vence o Boca na Bombonera",
+      "sources": [
+        "CNN Brasil",
+        "Lance",
+        "ge",
+        "Infobae"
+      ],
+      "lines": [
+        {
+          "say": "O Vasco venceu o Boca por 1 a 0, na Argentina, com gol de Adson.",
+          "key": "1 a 0",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "La Bombonera - Buenos Aires - Argentina.jpg",
+              "variant": "landscape",
+              "focus": [
+                0.66,
+                0.55
+              ],
+              "at": "Boca"
+            },
+            {
+              "type": "ticket",
+              "label": "Sul-Americana · semifinal",
+              "value": "Boca 0 x 1 Vasco",
+              "note": "jogo de ida · gol de Adson",
+              "icon": "ball-football",
+              "at": "Adson"
+            }
+          ]
+        },
+        {
+          "say": "A volta é na terça, e a Justiça ainda decide se o jogo fica no Maracanã.",
+          "key": "Maracanã",
+          "show": [
+            {
+              "type": "note",
+              "label": "Volta · terça, 20 · 21h30",
+              "text": "Local ainda em disputa na Justiça",
+              "icon": "gavel",
+              "at": "Justiça"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Clima",
+      "headline": "Tempestade hoje, ciclone amanhã",
+      "sources": [
+        "Inmet",
+        "ND+",
+        "NSC Total",
+        "g1"
+      ],
+      "lines": [
+        {
+          "say": "O Inmet tem alerta de tempestade em seis estados, com vento de até 100 quilômetros por hora.",
+          "key": "seis estados",
+          "show": [
+            {
+              "type": "note",
+              "label": "Inmet · alerta laranja até 23h59",
+              "text": "PR, SP, RJ, ES, MG e MS",
+              "icon": "cloud-storm",
+              "at": "alerta"
+            },
+            {
+              "type": "ticket",
+              "label": "Rajadas de vento",
+              "value": "100 km/h",
+              "note": "nas áreas em alerta",
+              "icon": "wind",
+              "at": "vento"
+            }
+          ]
+        },
+        {
+          "say": "Amanhã começa a se formar um ciclone, com até 200 milímetros de chuva em pontos do Paraná.",
+          "key": "200 milímetros",
+          "show": [
+            {
+              "type": "map",
+              "uf": "41",
+              "pin": [
+                -24.0,
+                -51.6
+              ],
+              "label": "Paraná",
+              "pinLabel": "até 200 mm",
+              "at": "ciclone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Economia",
+      "headline": "Petróleo passa de 106 dólares",
+      "sources": [
+        "Folha",
+        "Reuters",
+        "g1"
+      ],
+      "lines": [
+        {
+          "say": "O barril do petróleo Brent passou hoje de 106 dólares, com novos ataques dos houthis à Arábia Saudita.",
+          "key": "106 dólares",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Brent · barril",
+              "value": "US$ 106",
+              "note": "chegou a subir 1,38% hoje",
+              "icon": "droplet",
+              "at": "Brent"
+            },
+            {
+              "type": "note",
+              "label": "Oriente Médio",
+              "text": "Houthis, do Iêmen, x Arábia Saudita",
+              "icon": "alert-triangle",
+              "at": "ataques"
+            }
+          ]
+        },
+        {
+          "say": "Para analistas, o conflito ameaça a oferta de petróleo.",
+          "key": "oferta",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Alta",
+              "at": "ameaça"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "curio",
+      "label": "Neste dia",
+      "date": "14 · out",
+      "year": 1947,
+      "text": "Chuck Yeager voa mais rápido que o som",
+      "photo": {
+        "commons": "Bell X-1 46-062 (in flight).jpg",
+        "focus": [
+          0.45,
+          0.42
+        ]
+      },
+      "source": "Wikipédia",
+      "lines": [
+        {
+          "say": "Neste dia, em 1947, um piloto americano fez o primeiro voo confirmado mais rápido que o som.",
+          "key": "som",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "79 anos",
+              "at": "piloto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Setor de serviços",
+      "rows": [
+        {
+          "label": "Agosto",
+          "value": "−0,1%",
+          "note": "ante julho",
+          "icon": "trending-down"
+        },
+        {
+          "label": "Esperado",
+          "value": "+0,5%",
+          "note": "mediana do Broadcast",
+          "icon": "chart-bar"
+        },
+        {
+          "label": "Em 12 meses",
+          "value": "+2,2%",
+          "note": "acumulado",
+          "icon": "chart-line"
+        }
+      ],
+      "note": "IBGE · Pesquisa Mensal de Serviços",
+      "lines": [
+        {
+          "say": "Os serviços caíram 0 vírgula 1 por cento em agosto. O mercado esperava alta.",
+          "key": "0 vírgula 1 por cento"
+        }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As notícias do dia, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "sources": [
+        "Agência Senado",
+        "CNN Brasil",
+        "g1",
+        "O Tempo",
+        "Vatican News",
+        "Folha",
+        "Lance",
+        "ge",
+        "Infobae",
+        "Inmet",
+        "ND+",
+        "NSC Total",
+        "Reuters",
+        "IBGE",
+        "Poder360",
+        "InfoMoney",
+        "Wikipédia",
+        "Wikimedia Commons"
+      ],
+      "lines": [
+        {
+          "say": "Recorte Atual. Até amanhã.",
+          "key": "Recorte Atual",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Até amanhã",
+              "at": "Até"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

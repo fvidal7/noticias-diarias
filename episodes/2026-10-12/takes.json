@@ -1,0 +1,67 @@
+{
+ "s01l0": {
+  "say": "Trump anunciou um cessar-fogo energético entre Rússia e Ucrânia.",
+  "take": 0,
+  "manual": true
+ },
+ "s04l0": {
+  "say": "O presidente da Microsoft, Satya Nadella, defendeu um freio de emergência para a inteligência artificial.",
+  "take": 1,
+  "manual": true
+ },
+ "s04l1": {
+  "say": "Num artigo publicado no X, ele pediu reforços de segurança mais fortes para a tecnologia.",
+  "take": 2,
+  "manual": true
+ },
+ "s05l0": {
+  "say": "No Dérbi, o Palmeiras goleou o Corinthians por 4 a 1, a oitava derrota seguida do rival.",
+  "take": 2,
+  "manual": true
+ },
+ "s05l1": {
+  "say": "No Rio, o Flamengo venceu o Fluminense por 1 a 0 e segue líder.",
+  "take": 2,
+  "manual": true
+ },
+ "s06l0": {
+  "say": "Neste dia, em 1931, era inaugurado o Cristo Redentor, no Rio de Janeiro.",
+  "take": 1,
+  "manual": true
+ },
+ "s00l0": {
+  "say": "Segunda-feira, 12 de outubro, feriado de Nossa Senhora Aparecida. Os recortes de hoje.",
+  "take": 0,
+  "manual": true
+ },
+ "s02l0": {
+  "say": "No Amazonas, aviões e helicópteros do governo federal começaram ontem a combater os incêndios florestais.",
+  "take": 0,
+  "manual": true
+ },
+ "s02l1": {
+  "say": "O governo reconheceu situação de emergência em 36 cidades do estado.",
+  "take": 0,
+  "manual": true
+ },
+ "s03l0": {
+  "say": "A Coreia do Norte disparou mísseis balísticos em direção ao mar, segundo a Coreia do Sul.",
+  "take": 0,
+  "manual": true
+ },
+ "s03l1": {
+  "say": "O Japão também detectou o lançamento, mais um de uma série recente de testes.",
+  "take": 0,
+  "manual": true
+ },
+ "s07l0": {
+  "say": "No feriado, a previsão é de trovoadas em São Paulo e calor de 33 graus em Brasília.",
+  "take": 0,
+  "manual": true
+ },
+ "s08l0": {
+  "say": "Recorte Atual. Bom feriado e até amanhã.",
+  "take": 0,
+  "manual": true
+ }
+}

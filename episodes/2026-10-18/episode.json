@@ -1,0 +1,401 @@
+{
+  "_doc": "Edição 005 de novo (a de 17/10 não foi ao ar; o último publicado é o de 15/10), domingo 18/10. Pauta em selecao.md (coleta das 14h). Pedidos do usuário (~14h25): hoje não tem série Eleições, tirar o papa, encaixar os atos de rua (junto do debate, a única de política) e o futebol (Palmeiras, Botafogo e o jogo do Flamengo). Precisa sair antes das 20h (debate) e de preferência antes das 18h30 (Flamengo). Reconferir antes de publicar: balanço de detidos na França e o pronunciamento do Macron (15h de Brasília), a presença dos dois no debate e o lançamento da MMX.",
+  "date": "2026-10-18",
+  "edition": 5,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "theme": "oliva",
+  "cover": {
+    "story": 1,
+    "headline": "Protesto destrói|prefeitura de 1883",
+    "stamp": "França"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Domingo, 18 de outubro de 2026",
+      "items": [
+        "França: protesto destrói prefeitura",
+        "Atos de dia, debate à noite",
+        "Morre Lua Blanco, de Rebelde",
+        "Palmeiras assume a liderança",
+        "Japão vai a uma lua de Marte"
+      ],
+      "lines": [
+        {
+          "say": "Manifestantes queimam uma prefeitura histórica na França, Lula e Flávio se enfrentam hoje e o Palmeiras assume a liderança. Os recortes deste domingo.",
+          "key": "recortes"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Mundo",
+      "headline": "Protesto destrói prefeitura de 1883",
+      "sources": [
+        "g1",
+        "CNN Brasil",
+        "AFP",
+        "France 3"
+      ],
+      "lines": [
+        {
+          "say": "Na França, manifestantes incendiaram ontem a prefeitura de Limoges, de 1883, e a torre do relógio desabou.",
+          "key": "Limoges",
+          "show": [
+            {
+              "type": "note",
+              "label": "Limoges · centro da França",
+              "text": "Marcha contra o custo de vida",
+              "icon": "map-pin",
+              "at": "França"
+            },
+            {
+              "type": "photo",
+              "commons": "Hôtel de ville de Limoges, campanile.jpg",
+              "variant": "portrait",
+              "focus": [
+                0.6,
+                0.55
+              ],
+              "label": "Em 2019, antes do incêndio",
+              "at": "prefeitura",
+              "zoom": 1.3
+            },
+            {
+              "type": "stamp",
+              "text": "Destruída",
+              "on": "last",
+              "at": "desabou"
+            }
+          ]
+        },
+        {
+          "say": "Mais de duas mil pessoas foram detidas, segundo o governo, e Macron promete punir os responsáveis.",
+          "key": "duas mil",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Detidos no país",
+              "value": "+2.000",
+              "note": "Ministério do Interior, domingo",
+              "icon": "lock",
+              "at": "detidas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Eleições",
+      "headline": "Atos de dia, debate à noite",
+      "sources": [
+        "Poder360",
+        "CNN Brasil",
+        "Jovem Pan"
+      ],
+      "lines": [
+        {
+          "say": "A uma semana do segundo turno, Flávio Bolsonaro reuniu apoiadores na avenida Paulista, e aliados de Lula fizeram atos em várias capitais.",
+          "key": "segundo turno",
+          "show": [
+            {
+              "type": "note",
+              "label": "São Paulo · Paulista",
+              "text": "Ato de Flávio, com Tarcísio",
+              "icon": "flag",
+              "at": "Paulista"
+            },
+            {
+              "type": "note",
+              "label": "Rio · Copacabana",
+              "text": "Ato pró-Lula com Caetano Veloso",
+              "icon": "music",
+              "at": "capitais"
+            }
+          ]
+        },
+        {
+          "say": "À noite, às 20 horas, os dois fazem na Band o primeiro debate entre eles na campanha.",
+          "key": "debate",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Debate na Band",
+              "value": "20h",
+              "note": "o 1º entre os dois na campanha",
+              "icon": "microphone",
+              "at": "Band"
+            },
+            {
+              "type": "stamp",
+              "text": "Hoje",
+              "on": "last",
+              "at": "primeiro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Cultura",
+      "headline": "Morre a atriz Lua Blanco",
+      "sources": [
+        "CNN Brasil",
+        "g1",
+        "Metrópoles"
+      ],
+      "lines": [
+        {
+          "say": "Morreu hoje, aos 39 anos, Lua Blanco, a Roberta de Rebelde.",
+          "key": "Lua Blanco",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "Lua Blanco.JPG",
+              "variant": "portrait",
+              "focus": [
+                0.55,
+                0.3
+              ],
+              "at": "Lua",
+              "zoom": 1.25
+            },
+            {
+              "type": "note",
+              "label": "Rebelde · Record",
+              "text": "Roberta, em 2011 e 2012",
+              "icon": "device-tv",
+              "at": "Roberta"
+            }
+          ]
+        },
+        {
+          "say": "Ela tratava um câncer, segundo a família. Também atuou em Malhação e A Força do Querer.",
+          "key": "família",
+          "show": [
+            {
+              "type": "note",
+              "label": "Também na TV",
+              "text": "Malhação e A Força do Querer",
+              "icon": "movie",
+              "at": "Malhação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Esporte",
+      "headline": "Palmeiras assume a liderança",
+      "sources": [
+        "Lance!",
+        "Jovem Pan",
+        "Gazeta Esportiva"
+      ],
+      "lines": [
+        {
+          "say": "O Palmeiras venceu o Athletico fora de casa e passou o Flamengo na ponta do Brasileirão.",
+          "key": "Palmeiras",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Athletico x Palmeiras",
+              "value": "0 x 2",
+              "note": "Sábado, na Arena da Baixada",
+              "icon": "ball-football",
+              "at": "venceu"
+            },
+            {
+              "type": "stamp",
+              "text": "Líder",
+              "on": "last",
+              "at": "ponta"
+            }
+          ]
+        },
+        {
+          "say": "O Botafogo bateu a Chapecoense por 1 a 0, na primeira vitória de Tite no clube.",
+          "key": "Botafogo",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Botafogo x Chapecoense",
+              "value": "1 x 0",
+              "note": "Gol de Tiquinho, no Nilton Santos",
+              "icon": "ball-football",
+              "at": "Botafogo"
+            }
+          ]
+        },
+        {
+          "say": "E o Flamengo, dois pontos atrás, joga hoje, às 18 e 30, contra o Bahia, e pode retomar a liderança.",
+          "key": "Flamengo",
+          "show": [
+            {
+              "type": "note",
+              "label": "Hoje · 18h30 · Fonte Nova",
+              "text": "Bahia x Flamengo",
+              "icon": "clock",
+              "at": "Flamengo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Ciência",
+      "headline": "Japão vai a uma lua de Marte",
+      "sources": [
+        "ESA",
+        "CNN Brasil",
+        "Folha"
+      ],
+      "lines": [
+        {
+          "say": "Amanhã, o Japão lança uma sonda rumo a Fobos, uma das duas luas de Marte.",
+          "key": "Fobos",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Lançamento · amanhã",
+              "value": "16h41",
+              "note": "horário de Brasília",
+              "icon": "rocket",
+              "at": "Amanhã"
+            },
+            {
+              "type": "photo",
+              "commons": "Phobos colour 2008.jpg",
+              "variant": "portrait",
+              "focus": [
+                0.5,
+                0.5
+              ],
+              "at": "Fobos"
+            }
+          ]
+        },
+        {
+          "say": "A ideia é trazer pelo menos 10 gramas do solo de lá. A volta está prevista para 2031.",
+          "key": "2031",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Volta à Terra",
+              "value": "2031",
+              "count": true,
+              "note": "com pelo menos 10 g de Fobos",
+              "icon": "planet",
+              "at": "volta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "curio",
+      "label": "Hoje é",
+      "date": "18 · out",
+      "year": 18,
+      "text": "Dia do Médico e de São Lucas",
+      "photo": {
+        "commons": "Grandes Heures Anne de Bretagne Saint Luc.jpg",
+        "focus": [
+          0.52,
+          0.32
+        ],
+        "zoom": 1.7
+      },
+      "source": "Alesp · CRM-ES · Colossenses 4,14",
+      "lines": [
+        {
+          "say": "Hoje é Dia do Médico porque é o dia de São Lucas, o evangelista.",
+          "key": "São Lucas"
+        },
+        {
+          "say": "Na Bíblia, o apóstolo Paulo o chama de o médico amado.",
+          "key": "médico amado",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Dia do Médico",
+              "at": "médico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Desmatamento em um ano",
+      "rows": [
+        {
+          "label": "Amazônia",
+          "value": "3.335 km²",
+          "note": "−41,8% · menor desde 1988",
+          "icon": "trees"
+        },
+        {
+          "label": "Cerrado",
+          "value": "5.517 km²",
+          "note": "−23,8% · menor desde 2001",
+          "icon": "plant-2"
+        }
+      ],
+      "note": "Inpe · Prodes · ago/2025 a jul/2026",
+      "lines": [
+        {
+          "say": "Segundo o Inpe, o desmatamento na Amazônia caiu mais de 40 por cento em um ano e é o menor desde 1988.",
+          "key": "menor desde 1988"
+        }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As notícias do dia, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "sources": [
+        "g1",
+        "CNN Brasil",
+        "AFP",
+        "France 3",
+        "Poder360",
+        "Jovem Pan",
+        "Metrópoles",
+        "Lance!",
+        "Gazeta Esportiva",
+        "ESA",
+        "Folha",
+        "Inpe",
+        "Wikimedia Commons"
+      ],
+      "lines": [
+        {
+          "say": "Recorte Atual. Até amanhã.",
+          "key": "Recorte Atual",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Até amanhã",
+              "at": "Até"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

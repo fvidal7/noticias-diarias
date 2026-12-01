@@ -1,0 +1,94 @@
+{
+ "photos": {
+  "pope-leo-xiv-2-jpg": {
+   "file": "img/pope-leo-xiv-2-jpg.jpg",
+   "source": "Pope Leo XIV 2.jpg",
+   "author": "Edgar Beltrán / The Pillar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_2.jpg"
+  },
+  "fonseca-received-the-winner-s-trophy-in-basel-jp": {
+   "file": "img/fonseca-received-the-winner-s-trophy-in-basel-jp.jpg",
+   "source": "Fonseca received the winner’s trophy in Basel.jpg",
+   "author": "Peter Arnold",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fonseca_received_the_winner%E2%80%99s_trophy_in_Basel.jpg"
+  },
+  "chiquinha-gonzaga-portrait-1877-jpg": {
+   "file": "img/chiquinha-gonzaga-portrait-1877-jpg.jpg",
+   "source": "Chiquinha Gonzaga portrait 1877.jpg",
+   "author": "autor desconhecido",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiquinha_Gonzaga_portrait_1877.jpg",
+   "note": "Commons dá como autora Edinha Diniz (biógrafa, fonte da reprodução); a foto é de 1877, de fotógrafo desconhecido, como no arquivo Chiquinha Gonzaga-1877.jpg"
+  }
+ },
+ "icons": {
+  "phone-call": [
+   "M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2",
+   "M15 7a2 2 0 0 1 2 2",
+   "M15 3a6 6 0 0 1 6 6"
+  ],
+  "gavel": [
+   "M13 10l7.383 7.418c.823 .82 .823 2.148 0 2.967a2.11 2.11 0 0 1 -2.976 0l-7.407 -7.385",
+   "M6 9l4 4",
+   "M13 10l-4 -4",
+   "M3 21h7",
+   "M6.793 15.793l-3.586 -3.586a1 1 0 0 1 0 -1.414l2.293 -2.293l.5 .5l3 -3l-.5 -.5l2.293 -2.293a1 1 0 0 1 1.414 0l3.586 3.586a1 1 0 0 1 0 1.414l-2.293 2.293l-.5 -.5l-3 3l.5 .5l-2.293 2.293a1 1 0 0 1 -1.414 0"
+  ],
+  "calendar-event": [
+   "M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12",
+   "M16 3l0 4",
+   "M8 3l0 4",
+   "M4 11l16 0",
+   "M8 15h2v2h-2l0 -2"
+  ],
+  "speakerphone": [
+   "M18 8a3 3 0 0 1 0 6",
+   "M10 8v11a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-5",
+   "M12 8l4.524 -3.77a.9 .9 0 0 1 1.476 .692v12.156a.9 .9 0 0 1 -1.476 .692l-4.524 -3.77h-8a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h8"
+  ],
+  "flame": [
+   "M12 10.941c2.333 -3.308 .167 -7.823 -1 -8.941c0 3.395 -2.235 5.299 -3.667 6.706c-1.43 1.408 -2.333 3.294 -2.333 5.588c0 3.704 3.134 6.706 7 6.706c3.866 0 7 -3.002 7 -6.706c0 -1.712 -1.232 -4.403 -2.333 -5.588c-2.084 3.353 -3.257 3.353 -4.667 2.235"
+  ],
+  "lock": [
+   "M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6",
+   "M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0",
+   "M8 11v-4a4 4 0 1 1 8 0v4"
+  ],
+  "microphone-2": [
+   "M15 12.9a5 5 0 1 0 -3.902 -3.9",
+   "M15 12.9l-3.902 -3.899l-7.513 8.584a2 2 0 1 0 2.827 2.83l8.588 -7.515"
+  ],
+  "map-pin": [
+   "M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0",
+   "M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0"
+  ],
+  "trophy": [
+   "M8 21l8 0",
+   "M12 17l0 4",
+   "M7 4l10 0",
+   "M17 4v8a5 5 0 0 1 -10 0v-8",
+   "M3 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+   "M17 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+  ],
+  "trees": [
+   "M16 5l3 3l-2 1l4 4l-3 1l4 4h-9",
+   "M15 21l0 -3",
+   "M8 13l-2 -2",
+   "M8 12l2 -2",
+   "M8 21v-13",
+   "M5.824 16a3 3 0 0 1 -2.743 -3.69a3 3 0 0 1 .304 -4.833a3 3 0 0 1 4.615 -3.707a3 3 0 0 1 4.614 3.707a3 3 0 0 1 .305 4.833a3 3 0 0 1 -2.919 3.695h-4l-.176 -.005"
+  ],
+  "plant-2": [
+   "M2 9a10 10 0 1 0 20 0",
+   "M12 19a10 10 0 0 1 10 -10",
+   "M2 9a10 10 0 0 1 10 10",
+   "M12 4a9.7 9.7 0 0 1 2.99 7.5",
+   "M9.01 11.5a9.7 9.7 0 0 1 2.99 -7.5"
+  ]
+ }
+}

@@ -1,0 +1,142 @@
+{
+  "_doc": "Edição 004, quinta 15/10. Roteiro escrito às 13h a partir de news.json (coleta das 11h) e conferência na web; pauta aprovada pelo usuário (selecao.md) com mudanças: sai Nova York, e a 6x1 ganha dois recortes e o número, porque o Especial 6x1 de 14/10 não foi ao ar (fatos do especial reconferidos hoje). Antes de publicar: conferir se a promulgação foi convocada (a fala diz 'prevista para a semana que vem'), a nota da defesa de Canella e, se o vídeo sair depois das 21h30, o placar de Estudiantes x Flamengo.",
+  "date": "2026-10-15",
+  "edition": 4,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "theme": "oliva",
+  "cover": {
+    "story": 1,
+    "headline": "Senado aprova|o fim da 6x1",
+    "stamp": "75 a 1"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Quinta-feira, 15 de outubro de 2026",
+      "items": [
+        "Senado aprova o fim da 6x1",
+        "O que muda com o fim da 6x1",
+        "PF prende deputado eleito no Rio",
+        "Palmeiras vence no Maracanã",
+        "Ucrânia volta a atacar refinarias"
+      ],
+      "lines": [
+        { "say": "O fim da 6x1, um deputado preso no Rio e o Palmeiras no Maracanã. Os recortes desta quinta.", "key": "recortes" }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Congresso",
+      "headline": "Senado aprova o fim da 6x1",
+      "sources": ["Agência Senado", "CNN Brasil", "Metrópoles", "O Globo"],
+      "lines": [
+        { "say": "Por 75 votos a 1, o Senado aprovou ontem a proposta que acaba com a escala 6x1.", "key": "75 votos a 1",
+          "show": [ { "type": "ticket", "label": "Senado · dois turnos", "value": "75 x 1", "count": true, "note": "votos a favor e contra", "icon": "building-bank", "at": "75" },
+                    { "type": "circle", "word": "6x1", "at": "escala" } ] },
+        { "say": "O texto vai direto à promulgação, prevista para a semana que vem.", "key": "promulgação",
+          "show": [ { "type": "stamp", "text": "Aprovado", "on": "last", "at": "direto" },
+                    { "type": "note", "label": "Próximo passo", "text": "Promulgação pelo Congresso, sem sanção", "icon": "writing-sign", "at": "promulgação" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Trabalho",
+      "headline": "O que muda com o fim da 6x1",
+      "sources": ["Agência Senado", "CNN Brasil", "Metrópoles", "Folha"],
+      "lines": [
+        { "say": "A jornada máxima cai de 44 para 40 horas por semana, com duas folgas e sem corte de salário.", "key": "40 horas",
+          "show": [ { "type": "checklist", "title": "Por semana", "items": ["Até 40 horas", "Duas folgas", "Mesmo salário"], "icon": "calendar-check", "at": "jornada" } ] },
+        { "say": "Primeiro, ela cai para 42 horas, dois meses após a promulgação. As 40 horas chegam um ano depois disso.", "key": "42 horas",
+          "show": [ { "type": "ticket", "label": "1ª etapa · 2 meses depois", "value": "42 horas", "note": "até lá, a 6x1 segue permitida", "icon": "calendar-event", "at": "42" },
+                    { "type": "ticket", "label": "2ª etapa · 14 meses depois", "value": "40 horas", "note": "limite definitivo da jornada", "icon": "calendar-time", "at": "40" } ] },
+        { "say": "Servidores públicos ficam de fora, porque seguem regras próprias.", "key": "Servidores públicos",
+          "show": [ { "type": "note", "label": "Fora da mudança", "text": "Servidores públicos", "icon": "building-community", "at": "Servidores" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Brasil",
+      "headline": "PF prende deputado eleito no Rio",
+      "sources": ["CNN Brasil", "Folha", "O Globo", "UOL"],
+      "lines": [
+        { "say": "A Polícia Federal prendeu hoje Márcio Canella, o segundo deputado estadual mais votado do Rio.", "key": "mais votado",
+          "show": [ { "type": "note", "label": "Polícia Federal · hoje", "text": "Deputado estadual eleito com 197 mil votos", "icon": "id-badge-2", "at": "Canella" } ] },
+        { "say": "Ele é suspeito de lavar dinheiro com postos de combustível, segundo a polícia.", "key": "postos de combustível",
+          "show": [ { "type": "ticket", "label": "Movimentado em 6 anos", "value": "R$ 7,6 bi", "note": "segundo o Coaf, citado pela PF", "icon": "gas-station", "at": "postos" },
+                    { "type": "stamp", "text": "Prisão preventiva", "on": "last", "at": "polícia" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Esporte",
+      "headline": "Palmeiras vence no Maracanã",
+      "sources": ["Gazeta Esportiva", "Exame", "Lance", "Metrópoles"],
+      "lines": [
+        { "say": "O Palmeiras venceu o Fluminense por 2 a 1, no Maracanã, na ida da semifinal da Libertadores.", "key": "2 a 1",
+          "show": [ { "type": "photo", "commons": "Maracanã 2014 e.jpg", "variant": "landscape", "focus": [0.62, 0.3], "at": "Maracanã" },
+                    { "type": "ticket", "label": "Libertadores · semifinal", "value": "Flu 1 x 2 Palmeiras", "note": "Flaco López e Marlon Freitas", "icon": "ball-football", "at": "semifinal" } ] },
+        { "say": "Hoje, o Flamengo joga contra o Estudiantes, na Argentina.", "key": "Flamengo",
+          "show": [ { "type": "note", "label": "Hoje · 21h30 · La Plata", "text": "Estudiantes x Flamengo", "icon": "calendar-event", "at": "Flamengo" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Mundo",
+      "headline": "Ucrânia volta a atacar refinarias",
+      "sources": ["Folha", "CNN Brasil", "Financial Times", "Bloomberg"],
+      "lines": [
+        { "say": "A Ucrânia voltou a atacar refinarias na Rússia, depois de uma pausa pedida pelos Estados Unidos.", "key": "refinarias",
+          "show": [ { "type": "note", "label": "Região de Ryazan · Rússia", "text": "Ataque de drones causa incêndio em refinaria", "icon": "drone", "at": "refinarias" },
+                    { "type": "stamp", "text": "Fim da pausa", "on": "last", "at": "Estados" } ] },
+        { "say": "Segundo Zelenski, os russos continuaram atacando a energia ucraniana durante a pausa.", "key": "energia ucraniana",
+          "show": [ { "type": "quote", "text": "A proibição foi retirada. Já chega.", "by": "Zelenski, ao Financial Times", "at": "Zelenski" } ] }
+      ]
+    },
+    {
+      "kind": "curio",
+      "label": "Neste dia",
+      "date": "15 · out",
+      "year": 1827,
+      "text": "Dom Pedro I manda criar escolas de primeiras letras",
+      "photo": { "commons": "Pedro I of Brazil 1830.jpg", "focus": [0.5, 0.32] },
+      "source": "Lei de 15 de outubro de 1827",
+      "lines": [
+        { "say": "Em 1827, Dom Pedro Primeiro mandou criar escolas de primeiras letras. Daí vem o Dia do Professor.", "key": "Dia do Professor",
+          "show": [ { "type": "stamp", "text": "199 anos", "at": "Professor" } ] },
+        { "say": "Parabéns a todos os professores.", "key": "professores" }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Escala 6x1 hoje",
+      "rows": [
+        { "label": "6 dias, 44 horas", "value": "14,8 mi", "note": "vínculos na escala 6x1", "icon": "briefcase" },
+        { "label": "5 dias, 40 horas", "value": "29,7 mi", "note": "já no novo padrão", "icon": "calendar-check" }
+      ],
+      "note": "Ministério do Trabalho · eSocial · março de 2026",
+      "lines": [
+        { "say": "Segundo o Ministério do Trabalho, quase 15 milhões de vínculos ainda estão na escala 6x1.", "key": "15 milhões" }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As notícias do dia, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "sources": ["Agência Senado", "CNN Brasil", "Metrópoles", "O Globo", "Folha", "UOL", "Gazeta Esportiva", "Exame", "Lance", "Financial Times", "Bloomberg", "Ministério do Trabalho", "Diário do Comércio", "Wikimedia Commons"],
+      "lines": [
+        { "say": "Recorte Atual. Até amanhã.", "key": "Recorte Atual",
+          "show": [ { "type": "stamp", "text": "Até amanhã", "at": "Até" } ] }
+      ]
+    }
+  ]
+}

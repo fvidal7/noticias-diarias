@@ -1,0 +1,140 @@
+{
+  "_doc": "Edição 005 (a de 15/10 foi ao ar, confirmou o usuário), sábado 17/10. Roteiro escrito às 13h a partir da coleta de 48 h das 12h40 (news.json; a das 12h15 está em news_1215) e conferência na web; pauta em selecao.md. Aprovado pelo usuário (~13h): papa, França e debate; capa do papa, com foto (ele preferiu à do João Fonseca). Antes de publicar: reconferir os detidos na França (272 às ~13h, Ministério do Interior via SBT News) e a presença dos dois candidatos no debate.",
+  "date": "2026-10-17",
+  "edition": 5,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "theme": "oliva",
+  "cover": {
+    "story": 1,
+    "headline": "Papa Leão XIV|deixa o hospital",
+    "stamp": "Alta"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Sábado, 17 de outubro de 2026",
+      "items": [
+        "Papa deixa o hospital",
+        "Fim da 6x1 entra na Constituição",
+        "Custo de vida leva a França às ruas",
+        "1º debate do 2º turno é amanhã",
+        "João Fonseca só volta em 2027"
+      ],
+      "lines": [
+        { "say": "O papa deixa o hospital, a 6x1 tem prazo para acabar e a França vai às ruas. Os recortes deste sábado.", "key": "recortes" }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Mundo",
+      "headline": "Papa deixa o hospital",
+      "sources": ["CNN Brasil", "Folha", "Poder360", "Vatican News"],
+      "lines": [
+        { "say": "O papa Leão 14 recebeu alta hoje, quatro dias depois da cirurgia que retirou um câncer do pulmão.", "key": "alta",
+          "show": [ { "type": "photo", "commons": "Pope Leo XIV 2.jpg", "variant": "portrait", "focus": [0.45, 0.22], "at": "papa" },
+                    { "type": "stamp", "text": "Alta", "on": "last", "at": "quatro" } ] },
+        { "say": "Ainda no hospital, ele ligou para Putin e pediu uma trégua para levar comida e remédios a uma cidade ocupada na Ucrânia.", "key": "trégua",
+          "show": [ { "type": "note", "label": "Telefonema com Putin", "text": "Kremlin diz que apoia a iniciativa", "icon": "phone-call", "at": "Putin" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Trabalho",
+      "headline": "Fim da 6x1 entra na Constituição",
+      "sources": ["Agência Senado", "Agência Brasil", "TV Senado", "A Tarde"],
+      "lines": [
+        { "say": "O Congresso promulgou ontem a emenda que acaba com a escala 6x1.", "key": "emenda",
+          "show": [ { "type": "note", "label": "Congresso · sessão solene", "text": "Emenda Constitucional 141", "icon": "gavel", "at": "Congresso" },
+                    { "type": "circle", "word": "6x1", "at": "escala" } ] },
+        { "say": "Em 60 dias, a jornada máxima cai para 42 horas, com duas folgas. Um ano depois, cai para 40.", "key": "60 dias",
+          "show": [ { "type": "ticket", "label": "Prazo da 1ª etapa", "value": "60 dias", "count": true, "note": "42 horas e duas folgas", "icon": "calendar-event", "at": "60" },
+                    { "type": "stamp", "text": "Promulgada", "on": "last", "at": "40" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Mundo",
+      "headline": "Custo de vida gera protestos na França",
+      "sources": ["g1", "CNN Brasil", "SBT News", "UOL"],
+      "lines": [
+        { "say": "Milhares de pessoas protestaram hoje na França contra o custo de vida, com confrontos em várias cidades.", "key": "custo de vida",
+          "show": [ { "type": "ticket", "label": "Fora de Paris · até o meio-dia", "value": "140 atos", "note": "segundo o governo francês", "icon": "speakerphone", "at": "protestaram" } ] },
+        { "say": "Em Lyon, o posto de turismo foi incendiado. Mais de 270 pessoas foram detidas, segundo o governo.", "key": "270 pessoas",
+          "show": [ { "type": "note", "label": "Lyon", "text": "Posto de turismo incendiado", "icon": "flame", "at": "Lyon" },
+                    { "type": "ticket", "label": "Detidos até as 15h, hora local", "value": "272", "note": "Ministério do Interior", "icon": "lock", "at": "detidas" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Eleições",
+      "headline": "1º debate do 2º turno é amanhã",
+      "sources": ["Folha", "BBC News Brasil", "Estado de Minas", "g1"],
+      "lines": [
+        { "say": "Amanhã, às 20 horas, Lula e Flávio Bolsonaro fazem na Band o primeiro debate do segundo turno.", "key": "primeiro debate",
+          "show": [ { "type": "ticket", "label": "Band · São Paulo", "value": "Domingo · 20h", "note": "cerca de duas horas", "icon": "microphone-2", "at": "Band" } ] },
+        { "say": "E mais de 4 mil seções eleitorais mudaram de local. Confira a sua no aplicativo e-Título.", "key": "e-Título",
+          "show": [ { "type": "ticket", "label": "Seções com novo local", "value": "4.352", "count": true, "note": "TSE · 2º turno em 25/10", "icon": "map-pin", "at": "seções" },
+                    { "type": "stamp", "text": "Confira", "on": "last", "at": "e-Título" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Esporte",
+      "headline": "João Fonseca só volta em 2027",
+      "sources": ["CNN Brasil", "Folha", "Gazeta Esportiva"],
+      "lines": [
+        { "say": "João Fonseca anunciou hoje que não joga mais nesta temporada e só volta às quadras em 2027.", "key": "2027",
+          "show": [ { "type": "photo", "commons": "Fonseca received the winner’s trophy in Basel.jpg", "variant": "portrait", "focus": [0.58, 0.42], "at": "Fonseca" } ] },
+        { "say": "Segundo ele, ainda não está em condições ideais. Com isso, perde a defesa do título na Basileia.", "key": "Basileia",
+          "show": [ { "type": "quote", "text": "Ainda não estou em condições ideais para competir no nível que gostaria.", "by": "João Fonseca, nas redes sociais", "at": "Segundo" },
+                    { "type": "ticket", "label": "Basileia · ATP 500", "value": "Campeão em 2025", "note": "não vai defender o título", "icon": "trophy", "at": "Basileia" } ] }
+      ]
+    },
+    {
+      "kind": "curio",
+      "label": "Neste dia",
+      "date": "17 · out",
+      "year": 1847,
+      "text": "Nasce Chiquinha Gonzaga, compositora e maestrina",
+      "photo": { "commons": "Chiquinha Gonzaga portrait 1877.jpg", "focus": [0.45, 0.3] },
+      "source": "Lei 12.624/2012 · Wikipédia",
+      "lines": [
+        { "say": "Em 1847, nascia no Rio Chiquinha Gonzaga, autora de Ó Abre Alas, a primeira marchinha de Carnaval.", "key": "Ó Abre Alas" },
+        { "say": "Em homenagem a ela, hoje é o Dia Nacional da Música Popular Brasileira.", "key": "Música Popular Brasileira",
+          "show": [ { "type": "stamp", "text": "Dia da MPB", "at": "hoje" } ] }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Desmatamento em um ano",
+      "rows": [
+        { "label": "Amazônia", "value": "3.335 km²", "note": "−41,8% · menor desde 1988", "icon": "trees" },
+        { "label": "Cerrado", "value": "5.517 km²", "note": "−23,8% · menor desde 2001", "icon": "plant-2" }
+      ],
+      "note": "Inpe · Prodes · ago/2025 a jul/2026",
+      "lines": [
+        { "say": "Segundo o Inpe, o desmatamento na Amazônia caiu mais de 40 por cento em um ano e é o menor desde 1988.", "key": "menor desde 1988" }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As notícias do dia, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "sources": ["CNN Brasil", "Folha", "Poder360", "Vatican News", "Agência Senado", "Agência Brasil", "g1", "SBT News", "UOL", "BBC News Brasil", "Estado de Minas", "Gazeta Esportiva", "Inpe", "Wikimedia Commons"],
+      "lines": [
+        { "say": "Recorte Atual. Até amanhã.", "key": "Recorte Atual",
+          "show": [ { "type": "stamp", "text": "Até amanhã", "at": "Até" } ] }
+      ]
+    }
+  ]
+}

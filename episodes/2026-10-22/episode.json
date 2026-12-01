@@ -1,0 +1,383 @@
+{
+  "_doc": "Edição 006, quinta 22/10, sai hoje à noite (o de 18/10 foi ao ar). Pauta em selecao.md (coleta de 72 h das 19h28). Pedidos do usuário (~20h05): acordo dos sigilos como 3ª fala do recorte 1, sai a sonda, sai a morte de Tom Skerritt e entra um recorte com as reservas de tragédia e saúde (Tibete, Austrália, França), capa com o empate (com os dados de registro do Datafolha na própria capa). O Flamengo joga às 21h30: a fala do Palmeiras não cita o adversário.",
+  "date": "2026-10-22",
+  "edition": 6,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "theme": "oliva",
+  "cover": {
+    "story": 1,
+    "photo": {
+      "file": "img/lula-flavio.jpg",
+      "author": "Ricardo Stuckert/PR (CC BY 2.0) e Agência Senado",
+      "license": "Attribution",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1
+    },
+    "headline": "Lula e Flávio|empatados",
+    "stamp": "50 x 50",
+    "stampCenter": true,
+    "calendar": false,
+    "section": "Quinta, 22/10",
+    "note": "Datafolha (Globo e Folha) · 20 a 22/10 · 2.154 entrevistas|Margem de 2 pontos, 95% de confiança · BR-09709/2026"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Quinta-feira, 22 de outubro de 2026",
+      "items": [
+        "Empate a três dias da votação",
+        "Aceno de paz e mísseis em Kiev",
+        "Palmeiras na final da Libertadores",
+        "Terremoto, enchente e vírus"
+      ],
+      "lines": [
+        {
+          "say": "Empate entre Lula e Flávio, mísseis em Kiev e o Palmeiras na final. Os recortes desta quinta.",
+          "key": "recortes"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Eleições",
+      "headline": "Empate a três dias da votação",
+      "sources": [
+        "Datafolha",
+        "Poder360",
+        "g1",
+        "Folha",
+        "CNN Brasil"
+      ],
+      "lines": [
+        {
+          "say": "A três dias do segundo turno, o Datafolha mostra Flávio Bolsonaro e Lula com 50 por cento dos votos válidos cada um.",
+          "key": "50 por cento",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Datafolha · BR-09709/2026",
+              "value": "50 x 50",
+              "note": "Flávio x Lula, válidos, ±2",
+              "icon": "chart-bar",
+              "at": "Datafolha"
+            },
+            {
+              "type": "stamp",
+              "text": "Empate",
+              "on": "last",
+              "at": "válidos"
+            }
+          ]
+        },
+        {
+          "say": "Nesta sexta, depois do Jornal Nacional, a Globo faz o último debate entre os dois antes da votação.",
+          "key": "último debate",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Debate na Globo",
+              "value": "21h20",
+              "note": "sexta · o último antes do 2º turno",
+              "icon": "microphone",
+              "at": "Globo"
+            },
+            {
+              "type": "stamp",
+              "text": "Sexta",
+              "on": "last",
+              "at": "último"
+            }
+          ]
+        },
+        {
+          "say": "Os dois também assinaram um acordo para abrir os próprios sigilos bancário, fiscal e telefônico.",
+          "key": "sigilos",
+          "show": [
+            {
+              "type": "note",
+              "label": "Lula propôs, Flávio aceitou",
+              "text": "Abrir sigilos bancário, fiscal e telefônico",
+              "icon": "lock-open",
+              "at": "acordo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Mundo",
+      "headline": "Aceno de paz e mísseis em Kiev",
+      "sources": [
+        "AP",
+        "CNN",
+        "Euronews"
+      ],
+      "lines": [
+        {
+          "say": "Horas depois de aceitar voltar a negociar a paz, a Rússia lançou pelo menos 21 mísseis balísticos contra Kiev, segundo a Ucrânia.",
+          "key": "Kiev",
+          "show": [
+            {
+              "type": "note",
+              "label": "São Petersburgo · quarta",
+              "text": "Putin aceita voltar a negociar",
+              "icon": "messages",
+              "at": "aceitar"
+            },
+            {
+              "type": "ticket",
+              "label": "Mísseis balísticos",
+              "value": "21",
+              "count": true,
+              "note": "em três ondas, segundo a Ucrânia",
+              "icon": "rocket",
+              "at": "mísseis"
+            }
+          ]
+        },
+        {
+          "say": "Prédios, a rede de energia e o metrô foram atingidos. Ainda não há data para a nova negociação.",
+          "key": "data",
+          "show": [
+            {
+              "type": "note",
+              "label": "Próxima rodada · sem data",
+              "text": "Rússia, Ucrânia e Estados Unidos",
+              "icon": "calendar-event",
+              "at": "data"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Esporte",
+      "headline": "Palmeiras na final da Libertadores",
+      "sources": [
+        "Gazeta Esportiva",
+        "Lance!",
+        "Vavel"
+      ],
+      "lines": [
+        {
+          "say": "O Palmeiras perdeu para o Fluminense em casa, mas venceu nos pênaltis e vai à sua oitava final de Libertadores.",
+          "key": "oitava final",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Pênaltis",
+              "value": "5 x 3",
+              "note": "no jogo, Fluminense 1 x 0",
+              "icon": "ball-football",
+              "at": "perdeu"
+            },
+            {
+              "type": "stamp",
+              "text": "Final",
+              "on": "last",
+              "at": "oitava"
+            },
+            {
+              "type": "photo",
+              "commons": "Palmeiras-trofeu-libertadores-fev2021.jpg",
+              "variant": "portrait",
+              "focus": [
+                0.45,
+                0.3
+              ],
+              "zoom": 1.5,
+              "label": "A taça de 2020",
+              "at": "Libertadores"
+            }
+          ]
+        },
+        {
+          "say": "A decisão é em 28 de novembro, no Estádio Centenário, em Montevidéu.",
+          "key": "Montevidéu",
+          "show": [
+            {
+              "type": "note",
+              "label": "Final · 28 de novembro",
+              "text": "Estádio Centenário, Montevidéu",
+              "icon": "trophy",
+              "at": "Centenário"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Pelo mundo",
+      "headline": "Terremoto, enchente e vírus",
+      "sources": [
+        "Xinhua",
+        "ABC Austrália",
+        "CNN",
+        "NBC",
+        "Terra"
+      ],
+      "lines": [
+        {
+          "say": "No Tibete, um terremoto de magnitude 7 deixou pelo menos 16 mortos, segundo a imprensa oficial chinesa.",
+          "key": "Tibete",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Terremoto no Tibete",
+              "value": "7,0",
+              "note": "magnitude · região de Nagqu",
+              "icon": "activity",
+              "at": "terremoto"
+            }
+          ]
+        },
+        {
+          "say": "Na Austrália, um repórter de TV pulou numa enchente e ajudou a tirar um motorista de um carro que afundava.",
+          "key": "repórter",
+          "show": [
+            {
+              "type": "note",
+              "label": "Queensland · Austrália",
+              "text": "Repórter e um pedestre salvam motorista",
+              "icon": "lifebuoy",
+              "at": "enchente"
+            }
+          ]
+        },
+        {
+          "say": "Na França, um paciente com a imunidade baixa foi o primeiro caso humano conhecido do vírus Shamonda, que afeta o gado. Ele morreu.",
+          "key": "Shamonda",
+          "show": [
+            {
+              "type": "note",
+              "label": "Lyon · França",
+              "text": "Para a OMS, um caso isolado",
+              "icon": "virus",
+              "at": "Shamonda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "curio",
+      "label": "Neste dia",
+      "date": "22 · out",
+      "year": 1797,
+      "text": "O primeiro salto de paraquedas",
+      "photo": {
+        "commons": "Premier descente en parachute de Jacques Garnerin, le 22 Octobre 1797, LoC.jpg",
+        "focus": [
+          0.5,
+          0.33
+        ],
+        "zoom": 1.3
+      },
+      "source": "History.com · Biblioteca do Congresso dos EUA",
+      "lines": [
+        {
+          "say": "Neste dia, em 1797, o francês Garnerin fez o primeiro salto de paraquedas a partir de um balão, sobre Paris.",
+          "key": "paraquedas"
+        },
+        {
+          "say": "Hoje também é o Dia do Paraquedista.",
+          "key": "Paraquedista",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Dia do Paraquedista",
+              "at": "Paraquedista"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Novo teto do MEI",
+      "rows": [
+        {
+          "label": "2027",
+          "value": "R$ 110 mil",
+          "note": "por ano · hoje, R$ 81 mil",
+          "icon": "building-store"
+        },
+        {
+          "label": "2028",
+          "value": "R$ 140 mil",
+          "note": "e até dois empregados",
+          "icon": "briefcase"
+        }
+      ],
+      "note": "Lei Complementar 238, de 21/10",
+      "lines": [
+        {
+          "say": "O limite de faturamento do microempreendedor individual sobe para 110 mil reais no ano que vem e para 140 mil no ano seguinte.",
+          "key": "110 mil",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Sancionada",
+              "at": "reais"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As notícias do dia, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "disclaimer": "Datafolha (Globo e Folha): 20 a 22/10, 2.154 entrevistas, margem de 2 pontos, 95% de confiança, BR-09709/2026.",
+      "sources": [
+        "Datafolha",
+        "Poder360",
+        "g1",
+        "Folha",
+        "CNN Brasil",
+        "Agência Brasil",
+        "AP",
+        "CNN",
+        "Euronews",
+        "Gazeta Esportiva",
+        "Lance!",
+        "Xinhua",
+        "ABC Austrália",
+        "NBC",
+        "Terra",
+        "History.com",
+        "Metrópoles",
+        "Wikimedia Commons"
+      ],
+      "lines": [
+        {
+          "say": "Recorte Atual. Até amanhã.",
+          "key": "Recorte Atual",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Até amanhã",
+              "at": "Até"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

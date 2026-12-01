@@ -1,0 +1,381 @@
+{
+  "_doc": "Especial do debate da Globo (sexta 23/10), para publicar sábado 24/10 de madrugada (Falta 1 dia). Pauta e fontes em selecao.md. Pedido do usuário (23/10, ~21h55): mesma linha do especial da Band, parcial a favor de Lula, com ênfase nas falas de Lula e nas falhas de Flávio, trazendo as propostas de Flávio, sem mentira e sem inventar nada. Esqueleto: os recortes entram bloco a bloco, depois de aprovados nos intervalos.",
+  "date": "2026-10-24",
+  "edition": 7,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "series": "Eleições 2026",
+  "theme": "arquivo",
+  "cover": {
+    "story": 1,
+    "photo": {
+      "file": "img/lula-flavio.jpg",
+      "author": "Ricardo Stuckert/PR (CC BY 2.0) e Agência Senado",
+      "license": "Attribution",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1
+    },
+    "headline": "O último|debate",
+    "stamp": "Falta 1 dia",
+    "stampCenter": true,
+    "calendar": false
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Sábado, 24 de outubro de 2026",
+      "items": [
+        "“Nove dedos”",
+        "O caso Ana Clara",
+        "Flávio admite o erro",
+        "As promessas de Flávio",
+        "A checagem do Estadão"
+      ],
+      "lines": [
+        {
+          "say": "Lula cobrou respeito, e Flávio recuou. O último debate, em cinco recortes.",
+          "key": "recortes"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "A frase da noite",
+      "headline": "“Nove dedos”",
+      "sources": [
+        "Estadão",
+        "O Globo",
+        "Folha",
+        "CNN",
+        "Poder360"
+      ],
+      "lines": [
+        {
+          "say": "Flávio disse que Lula dá com uma mão e tira com os nove dedos.",
+          "key": "nove dedos",
+          "show": [
+            {
+              "type": "quote",
+              "text": "Dá com uma mão e tira com os nove dedos.",
+              "by": "Flávio, sobre Lula",
+              "at": "mão"
+            }
+          ]
+        },
+        {
+          "say": "Lula, que perdeu o dedo numa prensa quando era metalúrgico, respondeu que Flávio nunca trabalhou na vida.",
+          "key": "nunca trabalhou",
+          "show": [
+            {
+              "type": "note",
+              "label": "1964 · metalúrgica em São Paulo",
+              "text": "Lula perde o dedo mínimo numa prensa",
+              "icon": "tool",
+              "at": "prensa"
+            },
+            {
+              "type": "quote",
+              "text": "Não vou permitir que um miliciano me chame de nove dedos.",
+              "by": "Lula, a Flávio",
+              "at": "respondeu"
+            }
+          ]
+        },
+        {
+          "say": "No bloco seguinte, Flávio pediu desculpas.",
+          "key": "desculpas",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Pediu desculpas",
+              "at": "desculpas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Segurança",
+      "headline": "O caso Ana Clara",
+      "sources": [
+        "g1",
+        "Estadão",
+        "CNN",
+        "O Globo"
+      ],
+      "lines": [
+        {
+          "say": "Lula perguntou por que Flávio defendeu o policial acusado de matar a menina Ana Clara, de 5 anos. A mãe dela estava na plateia.",
+          "key": "Ana Clara",
+          "show": [
+            {
+              "type": "note",
+              "label": "Lula pergunta",
+              "text": "Por que defendeu o PM acusado de matar a menina?",
+              "icon": "message-question",
+              "at": "defendeu"
+            },
+            {
+              "type": "stamp",
+              "text": "A mãe na plateia",
+              "on": "last",
+              "at": "plateia"
+            }
+          ]
+        },
+        {
+          "say": "Flávio disse que acredita na inocência do policial, e Lula lembrou a medalha que ele deu ao miliciano Adriano da Nóbrega.",
+          "key": "medalha",
+          "show": [
+            {
+              "type": "quote",
+              "text": "Acredito na inocência do policial.",
+              "by": "Flávio, sobre o PM acusado",
+              "at": "inocência"
+            },
+            {
+              "type": "note",
+              "label": "Alerj, 2005",
+              "text": "Flávio dá a Medalha Tiradentes a Adriano da Nóbrega",
+              "icon": "medal",
+              "at": "medalha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Licença-maternidade",
+      "headline": "Flávio admite o erro",
+      "sources": [
+        "g1",
+        "Estadão",
+        "Poder360"
+      ],
+      "lines": [
+        {
+          "say": "Lula cobrou o voto de Flávio contra a licença-maternidade de seis meses, no Rio.",
+          "key": "licença-maternidade",
+          "show": [
+            {
+              "type": "note",
+              "label": "Alerj, 2009",
+              "text": "Flávio foi o único deputado a votar contra os 6 meses",
+              "icon": "baby-carriage",
+              "at": "voto"
+            }
+          ]
+        },
+        {
+          "say": "Flávio admitiu que errou, e Lula lembrou: quando pôde votar, não votou.",
+          "key": "errou",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Admitiu o erro",
+              "on": "last",
+              "at": "errou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Propostas",
+      "headline": "As promessas de Flávio",
+      "sources": [
+        "g1",
+        "Estadão",
+        "CNN",
+        "Poder360"
+      ],
+      "lines": [
+        {
+          "say": "Flávio prometeu mínimo e aposentadorias acima da inflação, tarifa zero no fim de semana e comprar as dívidas das famílias.",
+          "key": "tarifa zero",
+          "show": [
+            {
+              "type": "photo",
+              "wiki": "Flávio Bolsonaro",
+              "variant": "portrait",
+              "focus": [
+                0.5,
+                0.32
+              ],
+              "at": "Flávio"
+            },
+            {
+              "type": "checklist",
+              "title": "Promessas",
+              "items": [
+                "Mínimo acima da inflação",
+                "Tarifa zero no fim de semana",
+                "Compra das dívidas"
+              ],
+              "icon": "list-check",
+              "at": "prometeu"
+            }
+          ]
+        },
+        {
+          "say": "Lula perguntou se tudo isso cabe no tesouraço que Flávio promete.",
+          "key": "tesouraço",
+          "show": [
+            {
+              "type": "note",
+              "label": "Lula pergunta",
+              "text": "Cabe no tesouraço?",
+              "icon": "message-question",
+              "at": "tesouraço"
+            }
+          ]
+        },
+        {
+          "say": "Lula disse que Flávio consegue decorar, mas não consegue aprender, e mandou procurar no Google.",
+          "key": "aprender",
+          "show": [
+            {
+              "type": "quote",
+              "text": "Consegue decorar, mas não consegue aprender.",
+              "by": "Lula, sobre Flávio",
+              "at": "decorar"
+            },
+            {
+              "type": "stamp",
+              "text": "Dá um Google",
+              "on": "last",
+              "at": "Google"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Checagem",
+      "headline": "A checagem do Estadão",
+      "sources": [
+        "Estadão Verifica"
+      ],
+      "lines": [
+        {
+          "say": "No Estadão Verifica, Lula teve 6 de 12 falas verdadeiras. Flávio, 4 de 15, e duas falsas.",
+          "key": "duas falsas",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Lula · checagem",
+              "value": "6 de 12",
+              "note": "verdadeiras · nenhuma falsa",
+              "icon": "circle-check",
+              "at": "Lula"
+            },
+            {
+              "type": "ticket",
+              "label": "Flávio · checagem",
+              "value": "4 de 15",
+              "note": "verdadeiras · e 2 falsas",
+              "icon": "circle-x",
+              "at": "Flávio"
+            }
+          ]
+        },
+        {
+          "say": "Uma das falsas: Flávio disse que o pai não debochou de quem tinha falta de ar.",
+          "key": "falta de ar",
+          "show": [
+            {
+              "type": "note",
+              "label": "Flávio: o pai não debochou",
+              "text": "Em 2021, Bolsonaro imitou quem tinha falta de ar",
+              "icon": "lungs",
+              "at": "debochou"
+            },
+            {
+              "type": "stamp",
+              "text": "Falso",
+              "on": "last",
+              "at": "ar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Em alta no Google no debate",
+      "rows": [
+        {
+          "label": "Checagem",
+          "value": "100 mil+",
+          "note": "“checagem de fatos debate”",
+          "icon": "search"
+        },
+        {
+          "label": "Flávio e Vorcaro",
+          "value": "5 mil+",
+          "note": "“flavio bolsonaro e vorcaro”",
+          "icon": "search"
+        },
+        {
+          "label": "Mãe da Ana Clara",
+          "value": "5 mil+",
+          "note": "“mae da ana clara”",
+          "icon": "search"
+        }
+      ],
+      "note": "Google Trends · Brasil · 23/10, até 23h51",
+      "lines": [
+        {
+          "say": "No Google, o Brasil foi checar os fatos e buscou Flávio e Vorcaro e a mãe de Ana Clara.",
+          "key": "Google"
+        }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As eleições, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "disclaimer": "Narração gerada por IA. Sem impulsionamento pago.",
+      "sources": [
+        "Estadão",
+        "O Globo",
+        "Folha",
+        "CNN",
+        "Poder360",
+        "g1",
+        "Estadão Verifica",
+        "Google Trends",
+        "Wikimedia Commons"
+      ],
+      "lines": [
+        {
+          "say": "Recorte Atual, eleições. Até amanhã.",
+          "key": "eleições",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Até amanhã",
+              "at": "Até"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

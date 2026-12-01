@@ -1,0 +1,1859 @@
+{
+ "date": "2026-10-11",
+ "collectedAt": "2026-10-11T15:47:40.020Z",
+ "windowHours": 24,
+ "status": {
+  "g1": "ok, 100 itens, 91 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "agenciabrasil": "ok, 10 itens, 10 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "estadao": "ok, 20 itens, 5 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "poder360": "ok, 10 itens, 9 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "gnews_br": "ok, 34 itens, 27 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "uol": "ok, 15 itens, 14 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "fx": "ok",
+  "folha": "ok, 100 itens, 99 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "gnews_world": "ok, 48 itens, 28 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "cnnbrasil": "ok, 60 itens, 58 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "wikipedia": "ok",
+  "selic": "ok",
+  "bbcbrasil": "ok, 27 itens, 11 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "trends_br": "ok",
+  "clima": "ok"
+ },
+ "stories": [
+  {
+   "score": 10.16,
+   "headline": "Como ataque a aeroporto na Arábia Saudita eleva tensão em um Oriente Médio já explosivo",
+   "region": "br",
+   "outlets": 9,
+   "ageHours": 1.1,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Ataque no aeroporto de Riad deixa 12 mortos e mais de 300 feridos A Al Masirah TV, emissora controlada pelos Houthis, grupo extremista do Iêmen, noticiou neste domingo (11) um ataque que, segundo ela, foi realizado pela Arábia Saudita contra o Aeroporto Internacional de Sanaa, capital ienamita. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Ainda não há confirmação oficial nem detalhes sobre o suposto bombardeio. Pouco depois foi a vez da coalizão liderada pela Arábia Saudita afirmar que um projétil não identificado atingiu o terminal 4 do Aeroporto Internacional Rei Khalid, na ca",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Houthis emitem alerta de risco para novos ataques a aeroportos da Arábia Saudita",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNelAtOXF6VXVfTjFETEswV0h4SEpabk9URFpEcVRBUU55NUEyck45ZG9raU5aU2hheW51WEN4aXFtZFJtb3ZCMmlES1FZcVZ6N3RHcVEteVdCbFNPT2VpZjVvWGpHWkJ2elNkSzVCdl9iQUF0SEdOaHdmclVqMW5RNmpYNVk5cUxkTGwwMFBFSEdNWm80VlRrSjlnWTYxc3MyOFpZX2h3dFpaMXc3NzEtbGVYSl9vN0VOWWhocFc0U01VVG04b25yYjZZSzbSAdsBQVVfeXFMT01rdjJlaGJPdmY5dXF4MzZINlZVRnNDOTBaeDRyaXZVNmh2aDFQemd3QXZaOXNBZjJPNS1mSXpIcEU4c2owbXhKY1RZbDNIWGdaejlTXzhYbzRYU1RSaDM4U25CNUJSVzA5MzN0YkpuUzBuNlN5SWVJdUlfMkoyaWdxU3lsTzBQMENJQW9IbjFha3QxX0VBZjZTVzcwcGpOVldOWXhCR3VQLWdpSFQxbnlXcmlyOFFlZ3pIci04QVA0TE5QTno5X3IwQ1ZSeGhOeENkOUZhQ0RCdUUw?oc=5",
+     "time": "2026-10-11T09:28:02.000Z"
+    },
+    {
+     "outlet": "BBC",
+     "feed": "gnews_br",
+     "title": "Arábia Saudita: o que se sabe sobre ataque a aeroporto que matou 12 e feriu mais de 300",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3T25la3ZzNnlJeTF6TXhXUVR6YjBwOG5YQVZpbVY0RVVTTHI1T2RtOEdGRlU1cnVGM0tySkdpaWJWQUo5S25SR3Nick83ZXgwV3ZmOGNWcDk2eDhPOVhraGEtTdIBaEFVX3lxTE91Y21QVWRNeDFkbnNOdWJTdk1tTi1YRTRtcmx2cVI5a1ZnT2x5N3c5QzRySWVwaEJ2YmVnT3pKd3NvWVZiV3FXZWcyUFJoajZGSHUzN1hTandmTWtBWm8wLTlfT2Jubzc4?oc=5",
+     "time": "2026-10-11T10:13:24.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Como ataque a aeroporto na Arábia Saudita eleva tensão em um Oriente Médio já explosivo",
+     "link": "https://www.bbc.com/portuguese/articles/cr5yn257eng4o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-11T14:42:43.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Aeroporto na Arábia Saudita continua fechado após ataque matar 12; houthis fazem mais ameaças",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/aeroporto-na-arabia-saudita-continua-fechado-apos-ataque-matar-12-houthis-fazem-mais-ameacas.shtml",
+     "time": "2026-10-11T12:14:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Houthis acusam Arábia Saudita de ataque contra aeroporto do Iêmen; coalização saudita fala em novo bombardeio a Riade",
+     "link": "https://g1.globo.com/mundo/noticia/2026/10/11/arabia-saudita-realiza-ataque-contra-aeroporto-internacional-do-iemen-diz-tv.ghtml",
+     "time": "2026-10-11T13:59:30.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Houthis ameaçam novos ataques após atentado no aeroporto de Riad",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/10/11/houthis-ameacam-novos-ataques-apos-atentado-no-aeroporto-de-riad.htm",
+     "time": null
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Ataque ao aeroporto de Riad, na Arábia Saudita, mata 12 e fere 309",
+     "link": "https://www.poder360.com.br/poder-internacional/ataque-ao-aeroporto-de-riad-na-arabia-saudita-deixa-mortos-e-feridos/",
+     "time": "2026-10-11T14:39:05.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Novo ataque com 'projétil' contra o aeroporto de Riade",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/10/11/novo-ataque-com-projetil-contra-o-aeroporto-de-riade.htm",
+     "time": null
+    }
+   ]
+  },
+  {
+   "score": 10.15,
+   "headline": "Kassio atende Flávio e suspende propaganda do PT que cita caso Master",
+   "region": "br",
+   "outlets": 11,
+   "ageHours": 0.1,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, determinou a suspensão de um vídeo exibido pela campanha do candidato à reeleição Luiz Inácio Lula da Silva (PT) contra o candidato Flávio Bolsonaro (PL) no horário eleitoral na TV. Na decisão proferida no último sábado (10), Kassio atendeu ao pedido de suspensão protocolado pela campanha de Flávio e determinou a retirada do ar. O vídeo menciona a relação do presidenciável com o ex-banqueiro Daniel Vorcaro e uma investigação sobre a acusação de estupro contra Alfredo Gaspar, candidato a vice na chapa do PL . Notí",
+   "image": {
+    "url": "https://imagens.ebc.com.br/GbrckedDMhvPs9_j3cxJVWCpGVk=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/14/55194149201_5f9db1cf11_o.jpg?itok=Ly1LM7D2",
+    "license": "CC BY 4.0, crédito obrigatório: \"Foto: <autor>/Agência Brasil\""
+   },
+   "sources": [
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_br",
+     "title": "Kassio Nunes passa por cima de corregedor do TSE, atende pedido de Flávio Bolsonaro e manda derrubar canal 'Exército de Lula'",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRkFGUkthZ2plNU1QSl9XYVFkQXJFNmxMQXh2dWpuLUFDMEd3dFp6c043WnZQRXJ4SVVsNlRRcHpJM0JnRUlyWm41aTFvTEliYmYyT3pQWnNaTml5anlyaTJIRllNSG1yY19pRUtrSkFRTXBOZUwyMHpLazZkUHB6cW9JRUtwSzc2b1dycjlKTXZ2cFVSb0owQ0VKZnE3eFRONXRaNVpMZTFKVjBxVVAtRk9iNU9Gbnd0N3BwaHhNQk5kN2dZR3U3Z3kzUnJnWTNEamZ2UEVObUJzMmJKN3Fsd0hkOFNNeFZ4R3V5b2RGLV9VbVAyMUI00gGGAkFVX3lxTE5QbXVrXzJJeEhjY1ZxNjJibTFFUjZWeUVyLWxkTGZBajgwalY0aVhBY0h2VkNzaTVZdTJlcnZOdjhtX3FlWWpxU1E4bGQwanBremxPUWx1UzZBZmpGNXlTendncDFlTXFvcExlT2RFM0ZKcEZhRUkxS0xGWkZKQ29RVnFaTDZ5QTZSbnNvSGhfUWtBWTdTQzVOek9DMjVQYUY0Y0tZRVFBUXlrZ2JYYlM2emJxTEh0dHN2MXJlbnU2S2lCR2JlcGxoVTM2bUM2dENlWlFZMjJ3UkJRUUl0Z2lpUnJwQU1vMG1zVm52SnhRN1NweHVfZHpOREwxbmFtVHJsendZY0E?oc=5",
+     "time": "2026-10-11T15:04:24.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_br",
+     "title": "Nunes Marques suspende propaganda de Lula contra Flávio e Gaspar",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV1V4MDl3WHo0QXRvQXI4cEpnbVdWeVZ5MG4zUVlUMWVaOF9BUGFEc0FIc0JxZnlxYUZUQm5ta0pZTXRvaXJiS05FQ3Z2ZUEyYlJ3ZWJ3MGlyRHlobUVKeVYxTzdSODZjMExHSHdtNGd0RFlYVXhoSWNpQUkzUGlxUDZoZ3VrSHJWMmc2REMtWFg2Qlo3dlhhbC1weUN0UUItaGxxNDRvcDFIcTVPbEwxMEVsRQ?oc=5",
+     "time": "2026-10-11T01:43:42.000Z"
+    },
+    {
+     "outlet": "Agência Brasil",
+     "feed": "agenciabrasil",
+     "title": "Kassio atende Flávio e suspende propaganda do PT que cita caso Master",
+     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/kassio-atende-flavio-e-suspende-propaganda-do-pt-que-cita-caso-master",
+     "time": "2026-10-11T15:00:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Nunes Marques manda derrubar canal 'Exército do Lula' nas redes",
+     "link": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/11/nunes-marques-manda-derrubar-canal-exercito-do-lula-nas-redes.ghtml",
+     "time": "2026-10-11T15:36:31.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Kassio atende a pedido de Flávio Bolsonaro e manda censurar canal pró-Lula criado por Janones",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/kassio-atende-pedido-de-flavio-bolsonaro-e-manda-suspender-canal-pro-lula-criado-por-janones.shtml",
+     "time": "2026-10-11T14:59:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Flávio Bolsonaro tenta derrubar canal pró-Lula de Janones, e TSE cobra esclarecimentos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/flavio-bolsonaro-tenta-derrubar-canal-pro-lula-de-janones-e-tse-cobra-esclarecimentos.shtml",
+     "time": "2026-10-10T23:35:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "TSE suspende propaganda eleitoral de Lula sobre Flávio Bolsonaro e caso Master; campanha vai recorrer",
+     "link": "https://g1.globo.com/politica/noticia/2026/10/11/tse-manda-suspender-propaganda-eleitoral-de-lula-que-diz-que-flavio-bolsonaro-e-investigado-no-caso-master.ghtml",
+     "time": "2026-10-11T12:29:25.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Flávio pede ao TSE cassação de Lula por rede de desinformação",
+     "link": "https://www.poder360.com.br/poder-justica/flavio-pede-ao-tse-cassacao-de-lula-por-rede-de-desinformacao/",
+     "time": "2026-10-11T15:44:02.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Nunes Marques manda suspender canal pró-Lula criado por André Janones",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/nunes-marques-manda-suspender-canal-pro-lula-criado-por-andre-janones/",
+     "time": "2026-10-11T15:19:38.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "“Lula Maromba” lança série que satiriza Flávio Bolsonaro",
+     "link": "https://www.poder360.com.br/poder-eleicoes-2026/lula-maromba-lanca-serie-que-satiriza-flavio-bolsonaro/",
+     "time": "2026-10-11T15:03:07.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "TSE manda WhatsApp suspender canal pró-Lula de Janones após ação de Flávio",
+     "link": "https://noticias.uol.com.br/eleicoes/2026/10/11/tse-manda-whatsapp-suspender-canal-exercito-do-lula-apos-acao-de-flavio.ghtm",
+     "time": null
+    }
+   ]
+  },
+  {
+   "score": 10.03,
+   "headline": "Papa Leão 14 será submetido a cirurgia para retirar nódulo no pulmão",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 1.7,
+   "trend": null,
+   "flags": [
+    "saude"
+   ],
+   "review": true,
+   "summary": "O Papa Leão XIV vai se submeter a uma cirurgia nos próximos dias para retirar um nódulo no pulmão. O pontífice fez o anúncio aos fiéis que acompanhavam a oração do Angelus deste domingo (11), na Praça São Pedro, no Vaticano. Leão relatou que o nódulo “foi identificado em uma fase muito inicial e está bem localizado”. Notícias relacionadas: Evangélicos são alvo de disputa, mas rejeitam uso eleitoral de igrejas. Papa pede fim da violência de colonos contra palestinos na Cisjordânia. PRF inicia Operação Nossa Senhora Aparecida 2026 nesta sexta. “Os médicos consideram oportuno intervir. E, então, ",
+   "image": {
+    "url": "https://imagens.ebc.com.br/QJ_X8P3qAikiRIi_v6o0F3PlNZw=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/13/2026-04-13t183220z_1889218006_mt1sipa000sl63mb_rtrmadp_3_sipa-usa.jpg?itok=r_zhKGzY",
+    "license": "CC BY 4.0, crédito obrigatório: \"Foto: <autor>/Agência Brasil\""
+   },
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "Papa Leão XIV revela nódulo no pulmão e diz que passará por cirurgia",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNGw0MkQxdFhucl81TExSeVhfMGk1VjBqTGZkVkNqVm9CN2piSDM0Ri1tQ3VwMUdCdVFqV1dodjN2ZGZQdmNOQ2x1d3hfZHVBMzhmV3hNaXdjWFhzU1FHakhiNm5kekdVcEVqNXdRdU9jcXNBeDdOR0pPNUpHTUtpMlhLM1o1YmdILVlQbEYxQkJyRHlTdHpQaHBMTFgwR3hkc2wwYTl6NWZsdllKbnNraE9ycWhjcDA?oc=5",
+     "time": "2026-10-11T13:44:40.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "Papa Leão XIV revela nódulo no pulmão e diz que passará por cirurgia",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNGw0MkQxdFhucl81TExSeVhfMGk1VjBqTGZkVkNqVm9CN2piSDM0Ri1tQ3VwMUdCdVFqV1dodjN2ZGZQdmNOQ2x1d3hfZHVBMzhmV3hNaXdjWFhzU1FHakhiNm5kekdVcEVqNXdRdU9jcXNBeDdOR0pPNUpHTUtpMlhLM1o1YmdILVlQbEYxQkJyRHlTdHpQaHBMTFgwR3hkc2wwYTl6NWZsdllKbnNraE9ycWhjcDA?oc=5",
+     "time": "2026-10-11T13:44:40.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Papa Leão 14 será submetido a cirurgia para retirar nódulo no pulmão",
+     "link": "https://www.bbc.com/portuguese/articles/cxm23j5v132vo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-11T12:02:35.000Z"
+    },
+    {
+     "outlet": "Agência Brasil",
+     "feed": "agenciabrasil",
+     "title": "Papa Leão XIV fará cirurgia para retirar nódulo no pulmão",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/papa-leao-xiv-fara-cirurgia-para-retirar-nodulo-no-pulmao",
+     "time": "2026-10-11T12:59:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Papa Leão 14 anuncia cirurgia para retirar nódulo do pulmão nos próximos dias",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/papa-leao-14-anuncia-cirurgia-para-retirar-nodulo-no-pulmao-nos-proximos-dias.shtml",
+     "time": "2026-10-11T11:13:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Papa Leão XIV: maioria dos nódulos pulmonares é benigna, mas risco aumenta com a idade; entenda",
+     "link": "https://g1.globo.com/saude/noticia/2026/10/11/papa-leao-xiv-maioria-dos-nodulos-pulmonares-e-benigna-mas-risco-aumenta-com-a-idade-entenda.ghtml",
+     "time": "2026-10-11T12:05:16.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "“Me confio às suas orações”, diz papa Leão após revelar nódulo no pulmão",
+     "link": "https://www.cnnbrasil.com.br/internacional/me-confio-as-suas-oracoes-diz-papa-leao-apos-revelar-nodulo-no-pulmao/",
+     "time": "2026-10-11T14:05:33.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "O que se sabe sobre a cirurgia do papa Leão para retirar nódulo no pulmão",
+     "link": "https://www.cnnbrasil.com.br/internacional/o-que-se-sabe-sobre-a-cirurgia-do-papa-leao-para-retirar-nodulo-no-pulmao/",
+     "time": "2026-10-11T13:41:20.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Premiê da Itália expressa apoio ao papa após descoberta de nódulo no pulmão",
+     "link": "https://www.cnnbrasil.com.br/internacional/premie-da-italia-expressa-apoio-ao-papa-apos-descoberta-de-nodulo-no-pulmao/",
+     "time": "2026-10-11T13:04:57.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Após detectar nódulo no pulmão, papa Leão será operado no Hospital Gemelli",
+     "link": "https://www.cnnbrasil.com.br/internacional/apos-detectar-nodulo-no-pulmao-papa-leao-sera-operado-no-hospital-gemelli/",
+     "time": "2026-10-11T12:51:07.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Entenda o que é o nódulo pulmonar que será retirado do Papa Leão XIV",
+     "link": "https://www.cnnbrasil.com.br/saude/entenda-o-que-e-o-nodulo-pulmonar-que-sera-retirado-do-papa-leao-xiv/",
+     "time": "2026-10-11T12:50:42.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Cirurgia do papa Leão XIV deve ocorrer nos próximos dias, diz Vaticano",
+     "link": "https://www.cnnbrasil.com.br/internacional/cirurgia-do-papa-deve-ocorrer-no-inicio-da-proxima-semana-diz-vaticano/",
+     "time": "2026-10-11T12:23:06.000Z"
+    }
+   ]
+  },
+  {
+   "score": 7.59,
+   "headline": "Trump diz que Ucrânia e Rússia concordaram com 'cessar-fogo energético'",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.2,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "O presidente dos EUA, Donald Trump, discursa durante comício em Syracuse, no estado de Nova York Nathan Howard/Reuters O presidente dos Estados Unidos, Donald Trump, afirmou que a Ucrânia e a Rússia concordaram com um cessar-fogo parcial, interrompendo os ataques contra a infraestrutura energética um do outro, neste domingo (11). O anúncio foi feito na rede Truth Social, horas depois do presidente ucraniano, Volodymyr Zelensky, afirmar que seu governo estava pronto para interromper os bombardeios às refinarias de petróleo russas se Moscou também cessasse seus ataques à infraestrutura energétic",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "Donald Trump anuncia \"cessar-fogo energético\" entre Rússia e Ucrânia",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV21Ub2JQXzRrLTZqWkxRbk9EUlhaaUZkbjY4Rl9hMjk0X0dDdG52Unk4OE5JUWJlSE5fQ3RvNkVIa1RuRzNOaFplSDh5RkxRMTZSQVBnUS12cU80SWZlWEdpR2lUZmJHYVFEemtheUZjU1luY1JWVnROeFZUdlhBeDNQX2JDbGRCWmViOVNpLTN5LTlqd2J6M0NUZ0tCTzBCc0xGV3ptTC01M3hvX2tn?oc=5",
+     "time": "2026-10-11T14:36:53.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "Donald Trump anuncia \"cessar-fogo energético\" entre Rússia e Ucrânia",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV21Ub2JQXzRrLTZqWkxRbk9EUlhaaUZkbjY4Rl9hMjk0X0dDdG52Unk4OE5JUWJlSE5fQ3RvNkVIa1RuRzNOaFplSDh5RkxRMTZSQVBnUS12cU80SWZlWEdpR2lUZmJHYVFEemtheUZjU1luY1JWVnROeFZUdlhBeDNQX2JDbGRCWmViOVNpLTN5LTlqd2J6M0NUZ0tCTzBCc0xGV3ptTC01M3hvX2tn?oc=5",
+     "time": "2026-10-11T14:36:53.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Trump diz que Ucrânia e Rússia concordaram com 'cessar-fogo energético'",
+     "link": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/10/11/trump-diz-que-ucrania-e-russia-concordaram-com-cessar-fogo-energetico.ghtml",
+     "time": "2026-10-11T14:21:53.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Zelensky diz desconhecer cessar-fogo energético anunciado por Trump, mas aceita proposta",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/10/11/zelensky-diz-desconhecer-cessar-fogo-energetico-anunciado-por-trump-mas-aceita-proposta.htm",
+     "time": null
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Donald Trump anuncia “cessar-fogo energético” entre Rússia e Ucrânia",
+     "link": "https://www.cnnbrasil.com.br/internacional/donald-trump-anuncia-cessar-fogo-energetico-entre-russia-e-ucrania/",
+     "time": "2026-10-11T14:36:53.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Zelensky diz que fará eleições na Ucrânia se Rússia aceitar cessar-fogo",
+     "link": "https://www.cnnbrasil.com.br/internacional/zelensky-diz-que-fara-eleicoes-na-ucrania-se-russia-aceitar-cessar-fogo/",
+     "time": "2026-10-11T14:30:10.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.39,
+   "headline": "Enchente no Nepal arrasta dezenas de casas e deixa 5 desaparecidos",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 1.9,
+   "trend": null,
+   "flags": [
+    "tragedia"
+   ],
+   "review": true,
+   "summary": "Uma enchente repentina arrastou dezenas de casas e deixou pelo menos cinco desaparecidos no centro do Nepal, informaram as autoridades neste domingo, semanas após um desastre similar que matou mais de 1.400 pessoas.",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Terra",
+     "feed": "gnews_world",
+     "title": "Nepal pede retirada de moradores após enchente provocada por deslizamento; cinco estão desaparecidos",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZTJKdFZJWkFJUjVuSTlqelVMMXBPT196eFUtZ3huWkhHS2wwU24yNUxsVTNRSGM3TzZTQklDMHdkZmRQT1lBa2VkZ1lRV0pBTW9nZFRzTzBtSmJoeUs5enY4ZmFMUkxRSjdkQ0FoY3RiWUcxODQ3MldqUEx5S21xa2FRdVNfQjV3WUNQbmMwQkZldHpSY2FTZ1ZDdFdZWVg1OW5kYkZhejhiV2JWTzNnN1ZIS01TM28wQ3dVSG4xWmtSQ29QdVJ0bHpLTk9TMjFaaW12NjZTeHhfMlg2UXN5dlNVd1YzSkRBQ01VVXFQMjdvODNaNjJzeTlLTGJGWWJpeGJhU2ZzNlhWeDM3V1Q3VVlwNA?oc=5",
+     "time": "2026-10-11T13:56:00.000Z"
+    },
+    {
+     "outlet": "Terra",
+     "feed": "gnews_br",
+     "title": "Nepal pede retirada de moradores após enchente provocada por deslizamento; cinco estão desaparecidos",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZTJKdFZJWkFJUjVuSTlqelVMMXBPT196eFUtZ3huWkhHS2wwU24yNUxsVTNRSGM3TzZTQklDMHdkZmRQT1lBa2VkZ1lRV0pBTW9nZFRzTzBtSmJoeUs5enY4ZmFMUkxRSjdkQ0FoY3RiWUcxODQ3MldqUEx5S21xa2FRdVNfQjV3WUNQbmMwQkZldHpSY2FTZ1ZDdFdZWVg1OW5kYkZhejhiV2JWTzNnN1ZIS01TM28wQ3dVSG4xWmtSQ29QdVJ0bHpLTk9TMjFaaW12NjZTeHhfMlg2UXN5dlNVd1YzSkRBQ01VVXFQMjdvODNaNjJzeTlLTGJGWWJpeGJhU2ZzNlhWeDM3V1Q3VVlwNA?oc=5",
+     "time": "2026-10-11T13:56:00.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Enchente no Nepal arrasta dezenas de casas e deixa 5 desaparecidos",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/10/11/enchente-no-nepal-arrasta-dezenas-de-casas-e-deixa-5-desaparecidos.htm",
+     "time": null
+    }
+   ]
+  },
+  {
+   "score": 6.38,
+   "headline": "'Chegou a hora de a Ucrânia ter um novo presidente', diz Trump após Zelensky condenar acordo sobre diesel com a Rússia",
+   "region": "world",
+   "outlets": 6,
+   "ageHours": 4.7,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "O presidente da Ucrânia havia dito que o acordo com a Rússia para liberar diesel para os EUA ajudaria Moscou a financiar a guerra.",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "BBC",
+     "feed": "gnews_br",
+     "title": "'Chegou a hora de a Ucrânia ter um novo presidente', diz Trump após Zelensky condenar acordo sobre diesel com a Rússia",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aM25NRlBYOURfNF82UG1MSkVvdVg1LUhsX3lnbS1ISFNEaDJKSE9kbXpxbXoxZzlFTE5oZnR6WW53TDhaNUZiS3ZpTW4xelMzQlROREZ5RHpjczdOQV8yZklJZ9IBaEFVX3lxTFB5WHJET1hxOUxES2JuM251cjBETWt5dVJrdDZWYkRXX1pZcU02ejBGV1FUMWRuNlN4ZHNIek0yTjJ3aDkzSmlCb1BiaVRiaUw4ajlSSTBWajZHNDBiM2dGTVhZVV9icXZO?oc=5",
+     "time": "2026-10-11T11:05:13.000Z"
+    },
+    {
+     "outlet": "BBC",
+     "feed": "gnews_world",
+     "title": "'Chegou a hora de a Ucrânia ter um novo presidente', diz Trump após Zelensky condenar acordo sobre diesel com a Rússia",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aM25NRlBYOURfNF82UG1MSkVvdVg1LUhsX3lnbS1ISFNEaDJKSE9kbXpxbXoxZzlFTE5oZnR6WW53TDhaNUZiS3ZpTW4xelMzQlROREZ5RHpjczdOQV8yZklJZ9IBaEFVX3lxTFB5WHJET1hxOUxES2JuM251cjBETWt5dVJrdDZWYkRXX1pZcU02ejBGV1FUMWRuNlN4ZHNIek0yTjJ3aDkzSmlCb1BiaVRiaUw4ajlSSTBWajZHNDBiM2dGTVhZVV9icXZO?oc=5",
+     "time": "2026-10-11T11:05:13.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "'Chegou a hora de a Ucrânia ter um novo presidente', diz Trump após Zelensky condenar acordo sobre diesel com a Rússia",
+     "link": "https://www.bbc.com/portuguese/articles/c5y43vvk2m4mo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-11T10:59:33.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.76,
+   "headline": "Telma de Souza, ex-prefeita de Santos, morre aos 82 anos",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.6,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Telma de Souza, do PT, em 2024 Vanessa Rodrigues/AT Lideranças políticas de diferentes regiões do país lamentaram a morte da ex-prefeita de Santos, Telma de Souza (PT), aos 82 anos, na noite de sábado (10). Nas homenagens, representantes do partido e autoridades destacaram a trajetória da petista na política e as contribuições dela para a saúde pública e a inclusão social. Telma foi a única mulher eleita para comandar a Prefeitura de Santos. Além da atuação à frente do Executivo municipal, ela foi deputada estadual e federal por São Paulo, com três mandatos na Câmara dos Deputados, e participo",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Telma de Souza: morte da ex-prefeita repercute entre políticos: 'Trouxe luz'",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVW5rQ1JxY3VxOVRQdVhPNGszQWRFeWctOFh5bndtZ05qRERJeGNvbGhiT01ZMzBYdDZxSVVOemRsYV9LcWVMc3dkdjZVekZCWm9oYVVTQ2J5dnBNaVdyWU5iZjlPNG9vUmR4R0tjb0xOR1RTNWpjc2k0ZzFwOERrVGhaUHg0Ul9SQ0FuNzBQa2VxQVZ0dHFVVEZFUTFVT2l6Z2tBVkZlci03ZEg4bkY1cE5qSTloaWRLZlpuSWo3YzFicWVHQVU2UlRmVmdpWDY00gHfAUFVX3lxTE42UzBZczRXSUxXb3ZlR0tXby1iNmFnVldBZ0FhWWtFVUp5Nm41YXdOdTNXYUpUY2NybncyTnB4QkNJdk42cVRfcThhM21RR2p0ZHF5RmRXaXNEQU9oWkJvQmgyc01QQ0RHdno2MGszTXNVaVFMSmRLYnMzX0pvcmprVnVXY0g4TUF3Y0ZCUEppNWNxZ1Q3N1hpRUphbjlxSnU4czdWS1VUMGVsWV9aUGZEYlgxRFdXS2w2T2ZMVS1SLU11NFVGTkFXSE8yOG9FWDYyRWhOWU1qc3ZyTF9tM00?oc=5",
+     "time": "2026-10-11T13:02:28.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Telma de Souza, ex-prefeita de Santos, morre aos 82 anos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/10/telma-de-souza-ex-prefeita-de-santos-morre-aos-82-anos.shtml",
+     "time": "2026-10-11T14:11:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Telma de Souza: morte da ex-prefeita repercute entre políticos: 'Trouxe luz'",
+     "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/10/11/telma-de-souza-morte-da-ex-prefeita-repercute-entre-politicos-trouxe-luz.ghtml",
+     "time": "2026-10-11T13:02:28.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.47,
+   "headline": "Ataque a tiros deixa homem morto e outros dois feridos em estabelecimento de João Pessoa",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 1,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Ataque a tiros deixa homem morto e outros dois feridos em estabelecimento de João Pessoa Reprodução/Flávio Fernandes Um homem foi morto a tiros na noite deste sábado (10), no bairro de Jaguaribe, em João Pessoa. Outros dois homens também foram baleados e socorridos para o Hospital de Emergência e Trauma da capital. O crime aconteceu por volta das 21h, em um espetinho no cruzamento da Rua Carmelo Rufo com a Rua Primeiro de Maio. ✅ Clique aqui para seguir o canal do g1 PB no WhatsApp A vítima foi identificada como Anderson Marques de Paiva. Ele trabalhava como condutor de ambulância vinculado ao",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "R7",
+     "feed": "gnews_world",
+     "title": "Ataque a tiros deixa 9 mortos na Pensilvânia, nos EUA, incluindo o suspeito",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHFEYzkteFNweHFMWHZVclpWNEViand1Uy1TWUxueDJ3ZnozRmZjM1lJM3VuamhETzkwLVpxd3FqbFV0NGY3c0drZkphYmtIWVc2V3Q4QXZjV0hHMXBSMVVickNMcHlheDhtTy0tdnVELWc4bTBrWGR2VDg3MXBpRWpMMXhJcE80bV9ZMC1tUk15Z1V5T2FKS0ItRWZkRk9tQlNjdlRoWWFmYzd3LWhPeWtZcDlMTTB6M2ZaUEh3?oc=5",
+     "time": "2026-10-10T18:51:28.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Ataque a tiros deixa homem morto e outros dois feridos em estabelecimento de João Pessoa",
+     "link": "https://g1.globo.com/pb/paraiba/noticia/2026/10/11/ataque-a-tiros-deixa-homem-morto-e-outros-dois-feridos-em-estabelecimento-de-joao-pessoa.ghtml",
+     "time": "2026-10-11T13:21:01.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Homem é morto a tiros em Barra Mansa",
+     "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/10/11/homem-e-morto-a-tiros-em-barra-mansa.ghtml",
+     "time": "2026-10-11T12:57:19.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Troca de tiros entre PMs deixa um policial morto e três feridos no Rio",
+     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/troca-de-tiros-entre-pms-deixa-um-policial-morto-e-tres-feridos-no-rio/",
+     "time": "2026-10-11T14:49:18.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.35,
+   "headline": "Max Verstappen sai na pole e vence o GP de F1 de Singapura",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 1.6,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Piloto da Red Bull largou na pole position e completou um fim de semana perfeito após triunfar também na corrida sprint; Gabriel Bortoleto, da Audi, abandonou a disputa",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL",
+     "feed": "gnews_br",
+     "title": "Verstappen vence em Singapura e Antonelli pode ser campeão no próximo GP",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVgyakVybmhpUDc5cHFhX0xJU0ZXbTZrZWhnTThheWZUb3BqYW9sTFBEbFpoWEJmWndpZDhCV1l2S3JGTFRSeC1QLWJiZjlvYnBYMWk4SjR1akh4WnpXX1ZpcnNZY1V2Z3ZOcnoxQVNqalJYWEZSYmFMdjJWSkxseWUxN2ZXU0FEZ2c?oc=5",
+     "time": "2026-10-11T14:10:27.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Max Verstappen sai na pole e vence o GP de F1 de Singapura",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/10/max-verstappen-sai-na-pole-e-vence-o-gp-de-f1-de-singapura.shtml",
+     "time": "2026-10-11T13:50:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Max Verstappen conquista primeira vitória da carreira no GP de Singapura",
+     "link": "https://www.cnnbrasil.com.br/esportes/automobilismo/max-verstappen-conquista-primeira-vitoria-da-carreira-no-gp-de-singapura/",
+     "time": "2026-10-11T13:58:34.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.21,
+   "headline": "Polícia apura possível ataque a premiê e ministro na Polônia",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 5.4,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_world",
+     "title": "Polícia apura possível ataque a premiê e ministro na Polônia",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWnUxd2NuVUVybGdsa04tME1HczdObzlrTVZsQm1pdHR1Mm1DSjA4MlMxMXg3blk3Z2FJcWdLZmVPV1U3OVNBdXF5elBIX0FWNUJvRmg1Znd6dWViUEJPcWdHWkhlcmJlTUdhVDZpU2ROQnpXRWhqSGN1bm5QelR1THFsZ255cVU1dXVFbDhOQkdIeVpQX1RaTklNcFNsUjZlMXpJaU9ydVVsR2tCZkduTC01cl9UYzhRSEVHUVNZcTJ2bjJRYTBTbVBjRHBKaVVD?oc=5",
+     "time": "2026-10-11T10:24:38.000Z"
+    },
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_br",
+     "title": "Polícia apura possível ataque a premiê e ministro na Polônia",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWnUxd2NuVUVybGdsa04tME1HczdObzlrTVZsQm1pdHR1Mm1DSjA4MlMxMXg3blk3Z2FJcWdLZmVPV1U3OVNBdXF5elBIX0FWNUJvRmg1Znd6dWViUEJPcWdHWkhlcmJlTUdhVDZpU2ROQnpXRWhqSGN1bm5QelR1THFsZ255cVU1dXVFbDhOQkdIeVpQX1RaTklNcFNsUjZlMXpJaU9ydVVsR2tCZkduTC01cl9UYzhRSEVHUVNZcTJ2bjJRYTBTbVBjRHBKaVVD?oc=5",
+     "time": "2026-10-11T10:24:38.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.16,
+   "headline": "Corinthians anuncia Seedorf como novo treinador para restante da temporada",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 1.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Holandês comandará o time pelo restante da temporada na luta contra o rebaixamento; contrato do técnico de 50 anos vai até o final do ano que vem",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "ESPN Brasil",
+     "feed": "gnews_br",
+     "title": "Corinthians acerta a contratação de Seedorf como novo treinador; vínculo vai até 2027",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNamxDVnRaUUhnbnp1amJIaGZLQ1pRNU4zWjUwck1mdzVucFFwZllLVnFvR1ZCSnMwRW4wWTRteEdpRXh1R0xpUmhJTE40QnhJcXBFUGp4SlVxMFJnd1RnUTdhUEVUWGpJN050OTg3ZV9kMmcwdkJCZjAxcUxpM0tMTlg5Uy1pU3NBMUFRTTQ1clJxbXg1RENXXzg5OXZnZzhodUJjUjVDbVR0SzZTVDJ3ZFpxa3g1d3ZXaC1mRl9JZkZwUzFtR2VR?oc=5",
+     "time": "2026-10-11T13:54:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Corinthians anuncia Seedorf como novo treinador para restante da temporada",
+     "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-anuncia-seedorf-como-novo-treinador-para-2026/",
+     "time": "2026-10-11T14:06:52.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.99,
+   "headline": "Naufrágio perto de Djibuti, na África, mata ao menos 109 migrantes; outros 116 estão desaparecidos",
+   "region": "world",
+   "outlets": 6,
+   "ageHours": 2.4,
+   "trend": null,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ],
+   "review": true,
+   "summary": "Ao menos 109 migrantes, incluindo 15 crianças, morreram e outros 116 são considerados desaparecidos após o naufrágio de uma embarcação na costa de Djibuti, no Chifre da África , na noite de quinta-feira (8) para sexta-feira (9). Leia mais (10/11/2026 - 10h11)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_world",
+     "title": "Naufrágio de barco com migrantes entre Djibuti e Iêmen deixa 109 mortos e mais de 116 desaparecidos",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMGx1QjhDcTEwT0VNSC01cE5pb2xBN3lyOERxUFFyQ1VEZDdRemVKM214ZnVGclFyX0wtYkdZZUpWOGVibEJFQ3QxS3VyRzA1VkFWZm1za25oUnZ1VzZEdUtHOGlQUUUtREhhem9HMm4yV1FxZjRDV0JfNVFSbkcwbFBrZ1Jzam8xT1FLeDdpd3NzTUc0b3k0bFFPV3JWWnpWSVEyaUtzZTMteWFJcXhFQUtjYUtVZVNBRjRsY0N5MmVjOFRLTVRaaHhWWnpMQnZtRERWMEFBNmhaUC0xZU02TGl1UnlEV2FuZUlsWGdzb1lLeFHSAYICQVVfeXFMTXZVTE9ac0FBVkZBUzhua01YbUJhd3BBS2IyNWFwckwzTzJsQmlhV084MmtidDZTV1NaWFF2SnZ5bUlLeTVzTHV0UTM4TElpTzF2RV9rUmZjUXNkRjRWMWJ0cUdRXzFhTmpleThxS0M1MXhyaU1PU0RYMkpKcEhzcGZ3Q2pPajZUZzl0TDZPWFZWZWFvbWlMb2g3amNSNW4zUWh5VmZJekZtLUpuQjdfbmZ4eUJMbFVCcUxkdXppbzVDRS1qWkp6cG5ZSzdqRHp2VEJ2cFlVUmFad20wb1JGMEpNTklGYVN0QnFlYWNMalUxSnltbEZoam81RVZKZUdKSm9B?oc=5",
+     "time": "2026-10-11T13:21:48.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Naufrágio perto de Djibuti, na África, mata ao menos 109 migrantes; outros 116 estão desaparecidos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/naufragio-perto-de-djibuti-na-africa-mata-ao-menos-109-migrantes-outros-116-estao-desaparecidos.shtml",
+     "time": "2026-10-11T13:11:00.000Z"
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "score": 4.81,
+   "headline": "Em São Paulo, Flávio reforça base política e Lula vai a ato na Paulista",
+   "outlets": 5,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 4.24,
+   "headline": "Evacuações, lojas fechadas e sem previsão de retorno: o relato de gaúchos retidos em aeroporto do Panamá após terremoto",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.81,
+   "headline": "Ex-militar russo condenado à prisão perpétua é preso em Salvador",
+   "outlets": 3,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 3.72,
+   "headline": "Malária: Anvisa autoriza teste em humanos de vacina 100% brasileira",
+   "outlets": 5,
+   "flags": [
+    "saude"
+   ]
+  },
+  {
+   "score": 3.67,
+   "headline": "Ganhadora do Nobel da Paz reage contra sanções dos EUA ao Tribunal Penal Internacional: 'Inaceitáveis'",
+   "outlets": 6,
+   "flags": []
+  },
+  {
+   "score": 3.62,
+   "headline": "Menino de 13 anos que morreu em acidente na BR-393 era promessa do hipismo e bicampeão brasileiro",
+   "outlets": 5,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ]
+  },
+  {
+   "score": 3.49,
+   "headline": "Homem morto por tigre em zoológico na Inglaterra teria pedido para tirar foto com animal antes de entrar em recinto",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 3.47,
+   "headline": "Lucas volta, Calleri marca dois e São Paulo derrota o Vitória no Morumbis",
+   "outlets": 6,
+   "flags": []
+  },
+  {
+   "score": 3.4,
+   "headline": "Como está o filho de Renato Russo 30 anos após a morte do cantor",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 3.39,
+   "headline": "Vini Jr. expulso: Real Madrid ataca arbitragem e cita Lamine Yamal | Ge",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.37,
+   "headline": "Governo Trump abre investigação contra cinco redes de TV que boicotaram cobertura compartilhada após veto à CNN",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.35,
+   "headline": "Propostas de candidatos para endividamento dos brasileiros são paliativas, dizem analistas",
+   "outlets": 5,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 3.28,
+   "headline": "Os milionários de origem cubana que se preparam em Miami para a possível queda do governo da ilha",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 3.11,
+   "headline": "Polícia prende milhares em protestos contra cancelamento de títulos de eleitor na Índia",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.11,
+   "headline": "Cleitinho se explica após críticas por vídeo ao lado de Alcolumbre",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.9,
+   "headline": "Como Zuckerberg encantou Trump e conseguiu o que queria em relação à IA",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 2.8,
+   "headline": "Condenada à morte nos EUA por injeção letal, Christa Pike acorda e volta a caminhar",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.78,
+   "headline": "OMS diz que causa da morte de funcionária de laboratório que estuda peste na Rússia segue desconhecida",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.78,
+   "headline": "Virginia Fonseca e Vini Jr terminam namoro após um ano e meio de relacionamento",
+   "outlets": 3,
+   "flags": []
+  },
+  {
+   "score": 2.71,
+   "headline": "CEO da Microsoft pede 'freio de emergência' para a IA avançada",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.62,
+   "headline": "Ataque da Rússia mata 20 pessoas na Ucrânia após Trump flexibilizar sanções",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.56,
+   "headline": "Modelo de IA da Anthropic “saiu do controle” e enviou denúncia falsa à polícia",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.55,
+   "headline": "Irã diz que petroleiro explodiu após atingir mina no Estreito de Ormuz",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.48,
+   "headline": "Espaços hostis a crianças constrangem famílias e expõem dificuldades de convivência",
+   "outlets": 1,
+   "flags": []
+  }
+ ],
+ "trendsWithoutStory": [
+  {
+   "term": "betis x osasuna",
+   "traffic": 500,
+   "news": [
+    "Betis - Osasuna | La Cartuja, fortín ante un rival herido: previa, análisis, pronóstico y predicción",
+    "Betis y Osasuna se miden en Sevilla por La Liga",
+    "En busca del camino correcto"
+   ]
+  },
+  {
+   "term": "milan",
+   "traffic": 200,
+   "news": [
+    "Serie A: Sassuolo vs. Milan – probable line-ups, where to watch on TV",
+    "Sassuolo's Aquilani dreams of another 'tripping up'",
+    "Gazzetta: Pulisic and Moreira: Amorim goes on the attack vs Sassuolo"
+   ]
+  },
+  {
+   "term": "amelia earhart",
+   "traffic": 200,
+   "news": [
+    "Amelia Earhart expedition team heads to island of huge, hunting crabs",
+    "Expedition hopes to find aviator Amelia Earhart's plane on remote island",
+    "Finding Amelia: The enduring quest to solve Amelia Earhart’s disappearance"
+   ]
+  },
+  {
+   "term": "manchester city",
+   "traffic": 2000,
+   "news": [
+    "Premier League: Man City under way at Liverpool in first game since guilty verdict",
+    "Confirmed Liverpool line-up v Manchester City",
+    "Liverpool vs Man City LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream"
+   ]
+  },
+  {
+   "term": "crunchyroll",
+   "traffic": 1000,
+   "news": [
+    "Crunchyroll vai ganhar uma central de acesso dedicada no PlayStation 5",
+    "PS5 vai ganhar aba exclusiva da Crunchyroll para assistir anime sem abrir o app",
+    "Crunchyroll será integrado na PS5"
+   ]
+  },
+  {
+   "term": "reflexão",
+   "traffic": 200,
+   "news": [
+    "Reflexão do dia de Ana Maria Braga: 'Às vezes mais dolorido, às vezes mais envergonhado, né? Mas é preferível ficar vermelho uma vez só do que roxo a vida inteira' - Apresentadora destaca importância da honestidade na vida",
+    "Reflexão do dia de Ana Maria Braga: 'Às vezes mais dolorido, às vezes mais envergonhado, né? Mas é preferível ficar vermelho uma vez só do que roxo a vida inteira' - Apresentadora destaca importância da honestidade na vida",
+    "Reflexão do dia de Ana Maria Braga: 'Não tem nada mais barulhento do que as atitudes' - Apresentadora reflete sobre atitudes e promessas vazias"
+   ]
+  },
+  {
+   "term": "sassuolo x milan",
+   "traffic": 2000,
+   "news": [
+    "Sassuolo x Milan: onde assistir, horário e escalações",
+    "Sassuolo x Milan: veja onde assistir e prováveis escalações do jogo pelo Italiano",
+    "Aquilani: \"Admiro Amorim, ele fez história. Joguei no Milan antes de o desmantelarem\""
+   ]
+  }
+ ],
+ "curiosities": {
+  "onThisDay": [
+   {
+    "year": 2018,
+    "text": "Programa Soyuz: a nave espacial Soyuz MS-10, transportando uma tripulação destinada à Estação Espacial Internacional, é abortada pouco depois do lançamento; a tripulação pousa em segurança.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Programa Soyuz",
+      "extract": "O Programa Soyuz, em russo Союз, é um programa de voos espaciais tripulados iniciado pela União Soviética no início dos anos 1960. A espaçonave Soyuz era originalmente parte de um projeto de pouso na Lua destinado a colocar um cosmonauta soviético na Lua. Foi o terceiro programa soviético de voos espaciais tripulados após os programas Vostok (1961-1963) e Voskhod (1964-1965).",
+      "url": "https://pt.wikipedia.org/wiki/Programa_Soyuz",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/ASTP_Soyuz_Spacecraft.jpg/330px-ASTP_Soyuz_Spacecraft.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Nave espacial",
+      "extract": "Uma nave espacial, astronave (português europeu) ou espaçonave (português brasileiro) é um veículo com capacidade de viajar pelo espaço exterior.",
+      "url": "https://pt.wikipedia.org/wiki/Nave_espacial",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Phoenix_landing.jpg/330px-Phoenix_landing.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1962,
+    "text": "O Papa João XXIII inaugura o Concílio Vaticano II.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Papa João XXIII",
+      "extract": "João XXIII ou São João XXIII (em italiano: Giovanni XXIII; em latim: Ioannes XXIII), O.F.S., nascido Angelo Giuseppe Roncalli; foi o Papa da Igreja Católica, Bispo de Roma e Soberano da Cidade do Vaticano de 28 de outubro de 1958 até a data de sua morte. Pertencia à Ordem Franciscana Secular e escolheu como lema papal: Obediência e Paz.",
+      "url": "https://pt.wikipedia.org/wiki/Papa_Jo%C3%A3o_XXIII",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ioannes_XXIII%2C_by_De_Agostini%2C_1958%E2%80%931963.jpg/330px-Ioannes_XXIII%2C_by_De_Agostini%2C_1958%E2%80%931963.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Concílio Vaticano II",
+      "extract": "O Segundo Concílio Ecumênico do Vaticano, comumente conhecido como Concílio Vaticano II ou Vaticano II, foi o 21º e mais recente concílio ecumênico da Igreja Católica. O concílio se reuniu a cada outono de 1962 a 1965 na Basílica de São Pedro, na Cidade do Vaticano, para sessões de 8 e 12 semanas.",
+      "url": "https://pt.wikipedia.org/wiki/Conc%C3%ADlio_Vaticano_II",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Basilica_di_San_Pietro_-_Esterrno.jpg/330px-Basilica_di_San_Pietro_-_Esterrno.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1531,
+    "text": "Ulrico Zuínglio, um dos líderes da Reforma Protestante na Suíça, é morto em combate contra os cantões católicos.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ulrico Zuínglio",
+      "extract": "Ulrico Zuínglio ou Hulrico Zuínglio, foi um teólogo suíço e principal líder da Reforma Protestante na Suíça.",
+      "url": "https://pt.wikipedia.org/wiki/Ulrico_Zu%C3%ADnglio",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Ulrich-Zwingli-1.jpg/330px-Ulrich-Zwingli-1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Reforma Protestante",
+      "extract": "Reforma Protestante, Reforma Europeia ou simplesmente Reforma, foi um movimento relevante dentro do cristianismo ocidental na Europa do século XVI que representou um desafio religioso e político para a Igreja Católica e em particular para a autoridade papal, decorrente do que eram percebidos como erros, abusos e discrepâncias cometidos pelo clero. A Reforma foi o início do protestantismo, além de ser considerada um dos eventos históricos que marcam o fim da Idade Média e o início do período moderno na Europa.",
+      "url": "https://pt.wikipedia.org/wiki/Reforma_Protestante",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/95Thesen_facsimile_colour.png/330px-95Thesen_facsimile_colour.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "events": [
+   {
+    "year": 1977,
+    "text": "Criação do estado brasileiro do Mato Grosso do Sul.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Mato Grosso do Sul",
+      "extract": "Mato Grosso do Sul é uma das 27 unidades federativas do Brasil. Localiza-se no sul da Região Centro-Oeste. É dividido em 79 municípios e ocupa uma área de 357 142,082 km², com tamanho comparável à Alemanha. Com uma população de 2 757 013 habitantes em 2022, Mato Grosso do Sul é o 21º estado mais populoso do Brasil. Sua capital e município mais populoso é Campo Grande. Outros municípios com população superior a cem mil habitantes são Dourados, Três Lagoas e Corumbá.",
+      "url": "https://pt.wikipedia.org/wiki/Mato_Grosso_do_Sul",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bandeira_de_Mato_Grosso_do_Sul.svg/langpt-330px-Bandeira_de_Mato_Grosso_do_Sul.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1965,
+    "text": "Anos de Chumbo no Brasil: campus da Universidade de Brasília é invadido por tropas e pela polícia.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ditadura militar brasileira",
+      "extract": "Ditadura militar brasileira foi um regime autoritário e nacionalista instaurado em 1 de abril de 1964, que perdurou até 15 de março de 1985, sendo conduzido por sucessivos governos militares. Teve início com o golpe de Estado de 1964, que depôs o governo João Goulart, eleito democraticamente. A ditadura terminou formalmente em 1985, quando José Sarney assumiu a presidência, marcando o início da chamada Nova República.",
+      "url": "https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flag_of_Brazil_%281968%E2%80%931992%29.svg/langpt-330px-Flag_of_Brazil_%281968%E2%80%931992%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Universidade de Brasília",
+      "extract": "Universidade de Brasília (UnB) é uma instituição de ensino superior pública brasileira localizada em Brasília, no Distrito Federal, sendo uma das maiores instituições de ensino superior da região Centro-Oeste e uma das mais importantes do país. Possui quatro campi, sendo estes no Plano Piloto, em Planaltina, em Gama e em Ceilândia. Sua área total é de 4.787.449,13 m², sendo que o seu principal Campus é o Campus Darcy Ribeiro, que tem 3.950.569, 07 m². Das 67 universidades federais do Brasil, mantidas pela União através de recursos do Ministério da Educação, a UnB era em 2019 a universidade com o quinto maior orçamento, ficando atrás da UFRJ, UFMG, UFF e UFRGS.",
+      "url": "https://pt.wikipedia.org/wiki/Universidade_de_Bras%C3%ADlia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Campus_Darcy_Ribeiro_%2831398447555%29.jpg/330px-Campus_Darcy_Ribeiro_%2831398447555%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1944,
+    "text": "Segunda Guerra Mundial: A Força Expedicionária Brasileira conquista Barga, na Itália.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Força Expedicionária Brasileira",
+      "extract": "Força Expedicionária Brasileira (FEB), identificada pelo distintivo da cobra fumante, foi uma divisão militar do Exército e da Força Aérea Brasileira que lutou como parte das Forças Aliadas no Teatro Mediterrâneo da Segunda Guerra Mundial. Contava com cerca de 25,9 mil homens, incluindo uma divisão de infantaria completa, esquadrilha de ligação e esquadrão de caças.",
+      "url": "https://pt.wikipedia.org/wiki/For%C3%A7a_Expedicion%C3%A1ria_Brasileira",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Brazilian_Expeditionary_Forces_insignia_%28smoking_snake%29.svg/langpt-330px-Brazilian_Expeditionary_Forces_insignia_%28smoking_snake%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Cronologia do Brasil durante a Segunda Guerra Mundial",
+      "extract": "Esta é uma cronologia do Brasil durante a Segunda Guerra Mundial.",
+      "url": "https://pt.wikipedia.org/wiki/Cronologia_do_Brasil_durante_a_Segunda_Guerra_Mundial",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1905,
+    "text": "Surge a primeira revista de quadrinhos do Brasil para crianças, O Tico-Tico.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "História em quadrinhos no Brasil",
+      "extract": "As histórias em quadrinhos no Brasil começaram a ser publicadas no século XIX, adotando um estilo satírico conhecido como cartuns, charges ou caricaturas e que depois se estabeleceria com as populares tiras. A edição de revistas próprias de histórias em quadrinhos no país começou no início do século XX.",
+      "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_em_quadrinhos_no_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Hist%C3%B3rias_em_quadrinhos_t%C3%AAm_espa%C3%A7o_pr%C3%B3prio_na_BCE_%2828865939988%29.jpg/330px-Hist%C3%B3rias_em_quadrinhos_t%C3%AAm_espa%C3%A7o_pr%C3%B3prio_na_BCE_%2828865939988%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "O Tico-Tico",
+      "extract": "O Tico-Tico foi uma publicação infantil brasileira que circulou de 1905 a 1977. Foi a primeira a publicar histórias em quadrinhos no país.",
+      "url": "https://pt.wikipedia.org/wiki/O_Tico-Tico",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/O_Tico-Tico.png/330px-O_Tico-Tico.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1890,
+    "text": "A pena de morte é extinta no Brasil.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Pena de morte no Brasil",
+      "extract": "A pena de morte no Brasil é uma sanção penal admitida apenas para crimes militares cometidos em caso de guerra declarada, nos termos da Constituição de 1988 e do Código Penal Militar. Para os crimes comuns, a pena capital foi abolida com a promulgação do Código Criminal de 1890 no país, permanecendo desde então excluída do sistema penal brasileiro em tempos de paz, embora tenha sido restabelecida temporariamente pela Constituição de 1937 e pela legislação de segurança nacional durante a ditadura militar, sem que tenham ocorrido execuções judiciais nesses períodos.",
+      "url": "https://pt.wikipedia.org/wiki/Pena_de_morte_no_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Figueiredo-MHN-Tiradentes.jpg/330px-Figueiredo-MHN-Tiradentes.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2018,
+    "text": "A missão Soyuz MS-10, transportando uma tripulação destinada à Estação Espacial Internacional, é abortada pouco depois do lançamento; a tripulação pousa em segurança.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Soyuz MS-10",
+      "extract": "Soyuz MS-10 foi uma missão espacial russa e o 139° voo de uma nave Soyuz, abortada pouco depois do lançamento no dia 11 de outubro de 2018, devido a uma falha do propulsor do foguete Soyuz-FG que a transportava. Tinha o objetivo de levar dois membros da Expedição 57 à Estação Espacial Internacional. Poucos minutos após a decolagem, a nave entrou em modo de abortagem de contingência devido a uma falha no propulsor e teve de retornar à Terra. Quando da abortagem da missão, o sistema de escape no lançamento (LES) na ponta do conjunto já havia sido ejetado e a cápsula foi expelida do foguete usando os motores reservas da coifa.",
+      "url": "https://pt.wikipedia.org/wiki/Soyuz_MS-10",
+      "thumb": "https://upload.wikimedia.org/wikipedia/pt/1/1c/Soyuz-ms-10.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "Estação Espacial Internacional",
+      "extract": "Estação Espacial Internacional (EEI) é um laboratório espacial completamente concluído, cuja montagem em órbita começou em 1998 e terminou oficialmente em 8 de julho de 2011 na missão STS-135, com o ônibus espacial Atlantis. A estação encontra-se em uma órbita baixa de 408 x 418 km, que possibilita ser vista da Terra a olho nu, e viaja a uma velocidade média de 27 700 km/h, completando 15,70 órbitas por dia.",
+      "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Espacial_Internacional",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/ISS_emblem.png/330px-ISS_emblem.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2006,
+    "text": "Acidente aéreo na cidade de Nova Iorque mata 2 pessoas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Acidente aéreo de 2006 em Nova Iorque",
+      "extract": "O acidente aéreo em Nova Iorque de 11 de outubro de 2006 ocorreu às 14 horas e 42 minutos (UTC-5). Tratou-se de um pequeno avião que colidiu com um prédio de apartamentos e caiu na cidade de Nova Iorque, matando pelo menos quatro pessoas. O fato deste acidente acontecer exatamente cinco anos e um mês depois dos ataques de 11 de Setembro de 2001 provocou grande preocupação por parte de autoridades e população locais.",
+      "url": "https://pt.wikipedia.org/wiki/Acidente_a%C3%A9reo_de_2006_em_Nova_Iorque",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Belaire_Condominium%2C_12_October_2006.jpg/330px-Belaire_Condominium%2C_12_October_2006.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Nova Iorque",
+      "extract": "Nova Iorque, oficialmente Cidade de Nova Iorque, é a cidade mais populosa dos Estados Unidos; sua região metropolitana é uma das áreas metropolitanas mais populosas do mundo. É também a terceira cidade mais populosa da América, atrás de São Paulo e da Cidade do México. Localizada no estado de Nova Iorque, exerce impacto significativo sobre comércio, finanças, mídia, arte, moda, pesquisa, tecnologia, educação e entretenimento em todo o mundo.",
+      "url": "https://pt.wikipedia.org/wiki/Nova_Iorque",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/330px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2000,
+    "text": "A NASA lança a STS-92, a 100.ª missão do ônibus espacial.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "STS-92",
+      "extract": "STS-92 foi uma missão da NASA realizada pelo ônibus espacial Discovery à Estação Espacial Internacional, lançado em 11 de Outubro de 2000, que marcou a centésima missão do programa dos ônibus espaciais.",
+      "url": "https://pt.wikipedia.org/wiki/STS-92",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Sts-92-patch.svg/langpt-330px-Sts-92-patch.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1986,
+    "text": "Ronald Reagan e Mikhail Gorbatchov se reúnem na Islândia para continuar as discussões sobre a redução dos arsenais de mísseis balísticos de alcance intermediário na Europa.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ronald Reagan",
+      "extract": "Ronald Wilson Reagan foi um ator e político norte-americano, o 40.º presidente dos Estados Unidos e o 33.º governador da Califórnia. Nascido e criado em pequenas cidades de Illinois, formou-se em economia e sociologia no Eureka College e em seguida trabalhou como radialista esportivo. Mudou-se para Hollywood em 1937, onde trabalhou como ator por quase três décadas, tornou-se presidente da Screen Actors Guild (SAG) e porta-voz da General Electric (GE). Sua carreira política tem suas origens durante seu trabalho para a General Electric. Originalmente membro do Partido Democrata, mudou para o Partido Republicano em 1962, creditando tal atitude a mudanças ideológicas do Partido Democrata durante a década de 1950.",
+      "url": "https://pt.wikipedia.org/wiki/Ronald_Reagan",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Official_Portrait_of_President_Reagan_1981_%283x4_cropped%29.jpg/330px-Official_Portrait_of_President_Reagan_1981_%283x4_cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Mikhail Gorbatchov",
+      "extract": "Mikhail Sergueievich Gorbatchov ou Gorbachev foi um político soviético e russo que serviu como o último líder da União Soviética de 1985 até a dissolução do país em 1991. Ele serviu como Secretário-Geral do Partido Comunista da União Soviética a partir de 1985 e também como chefe de Estado a partir de 1988, como Presidente do Presidium do Soviete Supremo de 1988 a 1989, Presidente do Soviete Supremo de 1989 a 1990 e Presidente da União Soviética de 1990 a 1991. Ideologicamente, Gorbatchov inicialmente aderiu ao marxismo-leninismo, mas mudou para a social-democracia no início da década de 1990.",
+      "url": "https://pt.wikipedia.org/wiki/Mikhail_Gorbatchov",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg/330px-RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1984,
+    "text": "A astronauta Kathryn Sullivan se torna a primeira mulher norte-americana a fazer uma caminhada espacial, a partir do ônibus espacial Challenger.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Astronauta",
+      "extract": "Astronauta, cosmonauta, espaçonauta (português brasileiro) ou taikonauta é uma pessoa treinada para uma viagem espacial, seja para comandar, pilotar, servir como membro da tripulação de uma nave espacial ou desempenhando atividades extraveiculares.",
+      "url": "https://pt.wikipedia.org/wiki/Astronauta",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg/330px-Sellers_translating_along_truss_during_EVA-3_on_STS-121.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Kathryn Sullivan",
+      "extract": "Kathryn Dwyer Sullivan é uma ex-astronauta e geóloga norte-americana, veterana de três missões a bordo do ônibus espacial.",
+      "url": "https://pt.wikipedia.org/wiki/Kathryn_Sullivan",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kathryn_D._Sullivan.jpg/330px-Kathryn_D._Sullivan.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1984,
+    "text": "O voo Aeroflot 3352 colide com veículos de manutenção após o pouso em Omsk, na Rússia, matando 178.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Voo Aeroflot 3352",
+      "extract": "O voo Aeroflot 3352 foi um Tupolev Tu-154 em uma rota doméstica de Krasnodar para Novosibirsk, com uma escala intermediária em Omsk. Ao pousar no Aeroporto de Omsk-Tsentralny na quinta-feira, 11 de outubro de 1984, o avião colidiu com veículos de manutenção na pista, matando 174 pessoas a bordo e quatro em terra. Uma série de erros nas operações aeroportuárias contribuiu para o acidente, sendo sua principal causa um controlador de tráfego aéreo que adormeceu em serviço. Continua sendo o acidente aéreo mais mortal da Rússia hoje.",
+      "url": "https://pt.wikipedia.org/wiki/Voo_Aeroflot_3352",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Aeroflot_Tu-154B-1_CCCP-85274_ZRH_1982-6-20.png/330px-Aeroflot_Tu-154B-1_CCCP-85274_ZRH_1982-6-20.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1968,
+    "text": "A NASA lança a Apollo 7, a primeira missão tripulada do Programa Apollo.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Apollo 7",
+      "extract": "A Apollo 7 foi um voo espacial tripulado norte-americano e a primeira missão tripulada do Programa Apollo. O voo marcou volta de humanos ao espaço pelo programa espacial dos Estados Unidos depois do incêndio da Apollo 1 em janeiro de 1967. A tripulação era formada por Walter Schirra, Donn Eisele e Walter Cunningham, com os três tendo sido inicialmente designados para a segunda missão do programa e depois como reservas da Apollo 1. Voos espaciais foram suspensos depois do incêndio enquanto as investigações ocorriam e melhorias eram implementadas na espaçonave e nos procedimentos de segurança, com testes não-tripulados tendo ocorrido. Os três astronautas passaram meses em treinamento e também longos períodos monitorando a construção de seu Módulo de Comando e Serviço com o objetivo de impedir um acidente similar ao incêndio.",
+      "url": "https://pt.wikipedia.org/wiki/Apollo_7",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Apollo7.png/330px-Apollo7.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Programa Apollo",
+      "extract": "O Programa Apollo, também chamado Projeto Apollo, foi o programa de voo espacial tripulado dos Estados Unidos conduzido pela NASA que levou os primeiros seres humanos à Lua em 1969. Concebido em 1960, durante a presidência de Dwight D. Eisenhower e a execução do Projeto Mercury, o programa foi desenvolvido depois do Projeto Gemini. Em 25 de maio de 1961, o presidente John F. Kennedy estabeleceu perante o Congresso dos Estados Unidos a meta de pousar um homem na Lua e trazê-lo em segurança à Terra antes do fim da década.",
+      "url": "https://pt.wikipedia.org/wiki/Programa_Apollo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Apollo_program.svg/langpt-330px-Apollo_program.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1962,
+    "text": "O Concílio Vaticano II torna-se o primeiro concílio ecumênico da Igreja Católica em 92 anos.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Concílio Vaticano II",
+      "extract": "O Segundo Concílio Ecumênico do Vaticano, comumente conhecido como Concílio Vaticano II ou Vaticano II, foi o 21º e mais recente concílio ecumênico da Igreja Católica. O concílio se reuniu a cada outono de 1962 a 1965 na Basílica de São Pedro, na Cidade do Vaticano, para sessões de 8 e 12 semanas.",
+      "url": "https://pt.wikipedia.org/wiki/Conc%C3%ADlio_Vaticano_II",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Basilica_di_San_Pietro_-_Esterrno.jpg/330px-Basilica_di_San_Pietro_-_Esterrno.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1958,
+    "text": "A NASA lança o Pioneer 1, sua primeira sonda espacial, embora não consiga atingir uma órbita estável.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "NASA",
+      "extract": "Administração Nacional da Aeronáutica e Espaço é uma agência do governo federal dos Estados Unidos responsável pela pesquisa e desenvolvimento de tecnologias e programas de exploração espacial. Sua missão oficial é \"fomentar o futuro na pesquisa, descoberta e exploração espacial\". A NASA foi criada em 29 de julho de 1958, substituindo seu antecessor, do Comitê Consultivo Nacional para a Aeronáutica.",
+      "url": "https://pt.wikipedia.org/wiki/NASA",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/langpt-330px-NASA_seal.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Pioneer 1",
+      "extract": "A Pioneer 1 foi uma sonda espacial de origem norte americana, fabricada pela Ramo-Wooldridge Corp., atual TRW.",
+      "url": "https://pt.wikipedia.org/wiki/Pioneer_1",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pioneer_able.png/330px-Pioneer_able.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1954,
+    "text": "De acordo com a Conferência de Genebra, as tropas francesas concluem sua retirada do Vietnã do Norte.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Conferência de Genebra (1954)",
+      "extract": "A Conferência de Genebra ocorreu entre 26 de abril e 20 de julho de 1954, em Genebra, Suíça, e teve como principal objetivo resolver as questões pendentes acerca da Guerra da Coreia e da Primeira Guerra da Indochina.",
+      "url": "https://pt.wikipedia.org/wiki/Confer%C3%AAncia_de_Genebra_(1954)",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/60/French_Indochina_post_partition.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   }
+  ],
+  "births": [
+   {
+    "year": 2003,
+    "text": "Robert Renan, futebolista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Robert Renan",
+      "extract": "Robert Renan Alves Barbosa, é um futebolista brasileiro que atua como zagueiro no Vasco da Gama, emprestado pelo Zenit.",
+      "url": "https://pt.wikipedia.org/wiki/Robert_Renan",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Robert_Renan_in_Zenit_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 1998,
+    "text": "Nyeme Costa, jogadora de voleibol brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Nyeme Costa",
+      "extract": "Nyeme Victória Alexandre Costa Nunes é uma voleibolista indoor brasileira, atuante na posição líbero, com marca de alcance de 297 cm no ataque e 280 cm no bloqueio, que atuando pela Seleção Brasileira. Conquistou as medalhas de ouro no Campeonato Sul-Americano Sub-20 de 2016 no Brasil, e integrando a seleção principal, conquistou as medalhas de prata na Liga das Nações de 2021 e 2022, a prata no Mundial de 2022 e o bronze nos Jogos Olímpicos de 2024.",
+      "url": "https://pt.wikipedia.org/wiki/Nyeme_Costa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Nyeme_Costa.jpg/330px-Nyeme_Costa.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1997,
+    "text": "Edival Pontes, taekwondista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Edival Pontes",
+      "extract": "Edival Marques Quirino Pontes, também conhecido Netinho é um lutador de taekwondo brasileiro. Foi vice-campeão mundial no Campeonato Mundial de Taekwondo de 2022 em Guadalajara, campeão nos Jogos Olímpicos da Juventude de 2014, e medalhista olímpico com um bronze nos Jogos Olímpicos de Verão de 2024.",
+      "url": "https://pt.wikipedia.org/wiki/Edival_Pontes",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Edival_Pontes.jpg/330px-Edival_Pontes.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1994,
+    "text": "Júnior Santos, futebolista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Júnior Santos",
+      "extract": "José Antonio dos Santos Júnior é um futebolista brasileiro que atua como atacante no Botafogo, emprestado pelo Atlético Mineiro.",
+      "url": "https://pt.wikipedia.org/wiki/J%C3%BAnior_Santos",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/J%C3%BAnior_Santos-2019.jpg/330px-J%C3%BAnior_Santos-2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1993,
+    "text": "Matuê, rapper brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Matuê",
+      "extract": "Matheus Brasileiro Aguiar, mais conhecido como Matuê, é um rapper, cantor, compositor e empresário brasileiro. Ficou conhecido com o single \"Anos Luz\", lançado em 2017 e pelo álbum Máquina do Tempo lançado em 2020. É considerado um dos símbolos do trap brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Matu%C3%AA",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Doode_Teto_e_Matue_%28cropped%29.jpg/330px-Doode_Teto_e_Matue_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1987,
+    "text": "Andressa Urach, modelo, empresária, produtora de conteúdo e apresentadora brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Andressa Urach",
+      "extract": "Andressa de Faveri Urach é uma modelo, personalidade de televisão, atriz pornográfica, prostituta e produtora de conteúdo adulta brasileira. Iniciou a carreira artística em 2011 como assistente de palco do programa Legendários, na Rede Record, e logo depois tornou-se dançarina do cantor Latino. Ganhou notoriedade em 2012 ao se tornar vice-campeã do Miss Bumbum, garantindo um convite para o reality A Fazenda 6, onde teve uma passagem emblemática e cheia de controvérsias.",
+      "url": "https://pt.wikipedia.org/wiki/Andressa_Urach",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/13/Andressa_Urach_IMG_1686_%2824560607221%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 1984,
+    "text": "Juliana Didone, atriz e modelo brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Juliana Didone",
+      "extract": "Juliana Didone Nascimento é uma atriz e modelo brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Juliana_Didone",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Juliana_Didone_IMG_1779_%2824015989483%29.jpg/330px-Juliana_Didone_IMG_1779_%2824015989483%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1984,
+    "text": "Mario Cau, desenhista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Mario Cau",
+      "extract": "Mario Vitor Gouveia Cau, mas conhecido como Mario Cau é um quadrinista, ilustrador e arte-educador brasileiro. Formado em artes plásticas pela Universidade Estadual de Campinas (Unicamp).",
+      "url": "https://pt.wikipedia.org/wiki/Mario_Cau",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mario_Cau.jpg/330px-Mario_Cau.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1983,
+    "text": "Daniel Zukerman, ator, humorista e repórter brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Daniel Zukerman",
+      "extract": "Daniel Zukerman Guendler é um repórter, ator, radialista e humorista brasileiro de origem judaica. Ficou nacionalmente conhecido por seu trabalho no programa Pânico na TV e Pânico na Band, onde estrelou o quadro O Impostor, no qual invadia eventos exclusivos e interagia com celebridades de forma ousada. Ao longo de sua carreira, também trabalhou na rádio Jovem Pan e se destacou como um dos principais nomes do humor no Brasil.",
+      "url": "https://pt.wikipedia.org/wiki/Daniel_Zukerman",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Entrevista_ao_Programa_P%C3%A2nico_-_46233682755_%28cropped%29.jpg/330px-Entrevista_ao_Programa_P%C3%A2nico_-_46233682755_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1982,
+    "text": "Lucas Lima, músico brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Lucas Lima (músico)",
+      "extract": "Lucas Scholles Lima é um músico multi-instrumentista, cantor, compositor, ator, produtor musical e arranjador brasileiro integrante da banda Família Lima. Além de tocar violão, viola, violino, viola caipira e guitarra, também toca flauta transversal e fagote. Em 2008, graduou-se em Música pela Universidade Estadual de Campinas (Unicamp).",
+      "url": "https://pt.wikipedia.org/wiki/Lucas_Lima_(m%C3%BAsico)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Angra_Tom_Brasil_%2842861547714%29.jpg/330px-Angra_Tom_Brasil_%2842861547714%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1981,
+    "text": "Adrian Jaoude, lutador profissional libanês-brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Adrian Jaoude",
+      "extract": "Adrian Jaoude é um lutador de luta livre profissional e ex-lutador de luta olímpica libanês-brasileiro. Foi um dos representantes do país nos Jogos Pan-Americanos de 2011, em Guadalajara, no México. Ele trabalhou para a WWE na marca Raw sob o nome de ringue Arturo Ruas.",
+      "url": "https://pt.wikipedia.org/wiki/Adrian_Jaoude",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Jaoude_Axxess18.jpg/330px-Jaoude_Axxess18.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1978,
+    "text": "Miriam Freeland, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Miriam Freeland",
+      "extract": "Miriam Pacheco Freeland é uma atriz brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Miriam_Freeland",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lage%26freeland_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 1978,
+    "text": "Brizola Neto, político brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Brizola Neto",
+      "extract": "Carlos Daudt Brizola, mais conhecido como Brizola Neto, é um político brasileiro filiado ao Partido Democrático Trabalhista (PDT).",
+      "url": "https://pt.wikipedia.org/wiki/Brizola_Neto",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Brizola_Neto_2012.jpg/330px-Brizola_Neto_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1972,
+    "text": "Ana Paula Couto, jornalista brasileira",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ana Paula Couto",
+      "extract": "Ana Paula Couto é uma jornalista, telejornalista, mediadora, apresentadora, âncora de telejornais e mestre de cerimônias brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Ana_Paula_Couto",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/AnaPaulaCouto_FotoNadjaKouchi5-scaled-e1586378515495.jpg/330px-AnaPaulaCouto_FotoNadjaKouchi5-scaled-e1586378515495.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1971,
+    "text": "Abraham Weintraub, professor e economista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Abraham Weintraub",
+      "extract": "Abraham Bragança de Vasconcellos Weintraub é um economista, ex-professor e político brasileiro, atualmente sem partido. Foi ministro da Educação do Brasil entre 2019 e 2020 e diretor executivo do 15.º Distrito do Conselho Administrativo do Banco Mundial, de 2020 a 2022. Também é ex-docente da Universidade Federal de São Paulo (Unifesp), de onde foi demitido em 2024 por abandono de cargo.",
+      "url": "https://pt.wikipedia.org/wiki/Abraham_Weintraub",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Abraham_Weintraub_em_maio_de_2019_%283%29.jpg/330px-Abraham_Weintraub_em_maio_de_2019_%283%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "deaths": [
+   {
+    "year": 2011,
+    "text": "José Vasconcellos, ator e humorista brasileiro (n. 1926).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "José Vasconcellos",
+      "extract": "José Thomaz da Cunha Vasconcellos Neto foi um humorista, ator, diretor, produtor, dublador, radialista e compositor brasileiro, considerado pelos seus colegas de profissão como o pioneiro brasileiro masculino no gênero humorístico atualmente chamado de comédia stand up. Zé Vasconcelos foi o primeiro Palhaço Bozo do Brasil, ele em 1954 fez a versão brasileira do americano palhaço Bozo e gravou em língua portuguesa o até então desconhecido personagem.",
+      "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Vasconcellos",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Jos%C3%A9_Vasconcelos.jpg/330px-Jos%C3%A9_Vasconcelos.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1926",
+      "extract": "1926 foi um ano comum do século XX que começou numa sexta-feira, segundo o calendário gregoriano. A sua letra dominical foi C. A terça-feira de Carnaval ocorreu a 16 de fevereiro e o domingo de Páscoa a 4 de abril. Segundo o horóscopo chinês, foi o ano do Tigre, começando a 13 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1926",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2004,
+    "text": "Fernando Sabino, escritor e jornalista brasileiro (n. 1923).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Fernando Sabino",
+      "extract": "Fernando Tavares Sabino foi um escritor, cronista, jornalista e editor brasileiro. Foi um dos autores literários brasileiros mais populares e influentes do século XX. Seu romance O Encontro Marcado é apelidado de \"o romance de uma geração\" por retratar a vida de um jovem mineiro entre as décadas de 40 e 50.",
+      "url": "https://pt.wikipedia.org/wiki/Fernando_Sabino",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Fernando_Sabino.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1923",
+      "extract": "1923 foi um ano comum do século XX que começou numa segunda-feira, segundo o calendário gregoriano. A sua letra dominical foi G. A terça-feira de Carnaval ocorreu a 13 de fevereiro e o domingo de Páscoa a 1 de abril. Segundo o horóscopo chinês, foi o ano do Porco, começando a 16 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1923",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/AnoG.jpg/330px-AnoG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1996,
+    "text": "Renato Russo, cantor e compositor brasileiro (n. 1960).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Renato Russo",
+      "extract": "Renato Manfredini Júnior, mais conhecido pelo nome artístico de Renato Russo, foi um cantor, compositor, produtor e multi-instrumentista brasileiro, célebre por ter sido líder, vocalista e fundador da banda Legião Urbana. Antes de fundar a banda, Renato integrou o grupo musical Aborto Elétrico, do qual saiu devido aos constantes desentendimentos com o baterista Fê Lemos. Adotou o sobrenome artístico Russo em homenagem ao inglês Bertrand Russell, ao suíço Jean-Jacques Rousseau e ao francês Henri Rousseau.",
+      "url": "https://pt.wikipedia.org/wiki/Renato_Russo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/4/4f/Renato_Russo.jpg/330px-Renato_Russo.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1960",
+      "extract": "1960 foi um ano bissexto do século XX que começou numa sexta-feira, segundo o calendário gregoriano. As suas letras dominicais foram CB. A terça-feira de Carnaval ocorreu a 1 de março e o domingo de Páscoa a 17 de abril. Segundo o horóscopo chinês, foi o ano do Rato, começando a 28 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1960",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/AnoCB.jpg/330px-AnoCB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2024,
+    "text": "Klenion Livio, youtuber, professor de música e engenheiro mecânico brasileiro (n. 1989).",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Klenion Livio",
+      "extract": "Klenion Livio, foi um youtuber, professor de música e engenheiro mecânico brasileiro. Ficou conhecido por vídeos de unboxing e reviews de produtos de tecnologia. Seu canal de tecnologia, o KTech, conta com mais de 1,3 milhão de inscritos e mais de 175 milhões de visualizações.",
+      "url": "https://pt.wikipedia.org/wiki/Klenion_Livio",
+      "thumb": null
+     },
+     {
+      "title": "1989",
+      "extract": "1989 foi um ano comum do século XX que começou num domingo, segundo o calendário gregoriano. A sua letra dominical foi A. A terça-feira de Carnaval ocorreu a 7 de fevereiro e o domingo de Páscoa a 26 de março. Segundo o horóscopo chinês, foi o ano da Serpente, começando a 6 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1989",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/AnoA.jpg/330px-AnoA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2017,
+    "text": "Nélio José Nicolai, eletrotécnico brasileiro (n. 1940).",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Nélio José Nicolai",
+      "extract": "Nélio José Nicolai foi um eletrotécnico brasileiro. Cursou eletrotécnica pelo Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG), e desenvolveu posteriormente tecnologias na área de telecomunicações.",
+      "url": "https://pt.wikipedia.org/wiki/N%C3%A9lio_Jos%C3%A9_Nicolai",
+      "thumb": null
+     },
+     {
+      "title": "1940",
+      "extract": "1940 foi um ano bissexto, de 366 dias, do Calendário Gregoriano, as suas letras dominicais foram G e F, teve 52 semanas, com início a uma segunda-feira, e que terminou a uma terça-feira. A terça-feira de Carnaval ocorreu a 6 de fevereiro e o domingo de Páscoa a 24 de março. Segundo o horóscopo chinês, foi o ano do Dragão, começando a 8 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1940",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/AnoGF.jpg/330px-AnoGF.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "text": "Diane Keaton, atriz, diretora e empresária estadunidense (n. 1946).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Diane Keaton",
+      "extract": "Diane Keaton, nome artístico de Diane Hall foi uma atriz, produtora e diretora estadunidense. Sua carreira abrangeu mais de cinco décadas, durante as quais ela se destacou no movimento da Nova Hollywood. Ela colaborou frequentemente com Woody Allen, aparecendo em oito de seus filmes. Os prêmios de Keaton incluem um Oscar, um BAFTA e dois Globos de Ouro, além de indicações a dois prêmios Emmy e um Tony. Ela foi homenageada com o Tributo de Gala do Film at Lincoln Center em 2007 e com o Prêmio AFI de Conjunto da Obra em 2017.",
+      "url": "https://pt.wikipedia.org/wiki/Diane_Keaton",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Diane_Keaton_by_Firooz_Zahedi_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1946",
+      "extract": "1946 foi um ano comum do século XX que começou numa terça-feira, segundo o calendário gregoriano. A sua letra dominical foi F. A terça-feira de Carnaval ocorreu a 5 de março e o domingo de Páscoa a 21 de abril. Segundo o horóscopo chinês, foi o ano do Cão, começando a 2 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1946",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/AnoF.jpg/330px-AnoF.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2013,
+    "text": "María de Villota, automobilista espanhola (n. 1980).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "María de Villota",
+      "extract": "María de Villota Comba foi uma automobilista espanhola. Era filha do ex-piloto de Fórmula 1 Emilio de Villota e irmã de Emilio de Villota Jr., que competiu pela Fórmula Palmer Audi.",
+      "url": "https://pt.wikipedia.org/wiki/Mar%C3%ADa_de_Villota",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Mar%C3%ADa_de_Villota_02.jpg/330px-Mar%C3%ADa_de_Villota_02.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1980",
+      "extract": "1980 foi um ano bissexto do século XX que começou numa terça-feira, segundo o calendário gregoriano. As suas letras dominicais foram FE. A terça-feira de Carnaval ocorreu a 19 de fevereiro e o domingo de Páscoa a 6 de abril. Segundo o horóscopo chinês, foi o ano do Macaco, começando a 16 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1980",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AnoFE.jpg/330px-AnoFE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2012,
+    "text": "Helmut Haller, futebolista alemão (n. 1939).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Helmut Haller",
+      "extract": "Helmut Haller foi um futebolista que jogou como meia-direita e atacante que representou a Alemanha Ocidental em três Copas do Mundo.",
+      "url": "https://pt.wikipedia.org/wiki/Helmut_Haller",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/1969_Juventus_FC_-_Helmut_Haller.jpg/330px-1969_Juventus_FC_-_Helmut_Haller.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1939",
+      "extract": "1939 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi A, num total de 52 semanas, teve início a um domingo e terminou também a um domingo. A terça-feira de Carnaval ocorreu a 21 de fevereiro e o domingo de Páscoa a 9 de abril. Segundo o horóscopo chinês, foi o ano do Coelho, começando a 19 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1939",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Zniszczenia1939_0.jpg/330px-Zniszczenia1939_0.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "holidays": [
+   {
+    "year": null,
+    "text": "Aniversário do município de Pariquera-Açu, São Paulo",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Pariquera-Açu",
+      "extract": "Pariquera-Açu é um município brasileiro do interior do estado de São Paulo. Está localizado no Vale do Ribeira, Patrimônio Natural da Humanidade da UNESCO. No Censo 2022, sua população era de 19 233 habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Pariquera-A%C3%A7u",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Georref_PARIQUERA_%2830%29.jpg/330px-Georref_PARIQUERA_%2830%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "São Paulo (estado)",
+      "extract": "São Paulo é uma das 27 unidades federativas do Brasil. Está situado na Região Sudeste e tem por limites os estados de Minas Gerais a norte e nordeste, Paraná a sul, Rio de Janeiro a leste e Mato Grosso do Sul a oeste, além do Oceano Atlântico a sudeste. É dividido em 645 municípios e sua área total é de 248 219,481 km², o que equivale a 2,9% da superfície do Brasil, sendo pouco maior que o Reino Unido. Sua capital é o município de São Paulo e seu atual governador é Tarcísio de Freitas. O nome do estado deriva da sua capital, a cidade de São Paulo, assim batizada por ter sido fundada, em 1554, no dia 25 de janeiro, dia da conversão do apóstolo Paulo de Tarso ao cristianismo.",
+      "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo_(estado)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bandeira_do_estado_de_S%C3%A3o_Paulo.svg/langpt-330px-Bandeira_do_estado_de_S%C3%A3o_Paulo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Internacional da Menina",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Dia Internacional da Menina",
+      "extract": "Dia Internacional da Menina é celebrado em 11 de outubro. É uma data comemorativa declarada pela Organização das Nações Unidas.",
+      "url": "https://pt.wikipedia.org/wiki/Dia_Internacional_da_Menina",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Girls_of_Asia.jpg/330px-Girls_of_Asia.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Feriado municipal de São João da Madeira",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "São João da Madeira",
+      "extract": "São João da Madeira é uma cidade, freguesia e município de Portugal. Localiza-se na sub-região da Área Metropolitana do Porto, região do Norte e distrito de Aveiro. Tem uma área urbana de 7,94 km2, 22.144 habitantes em 2021 e uma densidade populacional de 2.789 habitantes por km2.",
+      "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_da_Madeira",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Vista_a%C3%A9rea_parcial_do_centro.jpg/330px-Vista_a%C3%A9rea_parcial_do_centro.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Nacional de Prevenção da Obesidade",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Obesidade",
+      "extract": "Obesidade é uma condição médica em que se verifica acumulação excessiva de tecido adiposo ao ponto de poder ter impacto negativo na saúde. Uma pessoa é considerada obesa quando o seu índice de massa corporal (IMC) é superior a 30 kg/m2, e com excesso de peso quando o seu IMC é superior a 25–30 kg/m2. O IMC é calculado dividindo o peso da pessoa pelo quadrado da sua altura. A obesidade aumenta a probabilidade de ocorrência de várias doenças, em particular de doenças cardiovasculares, diabetes do tipo 2, apneia do sono obstrutiva, alguns tipos de cancro, osteoartrite, e depressão.",
+      "url": "https://pt.wikipedia.org/wiki/Obesidade",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Obesity-waist_circumference.svg/langpt-330px-Obesity-waist_circumference.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Emancipação Política do Mato Grosso do Sul",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Mato Grosso do Sul",
+      "extract": "Mato Grosso do Sul é uma das 27 unidades federativas do Brasil. Localiza-se no sul da Região Centro-Oeste. É dividido em 79 municípios e ocupa uma área de 357 142,082 km², com tamanho comparável à Alemanha. Com uma população de 2 757 013 habitantes em 2022, Mato Grosso do Sul é o 21º estado mais populoso do Brasil. Sua capital e município mais populoso é Campo Grande. Outros municípios com população superior a cem mil habitantes são Dourados, Três Lagoas e Corumbá.",
+      "url": "https://pt.wikipedia.org/wiki/Mato_Grosso_do_Sul",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bandeira_de_Mato_Grosso_do_Sul.svg/langpt-330px-Bandeira_de_Mato_Grosso_do_Sul.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário do município de Campina Grande, Paraíba",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Campina Grande",
+      "extract": "Campina Grande é um município brasileiro no estado da Paraíba. Considerada um dos principais polos industriais da Região Nordeste e um dos maiores centros tecnológicos da América Latina, foi fundada em 1 de dezembro de 1697, tendo sido elevada à categoria de cidade em 11 de outubro de 1864. Pertence à Região Geográfica Imediata de Campina Grande e à Região Geográfica Intermediária de Campina Grande. De acordo com o Censo de 2024 do IBGE, sua população é de 440 939 habitantes, sendo a segunda maior cidade da Paraíba, e sua região metropolitana, formada por dezenove municípios, possui uma população estimada em 651 619 habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Campina_Grande",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/A%C3%A7ude_Velho_Campina_Grande_PB_-_40175999034.jpg/330px-A%C3%A7ude_Velho_Campina_Grande_PB_-_40175999034.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Paraíba",
+      "extract": "Paraíba é uma das 27 unidades federativas do Brasil, localizada a leste da Região Nordeste. Seu território é dividido em 223 municípios e apresenta uma área de 56 467,242 km², sendo um pouco menor que a Croácia. Banhada a leste pelo Oceano Atlântico, limita-se a norte com o Rio Grande do Norte, a sul com Pernambuco e a oeste com o Ceará. Com quase quatro milhões de habitantes, a Paraíba é o 13º estado mais populoso do Brasil. A capital e município mais populoso é João Pessoa, onde fica a Ponta do Seixas, o ponto extremo leste das Américas.",
+      "url": "https://pt.wikipedia.org/wiki/Para%C3%ADba",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bandeira_da_Para%C3%ADba.svg/langpt-330px-Bandeira_da_Para%C3%ADba.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário dos municipios de Cambé, Rio Branco do Sul e Santa Mariana, Paraná",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Cambé",
+      "extract": "Cambé é um município da Região Metropolitana de Londrina, no estado do Paraná, no Brasil. Sua população, conforme estimativas do IBGE em 2024, era de 111 009 habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Camb%C3%A9",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Camb%C3%A9_-_PR%2C_Brasil_._48_-_panoramio.jpg/330px-Camb%C3%A9_-_PR%2C_Brasil_._48_-_panoramio.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Rio Branco do Sul",
+      "extract": "Rio Branco do Sul é um município do estado do Paraná, no Brasil, conhecido como a Capital do Cimento. Faz parte da Região Metropolitana de Curitiba e do Vale do Ribeira e sua população foi estimada e de 40.308 habitantes, conforme dados do IBGE de 2019.",
+      "url": "https://pt.wikipedia.org/wiki/Rio_Branco_do_Sul",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Rio-acungui.jpg/330px-Rio-acungui.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário do município de Bento Gonçalves, Rio Grande do Sul",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bento Gonçalves (Rio Grande do Sul)",
+      "extract": "Bento Gonçalves é um município brasileiro do estado do Rio Grande do Sul, na Região Sul do país. Ao longo de sua história, já foi conhecido como Cruzinha e Colônia Dona Isabel. A cidade foi erguida na sede da Colônia Dona Isabel, distrito da cidade de Montenegro até 1890. A área era percorrida por indígenas caingangues, os quais se fixavam em pequenos grupos, especialmente nas margens do Rio das Antas, mas estes foram desalojados progressivamente pelos chamados \"bugreiros\", abrindo espaço, no final do século XIX, para que o governo do Império do Brasil decidisse colonizar a região com uma população europeia. Desta forma, milhares de imigrantes, em sua maioria italianos da região do Vêneto, mas com alguns integrantes de outras origens como alemães, franceses, espanhóis e polacos, cruzaram o mar e subiram a Serra Gaúcha, desbravando uma área ainda quase inteiramente virgem.",
+      "url": "https://pt.wikipedia.org/wiki/Bento_Gon%C3%A7alves_(Rio_Grande_do_Sul)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Renato_Soares_Passeios_e_experiencias_nas_Viniculas_Bento_Goncalves_RS_%2840062059665%29.jpg/330px-Renato_Soares_Passeios_e_experiencias_nas_Viniculas_Bento_Goncalves_RS_%2840062059665%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Rio Grande do Sul",
+      "extract": "Rio Grande do Sul é uma das 27 unidades federativas do Brasil. Encontra-se situado na região Sul do país. Tem como limites: ao norte, com Santa Catarina. Ao sul, com os departamentos uruguaios de Artigas, Rivera, Cerro Largo, Treinta y Tres e Rocha. A leste, com o Oceano Atlântico. A oeste, com as províncias argentinas de Misiones e Corrientes. Conta com mais de quatrocentas municipalidades e sua superfície total é de 281 730,223 km², correspondendo a 3,3% da área do país, sendo pouco mais extenso que a República do Equador. Porto Alegre é sua capital, e Piratini se torna sua capital simbolicamente nos dias 20 de setembro de todos os anos. Porto Alegre, Caxias do Sul, Pelotas, Canoas e Santa Maria são as maiores cidades. O relevo é formado por uma grande baixada, ocupada ao norte por um planalto. Os mais importantes rios são Uruguai, Pelotas, Jacuí, Antas, Taquari, Ibicuí, Ijuí e Camacuã. Tem um clima subtropical. Sua economia está alicerçada na agricultura, criação de gado e indústria.",
+      "url": "https://pt.wikipedia.org/wiki/Rio_Grande_do_Sul",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Bandeira_do_Rio_Grande_do_Sul.svg/langpt-330px-Bandeira_do_Rio_Grande_do_Sul.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "mostRead": [
+   {
+    "title": "Luiz Inácio Lula da Silva",
+    "extract": "Luiz Inácio Lula da Silva, conhecido mononimamente como Lula, é um ex-metalúrgico, ex-sindicalista e político brasileiro, filiado ao Partido dos Trabalhadores (PT). É o 39.º presidente do Brasil desde 2023, tendo sido também o 35.º a ocupar o cargo, entre 2003 e 2011.",
+    "url": "https://pt.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg/330px-Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 13431
+   },
+   {
+    "title": "Flávio Bolsonaro",
+    "extract": "Flávio Nantes Bolsonaro é um empresário, advogado e político brasileiro, filiado ao Partido Liberal (PL) e atual senador da República pelo Rio de Janeiro. É o filho mais velho do 38º presidente do Brasil, Jair Bolsonaro, e possui graduação em Direito pela Universidade Candido Mendes (UCAM) e especializações em políticas públicas pelo Instituto Universitário de Pesquisas do Rio de Janeiro (IUPERJ) e em empreendedorismo pela Fundação Getulio Vargas (FGV).",
+    "url": "https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Bolsonaro",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_%28v._AgSen%29_%283x4%29.jpg/330px-Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_%28v._AgSen%29_%283x4%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 13264
+   },
+   {
+    "title": "Douglas Ruas",
+    "extract": "Douglas Ruas dos Santos é um policial civil e político brasileiro, filiado ao Partido Liberal (PL). É deputado estadual do Rio de Janeiro e presidente da Assembleia Legislativa do Estado do Rio de Janeiro (ALERJ).​ É o governador eleito do estado do Rio de Janeiro, que tomará posse em 6 de janeiro de 2027. É filho do prefeito de São Gonçalo, Capitão Nelson, e de Marinete Ruas.",
+    "url": "https://pt.wikipedia.org/wiki/Douglas_Ruas",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Entrevista_do_Secretario_de_Cidades_do_RJ%2C_Douglas_Ruas_2_%28cropped%29.png/330px-Entrevista_do_Secretario_de_Cidades_do_RJ%2C_Douglas_Ruas_2_%28cropped%29.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 12487
+   },
+   {
+    "title": "Jair Bolsonaro",
+    "extract": "Jair Messias Bolsonaro é um ex-militar e político brasileiro, filiado ao Partido Liberal (PL). Foi o 38.º presidente do Brasil, de 1.º de janeiro de 2019 a 1.º de janeiro de 2023, tendo sido eleito pelo Partido Social Liberal (PSL) nas eleições de 2018. Anteriormente, foi deputado federal pelo Rio de Janeiro entre 1991 e 2018, eleito por diversos partidos. Nasceu em Glicério, mas passou a adolescência em Eldorado, no interior de São Paulo. Começou sua carreira militar no município fluminense de Resende após formar-se na Academia Militar das Agulhas Negras (AMAN) em 1977. Serviu nos grupos de artilharia de campanha e paraquedismo do Exército Brasileiro.",
+    "url": "https://pt.wikipedia.org/wiki/Jair_Bolsonaro",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Jair_Bolsonaro_2019_Portrait_%283x4_cropped_center%29.jpg/330px-Jair_Bolsonaro_2019_Portrait_%283x4_cropped_center%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 11735
+   },
+   {
+    "title": "Lista de presidentes do Brasil",
+    "extract": "Esta lista de presidentes do Brasil compreende todas as pessoas que exerceram a chefia de governo e de Estado no país desde a Proclamação da República, em 15 de novembro de 1889. A lista inclui também aqueles que, tendo sido eleitos, não exerceram o mandato por morte ou impedimento, bem como as duas juntas militares provisórias.",
+    "url": "https://pt.wikipedia.org/wiki/Lista_de_presidentes_do_Brasil",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Flag_of_the_President_of_Brazil.svg/langpt-330px-Flag_of_the_President_of_Brazil.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 9464
+   },
+   {
+    "title": "Nikolas Ferreira",
+    "extract": "Nikolas Ferreira de Oliveira é um político brasileiro, filiado ao Partido Liberal (PL) e atualmente deputado federal pelo estado de Minas Gerais. Anteriormente, foi vereador de Belo Horizonte de 2021 a 2023. É formado em direito pela PUC-Minas e identificado com a direita conservadora. Coordenador do movimento Direita Minas, foi eleito vereador de Belo Horizonte em 2020, com a segunda maior votação, atrás apenas de Duda Salabert. Nas eleições de 2022, foi o deputado federal mais votado da história de Minas Gerais e o mais votado do Brasil naquelas eleições. Nas eleições de 2026, foi reeleito com mais de 3,1 milhões de votos, superando o recorde nacional de votação para deputado federal, que pertencia a Eduardo Bolsonaro desde 2018 — marca também ultrapassada, no mesmo pleito, por Lucas Pavanato (PL-SP).",
+    "url": "https://pt.wikipedia.org/wiki/Nikolas_Ferreira",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Nikolas_Ferreira_in_2023_%28cropped%29.jpg/330px-Nikolas_Ferreira_in_2023_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 7265
+   },
+   {
+    "title": "Eduarda Campopiano",
+    "extract": "Maria Eduarda Campopiano Monteiro é uma política brasileira, filiada ao Partido Liberal (PL). Nas eleições municipais de 2024, foi eleita vereadora de Praia Grande. Nas eleições de 2026, foi eleita deputada estadual de São Paulo, com 1.956.238 votos, a maior votação em números absolutos entre os candidatos ao cargo no Brasil nessa eleição.",
+    "url": "https://pt.wikipedia.org/wiki/Eduarda_Campopiano",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2026_EDUARDA_CAMPOPIANO_CANDIDATA_DEP_ESTADUAL_%28250002536384%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "views": 7166
+   },
+   {
+    "title": "Daniel Vorcaro",
+    "extract": "Daniel Bueno Vorcaro é um empresário brasileiro. Formado em economia, com MBA pelo Instituto Brasileiro de Mercado de Capitais (IBMEC), destacou-se como acionista majoritário e presidente do Banco Master, instituição que liderou processos de expansão e diversificação de investimentos. Ao longo de sua carreira, ampliou seu portfólio empresarial com participações em empresas como Biomm e Veste S.A. Estilo, além de integrar o grupo de investidores da Sociedade Anônima do Futebol do Clube Atlético Mineiro. Também é conhecido por sua atuação no setor imobiliário e por iniciativas empresariais de grande porte por meio da holding Viking Participações.",
+    "url": "https://pt.wikipedia.org/wiki/Daniel_Vorcaro",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Daniel_Vorcaro_-_2024_%28cropped%29.jpg/330px-Daniel_Vorcaro_-_2024_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 6966
+   },
+   {
+    "title": "Che Guevara",
+    "extract": "Ernesto Guevara de la Serna, mais conhecido como Che Guevara, foi um revolucionário marxista, médico, escritor, guerrilheiro, diplomata e teórico militar argentino. Uma figura importante da Revolução Cubana, seu rosto estilizado tornou-se um símbolo contracultural de rebeldia e insígnia global na cultura popular.",
+    "url": "https://pt.wikipedia.org/wiki/Che_Guevara",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/330px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 6437
+   },
+   {
+    "title": "Renan Santos",
+    "extract": "Renan Antônio Ferreira dos Santos é um ativista, empresário, músico e político brasileiro. Ficou conhecido por ser um dos fundadores e coordenadores do Movimento Brasil Livre (MBL), sendo uma das lideranças dos protestos contra o governo Dilma. É o atual e primeiro presidente do Partido Missão, aprovado pelo Tribunal Superior Eleitoral (TSE), no dia 4 de novembro de 2025.",
+    "url": "https://pt.wikipedia.org/wiki/Renan_Santos",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Renan_Santos.jpg/330px-Renan_Santos.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 6305
+   }
+  ],
+  "imageOfDay": {
+   "title": "File:Zona arqueológica de Cantona, Puebla, México, 2013-10-11, DD 43.JPG",
+   "description": "Zona arqueológica de Cantona, Puebla, México",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Zona_arqueol%C3%B3gica_de_Cantona%2C_Puebla%2C_M%C3%A9xico%2C_2013-10-11%2C_DD_43.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "artist": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zona_arqueol%C3%B3gica_de_Cantona,_Puebla,_M%C3%A9xico,_2013-10-11,_DD_43.JPG"
+  }
+ },
+ "numbers": {
+  "fx": [
+   {
+    "code": "USD",
+    "name": "Dólar Americano",
+    "bid": 4.9918,
+    "change": -0.520138,
+    "at": "2026-10-09 19:30:05"
+   },
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "bid": 5.5831,
+    "change": -0.788984,
+    "at": "2026-10-09 19:04:50"
+   },
+   {
+    "code": "BTC",
+    "name": "Bitcoin",
+    "bid": 418950,
+    "change": 0.498,
+    "at": "2026-10-11 12:43:05"
+   }
+  ],
+  "selic": {
+   "value": 13.75,
+   "date": "04/11/2026"
+  },
+  "weather": [
+   {
+    "city": "São Paulo",
+    "max": 27.4,
+    "min": 18,
+    "rain": 100,
+    "sky": "pancadas"
+   },
+   {
+    "city": "Rio de Janeiro",
+    "max": 27.2,
+    "min": 23,
+    "rain": 57,
+    "sky": "chuva fraca"
+   },
+   {
+    "city": "Brasília",
+    "max": 31.9,
+    "min": 20.1,
+    "rain": 0,
+    "sky": "nublado"
+   },
+   {
+    "city": "Salvador",
+    "max": 28.3,
+    "min": 23.5,
+    "rain": 77,
+    "sky": "garoa"
+   },
+   {
+    "city": "Manaus",
+    "max": 35.2,
+    "min": 28.5,
+    "rain": 55,
+    "sky": "garoa"
+   },
+   {
+    "city": "Porto Alegre",
+    "max": 19.2,
+    "min": 13.8,
+    "rain": 54,
+    "sky": "garoa"
+   }
+  ]
+ }
+}

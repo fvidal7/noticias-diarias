@@ -1,0 +1,23 @@
+{
+ "s05l0": {
+  "say": "João Fonseca anunciou hoje que não joga mais nesta temporada e só volta às quadras em 2027.",
+  "take": 0,
+  "manual": true
+ },
+ "s00l0": {
+  "say": "O papa deixa o hospital, a 6x1 tem prazo para acabar e a França vai às ruas. Os recortes deste sábado.",
+  "take": 1
+ },
+ "s01l1": {
+  "say": "Ainda no hospital, ele ligou para Putin e pediu uma trégua para levar comida e remédios a uma cidade ocupada na Ucrânia.",
+  "take": 1
+ },
+ "s03l1": {
+  "say": "Em Lyon, o posto de turismo foi incendiado. Mais de 270 pessoas foram detidas, segundo o governo.",
+  "take": 0
+ },
+ "s06l0": {
+  "say": "Em 1847, nascia no Rio Chiquinha Gonzaga, autora de Ó Abre Alas, a primeira marchinha de Carnaval.",
+  "take": 1
+ }
+}

@@ -1,0 +1,135 @@
+{
+  "_doc": "Especial 6x1, quarta 14/10, roteiro das 22h45. Pauta em selecao.md; o usuário pediu foco no resultado e nas mudanças, sem citar candidatos nem partidos. Fontes: Agência Senado (placar e texto), Metrópoles, UOL, GZH, Jovem Pan, InfoMoney, O Globo; exceções conferidas também em O Tempo; número: levantamento do Ministério do Trabalho no eSocial (Diário do Comércio, Viva).",
+  "date": "2026-10-14",
+  "edition": 3,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "series": "Especial 6x1",
+  "theme": "arquivo",
+  "cover": {
+    "headline": "Senado aprova|o fim da 6x1",
+    "stamp": "75 a 1"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Quarta-feira, 14 de outubro de 2026",
+      "items": [
+        "Senado aprova o fim da 6x1",
+        "O que muda no trabalho",
+        "Quando começa a valer",
+        "Quem fica de fora",
+        "O que ainda falta"
+      ],
+      "lines": [
+        { "say": "O Senado aprovou o fim da escala 6x1. Veja o que muda, quando e para quem.", "key": "para quem" }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Brasil",
+      "headline": "Senado aprova o fim da 6x1",
+      "sources": ["Agência Senado", "Metrópoles", "UOL", "GZH"],
+      "lines": [
+        { "say": "Por 75 votos a 1, o Senado aprovou nesta quarta a proposta que acaba com a escala 6x1.", "key": "75 votos a 1",
+          "show": [ { "type": "ticket", "label": "Senado · dois turnos", "value": "75 x 1", "count": true, "note": "votos a favor e contra", "icon": "building-bank", "at": "75" },
+                    { "type": "circle", "word": "6x1", "at": "escala" } ] },
+        { "say": "O texto é o mesmo da Câmara, então vai direto à promulgação, nos próximos dias.", "key": "promulgação",
+          "show": [ { "type": "stamp", "text": "Aprovado", "at": "direto" },
+                    { "type": "note", "label": "Próximo passo", "text": "Promulgação pelo Congresso", "icon": "writing-sign", "at": "promulgação" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Trabalho",
+      "headline": "O que muda no trabalho",
+      "sources": ["Agência Senado", "Jovem Pan", "InfoMoney"],
+      "lines": [
+        { "say": "A jornada máxima cai de 44 para 40 horas por semana, com até 8 horas por dia.", "key": "40 horas",
+          "show": [ { "type": "ticket", "label": "Jornada máxima por semana", "value": "40 horas", "note": "hoje são 44 · até 8 h por dia", "icon": "clock", "at": "44" } ] },
+        { "say": "E a folga passa a ser de dois dias por semana, sem redução de salário.", "key": "dois dias",
+          "show": [ { "type": "checklist", "title": "Por semana", "items": ["Até 40 horas", "Duas folgas", "Mesmo salário"], "icon": "calendar-check", "at": "folga" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Calendário",
+      "headline": "Quando começa a valer",
+      "sources": ["Agência Senado", "Metrópoles", "O Globo"],
+      "lines": [
+        { "say": "Dois meses após a promulgação, a jornada cai para 42 horas, e as duas folgas passam a valer.", "key": "42 horas",
+          "show": [ { "type": "ticket", "label": "1ª etapa · 2 meses depois", "value": "42 horas", "note": "até lá, a 6x1 segue permitida", "icon": "calendar-event", "at": "42" } ] },
+        { "say": "As 40 horas chegam um ano depois, 14 meses após a promulgação.", "key": "14 meses",
+          "show": [ { "type": "ticket", "label": "2ª etapa · 14 meses depois", "value": "40 horas", "note": "limite definitivo da jornada", "icon": "calendar-time", "at": "40" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Exceções",
+      "headline": "Quem fica de fora",
+      "sources": ["Agência Senado"],
+      "lines": [
+        { "say": "A mudança não vale para servidores públicos.", "key": "servidores públicos",
+          "show": [ { "type": "note", "label": "Fora da mudança", "text": "Servidores públicos", "icon": "building-community", "at": "servidores" } ] },
+        { "say": "E quem tem diploma e ganha a partir de duas vezes e meia o teto da Previdência fica fora da redução de horas.", "key": "redução de horas",
+          "show": [ { "type": "note", "label": "Diploma e salário alto", "text": "Sem redução de horas, mas com duas folgas", "icon": "school", "at": "diploma" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Próximos passos",
+      "headline": "O que ainda falta",
+      "sources": ["Agência Senado", "Metrópoles"],
+      "lines": [
+        { "say": "Uma lei complementar ainda vai tratar da transição para MEIs e pequenas empresas.", "key": "pequenas empresas",
+          "show": [ { "type": "note", "label": "Lei complementar", "text": "Transição para MEIs e pequenas empresas", "icon": "building-store", "at": "lei" } ] },
+        { "say": "E as regras de 44 horas nos acordos coletivos perdem a validade em dois meses.", "key": "acordos coletivos",
+          "show": [ { "type": "note", "label": "Acordos coletivos", "text": "Regras de 44 horas caem em 2 meses", "icon": "file-text", "at": "regras" } ] }
+      ]
+    },
+    {
+      "kind": "curio",
+      "label": "Da última vez",
+      "date": "05 · out",
+      "year": 1988,
+      "text": "A Constituição reduz a jornada de 48 para 44 horas",
+      "photo": { "commons": "Ulyssesguimaraesconstituicao.jpg", "focus": [0.5, 0.3] },
+      "source": "Constituição Federal",
+      "lines": [
+        { "say": "A última redução foi em 1988, quando a Constituição baixou a jornada de 48 para 44 horas.", "key": "48 para 44 horas",
+          "show": [ { "type": "stamp", "text": "38 anos", "at": "Constituição" } ] }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Escala 6x1 hoje",
+      "rows": [
+        { "label": "6 dias, 44 horas", "value": "14,8 mi", "note": "vínculos na escala 6x1", "icon": "briefcase" },
+        { "label": "5 dias, 40 horas", "value": "29,7 mi", "note": "já no novo padrão", "icon": "calendar-check" }
+      ],
+      "note": "Ministério do Trabalho · eSocial · março de 2026",
+      "lines": [
+        { "say": "Segundo o Ministério do Trabalho, quase 15 milhões de vínculos ainda estão na escala 6x1.", "key": "15 milhões" }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As notícias do dia, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "sources": ["Agência Senado", "Metrópoles", "UOL", "GZH", "Jovem Pan", "InfoMoney", "O Globo", "O Tempo", "Ministério do Trabalho", "Diário do Comércio", "Wikimedia Commons"],
+      "lines": [
+        { "say": "Recorte Atual. Até amanhã.", "key": "Recorte Atual",
+          "show": [ { "type": "stamp", "text": "Até amanhã", "at": "Até" } ] }
+      ]
+    }
+  ]
+}

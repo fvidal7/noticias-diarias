@@ -1,0 +1,37 @@
+{
+ "s01l0": {
+  "say": "Lula cobrou de Flávio os 134 milhões negociados com Daniel Vorcaro para um filme sobre Jair.",
+  "take": 1,
+  "manual": true
+ },
+ "s01l1": {
+  "say": "Flávio não explicou, e Lula provocou: vocês fizeram dele um banqueiro, eu fiz dele um prisioneiro.",
+  "take": 2,
+  "manual": true
+ },
+ "s03l0": {
+  "say": "Flávio prometeu SUS padrão Einstein, um Ministério da Prosperidade e congelar dívidas das famílias por seis meses.",
+  "take": 2,
+  "manual": true
+ },
+ "s03l1": {
+  "say": "Lula perguntou se ele quer privatizar o SUS, e Flávio admitiu falhas na saúde no governo do pai.",
+  "take": 1,
+  "manual": true
+ },
+ "s04l1": {
+  "say": "Entre as falsas de Flávio, os 7 bilhões em viagens com Janja: é o gasto de todo o governo.",
+  "take": 1,
+  "manual": true
+ },
+ "s05l0": {
+  "say": "Lula desafiou Flávio a abrir os sigilos das duas famílias, e Flávio não aceitou.",
+  "take": 0,
+  "manual": true
+ },
+ "s04l0": {
+  "say": "Na checagem da Lupa, Lula teve 9 de 17 falas confirmadas. Flávio, só 2 de 24.",
+  "take": 1,
+  "manual": true
+ }
+}

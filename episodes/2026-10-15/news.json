@@ -1,0 +1,1646 @@
+{
+ "date": "2026-10-15",
+ "collectedAt": "2026-10-15T14:03:59.552Z",
+ "windowHours": 24,
+ "status": {
+  "g1": "ok, 100 itens, 95 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "gnews_br": "ok, 34 itens, 30 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "agenciabrasil": "ok, 10 itens, 10 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "poder360": "ok, 10 itens, 8 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "bbcbrasil": "ok, 27 itens, 14 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "gnews_world": "ok, 70 itens, 50 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "folha": "ok, 100 itens, 99 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "uol": "ok, 15 itens, 15 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "fx": "ok",
+  "estadao": "ok, 20 itens, 13 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "selic": "ok",
+  "cnnbrasil": "ok, 60 itens, 60 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "clima": "ok",
+  "trends_br": "ok",
+  "wikipedia": "ok"
+ },
+ "stories": [
+  {
+   "score": 7.3,
+   "headline": "'Tesouraço de Flávio': Mendonça paralisa julgamento após TSE formar maioria para derrubar sua decisão contra vídeo de Lula",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 0.1,
+   "trend": {
+    "term": "andré mendonça",
+    "traffic": 2000
+   },
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "TSE tem 4 votos a 3 contra determinação do ministro que retirou do ar vídeo da campanha de Lula com críticas às propostas econômicas de Flávio",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_br",
+     "title": "Mendonça paralisa julgamento no TSE após formação de maioria para derrubar sua decisão sobre vídeo de Lula",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNEY5OWtfcFJPVmRwLUQ3Y3JDMkN3T2Z1Q2Q3SmVLVWl1VHBxWVcxeEhDVml2NGdLX1BCVm5acnJ5eW54TWQ5dkVIVUFkekg0ZEU1M1d3bW5uRzBhTl9icllnc004Z0Q1VGFlOXg0c2JPdmY0RDhhN3FWVVJRb0dPWHQ4cEgyQTZkaUJXZGxlN3l3N1lyd3dteHk3YWFPNWRlanBGNmh1VU9DMFVrSHhTaVBJbnVURmlRTHhOOHVMc0lMcmEyd2xTWVRyUnh2UktILXZvTjROQ05pRkh3T1Q2UnhiS3ZIOThVZjJkSUFCZWRJczdXQlphU1lpOVRrSWo4VXlhSXhfNEZZd3PSAZoCQVVfeXFMTk1mWGlGLTU4WFBjY19VeTBTaURUOGxaZGw4VXh4OC1CZHp2cU9ua0F2ZlEyallJRkQtQlE2Zk80REUzWW01M08xd1U5WjM5RG83NEZsamc1NVdzNi1WWUNyZ1M4ZnVsRVlqbGRUQnJacVJCN19zdUtQZ2lGYThTdm1UVTl5LWJ3aWs5MEQwVjFxVEp4RlQ5OFJtTHo4aUpQdm43bjRXYmwzRkZaNkEwZkJWYlZLbG9rSVdVUnZlNDduUXhNdGlnUXA1ckk0VHZ4OWFBRlBGY3AzTzFTb1FPNU5LWG45NDdlWUxyRlgyZlNGa1U4bkNBbWpROU96M0JtX016OEJEc3U2TWpfZFNiTmtib0N6MXVrTG1B?oc=5",
+     "time": "2026-10-15T03:00:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "'Tesouraço de Flávio': Mendonça paralisa julgamento após TSE formar maioria para derrubar sua decisão contra vídeo de Lula",
+     "link": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/15/tesouraco-de-flavio-mendonca-paralisa-julgamento-apos-tse-formar-maioria-para-derrubar-sua-decisao-contra-video-de-lula.ghtml",
+     "time": "2026-10-15T13:56:25.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Mendonça interrompe julgamento que tem maioria para derrubar sua decisão",
+     "link": "https://www.poder360.com.br/poder-eleicoes-2026/mendonca-interrompe-julgamento-que-tem-maioria-para-derrubar-sua-decisao/",
+     "time": "2026-10-15T12:20:04.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.62,
+   "headline": "Zelenski desafia Trump e retoma ataque a refinarias russas",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 2.3,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "O presidente da Ucrânia , Volodimir Zelenski , ordenou a volta dos ataques a refinarias russas, desafiando o colega americano Donald Trump , que havia anunciado uma trégua nesse tipo de ação. Ao menos duas instalações foram atingidas por drones nesta quinta-feira (15). Leia mais (10/15/2026 - 08h48)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "Zelensky anuncia retomada de ataques a refinarias russas e critica Trump",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWsyN0I2aDN1bldPd0FabGd3YXpyMmJBQzlEVndFeXl3S3V1bEt5SW1vOTB6MHRjRDU5UzRZZ2VrY2FiaG16LWJmTE93NVZPdGdkd29tY3NoWlZBRWFzOG9Qa3FDUmRxZGZOVUlrQUVER2stbWFCLXhKd0NOR21FQ2xjaWJPaU5oRW5RNWdDR0VvMXl3VXpzNTl0MU9GXzRSbFhOV2hISzFoWGt4dGNpX2J4NENOTW8?oc=5",
+     "time": "2026-10-15T09:06:10.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "Zelensky anuncia retomada de ataques a refinarias russas e critica Trump",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWsyN0I2aDN1bldPd0FabGd3YXpyMmJBQzlEVndFeXl3S3V1bEt5SW1vOTB6MHRjRDU5UzRZZ2VrY2FiaG16LWJmTE93NVZPdGdkd29tY3NoWlZBRWFzOG9Qa3FDUmRxZGZOVUlrQUVER2stbWFCLXhKd0NOR21FQ2xjaWJPaU5oRW5RNWdDR0VvMXl3VXpzNTl0MU9GXzRSbFhOV2hISzFoWGt4dGNpX2J4NENOTW8?oc=5",
+     "time": "2026-10-15T09:06:10.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Zelenski desafia Trump e retoma ataque a refinarias russas",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/zelenski-desafia-trump-e-retoma-ataque-a-refinarias-russas.shtml",
+     "time": "2026-10-15T11:48:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.33,
+   "headline": "PF prende deputado estadual eleito Márcio Canella e ex-secretário de Polícia Civil do RJ",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 0.4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Operação da Polícia Federal contra lavagem de dinheiro em postos de combustíveis prendeu nesta quinta-feira (15) o deputado estadual eleito e ex-prefeito de Belford Roxo (RJ) Marcio Canella (União Brasil-RJ) e o delegado Marcus Amim, que já ocupou os cargos de ex-secretário da Polícia Civil do Rio e ex-presidente do Detran do estado. Leia mais (10/15/2026 - 08h20)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_br",
+     "title": "Ex-prefeito de Belford Roxo Márcio Canella e ex-secretário de Polícia Civil Marcus Amim são presos pela PF",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTXNtbnh3VkREZ3VzOW05SWVSN0VOdzdlNy1JaVhzSldMbVV3TGJKTkVRZ1ktZEtVckRLc093ZFJOSzZsVEFxQWwzYkxaR2t2cU91SUE4Q0ZiQ3NNN2JWTzJ3V3duUnlheUc2QnJDNEFrcEcxNk1qUFEwYkdtanNIdFdXY0NEdk1sdXhqNlFPWmpFOF9tb3pBMGRFM0trV0FmbXRKYXh2cTYyWUVVVWp0RUMwOE9VWkcxQzlNVVBHNExiNEl4a1dRN3hJSl9tdXVBWnVvQ2RRaWVXTE0yLUpLRC04dGd6azBJeXdZQW50Zw?oc=5",
+     "time": "2026-10-15T13:40:32.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "PF prende deputado estadual eleito Márcio Canella e ex-secretário de Polícia Civil do RJ",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/10/pf-prende-segundo-deputado-estadual-do-rio-de-janeiro-mais-votado-nas-eleicoes.shtml",
+     "time": "2026-10-15T11:20:00.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Canella é suspeito de acordos com CV e vínculo com milícia em Belford Roxo",
+     "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/10/15/canella-e-suspeito-de-acordos-com-cv-e-vinculo-com-miliciano-jura-diz-pf.ghtm",
+     "time": null
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "PF prende Márcio Canella, segundo deputado estadual mais votado do RJ",
+     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/pf-prende-marcio-canella-segundo-deputado-estadual-mais-votado-do-rj/",
+     "time": "2026-10-15T10:46:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.88,
+   "headline": "Desabamento de teto de escola mata 32 alunos e 1 professor no Paquistão",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 4.8,
+   "trend": null,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ],
+   "review": true,
+   "summary": "Ao menos 32 estudantes e um professor morreram nesta quinta-feira (15) após o desabamento do teto de uma escola em Peshawar, no noroeste do Paquistão , segundo autoridades locais. Leia mais (10/15/2026 - 06h14)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Telhado de escola desaba e mata 28 no Paquistão",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdlBQX2hrb2JtbGxNbldla29BZTJRMDQ2eG5FQ3FIVHJKdUtxaFR2Y1B3bjkxTWpMX0ZpTWRBbXVBWlA3OTRKdVhxSzNjVEJXTnhMWTVpV2d6eUI4ekYtaEVUTTFlZk01ZVhBTkJHeGtsVmJKUUl3bTdfT25WVHBrbC1uUW1TTVdhWUV5MnpzYjBCN29jbXBGZXB2TjTSAasBQVVfeXFMT21wNnJISmJ4NldDVVRPSzZKRXRwNGszdE80ME5pZmZ0RW5mN0V6aHJEMjhfSEF5SDM0VFQ0ZjI0MENfZUFuQkFpUlE4ejUySzVhM1FpR1dtNF9LYnNuVGliRFJ6TTFBMUJKWk14ZkNrR0xIcEVBZUEzYThNcUF4dkZfYkNXRDlzYnZmZmtEaktRN2tidmpjVk5FWEdmVlhnc3h2eFhnNVdBbHZj?oc=5",
+     "time": "2026-10-15T06:22:51.000Z"
+    },
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Telhado de escola desaba e mata 28 no Paquistão",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdlBQX2hrb2JtbGxNbldla29BZTJRMDQ2eG5FQ3FIVHJKdUtxaFR2Y1B3bjkxTWpMX0ZpTWRBbXVBWlA3OTRKdVhxSzNjVEJXTnhMWTVpV2d6eUI4ekYtaEVUTTFlZk01ZVhBTkJHeGtsVmJKUUl3bTdfT25WVHBrbC1uUW1TTVdhWUV5MnpzYjBCN29jbXBGZXB2TjTSAasBQVVfeXFMT21wNnJISmJ4NldDVVRPSzZKRXRwNGszdE80ME5pZmZ0RW5mN0V6aHJEMjhfSEF5SDM0VFQ0ZjI0MENfZUFuQkFpUlE4ejUySzVhM1FpR1dtNF9LYnNuVGliRFJ6TTFBMUJKWk14ZkNrR0xIcEVBZUEzYThNcUF4dkZfYkNXRDlzYnZmZmtEaktRN2tidmpjVk5FWEdmVlhnc3h2eFhnNVdBbHZj?oc=5",
+     "time": "2026-10-15T06:22:51.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Desabamento de teto de escola mata 32 alunos e 1 professor no Paquistão",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/desabamento-de-teto-de-escola-mata-27-alunos-e-um-professor-no-paquistao.shtml",
+     "time": "2026-10-15T09:14:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.73,
+   "headline": "Os dilemas de empresários após fim da 6x1: 'Entendo, mas a conta não fecha'",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 0.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Em Salvador, pequeno empresário fechou as portas de mercadinho ao calcular que dois funcionários a mais na escala inviabilizariam o negócio.",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "BBC",
+     "feed": "gnews_br",
+     "title": "Os dilemas de empresários após fim da 6x1: 'Entendo, mas a conta não ia mais fechar'",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NZ0ZkVFBlVnI3R2xIX0lVRHItd1RZZUdPOGxrc1FKUnJFNUZpUmdYS1Z2RjNEWEdMbkplR1k2UFF6V2xsRHR0TzNDOXpOdk84dDlqUnBRV3pjSnczOXZ0QXRB0gFnQVVfeXFMTnpTZ1FqOGwyMUMxSkcyXzNVQnZlREZHQnBhaUlBdjlWZlI5LXFkbHp5YXdYWHM0Wm5UQzIyaHl6NTllZUl4REo1Wlh0b0lLcVI2cnRNVWsyamxNY1I1UDBiVjdDSVBmMA?oc=5",
+     "time": "2026-10-15T11:31:10.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Os dilemas de empresários após fim da 6x1: 'Entendo, mas a conta não fecha'",
+     "link": "https://www.bbc.com/portuguese/articles/c4gj05r3yz2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-15T13:49:21.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.65,
+   "headline": "Papa Leão 14 passa bem a 2ª noite após cirurgia: 'Levantou e tomou café'",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 5.4,
+   "trend": null,
+   "flags": [
+    "saude"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_world",
+     "title": "Papa Leão 14 passa bem a 2ª noite após cirurgia: 'Levantou e tomou café'",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWE56SnlVTC1Qak8zdmc3OVQxZVBNYjFMVVg0SWFUVURDTXdScUJjdlpKWDZreXpiNlVKa3pkc0tZLVowZTRsbU1fUkJrR25aQ19CNndHNlVvVEg5NUN6MGE0WHhWMGZsZ3NIRHpVVkFWeFhxREpXMmNSaUYta3lSSlBILVdHaWhPMWZsOUJRSUoxOVYtRVpKUU5FUEl2eUpHLWs2U2xjRnZad2xveUl5bWFmRnprLTBFRlRpSm8xbFBkbUt5Tk5ZYg?oc=5",
+     "time": "2026-10-15T08:38:43.000Z"
+    },
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_br",
+     "title": "Papa Leão 14 passa bem a 2ª noite após cirurgia: 'Levantou e tomou café'",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWE56SnlVTC1Qak8zdmc3OVQxZVBNYjFMVVg0SWFUVURDTXdScUJjdlpKWDZreXpiNlVKa3pkc0tZLVowZTRsbU1fUkJrR25aQ19CNndHNlVvVEg5NUN6MGE0WHhWMGZsZ3NIRHpVVkFWeFhxREpXMmNSaUYta3lSSlBILVdHaWhPMWZsOUJRSUoxOVYtRVpKUU5FUEl2eUpHLWs2U2xjRnZad2xveUl5bWFmRnprLTBFRlRpSm8xbFBkbUt5Tk5ZYg?oc=5",
+     "time": "2026-10-15T08:38:43.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.58,
+   "headline": "Lula vai comprar celular se canal no WhatsApp chegar a 5 milhões, diz Janones",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.8,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "O presidente Luiz Inácio Lula da Silva ( PT ) vai comprar um celular se seu canal no WhatsApp chegar a 5 milhões de inscritos. A informação foi confirmada à Folha pelo deputado reeleito André Janones (Rede-MG), administrador do \"Exército do Lula\" , que acumula 4,3 milhões de seguidores na rede social. Leia mais (10/14/2026 - 23h11)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_br",
+     "title": "Lula diz que não tem dinheiro para comprar celular e usará o de Janja",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjVIVTl3U3V3RnlpY1lXVE45ekJwNUFLYUo4eEU4cjB1T3BtdEJiSlBOdV93b3ZGUE1pQkw1dTZDSU96Zm0wMW1rMlpEbDdScC1nNHk4T1dxQ19POEdweWtPcGYwUGg3ZVRNa0hGTlpuazJjTXoybDEyVlB4emtCZzd0S3gweXdSa19Ba1QwRERhclNRd3dxRHNpMHhyQXBtcEc0OXVNbThFUklzYUVrWmV6cGxiQjctZ0E?oc=5",
+     "time": "2026-10-15T12:18:37.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Lula vai comprar celular se canal no WhatsApp chegar a 5 milhões, diz Janones",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/lula-vai-comprar-celular-se-canal-no-whatsapp-chegar-a-5-milhoes-diz-janones.shtml",
+     "time": "2026-10-15T02:11:00.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Lula diz que não tem dinheiro para comprar celular e usará o de Janja",
+     "link": "https://www.poder360.com.br/poder-eleicoes-2026/lula-diz-que-nao-tem-dinheiro-para-comprar-celular-e-usara-o-de-janja/",
+     "time": "2026-10-15T12:16:12.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.22,
+   "headline": "Indexa/Broadcast: Flávio é rejeitado por 51%; Lula, por 50%",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 0.8,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Foram entrevistados 2.000 eleitores, entre os dias 13 e 14 de outubro; margem de erro é de 2,2 pontos percentuais, para mais ou para menos",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "Indexa/Broadcast: Flávio tem 51% dos votos válidos no 2º turno; Lula, 49%",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHVhYlJtbU1Sb19vMjh1NVlzdngwdU5LRUlKTnVjOThqVDI1UC1aeVpRSkFZZzA4bFB3NlhZdm4xQjRpMUVHQV9UQnlqX2V2Wm9pbElpOENhQWFUR2FhUUZqZGdjSEZZWUh0bTdWZU1MWXlfWUpFbW01TXQwZW5YWGhmaXU3OGFCUmpvY3N6aS1vWmJpT0RWVEVvQ3hHMFdUU0FOZzV2TnFxS0U?oc=5",
+     "time": "2026-10-15T12:50:57.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Indexa/Broadcast: Flávio é rejeitado por 51%; Lula, por 50%",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/indexa-broadcast-flavio-e-rejeitado-por-51-lula-por-50/",
+     "time": "2026-10-15T13:13:01.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Indexa/Broadcast: Flávio tem 51% dos votos válidos no 2º turno; Lula, 49%",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/indexa-broadcast-flavio-tem-51-dos-votos-validos-no-2o-turno-lula-49/",
+     "time": "2026-10-15T12:50:57.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.11,
+   "headline": "Vorcaro presta depoimento sobre BRB na tarde desta quinta (15)",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 0.5,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "PF aponta 'conduta temerária' no BRB para manter operações com o Banco Master antes de liquidação Daniel Vorcaro deve prestar um depoimento sobre o Banco de Brasília (BRB) na tarde desta quinta-feira (15). A Polícia Federal vai até o Complexo da Papuda para ouvir o ex-dono do Banco Master. ➡️ O BRB – que tem como acionista majoritário o governo do Distrito Federal – enfrenta a maior crise de sua história, marcada por perdas bilionárias ligadas a operações com o Banco Master. Assim como Vorcaro, o ex-presidente do BRB, Paulo Henrique Costa, está preso. Vorcaro está preso no Complexo da Papuda d",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "Caso Master: Vorcaro presta hoje novo depoimento à PF sobre o BRB",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQblNXbm0wQW13NFhhU3MxcUlZMVhMZGV1M3F4Wlh5dkc5NHhYVWJibG9OTGRZNHB3R19XQmtLVHhGLVluMU9SMVpvU1A1dlVRWUluc1RnbDl0M19SNFVrd240enplcEFWMXV2WTZXZmtIVjhqVDhPUUFCY2lyMVppNlE4cmtFbVpqVXdzd3VvcUlUTGdRNzBPeEkzOFNTc1FHd2J4ZGhR?oc=5",
+     "time": "2026-10-15T07:00:17.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Vorcaro presta depoimento sobre BRB na tarde desta quinta (15)",
+     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/10/15/vorcaro-presta-depoimento-sobre-brb-na-tarde-desta-quinta-15.ghtml",
+     "time": "2026-10-15T13:33:28.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.07,
+   "headline": "Guerra contra o Irã terminará \"assim que eu quiser\", diz Trump",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 3.6,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "Guerra contra o Irã terminará \"assim que eu quiser\", diz Trump",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkxoQ3Z1cTY0UVhfekFQdnJVYllXNEJGQ09icVk5cUkzVmZteERHRk5UNDVJTS1XZkNuSGpuc0tERmJPZGFacjVPSXpZalRxMFM3Z0VqMFVGcGI3LXVDZnlTQkdFaDJ2dVgxV1lyMkVaS1dWUEdTOVRNcVg3MTVjMXZwQU5TcUdpa1JhcW9rSk9QTmtpRnNabWNYTzBMNEVQNTItR0dn?oc=5",
+     "time": "2026-10-15T10:25:58.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "Guerra contra o Irã terminará \"assim que eu quiser\", diz Trump",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkxoQ3Z1cTY0UVhfekFQdnJVYllXNEJGQ09icVk5cUkzVmZteERHRk5UNDVJTS1XZkNuSGpuc0tERmJPZGFacjVPSXpZalRxMFM3Z0VqMFVGcGI3LXVDZnlTQkdFaDJ2dVgxV1lyMkVaS1dWUEdTOVRNcVg3MTVjMXZwQU5TcUdpa1JhcW9rSk9QTmtpRnNabWNYTzBMNEVQNTItR0dn?oc=5",
+     "time": "2026-10-15T10:25:58.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.94,
+   "headline": "PEC da Segurança: oposição tenta incluir redução da maioridade penal na votação desta quinta no Senado",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "A oposição no Senado vai tentar incluir nesta quinta-feira (15) a redução da maioridade penal na PEC da Segurança Pública, durante a votação da proposta no plenário prevista para esta tarde. A tentativa será feita a partir de uma emenda apresentada na quarta (14) pelo senador Rogério Marinho (PL-RN). O texto prevê reduzir a maioridade penal para 16 anos na maior parte dos crimes e para 14 anos em uma lista de crimes graves. O senador e candidato à Presidência Flávio Bolsonaro (PL-RJ) também assina a emenda. A redução da maioridade penal não faz parte do texto da PEC que chegou ao plenário. Na ",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_br",
+     "title": "Oposição se rende à 6x1 e tenta revide a Lula com redução da maioridade",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc1R0aTVNUnZfaExCLUdqVG50WERhQU4tZFBUempBc3ZyaXRWT3NFQjZvNTlOUlJub3hUVnN2XzdqS2tHeE82ckhpbVdxYXhNTDFmTFpieTZZZUswdHNIRjlYRGE0N0VlRE1FUENkYUNEdFJRdmFnRHd3aGIyVk1Eb3hlZF9OSHBRb1drcm85TnlIYlFQcU9xajU5cXI3RHpwcE4xbm9yRlVjX2JqemFDc2lLbTJsQm5FQzJfaUI3N2o?oc=5",
+     "time": "2026-10-15T12:30:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "PEC da Segurança: oposição tenta incluir redução da maioridade penal na votação desta quinta no Senado",
+     "link": "https://g1.globo.com/politica/noticia/2026/10/15/pec-da-seguranca-oposicao-tenta-incluir-reducao-da-maioridade-penal-na-votacao-desta-quinta-no-senado.ghtml",
+     "time": "2026-10-15T12:49:05.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.92,
+   "headline": "Ucrânia destrói jatos de guerra em base militar russa; veja FOTOS",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 1.4,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Imagem aérea mostra danos em base aérea em Borisoglebsk, no oeste da Rússia, após ataque aéreo da Ucrânia em 14 de outubro de 2026. Divulgação/Volodymyr Zelensky O presidente da Ucrânia, Volodymyr Zelensky, afirmou nesta quinta-feira (15) que seu Exército destruiu quatro jatos de guerra Su-34 e danificou outros dois em uma base aérea russa. A Rússia não se pronunciou sobre o incidente. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Imagens aéreas providas por Zelensky e pela agência de notícias Reuters mostram as aeronaves, que custam milhões de dólares cada, estacionadas na nase ",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Rússia constrói nova base militar em apenas 6 semanas para ataques com drones de propulsão a jato contra Ucrânia, diz agência",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU2h6Z1ZVLU12TFFvRWxtLXoyM3FseEZxZGJwekUzSG9wS2ROMk1QQnlCUXlGRF80c2V0M1JfZV9weWRhLTJpQ2Fka0l0eHR2VDVUY2hER0tCa241Q2VHUUVGRU1DcDVKa3NfSmc5TUVQUzZEWUppdWNCVC1hZnhuLXpZQUVwMm43ZUNjdFA2cHBoaGhXWVE5WGpUZktnRU9SR0k2Ym5JcXBvclNyRWI3bkVxYUR6d0tLZnZsZ2NtcVRMaFU2REdoejY0cExOTmZoaXV3R3YwSzRkSldOb295YlBVRdIB8gFBVV95cUxPOVhnZGtBTXhfOEJUQndrOVBHbWdON1lNX0g4TWk4dmYyVndGODJnek1RektXWU5rODkxRDZvRUthblFhU09SNTF2UU9Ea1hDRkVubkJBSktpMGk2VS1QdlUweUVWYzBTR3FNOFhvVFFNREYxOXhvaVB1Tkw4RVAwWnJ6YnBQa2tjQ0N2Z1BYM25ZcTZrSWs1Z1BLbGhNQ2RxNjU4N0dkMFFkUWJFN1dOWGRGX1VBbWYwalJzN1Y1ZjZ1MGV5dm9MSUV2bUw0cUhSY1p6LU55TjRuT1ozQmZWall1X1pWQ3d4d3lOVjNlcWhwZw?oc=5",
+     "time": "2026-10-15T11:37:49.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Ucrânia destrói jatos de guerra em base militar russa; veja FOTOS",
+     "link": "https://g1.globo.com/mundo/noticia/2026/10/15/ucrania-destroi-jatos-base-militar-russa-fotos.ghtml",
+     "time": "2026-10-15T12:37:28.000Z"
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "score": 4.74,
+   "headline": "A impressionante descoberta do naufrágio mais antigo do mundo na costa da Turquia",
+   "outlets": 6,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 4.48,
+   "headline": "Ucrânia diz ter destruído seis aeronaves militares russas em ataque",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 4.47,
+   "headline": "Como identificar vídeos feitos com IA e evitar golpes?",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 4.42,
+   "headline": "Resposta sobre a China põe em dúvida histórico da porta-voz de Trump",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 4.19,
+   "headline": "Editora retira livros de Sally Rooney do Reino Unido por apoio à Palestina",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 4.17,
+   "headline": "Polícia Federal e MPSP fazem operação contra tráfico de drogas",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 3.98,
+   "headline": "Como foi a votação do Senado que aprovou fim da escala 6x1: veja repercussão",
+   "outlets": 4,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 3.79,
+   "headline": "Justiça da Espanha muda posição e defende investigar Julio Iglesias por agressão sexual",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 3.77,
+   "headline": "País sufocado por queimadas do El Niño recorre a medidas desesperadas",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.68,
+   "headline": "Presidente do TSE se reúne com Meta para tratar de IA que cria imagem 'Flávio 22', mas se recusa a fazer o mesmo com 'Lula 13'",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 3.64,
+   "headline": "Generais pedem que execução nos EUA não seja transmitida: 'Abuso bárbaro'",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.63,
+   "headline": "GTA 6 | \"Nunca mais faremos isso\", disse chefe da Rockstar sobre crunch em Red Dead Redemption 2",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 3.57,
+   "headline": "Como um dia de diversão e busca por emoções se transformou em uma terrível tragédia no Six Flags",
+   "outlets": 5,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 3.55,
+   "headline": "Prazo para entrar ou voltar ao Simples Nacional em 2027 termina hoje",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.5,
+   "headline": "Conversas de chefão da Globo com Vorcaro incluem comentários sexuais sobre Deborah Secco e festas com ucranianas",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.41,
+   "headline": "Inteligência artificial crava placar de Estudiantes e Flamengo na Libertadores",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.35,
+   "headline": "Apoio ao governo de Keiko Fujimori despenca no Peru",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.34,
+   "headline": "Adolescente na Índia descobre dente crescendo acima do olho; Entenda",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.31,
+   "headline": "Palmeiras deu aula de como jogar Libertadores fora de casa, diz Casagrande",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 3.31,
+   "headline": "Casa em formato de disco voador é colocada à venda por R$ 8 milhões nos EUA",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.21,
+   "headline": "Câmara aprova novo teto do MEI de até R$ 140 mil e perdão de dívidas",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.13,
+   "headline": "Depois de matar marido e filho, mulher liga para emergência e pede ‘ajuda’ para a polícia",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.12,
+   "headline": "Vendas no comércio varejista têm variação de 0,1% em agosto",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 3.1,
+   "headline": "Enquete A Fazenda 18: parcial aponta eliminação de Igor e desfalque na 'Alcateia'",
+   "outlets": 5,
+   "flags": []
+  }
+ ],
+ "trendsWithoutStory": [
+  {
+   "term": "rockstar",
+   "traffic": 500,
+   "news": [
+    "GTA 6 | Diretor da Rockstar abre o jogo sobre os vazamentos",
+    "Leaker de GTA 6 divulga novo vídeo de gameplay com trechos das missões finais e anuncia \"o fim da linha\" após colapso de esquema com criptomoedas",
+    "Prepare o SSD: vazamento indica que GTA 6 vai ocupar pelo menos 200 GB"
+   ]
+  },
+  {
+   "term": "gbu-43/b massive ordnance air blast",
+   "traffic": 500,
+   "news": [
+    "Exclusive: US considering using ‘mother of all bombs’ against Iran, sources say",
+    "U.S. reportedly considers use of 'mother of all bombs' as Iran vows to fight on",
+    "Live Updates: Latest from Israel, Iran, and the Middle East"
+   ]
+  },
+  {
+   "term": "thiago lacerda",
+   "traffic": 500,
+   "news": [
+    "Gabriel descobre que vilão de Por Você tem ficha suja e rouba até o hospital",
+    "Em Por Você , Gabriel e Bela descobrem suspeitas de golpe de Junqueira no hospital",
+    "Thiago Lacerda aposta em cultivo pouco comum em fazenda de 3 mil m² e chega a produto que muita gente conhece"
+   ]
+  },
+  {
+   "term": "bling",
+   "traffic": 2000,
+   "news": [
+    "Selena Gomez Shines in Red Prada Gown at Rare Impact Fund Benefit",
+    "Katy Perry Says ‘Mental Health Matters’ at Selena Gomez’s Rare Impact Gala",
+    "Two Prada Gowns, One Big Cause: Inside Selena Gomez’s Rare Impact Fund Benefit"
+   ]
+  },
+  {
+   "term": "iga świątek",
+   "traffic": 200,
+   "news": [
+    "Iga Świątek wprost o WTA Finals. \"Bez sensu\"",
+    "Iga Świątek w ćwierćfinale w Wuhan. Z kim zagra o półfinał? Kiedy mecz?",
+    "Tenis Flash: Chwalińska i Świątek walczą o awans do ćwierćfinałów w Wuhan"
+   ]
+  }
+ ],
+ "curiosities": {
+  "onThisDay": [
+   {
+    "year": 1940,
+    "text": "Lançamento do filme O Grande Ditador, de Charles Chaplin.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Filme",
+      "extract": "Filme, fita, película ou obra cinematográfica, referida como longa-metragem quando a duração da obra é superior a uma hora e referida curta-metragem quando a duração da obra é inferior a uma hora, é um produto audiovisual finalizado, com uma certa duração, para ser exibido no cinema, na televisão ou em algum outro veículo. Um filme é formado por uma série finita de imagens fixas, registradas sobre um suporte físico e que, projetadas a uma velocidade maior que a capacidade resolutiva da visão humana, dão ao espectador a sensação de movimento.",
+      "url": "https://pt.wikipedia.org/wiki/Filme",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Circus_%281928%29_-_Hap_Hadley_poster.jpg/330px-The_Circus_%281928%29_-_Hap_Hadley_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "O Grande Ditador",
+      "extract": "The Great Dictator é um filme estadunidense de 1940, do gênero comédia dramática e sátira crítica, escrito, protagonizado e dirigido por Charles Chaplin.",
+      "url": "https://pt.wikipedia.org/wiki/O_Grande_Ditador",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/The_Great_Dictator_%281940%29_poster.jpg/330px-The_Great_Dictator_%281940%29_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1815,
+    "text": "Napoleão Bonaparte é exilado para a ilha de Santa Helena.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Napoleão Bonaparte",
+      "extract": "Napoleão Bonaparte foi um estadista e líder militar francês que ganhou destaque durante a Revolução Francesa e liderou várias campanhas militares de sucesso durante as Guerras Revolucionárias Francesas. Foi Imperador dos Franceses como Napoleão I de 1804 a 1814 e brevemente em 1815 durante os Cem Dias. Napoleão dominou os assuntos europeus e globais por mais de uma década, enquanto liderava a França contra uma série de coalizões nas guerras napoleônicas. Ele venceu a maioria desses conflitos e a grande maioria de suas batalhas, construindo um grande império que governava grande parte da Europa continental antes de seu colapso final em 1815. Ele é considerado um dos maiores comandantes da história e suas guerras e campanhas são estudadas em escolas militares em todo o mundo. O legado político e cultural de Napoleão perdurou como um dos líderes mais célebres e controversos da história da humanidade.",
+      "url": "https://pt.wikipedia.org/wiki/Napole%C3%A3o_Bonaparte",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/330px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Ilha",
+      "extract": "Uma ilha é uma porção de terra distinta de um continente e inteiramente cercada por água. Algumas se separaram de massas continentais. Outras nasceram sobre a crosta oceânica e nunca fizeram parte de um continente. Vulcões, recifes de coral, sedimentos levados por rios e pelo mar e obras humanas podem formar ilhas.",
+      "url": "https://pt.wikipedia.org/wiki/Ilha",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Fernando_de_Noronha_-_vista_aerea.jpg/330px-Fernando_de_Noronha_-_vista_aerea.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1582,
+    "text": "Primeiro dia do calendário gregoriano, introduzido pelo Papa Gregório XIII.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Calendário gregoriano",
+      "extract": "O calendário gregoriano é o sistema usado na maior parte do mundo, inclusive no Brasil e em Portugal, para organizar os dias em anos, meses e semanas. É a principal referência internacional para datas civis, administrativas e comerciais. Em 2026, o calendário gregoriano fazia parte da vida de cerca de 8 bilhões de pessoas, mais de 96% da população mundial.",
+      "url": "https://pt.wikipedia.org/wiki/Calend%C3%A1rio_gregoriano",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Gregorianscher_Kalender_Petersdom.jpg/330px-Gregorianscher_Kalender_Petersdom.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Papa Gregório XIII",
+      "extract": "Gregório XIII (em latim: Gregorius XIII), nascido Ugo Boncompagni; foi o 226.º Papa da Igreja Católica e Soberano dos Estados Papais de 13 de maio de 1572 até a data de sua morte. Ele é mais conhecido pelo comissionamento e ser o homônimo do Calendário Gregoriano, que continua sendo o calendário civil internacional aceito até hoje.",
+      "url": "https://pt.wikipedia.org/wiki/Papa_Greg%C3%B3rio_XIII",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg/330px-Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "events": [
+   {
+    "year": 1969,
+    "text": "Golpe militar de 1964 no Brasil: é ordenada a reabertura do Congresso Nacional.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Golpe de Estado no Brasil em 1964",
+      "extract": "Golpe de Estado no Brasil em 1964 foi a deposição do presidente brasileiro João Goulart por um golpe militar de 31 de março a 1.º de abril de 1964, pondo fim à Quarta República (1946–1964) e iniciando a ditadura militar brasileira (1964–1985). Teve início na forma de uma rebelião militar e foi seguido pela declaração de vacância da Presidência da República pelo Congresso Nacional, em 2 de abril, pela formação de uma junta militar e pelo exílio do presidente, no dia 4. Em seu lugar assumiu provisoriamente o presidente da Câmara dos Deputados, Ranieri Mazzilli, até a eleição pelo Congresso do general Humberto de Alencar Castelo Branco, um dos principais líderes do golpe.",
+      "url": "https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Brasil_em_1964",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/War_tanks_in_Brasilia%2C_1964.jpg/330px-War_tanks_in_Brasilia%2C_1964.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Congresso Nacional do Brasil",
+      "extract": "Congresso Nacional é o órgão constitucional que exerce, no âmbito federal, as funções do poder legislativo, quais sejam, elaborar/aprovar leis e fiscalizar o Estado brasileiro, bem como administrar e julgar. O Congresso é bicameral, logo composto por duas Casas: o Senado Federal e a Câmara dos Deputados.",
+      "url": "https://pt.wikipedia.org/wiki/Congresso_Nacional_do_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Senadofederal2024.svg/langpt-330px-Senadofederal2024.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1940,
+    "text": "O presidente da Generalidade de Catalunha (cargo equivalente a governador de estado no Brasil ou de distrito em Portugal) Lluís Companys é executado pelo governo franquista.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Generalidade da Catalunha",
+      "extract": "A Generalidade da Catalunha é o sistema institucional em que se organiza politicamente o autogoverno da Catalunha. Tem as suas raízes nas Deputações Permanentes, no século XIV, sob a administração da Coroa de Aragão. A sua sede é o Palácio da Generalidade, na cidade de Barcelona. O Presidente da Generalidade da Catalunha é eleito pelo Parlamento da Catalunha.",
+      "url": "https://pt.wikipedia.org/wiki/Generalidade_da_Catalunha",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Casa_generalitat_web.jpg/330px-Casa_generalitat_web.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Governador",
+      "extract": "Governador é líder administrativo geralmente eleito, que detém a autoridade máxima do poder executivo dentro do território de uma província, distrito ou estado de uma Federação.",
+      "url": "https://pt.wikipedia.org/wiki/Governador",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Pal%C3%A1cio_Guanabara_em_Laranjeiras.jpg/330px-Pal%C3%A1cio_Guanabara_em_Laranjeiras.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1897,
+    "text": "Chegada dos Maristas ao Brasil.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Instituto dos Irmãos Maristas",
+      "extract": "Instituto dos Irmãos Maristas é uma ordem religiosa fundada em 2 de janeiro de 1817, no pequeno vilarejo de La Valla, França, por Marcelino Champagnat. Durante o período de pós-revolução, quando o acesso à educação era privilégio de poucos, o então jovem padre deu início à missão de educar e evangelizar crianças e jovens, especialmente os mais necessitados.",
+      "url": "https://pt.wikipedia.org/wiki/Instituto_dos_Irm%C3%A3os_Maristas",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Marist-stem.jpg/330px-Marist-stem.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1864,
+    "text": "Império do Brasil: a princesa Isabel de Bragança casa-se com Gastão de Orléans, Conde D'Eu.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Império do Brasil",
+      "extract": "Império do Brasil foi um Estado que existiu no século XIX e que compreendia, aproximadamente, até 1825, o território que forma o Brasil e o Uruguai atuais. Seu governo era uma monarquia constitucional parlamentar representativa, com a ascensão ao trono de dois imperadores, Pedro I e seu filho, Pedro II. De uma colônia do Reino de Portugal, o Brasil tornou-se a sede do Império Português em 1808, quando o então Príncipe Regente de Portugal, João VI, reagiu à invasão napoleônica de Portugal estabelecendo a si mesmo e seu governo no Rio de Janeiro. João VI, em decorrência da Revolução do Porto, retornou a Portugal em 1821, deixando seu filho e herdeiro, Pedro, para governar o Reino do Brasil como regente. Em 7 de setembro de 1822, Pedro proclamou a independência do Brasil e foi aclamado em 12 de outubro do mesmo ano como Pedro I, primeiro imperador do Brasil, fato que antecedeu uma guerra contra Portugal, que reconheceu a independência em 1825, com a assinatura do Tratado do Rio de Janeiro. O novo país era vasto, etnicamente diverso, porém pouco povoado.",
+      "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_do_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_Brazil_%281853-1889%29.svg/langpt-330px-Flag_of_Brazil_%281853-1889%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Isabel, Princesa Imperial do Brasil",
+      "extract": "Isabel do Brasil, cognominada \"a Redentora\", foi a Princesa Imperial e herdeira presuntiva ao trono do Império do Brasil, que serviu como regente do Império em três ocasiões diferentes — numa delas, assinou a Lei Áurea, que declarou extinta a escravidão no Brasil. Era a filha mais velha do imperador D. Pedro II e da imperatriz D. Teresa Cristina, que após a morte de seus dois irmãos homens na infância, foi reconhecida como herdeira presuntiva de seu pai. O fato de ser mulher, seu forte catolicismo e casamento com um príncipe estrangeiro foram vistos como impedimentos contra ela, juntamente com a emancipação dos escravos, que gerou descontentamento entre ricos fazendeiros.",
+      "url": "https://pt.wikipedia.org/wiki/Isabel%2C_Princesa_Imperial_do_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Isabel_Princess_Imperial_of_Brazil_c_1887.jpg/330px-Isabel_Princess_Imperial_of_Brazil_c_1887.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1827,
+    "text": "Império do Brasil: o Observatório Nacional é inaugurado.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Império do Brasil",
+      "extract": "Império do Brasil foi um Estado que existiu no século XIX e que compreendia, aproximadamente, até 1825, o território que forma o Brasil e o Uruguai atuais. Seu governo era uma monarquia constitucional parlamentar representativa, com a ascensão ao trono de dois imperadores, Pedro I e seu filho, Pedro II. De uma colônia do Reino de Portugal, o Brasil tornou-se a sede do Império Português em 1808, quando o então Príncipe Regente de Portugal, João VI, reagiu à invasão napoleônica de Portugal estabelecendo a si mesmo e seu governo no Rio de Janeiro. João VI, em decorrência da Revolução do Porto, retornou a Portugal em 1821, deixando seu filho e herdeiro, Pedro, para governar o Reino do Brasil como regente. Em 7 de setembro de 1822, Pedro proclamou a independência do Brasil e foi aclamado em 12 de outubro do mesmo ano como Pedro I, primeiro imperador do Brasil, fato que antecedeu uma guerra contra Portugal, que reconheceu a independência em 1825, com a assinatura do Tratado do Rio de Janeiro. O novo país era vasto, etnicamente diverso, porém pouco povoado.",
+      "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_do_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_Brazil_%281853-1889%29.svg/langpt-330px-Flag_of_Brazil_%281853-1889%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Observatório Nacional",
+      "extract": "O Observatório Nacional (ON) é uma instituição científica localizada na cidade do Rio de Janeiro, no estado do Rio de Janeiro, no Brasil. O ON foi criado em 1827, sendo, assim, uma das instituições científicas mais antigas do país, também tendo sua história ligada ao Colégio dos Jesuítas, fundado em 1567. A sua finalidade inicial foi a de orientar os estudos geográficos do território brasileiro e o ensino da navegação.",
+      "url": "https://pt.wikipedia.org/wiki/Observat%C3%B3rio_Nacional",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Observat%C3%B3rio_Nacional_%285388501749%29_%282%29.jpg/330px-Observat%C3%B3rio_Nacional_%285388501749%29_%282%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1996,
+    "text": "Criação do canal de notícias brasileiro GloboNews, pertencente ao Grupo Globo.",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "GloboNews",
+      "extract": "GloboNews é um canal de televisão por assinatura brasileiro sediado no Rio de Janeiro, capital do estado brasileiro homônimo. Tem uma programação jornalística exibida 24 horas por dia. É o primeiro canal de notícias do Brasil. Já chegou a ter a alcunha de \"CNN Brasileira\".",
+      "url": "https://pt.wikipedia.org/wiki/GloboNews",
+      "thumb": null
+     },
+     {
+      "title": "Grupo Globo",
+      "extract": "Grupo Globo é um conglomerado brasileiro de mídia e comunicação. É o maior conglomerado de mídia e comunicação da América Latina, em maio de 2016, era o 14.º maior conglomerado de mídia do mundo, nesse mesmo ano, foi citado entre os maiores proprietários de mídia do mundo, de acordo com o ranking produzido pela consultoria Zenith Optimedia, sendo a única empresa brasileira da lista. Contendo as seguintes empresas subsidiárias: Globo, Editora Globo, Sistema Globo de Rádio e Globo Ventures, além de ser mantenedor da Fundação Roberto Marinho, sua maior empresa é a TV Globo, sendo a maior emissora de televisão do Brasil e a segunda maior rede de televisão comercial do mundo.",
+      "url": "https://pt.wikipedia.org/wiki/Grupo_Globo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Grupo_Globo_headquarters.jpg/330px-Grupo_Globo_headquarters.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2023,
+    "text": "No segundo turno das eleições gerais equatorianas, Daniel Noboa, da Ação Democrática Nacional, é eleito o presidente mais jovem da história do Equador.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Eleições gerais no Equador em 2023",
+      "extract": "As eleições gerais no Equador foram marcadas para agosto e outubro de 2023. O processo eleitoral foi iniciado após o presidente Guillermo Lasso invocar a Muerte cruzada, convocando eleições antecipadas para a presidência e a Assembleia Nacional. Lasso decidiu não concorrer à reeleição.",
+      "url": "https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%B5es_gerais_no_Equador_em_2023",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Daniel_Noboa_Az%C3%ADn_2022.jpg/330px-Daniel_Noboa_Az%C3%ADn_2022.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Daniel Noboa",
+      "extract": "Daniel Roy Gilchrist Noboa Azín é um empresário e político equatoriano, é o 56.º presidente da República do Equador, desde 23 de novembro de 2023. Foi membro da Assembleia Nacional do Equador, entre 2021 e 2023. Em 2023, foi eleito presidente de seu país e reeleito em 2025.",
+      "url": "https://pt.wikipedia.org/wiki/Daniel_Noboa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/President_Noboa_of_Ecuador_in_April_of_2024.jpg/330px-President_Noboa_of_Ecuador_in_April_of_2024.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2020,
+    "text": "Em meio a protestos eleitorais, Sooronbay Jeenbekov renúncia ao cargo de presidente do Quirguistão e primeiro-ministro Sadyr Japarov declara-se presidente interino do país.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Protestos no Quirguistão em 2020",
+      "extract": "Os protestos de 2020 no Quirguistão começaram em 5 de outubro de 2020 em resposta à eleição parlamentar de 2020 que foi considerada injusta pelos manifestantes. O resultado da eleição foi anulado em 6 de outubro de 2020.",
+      "url": "https://pt.wikipedia.org/wiki/Protestos_no_Quirguist%C3%A3o_em_2020",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%D0%9F%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82%D1%8B_%D0%B2_%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%D0%B5_2020.jpg/330px-%D0%9F%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82%D1%8B_%D0%B2_%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%D0%B5_2020.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Sooronbay Jeenbekov",
+      "extract": "Sooronbay Sharipovich Jeenbekov é um político quirguiz, foi presidente do seu país de 24 de novembro de 2017 a 15 de outubro de 2020. Foi nomeado primeiro-ministro do Quirguistão em 13 de abril de 2016, mas renunciou ao cargo em 21 de agosto de 2017, depois de ser nomeado como candidato oficial nas eleições presidenciais de 2017. Ele afirmou que \"queria estar em uma posição igual com outros candidatos presidenciais\".",
+      "url": "https://pt.wikipedia.org/wiki/Sooronbay_Jeenbekov",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%9F%D1%80%D0%B5%D0%BC%D1%8C%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80_%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%D0%B0_%D0%A1%D0%BE%D0%BE%D1%80%D0%BE%D0%BD%D0%B1%D0%B0%D0%B9_%D0%96%D1%8D%D1%8D%D0%BD%D0%B1%D0%B5%D0%BA%D0%BE%D0%B2.jpg/330px-%D0%9F%D1%80%D0%B5%D0%BC%D1%8C%D0%B5%D1%80-%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80_%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%D0%B0_%D0%A1%D0%BE%D0%BE%D1%80%D0%BE%D0%BD%D0%B1%D0%B0%D0%B9_%D0%96%D1%8D%D1%8D%D0%BD%D0%B1%D0%B5%D0%BA%D0%BE%D0%B2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2008,
+    "text": "O Dow Jones Industrial Average fecha a 733,08 pontos, ou 7,87%, a segunda pior queda percentual na história do Dow.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Dow Jones Industrial Average",
+      "extract": "Dow Jones Industrial Average, também conhecido como DJIA, INDP, Dow 30 ou Dow Jones, é um índice criado em 1896 pelo editor do The Wall Street Journal e fundador do Dow Jones & Company, Charles Dow. É o segundo mais antigo índice dos Estados Unidos, depois do Dow Jones Transportation Average (DJTA) -.",
+      "url": "https://pt.wikipedia.org/wiki/Dow_Jones_Industrial_Average",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/DJIA_historical_graph.svg/langpt-330px-DJIA_historical_graph.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Segunda-feira negra de 1987",
+      "extract": "A segunda-feira negra refere-se ao dia 19 de outubro de 1987, marcado pela queda de 22.61% do índice Dow Jones, que mede a variação média do preço das ações negociadas a New York Stock Exchange, em Wall Street, bem como de outros índices ao redor do mundo. Na Austrália, o dia é referido como Terça-Feira Negra, devido à diferença de fuso horário.",
+      "url": "https://pt.wikipedia.org/wiki/Segunda-feira_negra_de_1987",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Black_Monday_FTSE.svg/langpt-330px-Black_Monday_FTSE.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2003,
+    "text": "A China lança a Shenzhou 5, sua primeira missão espacial tripulada.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "China",
+      "extract": "República Popular da China, também conhecida simplesmente como China, é o maior país da Ásia Oriental e o segundo país mais populoso do mundo, com mais de 1,4 bilhão de habitantes, quase um quinto da população da Terra, superado apenas pela Índia. É uma república popular socialista unipartidária. Na constituição, descreve-se como um sistema multipartidário de cooperação e consulta política sob a liderança do Partido Comunista da China e como uma \"ditadura democrática popular liderada pela classe trabalhadora e baseada na aliança de trabalhadores e camponeses\". Tem jurisdição sobre vinte e duas províncias, cinco regiões autônomas, quatro municípios e duas Regiões Administrativas Especiais com relativa autonomia. A capital da RPC é Pequim.",
+      "url": "https://pt.wikipedia.org/wiki/China",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langpt-330px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Shenzhou 5",
+      "extract": "Shenzhou 5 foi a primeira missão tripulada do programa espacial chinês, que subiu ao espaço em 15 de outubro de 2003 levando a bordo o taikonauta Yang Liwei, numa viagem pioneira em órbita da Terra e que tornou a China a terceira nação a colocar um humano no espaço por seus próprios meios.",
+      "url": "https://pt.wikipedia.org/wiki/Shenzhou_5",
+      "thumb": "https://upload.wikimedia.org/wikipedia/pt/4/4e/Shenzhou_5.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 2001,
+    "text": "A sonda Galileo da NASA passa cerca de 180 quilômetros da lua de Júpiter, Io.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Galileo (sonda espacial)",
+      "extract": "Galileo foi uma nave espacial norte-americana não tripulada, lançada pela NASA para estudar o planeta Júpiter, suas luas e outros corpos celestes do Sistema Solar. Batizada em homenagem ao astrônomo italiano Galileo Galilei, ela consistia em um orbitador e de um sonda atmosférica e foi lançada ao espaço em 18 de outubro de 1989, a partir da órbita terrestre, levada pelo ônibus espacial Atlantis na missão STS-34. Entrou em órbita de Júpiter em 7 de dezembro de 1995, após uma jornada de seis anos pelo espaço assistida pela gravidade de Vênus e da Terra, sendo a primeira sonda espacial a orbitar o planeta gigante. Ela também lançou a primeira sonda no planeta, que transmitiu dados de sua atmosfera antes de ser destruída na descida pela pressão e pelo calor, sem fazer contato com solo firme.",
+      "url": "https://pt.wikipedia.org/wiki/Galileo_(sonda_espacial)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Artwork_Galileo-Io-Jupiter.JPG/330px-Artwork_Galileo-Io-Jupiter.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "NASA",
+      "extract": "Administração Nacional da Aeronáutica e Espaço é uma agência do governo federal dos Estados Unidos responsável pela pesquisa e desenvolvimento de tecnologias e programas de exploração espacial. Sua missão oficial é \"fomentar o futuro na pesquisa, descoberta e exploração espacial\". A NASA foi criada em 29 de julho de 1958, substituindo seu antecessor, do Comitê Consultivo Nacional para a Aeronáutica.",
+      "url": "https://pt.wikipedia.org/wiki/NASA",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/langpt-330px-NASA_seal.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1997,
+    "text": "A sonda Cassini-Huygens é lançada de Cabo Canaveral, a caminho de Saturno.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Sonda espacial",
+      "extract": "Sonda espacial é uma nave espacial não tripulada, utilizada para a exploração remota de outros planetas, satélites, asteroides ou cometas. Normalmente as sondas têm recursos de telemetria, que permitem estudar à distância suas características físico-químicas, tirar fotografias e por vezes também o seu meio ambiente. Algumas sondas, como Landers ou Rovers, pousam na superfície dos astros celestes, para estudos de sua geologia e do seu clima. As primeiras sondas para estudar outros astros foram lançadas no fim da década de 1950 pela extinta União Soviética e Estados Unidos, logo no início da exploração espacial, e que ajudaram muito a desvendar os mistérios do Universo. Recentemente, a Agência Espacial Europeia, Japão, República Popular da China e Índia também já lançaram as suas sondas.",
+      "url": "https://pt.wikipedia.org/wiki/Sonda_espacial",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Voyager_spacecraft.jpg/330px-Voyager_spacecraft.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Cassini-Huygens",
+      "extract": "Cassini-Huygens foi uma missão espacial não-tripulada enviada em missão ao planeta Saturno e seu sistema de luas. Um projeto conjunto da NASA, ESA e ASI, ela consistia em dois elementos principais, o orbitador Cassini e a sonda Huygens. Lançada ao espaço em 15 de outubro de 1997, ela entrou em órbita de Saturno em 1 de julho de 2004 e continuou em operação até 15 de setembro de 2017, estudando o planeta, seus satélites naturais, a heliosfera e testando a Teoria da Relatividade. Entre as muitas descobertas da missão estão ambientes potencialmente habitáveis nas luas de Saturno, incluindo um oceano de subsuperfície de água em Enceladus.",
+      "url": "https://pt.wikipedia.org/wiki/Cassini-Huygens",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cassini_Saturn_Orbit_Insertion.jpg/330px-Cassini_Saturn_Orbit_Insertion.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1995,
+    "text": "Saddam Hussein é reeleito presidente do Iraque por meio de um referendo.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Saddam Hussein",
+      "extract": "Saddam Hussein Abd al-Majid al-Tikriti foi um político e estadista iraquiano, que serviu como presidente do Iraque de 16 de julho de 1979 a 9 de abril de 2003, e também acumulou o cargo de primeiro-ministro nos períodos de 1979 até 1991 e 1994 até 2003. Hussein foi uma das principais lideranças ditatoriais no mundo árabe e um dos mais proeminentes membros do Partido Socialista Árabe Ba'ath, e mais tarde, do Partido Ba'ath baseado em Bagdá, a qual expôs uma mistura de nacionalismo e socialismo árabe; Saddam teve um papel chave no golpe de 1968 que levou o seu partido a um domínio de longo prazo no Iraque.",
+      "url": "https://pt.wikipedia.org/wiki/Saddam_Hussein",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Saddam_Hussein_in_1998.png/330px-Saddam_Hussein_in_1998.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Lista de presidentes do Iraque",
+      "extract": "Esta é uma lista de presidentes do Iraque desde a formação da República do Iraque em 1958. O presidente do Iraque exerce as funções de Chefe de Estado, sendo a chefia de governo e do Poder Executivo exercidas pelo primeiro-ministro do Iraque.",
+      "url": "https://pt.wikipedia.org/wiki/Lista_de_presidentes_do_Iraque",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9%D9%8A.jpg/330px-%D8%A7%D9%84%D8%B1%D8%A8%D9%8A%D8%B9%D9%8A.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1994,
+    "text": "Os Estados Unidos, na época governados pelo presidente Bill Clinton, devolvem o primeiro presidente democraticamente eleito do Haiti, Jean-Bertrand Aristide, à ilha.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bill Clinton",
+      "extract": "William Jefferson \"Bill\" Clinton é um político dos Estados Unidos que serviu como o 42.º presidente do país por dois mandatos, entre 1993 e 2001. Antes de servir como presidente, Clinton foi governador do estado do Arkansas por dois mandatos. Foi empossado aos 46 anos, sendo o terceiro presidente mais jovem na data em que tomou posse e o primeiro da geração baby boomer.",
+      "url": "https://pt.wikipedia.org/wiki/Bill_Clinton",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/330px-Bill_Clinton.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Haiti",
+      "extract": "Haiti, oficialmente República do Haiti, é um país localizado na ilha de Hispaniola, no Mar do Caribe, a leste de Cuba e Jamaica e ao sul das Bahamas. Ocupa os três oitavos ocidentais da ilha que partilha com a República Dominicana. Haiti é o terceiro maior país do Caribe, com 27 750 quilômetros quadrados de área, e tem uma população estimada de 11,4 milhões de pessoas, tornando-o o país caribenho mais populoso. A capital é Porto Príncipe.",
+      "url": "https://pt.wikipedia.org/wiki/Haiti",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Haiti.svg/langpt-330px-Flag_of_Haiti.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1991,
+    "text": "Os presidentes dos Estados Bálticos, Arnold Rüütel da Estônia, Anatolijs Gorbunovs da Letônia e Vytautas Landsbergis da Lituânia, assinaram a Ata Final da OSCE em Helsinque, Finlândia.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Arnold Rüütel",
+      "extract": "Arnold Rüütel GColSE • GColIH foi um político estoniano. Foi presidente do seu país, de 1990 a 1992 e de 2001 a 2006.",
+      "url": "https://pt.wikipedia.org/wiki/Arnold_R%C3%BC%C3%BCtel",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Arnold_R%C3%BC%C3%BCtel_2006.jpg/330px-Arnold_R%C3%BC%C3%BCtel_2006.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Estónia",
+      "extract": "Estónia (português europeu) ou Estônia (português brasileiro), oficialmente República da Estónia é um dos três Países Bálticos, situado na Europa Setentrional, constituído por uma porção continental e um grande arquipélago no mar Báltico. Limita ao norte com o golfo da Finlândia que o separa da Finlândia, a leste limita com a Rússia, ao sul com a Letónia e a oeste com o mar Báltico, que a separa da Suécia. Tem 45 mil km2 de área e em 2000 tinha 1 376 743 habitantes. A Estónia é membro da União Europeia desde 1 de maio de 2004 e da OTAN desde 29 de março de 2004.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%B3nia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/langpt-330px-Flag_of_Estonia.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "births": [
+   {
+    "year": 1998,
+    "text": "Gaab, cantor e compositor brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Gaab",
+      "extract": "Gabriel Fernando Brisola Amaral Silva, mais conhecido pelo seu nome artístico Gaab, é um cantor e compositor brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Gaab",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Gaab.jpg/330px-Gaab.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1996,
+    "text": "Marina Moschen, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Marina Moschen",
+      "extract": "Marina Conceição Moschen é uma atriz brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Marina_Moschen",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Marina_Moschen.jpg/330px-Marina_Moschen.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1994,
+    "text": "Bianca Andrade, youtuber, empresária e atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bianca Andrade",
+      "extract": "Bianca Andrade da Silva, mais conhecida como Boca Rosa ou Bianca Andrade, é uma influenciadora digital, empresária, youtuber, diretora criativa, atriz e apresentadora brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Bianca_Andrade",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Web_Summit_Rio_2025_-_1251_%2854487944998%29.jpg/330px-Web_Summit_Rio_2025_-_1251_%2854487944998%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1993,
+    "text": "Jean Mota, futebolista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Jean Mota",
+      "extract": "Jean Mota Oliveira de Souza, mais conhecido como Jean Mota, é um futebolista brasileiro que atua como meio-campista. Atualmente está sem clube.",
+      "url": "https://pt.wikipedia.org/wiki/Jean_Mota",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Lance_da_partida_Santos_0_x_1_Sport_Recife%2C_v%C3%A1lida_pela_10%C2%AA_rodada_do_Brasileir%C3%A3o_2017_%2835384442551%29_%28cropped%29.jpg/330px-Lance_da_partida_Santos_0_x_1_Sport_Recife%2C_v%C3%A1lida_pela_10%C2%AA_rodada_do_Brasileir%C3%A3o_2017_%2835384442551%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1986,
+    "text": "Mariano, cantor brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Mariano (cantor)",
+      "extract": "Ricardo Mariano Bijos Gomes, conhecido monimamente por Mariano, é um cantor, compositor, multi-instrumentista, dançarino e modelo brasileiro, primeira voz da dupla sertaneja Munhoz & Mariano.",
+      "url": "https://pt.wikipedia.org/wiki/Mariano_(cantor)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Mariano_MeM_2020.jpg/330px-Mariano_MeM_2020.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1983,
+    "text": "Bruno Senna, ex-automobilista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bruno Senna",
+      "extract": "Bruno Senna Lalli é um automobilista brasileiro, ex-piloto de Fórmula 1, e atualmente piloto de WEC, Campeonato Mundial de Endurance. Bruno Senna é filho de Viviane Senna e sobrinho do tricampeão mundial de Fórmula 1, Ayrton Senna. O piloto disputou em 2009 a Le Mans Series, categoria em que são disputadas provas de longa duração em carros super-esportivos.",
+      "url": "https://pt.wikipedia.org/wiki/Bruno_Senna",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Senna_by_United_Autosports_team_04.jpg/330px-Senna_by_United_Autosports_team_04.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1980,
+    "text": "Delegado Fábio Costa, político brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Delegado Fábio Costa",
+      "extract": "Fabio Michey Costa da Silva, conhecido como Delegado Fábio Costa, é um delegado de polícia e político brasileiro, filiado ao Progressistas, que exerce o mandato de deputado federal por Alagoas desde 2023. Foi vereador de Maceió entre 2021 e 2023 e foi reeleito para a Câmara dos Deputados nas eleições de 2026.",
+      "url": "https://pt.wikipedia.org/wiki/Delegado_F%C3%A1bio_Costa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Dep._Fabio_Costa_%28cropped%29.jpg/330px-Dep._Fabio_Costa_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1976,
+    "text": "Rodrigo Lombardi, ator brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Rodrigo Lombardi",
+      "extract": "Rodrigo Lombardi é um ator e dublador brasileiro. Conhecido pela versatilidade em diversas áreas do entretenimento, começou a ganhar destaque a partir de 2009, quando interpretou Raj Ananda na telenovela Caminho das Índias, pelo qual foi muito elogiado e indicado a diversos prêmios. A partir daí, começou a se destacar em várias produções, como Passione (2010), O Astro (2011), Salve Jorge (2012), Verdades Secretas (2015) e A Força do Querer (2017), além da série policial Carcereiros (2017–21).",
+      "url": "https://pt.wikipedia.org/wiki/Rodrigo_Lombardi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rodrigo_Lombardi_em_2021.jpg/330px-Rodrigo_Lombardi_em_2021.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1976,
+    "text": "Bruno Caliman, compositor brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bruno Caliman",
+      "extract": "Bruno Caliman é um compositor brasileiro. Canções compostas por ele já foram gravadas por grandes e novos nomes da música popular brasileira como Bruno & Marrone, Luan Santana, Gusttavo Lima, Gian & Giovani, Raça Negra, Marcos & Belutti, Fernando & Sorocaba, Lucas Lucco, Sophia Abrahão, Munhoz & Mariano, Léo Magalhães, Jorge & Mateus, Gabriel Gava, entre outros.",
+      "url": "https://pt.wikipedia.org/wiki/Bruno_Caliman",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bruno_Caliman.jpg/330px-Bruno_Caliman.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1975,
+    "text": "Sérgio Dutra, ex-voleibolista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Sérgio Dutra",
+      "extract": "\n\nSérgio Dutra Santos, também conhecido como Serginho ou Escadinha, é um ex-jogador de vôlei brasileiro, que atuou como líbero.",
+      "url": "https://pt.wikipedia.org/wiki/S%C3%A9rgio_Dutra",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2016_Summer_Olympics%2C_Brazil_v_Italy%2C_21_August_2016_Final_02_%28cropped%29.jpg/330px-2016_Summer_Olympics%2C_Brazil_v_Italy%2C_21_August_2016_Final_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1974,
+    "text": "Bianca Rinaldi, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bianca Rinaldi",
+      "extract": "Bianca de Carvalho e Silva Rinaldi é uma atriz brasileira. Entre 1991 e 1993 foi ginasta do Clube Paineiras do Morumby, de São Paulo, no qual foi medalhista de ouro no Campeonato Estadual. Entre 1990 e 1995 foi Paquita – ou seja, assistente de palco – nos programas de Xuxa, onde ganhou o apelido de Xiquita Bibi. Em 1997 fez sua estreia como atriz no seriadoMalhação. Logo após integrou o elenco de três produções do SBT, Chiquititas, Pícara Sonhadora e Pequena Travessa, sendo a protagonista nas duas últimas.",
+      "url": "https://pt.wikipedia.org/wiki/Bianca_Rinaldi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bianca_Rinaldi_2020.jpg/330px-Bianca_Rinaldi_2020.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1974,
+    "text": "Marlei Cevada, atriz e humorista brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Marlei Cevada",
+      "extract": "Marlei Emília dos Santos Cevada é uma atriz e humorista brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Marlei_Cevada",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Marlei_Cevada_caracterizada_como_Nina.jpg/330px-Marlei_Cevada_caracterizada_como_Nina.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1964,
+    "text": "Denise Fraga, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Denise Fraga",
+      "extract": "Denise Rodrigues Fraga é uma atriz, produtora e cronista brasileira. Ela recebeu vários prêmios durante sua carreira, incluindo um Grande Otelo, dois Prêmios APCA, um Prêmio Guarani, e dois Prêmios Qualidade Brasil. Nos anos recentes, Fraga também atua como palestrante em eventos por todo o país, destacando-se em temas que abordam o desenvolvimento de relações interpessoais e escreve crônicas sobre maternidade periodicamente para a Revista Crescer.",
+      "url": "https://pt.wikipedia.org/wiki/Denise_Fraga",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2025-11-24_Abertura_do_encontro_%22Democracia_substantivo_feminino%22_-_24_11_2025_%2854945201338%29_%28Denise_Fraga%29.jpg/330px-2025-11-24_Abertura_do_encontro_%22Democracia_substantivo_feminino%22_-_24_11_2025_%2854945201338%29_%28Denise_Fraga%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1960,
+    "text": "Pedro Luís, músico e cantor brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Pedro Luís (cantor)",
+      "extract": "Pedro Luís Teixeira de Oliveira, mais conhecido simplesmente por Pedro Luís, é um músico brasileiro, notório por seu trabalho com as bandas Pedro Luís e a Parede e Monobloco. Foi casado com a cantora Roberta Sá.",
+      "url": "https://pt.wikipedia.org/wiki/Pedro_Lu%C3%ADs_(cantor)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Pedro_luis_tvbrasil.jpg/330px-Pedro_luis_tvbrasil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1958,
+    "text": "Giuseppe Oristanio, ator brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Giuseppe Oristanio",
+      "extract": "Giuseppe Oristanio é um ator brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Giuseppe_Oristanio",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Giuseppe_Oristanio_2015.JPG/330px-Giuseppe_Oristanio_2015.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "deaths": [
+   {
+    "year": 2015,
+    "text": "Carlos Brilhante Ustra, militar e torturador brasileiro (n. 1932).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Carlos Brilhante Ustra",
+      "extract": "Carlos Alberto Brilhante Ustra foi um coronel brasileiro. Foi coronel da ativa do Exército Brasileiro e chefe dos centros de tortura e assassinato de pessoas que se opunham à ditadura militar, o DOI-CODI do II Exército, um dos órgãos atuantes na repressão política, durante o período da ditadura militar no Brasil (1964–1985). Também era conhecido pelo codinome Dr. Tibiriçá.",
+      "url": "https://pt.wikipedia.org/wiki/Carlos_Brilhante_Ustra",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/UstraComissao.jpg/330px-UstraComissao.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1932",
+      "extract": "1932 foi um ano bissexto, de 366 dias, do Calendário Gregoriano, as suas letras dominicais foram C e B, teve 52 semanas, início a uma sexta-feira e terminou a um sábado. Segundo o horóscopo chinês, foi o ano do Macaco, começando a 6 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1932",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/AnoCB.jpg/330px-AnoCB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2009,
+    "text": "Emil Rached, basquetebolista brasileiro (n. 1943).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Emil Rached",
+      "extract": "Emil Assad Rached, também conhecido como \"O Gigante\", foi um dos mais altos jogadores do basquete brasileiro, com 2,20 metros.",
+      "url": "https://pt.wikipedia.org/wiki/Emil_Rached",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Emil_Rached.jpg/330px-Emil_Rached.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1943",
+      "extract": "1943 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi C, teve 52 semanas, início a uma sexta-feira e terminou também a uma sexta-feira. Segundo o horóscopo chinês, foi o ano da Cabra, começando e 5 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1943",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1993,
+    "text": "Tião Carreiro, cantor e instrumentista brasileiro (n. 1934).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Tião Carreiro",
+      "extract": "José Dias Nunes, mais conhecido como Tião Carreiro, foi um cantor, compositor e músico brasileiro de música sertaneja, reconhecido como um dos principais expoentes da viola caipira. Aprendeu a tocar viola e violão de forma autodidata ainda na infância e começou sua carreira musical fazendo apresentações em circos e pequenos programas de rádio. Foi o criador do ritmo “Pagode de Viola”, caracterizado pela fusão de escalas duetadas, técnicas de ponteado e o uso do pizzicato adaptado à viola.",
+      "url": "https://pt.wikipedia.org/wiki/Ti%C3%A3o_Carreiro",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/3/38/Ti%C3%A3o_Carreiro.png/330px-Ti%C3%A3o_Carreiro.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1934",
+      "extract": "1934 foi um ano comum do século XX do Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi G, teve início numa segunda-feira e terminou também numa segunda-feira. A terça-feira de Carnaval ocorreu a 13 de fevereiro e o domingo de Páscoa a 1 de abril. Segundo o horóscopo chinês, foi o ano do Cão, começando a 14 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1934",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/AnoG.jpg/330px-AnoG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1964,
+    "text": "Antônio Maria, compositor, poeta e jornalista brasileiro (n. 1921).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Antônio Maria",
+      "extract": "Antônio Maria Araújo de Morais foi um cronista e compositor brasileiro. Muito além, foi o primeiro \"multimídia\" brasileiro. destacando-se também como locutor esportivo, jornalista, apresentador, produtor, diretor de rádio e televisão e, finalmente, boêmio. É considerado um dos reis do samba-canção, tendo também composto polcas, frevos, marchinhas de carnaval, valsas e sambas. Morto prematuramente aos 43 anos, foi uma das figuras mais marcantes das noites cariocas nas décadas de 1950 e 1960.",
+      "url": "https://pt.wikipedia.org/wiki/Ant%C3%B4nio_Maria",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/4/43/Ademar-Veneziano-Arquivo-P%C3%BAblico-do-Estado-de-S%C3%A3o-Paulo-24-6-1959.jpg/330px-Ademar-Veneziano-Arquivo-P%C3%BAblico-do-Estado-de-S%C3%A3o-Paulo-24-6-1959.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1921",
+      "extract": "1921 foi um ano comum do século XX que começou num sábado, segundo o calendário gregoriano. A sua letra dominical foi B. A terça-feira de Carnaval ocorreu a 8 de fevereiro e o domingo de Páscoa a 27 de março. Segundo o horóscopo chinês, foi o ano do Galo, começando a 8 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1921",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/AnoB.jpg/330px-AnoB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1937,
+    "text": "José Marcondes Homem de Melo, sacerdote católico brasileiro (n. 1860).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "José Marcondes Homem de Melo",
+      "extract": "Dom José Marcondes Homem de Mello foi um prelado católico brasileiro, foi o primeiro bispo da Diocese de São Carlos.",
+      "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Marcondes_Homem_de_Melo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Arcebispo_do_Par%C3%A1_D_Ant%C3%B3nio_Marcondio_Homem_de_Mello.jpg/330px-Arcebispo_do_Par%C3%A1_D_Ant%C3%B3nio_Marcondio_Homem_de_Mello.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1860",
+      "extract": "1860 foi um ano bissexto do século XIX do actual Calendário Gregoriano, da Era de Cristo, e as suas letras dominicais foram A e G, teve início a um domingo e terminou a uma segunda-feira.",
+      "url": "https://pt.wikipedia.org/wiki/1860",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/AnoAG.jpg/330px-AnoAG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2018,
+    "text": "Paul Allen, empresário e filantropo estadunidense (n. 1953).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Paul Allen",
+      "extract": "Paul Gardner Allen foi um empresário e filantropo americano. Em parceria com Bill Gates, foi fundador da Microsoft, a maior e mais conhecida empresa de software do mundo. Em janeiro de 2015, ele foi considerado a 48.ª pessoa mais rica do mundo, com uma fortuna estimada em 18,1 bilhões de dólares.",
+      "url": "https://pt.wikipedia.org/wiki/Paul_Allen",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Paul_G._Allen.jpg/330px-Paul_G._Allen.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1953",
+      "extract": "1953 foi um ano comum do século XX que começou numa quinta-feira, segundo o calendário gregoriano. A sua letra dominical foi D. A terça-feira de Carnaval ocorreu a 17 de fevereiro e o domingo de Páscoa a 5 de abril. Segundo o horóscopo chinês, foi o ano da Serpente, começando a 14 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1953",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/AnoD.jpg/330px-AnoD.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2014,
+    "text": "Giovanni Reale, filósofo italiano (m. 1931).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Giovanni Reale",
+      "extract": "Giovanni Reale foi um filósofo, historiador da filosofia e professor universitário italiano.",
+      "url": "https://pt.wikipedia.org/wiki/Giovanni_Reale",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Giovanni_Reale_%28cropped%29.png/330px-Giovanni_Reale_%28cropped%29.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1931",
+      "extract": "1931 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi D, teve início a uma quinta-feira e terminou também a uma quinta-feira. Segundo o horóscopo chinês, foi o ano da Cabra, começando a 17 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1931",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/AnoD.jpg/330px-AnoD.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2013,
+    "text": "Bruno Metsu, futebolista e treinador de futebol francês (m. 1954).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bruno Metsu",
+      "extract": "Bruno Metsu foi um futebolista e treinador francês. Estava treinando o Al-Wasl.",
+      "url": "https://pt.wikipedia.org/wiki/Bruno_Metsu",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Bruno_Metsu_2012.jpg/330px-Bruno_Metsu_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1954",
+      "extract": "1954 foi um ano comum do século XX que começou numa sexta-feira, segundo o calendário gregoriano. A sua letra dominical foi C. A terça-feira de Carnaval ocorreu a 2 de março e o domingo de Páscoa a 18 de abril. Segundo o horóscopo chinês, foi o ano do Cavalo, começando a 3 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1954",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "holidays": [
+   {
+    "year": null,
+    "text": "Aniversário do município de Parintins, Amazonas",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Parintins",
+      "extract": "Parintins é um município brasileiro do interior do estado do Amazonas, na Região Norte do país. É o quarto município mais populoso do estado, com 101 956 habitantes, conforme estimativa do Instituto Brasileiro de Geografia e Estatística (IBGE) em 2024. A sua sede é banhada pelo rio Amazonas.",
+      "url": "https://pt.wikipedia.org/wiki/Parintins",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Parintins_Amazonas_Brazil.jpg/330px-Parintins_Amazonas_Brazil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Amazonas",
+      "extract": "Amazonas é uma das 27 unidades federativas do Brasil. Está situado na Região Norte, sendo o maior estado do país em extensão territorial, com uma área de 1 559 167,878 km², constituindo-se na nona maior subdivisão mundial, sendo maior que as áreas da França, Espanha, Suécia e Grécia somadas. Seria o décimo sexto maior país do mundo em área territorial, pouco superior à Mongólia. É maior que a região Nordeste, e maior que as regiões Sul e Sudeste juntas, e equivale a 2,25 vezes a área do estado norte-americano do Texas. A área média de seus 62 municípios é de 25 335 km², superior à área do estado brasileiro de Sergipe. O maior de seus municípios em extensão territorial é Barcelos, com 122 476 km² e o menor é Iranduba, com 2 215 km². Localiza-se no território amazonense o Pico da Neblina, ponto mais alto do Brasil, com 2 995 metros de altitude. Sua capital é o município de Manaus.",
+      "url": "https://pt.wikipedia.org/wiki/Amazonas",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bandeira_do_Amazonas.svg/langpt-330px-Bandeira_do_Amazonas.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Feriado municipal em Teresópolis, Rio de Janeiro - Solenidade de Santa Teresa de Ávila.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Teresópolis",
+      "extract": "Teresópolis é um município brasileiro localizado no interior do estado do Rio de Janeiro, a aproximadamente 94 km da capital estadual. Inserido na Serra Fluminense, integra a Região Geográfica Intermediária de Petrópolis e possui área total de pouco mais de 770 km², dos quais cerca de 54 km² correspondem à zona urbana. Com elevação de 871 metros, é o município mais alto do estado. Sua população segundo o censo de 2022 do IBGE é de 165 123 habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Teres%C3%B3polis",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Teres%C3%B3polis_vista_parcial_do_Centro.jpg/330px-Teres%C3%B3polis_vista_parcial_do_Centro.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Rio de Janeiro (estado)",
+      "extract": "Rio de Janeiro é uma das 27 unidades federativas do Brasil. Encontra-se situado a sudeste da Região Sudeste do país e possui divisas, ao norte e noroeste, com Minas Gerais; a nordeste, com o Espírito Santo; a leste e ao sul, com o Oceano Atlântico e a sudoeste, com São Paulo. Tem uma superfície de 43 750,425 km², equivalente à da Dinamarca, e abriga uma população de mais de 16 milhões de pessoas, correspondente à do Camboja. Os naturais do estado do Rio de Janeiro são chamados de fluminenses. A cidade do Rio de Janeiro é sua capital.",
+      "url": "https://pt.wikipedia.org/wiki/Rio_de_Janeiro_(estado)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bandeira_do_estado_do_Rio_de_Janeiro.svg/langpt-330px-Bandeira_do_estado_do_Rio_de_Janeiro.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia do Neurologista",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Neurologia",
+      "extract": "Neurologia é a especialidade médica que trata dos distúrbios estruturais do sistema nervoso. Especificamente, ela lida com o diagnóstico e tratamento de todas as categorias de doenças que envolvem os sistemas nervoso central, periférico e autônomo, parassimpático e simpático incluindo os seus revestimentos, vasos sanguíneos, e todos os tecidos efetores, como os músculos. O correspondente cirúrgico da especialidade é a neurocirurgia.",
+      "url": "https://pt.wikipedia.org/wiki/Neurologia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Human_brain_NIH.jpg/330px-Human_brain_NIH.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário do município de Currais Novos, Rio Grande do Norte",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Currais Novos",
+      "extract": "Currais Novos é um município brasileiro no interior do estado do Rio Grande do Norte. Localiza-se na região do Seridó, junto à divisa com o estado da Paraíba, a 186 km da capital estadual, Natal. De acordo com a estimativa realizada pelo IBGE no ano de 2024 sua população era estimada em 42.930 habitantes, sendo assim o décimo primeiro mais populoso de todo o estado. Dados do IBGE Cidades, indicam que, em 2022, o município estava na sexagésima terceira posição entre os municípios mais populosos do estado, e na 785ª entre os municípios brasileiros.",
+      "url": "https://pt.wikipedia.org/wiki/Currais_Novos",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Vista_Currais_Novos.jpg/330px-Vista_Currais_Novos.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Rio Grande do Norte",
+      "extract": "Rio Grande do Norte é uma das 27 unidades federativas do Brasil. Banhado a norte e a leste pelo Oceano Atlântico, está situado a nordeste da Região Nordeste, fazendo divisas com outros dois estados, a Paraíba a sul e o Ceará a oeste. É dividido em 167 municípios e sua área total é de 52 809,601 km², o que equivale a 3,42% da área do Nordeste e a 0,62% da superfície do Brasil, sendo um pouco maior a Costa Rica. Com uma população de mais de 3,3 milhões de habitantes, o Rio Grande do Norte é o décimo sétimo estado em população do Brasil, possuindo o melhor IDH e a maior renda per capita da região Nordeste e a melhor expectativa de vida do Norte-Nordeste, chegando a 77,83 anos, a terceira maior do país.",
+      "url": "https://pt.wikipedia.org/wiki/Rio_Grande_do_Norte",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário dos municípios de Boa Esperança e Alfenas, Minas Gerais",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Boa Esperança (Minas Gerais)",
+      "extract": "Boa Esperança é um município brasileiro do estado de Minas Gerais. Localiza-se a uma latitude 21º05'24\" sul e a uma longitude 45º33'57\" oeste, estando a uma altitude de 775 metros. Sua população recenseada em 2022 era de 39 848 habitantes, de acordo com o IBGE.",
+      "url": "https://pt.wikipedia.org/wiki/Boa_Esperan%C3%A7a_(Minas_Gerais)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Cidade_de_Boa_Esperan%C3%A7a_-_MG.jpg/330px-Cidade_de_Boa_Esperan%C3%A7a_-_MG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Alfenas",
+      "extract": "Alfenas é um município brasileiro, localizado no sul de Minas Gerais, que pertence à Região Imediata de Alfenas. De acordo com o recenseamento do Instituto Brasileiro de Geografia e Estatística, sua população em 2022 era de 78 970 habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Alfenas",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/AlfenasMG.jpg/330px-AlfenasMG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Bruno de Querfurt",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bruno de Querfurt",
+      "extract": "Bruno de Querfurt, conhecido também como Bonifácio, um bispo missionário e mártir cristão que foi decapitado perto da fronteira entre a Rússia de Kiev e a Lituânia enquanto pregava o cristianismo. É venerado como santo e conhecido como \"Segundo Apóstolo dos Prussianos\".",
+      "url": "https://pt.wikipedia.org/wiki/Bruno_de_Querfurt",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Bruno_of_Querfurt.jpg/330px-Bruno_of_Querfurt.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Teresa de Ávila",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Teresa de Ávila",
+      "extract": "Santa Teresa dʼÁvila, O.C.D., conhecida como Santa Teresa de Jesus, nascida Teresa Sánchez de Cepeda y Ahumada, foi uma freira carmelita, mística e santa católica do século XVI, importante por suas obras sobre a vida contemplativa e espiritual e por sua atuação durante a Contrarreforma. Foi também uma das reformadoras da Ordem Carmelita e é considerada cofundadora da Ordem dos Carmelitas Descalços, juntamente com São João da Cruz.",
+      "url": "https://pt.wikipedia.org/wiki/Teresa_de_%C3%81vila",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Santa_Teresa_en_gloria_%28Novelli%29.jpg/330px-Santa_Teresa_en_gloria_%28Novelli%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Internacional das Mulheres Rurais",
+    "brazil": false,
+    "photo": false,
+    "pages": []
+   }
+  ],
+  "mostRead": [
+   {
+    "title": "Netinho (cantor)",
+    "extract": "Netinho, nome artístico de Ernesto de Souza Andrade Júnior, foi um cantor e compositor brasileiro. Considerado um dos precursores do axé no Brasil, ajudou a popularizar o gênero com canções como \"Beijo na Boca\" e \"Milla\", sucessos de seu repertório, na década de 1990.",
+    "url": "https://pt.wikipedia.org/wiki/Netinho_(cantor)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Netinho_2019.jpg/330px-Netinho_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 29276
+   },
+   {
+    "title": "Clarence Seedorf",
+    "extract": "Clarence Clyde Seedorf é um treinador e ex-futebolista surinamês naturalizado neerlandês que atuou como meio-campista. É treinador do Corinthians.",
+    "url": "https://pt.wikipedia.org/wiki/Clarence_Seedorf",
+    "thumb": null,
+    "views": 15511
+   },
+   {
+    "title": "Luiz Inácio Lula da Silva",
+    "extract": "Luiz Inácio Lula da Silva, conhecido mononimamente como Lula, é um ex-metalúrgico, ex-sindicalista e político brasileiro, filiado ao Partido dos Trabalhadores (PT). É o 39.º presidente do Brasil desde 2023, tendo sido também o 35.º a ocupar o cargo, entre 2003 e 2011.",
+    "url": "https://pt.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg/330px-Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 12174
+   },
+   {
+    "title": "TV Senado",
+    "extract": "TV Senado é a emissora de televisão do Legislativo Brasileiro que transmite eventos, discussões e procedimentos do Senado Federal do Brasil.",
+    "url": "https://pt.wikipedia.org/wiki/TV_Senado",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/TV_Senado_%28Brasil%29_logo.svg/langpt-330px-TV_Senado_%28Brasil%29_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 12173
+   },
+   {
+    "title": "Flávio Bolsonaro",
+    "extract": "Flávio Nantes Bolsonaro é um empresário, advogado e político brasileiro, filiado ao Partido Liberal (PL) e atual senador da República pelo Rio de Janeiro. É o filho mais velho do 38º presidente do Brasil, Jair Bolsonaro, e possui graduação em Direito pela Universidade Candido Mendes (UCAM) e especializações em políticas públicas pelo Instituto Universitário de Pesquisas do Rio de Janeiro (IUPERJ) e em empreendedorismo pela Fundação Getulio Vargas (FGV).",
+    "url": "https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Bolsonaro",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_%28v._AgSen%29_%283x4%29.jpg/330px-Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_%28v._AgSen%29_%283x4%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 11159
+   },
+   {
+    "title": "RJ Mitte",
+    "extract": "Roy Frank Mitte III, conhecido profissionalmente como RJ Mitte, foi um ator e produtor cinematográfico norte-americano. Tornou-se conhecido internacionalmente por interpretar Walter White Jr., também chamado de Flynn, na série de televisão Breaking Bad (2008–2013). Mitte tinha paralisia cerebral, assim como o personagem, e usou sua experiência pessoal para defender maior representação de pessoas com deficiência na indústria do entretenimento.",
+    "url": "https://pt.wikipedia.org/wiki/RJ_Mitte",
+    "thumb": null,
+    "views": 9973
+   },
+   {
+    "title": "Lista de presidentes do Brasil",
+    "extract": "Esta lista de presidentes do Brasil compreende todas as pessoas que exerceram a chefia de governo e de Estado no país desde a Proclamação da República, em 15 de novembro de 1889. A lista inclui também aqueles que, tendo sido eleitos, não exerceram o mandato por morte ou impedimento, bem como as duas juntas militares provisórias.",
+    "url": "https://pt.wikipedia.org/wiki/Lista_de_presidentes_do_Brasil",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Flag_of_the_President_of_Brazil.svg/langpt-330px-Flag_of_the_President_of_Brazil.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 8179
+   },
+   {
+    "title": "Jair Bolsonaro",
+    "extract": "Jair Messias Bolsonaro é um ex-militar e político brasileiro, filiado ao Partido Liberal (PL). Foi o 38.º presidente do Brasil, de 1.º de janeiro de 2019 a 1.º de janeiro de 2023, tendo sido eleito pelo Partido Social Liberal (PSL) nas eleições de 2018. Anteriormente, foi deputado federal pelo Rio de Janeiro entre 1991 e 2018, eleito por diversos partidos. Nasceu em Glicério, mas passou a adolescência em Eldorado, no interior de São Paulo. Começou sua carreira militar no município fluminense de Resende após formar-se na Academia Militar das Agulhas Negras (AMAN) em 1977. Serviu nos grupos de artilharia de campanha e paraquedismo do Exército Brasileiro.",
+    "url": "https://pt.wikipedia.org/wiki/Jair_Bolsonaro",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Jair_Bolsonaro_2019_Portrait_%283x4_cropped_center%29.jpg/330px-Jair_Bolsonaro_2019_Portrait_%283x4_cropped_center%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 8078
+   },
+   {
+    "title": "André Janones",
+    "extract": "André Luis Gaspar Janones é um advogado, influenciador digital e político brasileiro filiado a REDE. Atualmente, é deputado federal por Minas Gerais desde 2019. Janones teve o mandato suspenso entre 15 de julho e 15 de outubro de 2025, devido à decisão do Conselho de Ética e Decoro Parlamentar da Câmara dos Deputados.",
+    "url": "https://pt.wikipedia.org/wiki/Andr%C3%A9_Janones",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/92/AndreJanones1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "views": 6462
+   },
+   {
+    "title": "Papa Leão XIV",
+    "extract": "Leão XIV (em inglês: Leo XIV; em castelhano: León XIV; em latim: Leo XIV), O.S.A., nascido Robert Francis Prevost; é o atual Papa da Igreja Católica, Bispo de Roma e Soberano da Cidade do Vaticano desde 8 de maio de 2025.",
+    "url": "https://pt.wikipedia.org/wiki/Papa_Le%C3%A3o_XIV",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/13.10.2025_%E2%80%93_audi%C3%AAncia_com_sua_santidade_o_papa_le%C3%A3o_xiv_-_54850583467_%28Le%C3%A3o_XIV%29.jpg/330px-13.10.2025_%E2%80%93_audi%C3%AAncia_com_sua_santidade_o_papa_le%C3%A3o_xiv_-_54850583467_%28Le%C3%A3o_XIV%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 5894
+   }
+  ],
+  "imageOfDay": {
+   "title": "File:Pepino de mar (Holothuria fuscogilva), parque nacional Ras Muhammad, Egipto, 2022-03-28, DD 119.jpg",
+   "description": "Pepino-do-mar (Holothuria fuscogilva), Parque Nacional Ras Muhammad, Egito",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Pepino_de_mar_%28Holothuria_fuscogilva%29%2C_parque_nacional_Ras_Muhammad%2C_Egipto%2C_2022-03-28%2C_DD_119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "artist": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pepino_de_mar_(Holothuria_fuscogilva),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-28,_DD_119.jpg"
+  }
+ },
+ "numbers": {
+  "fx": [
+   {
+    "code": "USD",
+    "name": "Dólar Americano",
+    "bid": 5.0531,
+    "change": 0.103009,
+    "at": "2026-10-15 10:58:23"
+   },
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "bid": 5.6731,
+    "change": 0.508466,
+    "at": "2026-10-15 10:54:31"
+   },
+   {
+    "code": "BTC",
+    "name": "Bitcoin",
+    "bid": 405692,
+    "change": -2.704,
+    "at": "2026-10-15 10:58:23"
+   }
+  ],
+  "selic": {
+   "value": 13.75,
+   "date": "04/11/2026"
+  },
+  "weather": [
+   {
+    "city": "São Paulo",
+    "max": 25.7,
+    "min": 17.9,
+    "rain": 91,
+    "sky": "pancadas"
+   },
+   {
+    "city": "Rio de Janeiro",
+    "max": 27.6,
+    "min": 23.1,
+    "rain": 75,
+    "sky": "garoa"
+   },
+   {
+    "city": "Brasília",
+    "max": 25.7,
+    "min": 18.1,
+    "rain": 79,
+    "sky": "trovoadas"
+   },
+   {
+    "city": "Salvador",
+    "max": 30,
+    "min": 24,
+    "rain": 0,
+    "sky": "nublado"
+   },
+   {
+    "city": "Manaus",
+    "max": 36,
+    "min": 26.9,
+    "rain": 65,
+    "sky": "pancadas"
+   },
+   {
+    "city": "Porto Alegre",
+    "max": 23.2,
+    "min": 17.1,
+    "rain": 80,
+    "sky": "pancadas"
+   }
+  ]
+ }
+}

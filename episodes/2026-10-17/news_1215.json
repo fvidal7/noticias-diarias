@@ -1,0 +1,1668 @@
+{
+ "date": "2026-10-17",
+ "collectedAt": "2026-10-17T15:15:46.121Z",
+ "windowHours": 24,
+ "status": {
+  "agenciabrasil": "ok, 10 itens, 9 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "g1": "ok, 100 itens, 95 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "gnews_br": "ok, 34 itens, 27 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "poder360": "ok, 10 itens, 10 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "estadao": "ok, 20 itens, 9 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "folha": "ok, 100 itens, 100 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "bbcbrasil": "ok, 27 itens, 9 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "gnews_world": "ok, 70 itens, 38 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "uol": "ok, 15 itens, 15 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "fx": "ok",
+  "cnnbrasil": "ok, 60 itens, 56 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "selic": "ok",
+  "trends_br": "ok",
+  "clima": "ok",
+  "wikipedia": "ok"
+ },
+ "stories": [
+  {
+   "score": 9.08,
+   "headline": "Manifestantes invadem prefeituras e ateiam fogo a prédio em protestos contra custo de vida na França",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 0.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "A polícia francesa usou gás lacrimogêneo e entrou em confronto com manifestantes em várias cidades da França neste sábado (17), durante uma onda de protestos contra o alto custo de vida e as condições dos serviços públicos. Os atos, que levaram milhares de pessoas às ruas, estão entre os mais violentos registrados no país nos últimos anos. Segundo as autoridades francesas, até o meio-dia foram contabilizadas 140 manifestações, com a participação de 32,8 mil pessoas, fora de Paris. O governo atribuiu os episódios de violência a grupos classificados como de \"ultraesquerda\". Os protestos começara",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Polícia usa gás lacrimogêneo e entra em confronto com manifestantes em protestos contra o custo de vida na França",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRUoxTENPZGJLdi1YMDUzd2ZQRFoxX0FHc2lCYjJTWEp0U21KTC1UempVSl9IMUxnRDZ4NDdySWpDYnlSNWdHOFpsWE1qU2QzSlhxRGJPTTB6OTlJdTRQN3d6Mi03TndmSndtVXRpSjFJcG05dkFsS0EzazZmbjlEazFxVkZTTGdJNmJXYWpTUzJYcHlQc2ZWV1FUdlotTndKeEJmOVRCMmRaOG5Wb3FBTUJMNUF1WHd0aHNPejk2a1FQT2ZCZzJHX2pUcXFQQzZzNUN3UjVoWUh0bDBoQjVfbzlLc1JELXZKQU5DdDJHdExOcXNwZXI0VNIBhwJBVV95cUxNZHhUcWhGbklYYlNvRVh3ZXVTTEVVeDFrSjlMOWxjQ25zN01MNlpxMXIyNHJzSHl2Y05iU1Z5Y1FDSUFsTDdTMnUtSTR2SlRubUZFdlA0WG5Nc3B0dl9reklwWDhpd2VsemxVNGZUT1p6VjR6RGdBZzJPVEQtMTNjWnZQX1lhdFFRa2JmMXpPemhhU0FXaWIweGVqQjRVbTRCTkM1RWFGbVJVa1o1eXF6SFVmMG9CUjlwWDBwVzZjVnVyZlYwVlBJVzJxXzZOMUo5M2llZWlrZ0VHNVVRUUdNTVk2aEszWHk1V2tJeTAzSV9OYkdON0VrM0t4X2w5OTgxRUotajU1Zw?oc=5",
+     "time": "2026-10-17T12:33:36.000Z"
+    },
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Polícia usa gás lacrimogêneo e entra em confronto com manifestantes em protestos contra o custo de vida na França",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRUoxTENPZGJLdi1YMDUzd2ZQRFoxX0FHc2lCYjJTWEp0U21KTC1UempVSl9IMUxnRDZ4NDdySWpDYnlSNWdHOFpsWE1qU2QzSlhxRGJPTTB6OTlJdTRQN3d6Mi03TndmSndtVXRpSjFJcG05dkFsS0EzazZmbjlEazFxVkZTTGdJNmJXYWpTUzJYcHlQc2ZWV1FUdlotTndKeEJmOVRCMmRaOG5Wb3FBTUJMNUF1WHd0aHNPejk2a1FQT2ZCZzJHX2pUcXFQQzZzNUN3UjVoWUh0bDBoQjVfbzlLc1JELXZKQU5DdDJHdExOcXNwZXI0VNIBhwJBVV95cUxNZHhUcWhGbklYYlNvRVh3ZXVTTEVVeDFrSjlMOWxjQ25zN01MNlpxMXIyNHJzSHl2Y05iU1Z5Y1FDSUFsTDdTMnUtSTR2SlRubUZFdlA0WG5Nc3B0dl9reklwWDhpd2VsemxVNGZUT1p6VjR6RGdBZzJPVEQtMTNjWnZQX1lhdFFRa2JmMXpPemhhU0FXaWIweGVqQjRVbTRCTkM1RWFGbVJVa1o1eXF6SFVmMG9CUjlwWDBwVzZjVnVyZlYwVlBJVzJxXzZOMUo5M2llZWlrZ0VHNVVRUUdNTVk2aEszWHk1V2tJeTAzSV9OYkdON0VrM0t4X2w5OTgxRUotajU1Zw?oc=5",
+     "time": "2026-10-17T12:33:36.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Manifestantes invadem prefeituras e ateiam fogo a prédio em protestos contra custo de vida na França",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/agencia-de-turismo-de-lyon-e-incendiada-durante-protestos-contra-custo-de-vida-na-franca.shtml",
+     "time": "2026-10-17T13:38:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Polícia usa gás lacrimogêneo e entra em confronto com manifestantes em protestos contra o custo de vida na França",
+     "link": "https://g1.globo.com/mundo/noticia/2026/10/17/policia-usa-gas-lacrimogeneo-e-entra-em-confronto-com-manifestantes-em-protestos-contra-o-custo-de-vida-na-franca.ghtml",
+     "time": "2026-10-17T12:33:36.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Prédio de turismo em Lyon é incendiado em meio a protestos na França",
+     "link": "https://www.cnnbrasil.com.br/internacional/predio-de-turismo-em-lyon-e-incendiado-em-meio-a-protestos-na-franca/",
+     "time": "2026-10-17T14:31:18.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Protestos em toda a França têm confrontos e dezenas de detidos",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/10/17/protestos-em-toda-a-franca-tem-confrontos-e-dezenas-de-detidos.htm",
+     "time": null
+    }
+   ]
+  },
+  {
+   "score": 9.01,
+   "headline": "Papa Leão 14 recebe alta do hospital após retirada de tumor",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 0.4,
+   "trend": null,
+   "flags": [
+    "saude"
+   ],
+   "review": true,
+   "summary": "O papa Leão 14 recebeu alta neste sábado (17) do hospital Agostino Gemelli, em Roma , depois de quatro dias internado para retirar um tumor maligno do pulmão . Segundo os médicos, a decisão foi tomada depois de resultados satisfatórios de exames realizados pela manhã. Leia mais (10/17/2026 - 08h17)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "Papa Leão XIV tem alta do hospital e volta ao Vaticano após cirurgia",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYldITFlEekpVS28yNnNQX0FMVXFyank0ZWRnRFltbWRLWTVfZXplQm5CZXdUeFo2VkNmaGlFa0ZOYW41ZEVFR280X2NINnc1X3dNc2QwbUdvU09tXy1NVWJYZTdnclFfU3pBTF95N3J3c2hKdi1rOFZDc2N0Y1B6dm4ycTYwdUtSRWdpMnFMNW9JNDFOejJMVXF6c3VuR1RpVDc2dlFFc2dENkFoWVlJUlFR?oc=5",
+     "time": "2026-10-17T13:30:58.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "Papa Leão XIV tem alta do hospital e volta ao Vaticano após cirurgia",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYldITFlEekpVS28yNnNQX0FMVXFyank0ZWRnRFltbWRLWTVfZXplQm5CZXdUeFo2VkNmaGlFa0ZOYW41ZEVFR280X2NINnc1X3dNc2QwbUdvU09tXy1NVWJYZTdnclFfU3pBTF95N3J3c2hKdi1rOFZDc2N0Y1B6dm4ycTYwdUtSRWdpMnFMNW9JNDFOejJMVXF6c3VuR1RpVDc2dlFFc2dENkFoWVlJUlFR?oc=5",
+     "time": "2026-10-17T13:30:58.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Papa Leão 14 recebe alta do hospital após retirada de tumor",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/papa-leao-14-recebera-alta-do-hospital-neste-sabado-diz-vaticano.shtml",
+     "time": "2026-10-17T11:17:00.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Vaticano confirma alta do papa Leão 14 depois de exames",
+     "link": "https://www.poder360.com.br/poder-internacional/vaticano-confirma-alta-do-papa-leao-14-depois-de-exames/",
+     "time": "2026-10-17T14:53:35.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Papa recebe alta após retirada de nódulo cancerígeno, mas deixa em aberto visita à América Latina",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/10/17/papa-recebe-alta-apos-retirada-de-nodulo-cancerigeno-mas-deixa-em-aberto-visita-a-america-latina.htm",
+     "time": null
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Papa Leão XIV tem alta do hospital e volta ao Vaticano após cirurgia",
+     "link": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-tem-alta-do-hospital-e-volta-ao-vaticano-apos-cirurgia/",
+     "time": "2026-10-17T13:30:58.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Papa Leão XIV terá alta do hospital neste sábado (17), diz Vaticano",
+     "link": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-tera-alta-do-hospital-neste-sabado-17-diz-vaticano/",
+     "time": "2026-10-17T09:41:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.78,
+   "headline": "Debate na Band no segundo turno: o que esperar do primeiro confronto entre Lula e Flávio Bolsonaro",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 2.3,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "Lula ( PT ) marcou maior audiência que Flávio Bolsonaro ( PL ) nas entrevistas de horário nobre promovidas pela Globo . Nos números do Ibope, obtidos pela coluna, o petista conseguiu atrair quase um milhão de telespectadores a mais. Leia mais (10/16/2026 - 22h30)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CartaCapital",
+     "feed": "gnews_br",
+     "title": "A nova pesquisa Datafolha sobre Lula x Flávio Bolsonaro",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUEN4M2RvUXlRTU4tcTc5S2V2UDhLdExXUE1iX0FBSVQ5YVVkcTNQc0drNG1zVmVHYnhLVmpPT3kycWtoYkZocDdpZFBkV05XSXZQb2lTQlU0TWxyTXJpcjZNSzZLaUtRM2cxME9vZkxrZHphbFdSUEFZcWMzX2ptTWdIcmMtNGx0RlJjRFR6WUttSFNGT0FEMmF2WFV5UQ?oc=5",
+     "time": "2026-10-17T01:50:00.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Debate na Band no segundo turno: o que esperar do primeiro confronto entre Lula e Flávio Bolsonaro",
+     "link": "https://www.bbc.com/portuguese/articles/cwkg57dyvrn3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-16T22:03:45.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Distância entre Flávio e Lula é de 3 pontos no agregador de pesquisas da BBC",
+     "link": "https://www.bbc.com/portuguese/articles/cm1dlv13yql9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-17T09:54:20.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Debate da Band entre Lula e Flávio terá confronto livre de 30 minutos; veja regras",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/debate-da-band-entre-lula-e-flavio-tera-confronto-livre-de-30-minutos-veja-regras.shtml",
+     "time": "2026-10-17T07:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Flávio Bolsonaro marca 16% menos audiência que Lula em entrevista na Globo",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/10/flavio-bolsonaro-marca-16-menos-audiencia-que-lula-em-entrevista-na-globo.shtml",
+     "time": "2026-10-17T01:30:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Sabatina de Flávio Bolsonaro na Globo provoca panelaços de apoiadores de Lula",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/sabatina-de-flavio-bolsonaro-na-globo-provoca-panelacos-de-apoiadores-de-lula.shtml",
+     "time": "2026-10-17T00:26:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Lula diz que Globo está sob suspeição após almoço de Flávio Bolsonaro com direção da emissora",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/lula-diz-que-globo-esta-sob-suspeicao-apos-almoco-de-flavio-bolsonaro-com-direcao-da-emissora.shtml",
+     "time": "2026-10-16T23:41:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Ipespe/Abrapel: Flávio tem 51,2% dos votos válidos no 2º turno; Lula, 48,8%",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/ipespe-abrapel-flavio-tem-512-dos-votos-validos-no-2o-turno-lula-488/",
+     "time": "2026-10-17T13:00:24.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.74,
+   "headline": "Rússia acelera ofensiva na Ucrânia; Trump suspende sanções",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 1.6,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Se o presidente Donald Trump não entende o que lhe acontecerá caso leve adiante seu plano de trocar o apoio à democracia da Ucrânia por diesel russo , vou explicar claramente: ele entrará para os livros de história no capítulo dedicado aos líderes que traíram os valores democráticos de seu país para apaziguar um ditador. Leia mais (10/17/2026 - 04h00)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Trump suspende tarifas contra a Rússia e grandes compradores de petróleo e gás russos",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSElGckNqczI4VjN0b0NBeXVJdVVIRzZOVFRyR1lVM1paWFcxZ3E4UTNwbkEtc3NBSWFYNF9WWkUxSGZ2STVnaUc5ZUxUMjZvQ2M4RG9uZW04VlhQdzI4Sy1ibUdUWWxwazU3QUUzQjRJbzU1MmpvSUt3Z1hIakM5eER5cEY4QjhocXAxZmVXU2Q0QmRfd3JaNW45YXN5R1dOZF9uNy1iVDNUeEVNTlY3OXlhU1BiazFITnhYbHRXZXpkYTlJOGZ0Y2VYaXRSc0tnRHJv0gHiAUFVX3lxTE9PWWdEQzV3N3pHQzBDMkhhQWpkbnktYnplaUFvM2JMTHRxbzE3UmtrOHpHT3lLWTltb0pnMmxobG5GMkZJMEk2OVEweUNCSklJUTlleHdXYXRDSG5jX0c3OW4wUERoSHVfN1IwYXUxZFZGTnYzbXlmWWJHSHotYXIwMWZHSFlUM0hTV1pxZTh4YTNQZGtSSWZqT1JlOF9zNkp5ODNMT2V3Wi1sMU5qQUttN1pNU2lRc2JHRnRLc0d5OUFpVUtSOWlRV2FudjZiZFNJR01zU1ZtczZUMlNuRmNFUkE?oc=5",
+     "time": "2026-10-17T06:24:07.000Z"
+    },
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Trump suspende tarifas contra a Rússia e grandes compradores de petróleo e gás russos",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSElGckNqczI4VjN0b0NBeXVJdVVIRzZOVFRyR1lVM1paWFcxZ3E4UTNwbkEtc3NBSWFYNF9WWkUxSGZ2STVnaUc5ZUxUMjZvQ2M4RG9uZW04VlhQdzI4Sy1ibUdUWWxwazU3QUUzQjRJbzU1MmpvSUt3Z1hIakM5eER5cEY4QjhocXAxZmVXU2Q0QmRfd3JaNW45YXN5R1dOZF9uNy1iVDNUeEVNTlY3OXlhU1BiazFITnhYbHRXZXpkYTlJOGZ0Y2VYaXRSc0tnRHJv0gHiAUFVX3lxTE9PWWdEQzV3N3pHQzBDMkhhQWpkbnktYnplaUFvM2JMTHRxbzE3UmtrOHpHT3lLWTltb0pnMmxobG5GMkZJMEk2OVEweUNCSklJUTlleHdXYXRDSG5jX0c3OW4wUERoSHVfN1IwYXUxZFZGTnYzbXlmWWJHSHotYXIwMWZHSFlUM0hTV1pxZTh4YTNQZGtSSWZqT1JlOF9zNkp5ODNMT2V3Wi1sMU5qQUttN1pNU2lRc2JHRnRLc0d5OUFpVUtSOWlRV2FudjZiZFNJR01zU1ZtczZUMlNuRmNFUkE?oc=5",
+     "time": "2026-10-17T06:24:07.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Rússia acelera ofensiva na Ucrânia; Trump suspende sanções",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/russia-acelera-ofensiva-na-ucrania-trump-suspende-sancoes.shtml",
+     "time": "2026-10-17T13:40:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Troca de apoio à democracia da Ucrânia por petróleo da Rússia faz de Trump um traidor",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/thomas-l-friedman/2026/10/troca-de-apoio-a-democracia-da-ucrania-por-petroleo-da-russia-faz-de-trump-um-traidor.shtml",
+     "time": "2026-10-17T07:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.02,
+   "headline": "Pescadores encontram centenas de iPhones no mar após navio afundar em Ormuz",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 1.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Carga era levada em uma embarcação identificada como porta-contêineres GFS Pride, de origem singaporeana, foi atingida por uma mina naval na passagem marítima na última terça-feira (13)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "Pescadores encontram centenas de iPhones no mar após navio afundar em Ormuz",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN29yb1o2bUswWGd4MWRqdVVsTHNpcUJSb1I2QUZpbTZQOW5sRnN1Ylc3eDA0TU9YV1hBN0p1d01wb3p3cUhiRUZ1bEFoZUE2M0FfOGxUeC1iX1hTNm5mRk1JQ1V4cW5GS21EZDJwZWN0M3E2VVRFMWtrNFk5NDBRMWM5OVVpOVpVekZMdC1fRWdKLUtYRS1mSTVfdHZQTGxSLWFQMVVfTTlHNXJEM0FhWHFBS19DWXg5NHNj?oc=5",
+     "time": "2026-10-17T13:22:19.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Pescadores encontram centenas de iPhones no mar após navio afundar em Ormuz",
+     "link": "https://www.cnnbrasil.com.br/internacional/pescadores-encontram-centenas-de-iphones-no-mar-apos-navio-afundar-em-ormuz/",
+     "time": "2026-10-17T13:22:19.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5,
+   "headline": "Advogado amigo de Flávio recebeu documentos vazados do STJ e MPF, diz site",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 0.8,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "O advogado Willer Tomaz, investigado por fraudes contra a Previdência e amigo do candidato Flávio Bolsonaro ( PL ), recebia minutas de decisões do STJ (Superior Tribunal de Justiça) e de manifestações do MPF (Ministério Público Federal) antes da publicação, aponta investigação da Polícia Federal , segundo reportagem do UOL. Leia mais (10/17/2026 - 11h29)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_br",
+     "title": "Natália Portinari: Advogado amigo de Flávio recebia votos do STJ e pareceres do MPF vazados",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMGNjaHQ3OEg0LUJOZE1PSU5sRkI4UHVoczBiMWJiZG10SGhPTGQ1WHduNzVVdHlwNVUxcGQ3NERGMVpqS3UtOEktNnB1ZzJpdUgwN0Y1cTl6ZHRWNkNraWhrWUhfOVlGcjRFODBmd250aFBFbVdxcTQzUC1CaG9yRG1FWmtVSmJmRGxUSUI5Nm1vd1Fkeko3a2E1SGxfd1dwNk9MZWhDS0V3ZU9SNk8tR2JYaXMzSmxlZzRPZ0VTX2ZrZ2hpLTlYWGdXczVITW1VWnpxOWVfWEc?oc=5",
+     "time": "2026-10-17T12:30:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Advogado amigo de Flávio recebeu documentos vazados do STJ e MPF, diz site",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/advogado-amigo-de-flavio-recebeu-documentos-vazados-do-stj-e-mpf-diz-site.shtml",
+     "time": "2026-10-17T14:29:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.88,
+   "headline": "João Fonseca muda os planos e só volta a jogar em 2027",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.8,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "João Fonseca mudou os planos e não jogará mais torneios oficiais em 2026. O anúncio foi divulgado através de sua assessoria neste sábado (17). O tenista não deu mais detalhes sobre seu estado físico. Leia mais (10/17/2026 - 10h26)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "João Fonseca decide não jogar mais em 2026: \"Não estou em condições ideais\"",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOGhERGc0MjFfREpKQkpkX2ZlWVdLT3dZNjhtdHpJTlRkaVVsbm16SkQwcEt4MGNWOFgxcDE5NGFzV0NmZ1NEdm1VY294SHhXYWpjRDVGZ0NuZ2pKanBUbjZXQjlINXNzTUxRQnFJVnFibERXMVRDdEs1WC1wdFJWSi1yU0VvVG10SnhTRlQ4SEQ3OEs2Z2F4V1RXTThVbW1EYmlySlNXTFNCaXVTc1JNcjVkS0RvRzBx?oc=5",
+     "time": "2026-10-17T13:20:03.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "João Fonseca muda os planos e só volta a jogar em 2027",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/10/joao-fonseca-muda-os-planos-e-so-volta-a-jogar-em-2027.shtml",
+     "time": "2026-10-17T13:26:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "João Fonseca decide não jogar mais em 2026: “Não estou em condições ideais”",
+     "link": "https://www.cnnbrasil.com.br/esportes/tenis/joao-fonseca-decide-nao-jogar-mais-em-2026-nao-estou-em-condicoes-ideais/",
+     "time": "2026-10-17T13:20:03.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.13,
+   "headline": "Secretária de Imprensa da Casa Branca deixa cargo após 5 dias",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 17.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_world",
+     "title": "Secretária de Imprensa da Casa Branca deixa cargo após 5 dias",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHpvNEkxOVgtMHRILXM2WDBUTWtuTWxhZEg4amNETkpUa1BrNklUOGNaY1kyMWJuY1NDZmdzeTRRQXhWV0RmQW1teEhsdFFrcVJGcE9EZW9Ob1NsNjRiMjNNbC1yTF8tbGRGZVR6NGRWOU4xMEZyOTFyak43V1I4dnNRN0VDQU5GYVRNLXBYNEd3MDh5Z09jaVNxd3VGLU9QaU5QU2dsMkNVaXN3bnpJ?oc=5",
+     "time": "2026-10-16T21:33:26.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_br",
+     "title": "Secretária de Imprensa da Casa Branca deixa cargo após 5 dias",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHpvNEkxOVgtMHRILXM2WDBUTWtuTWxhZEg4amNETkpUa1BrNklUOGNaY1kyMWJuY1NDZmdzeTRRQXhWV0RmQW1teEhsdFFrcVJGcE9EZW9Ob1NsNjRiMjNNbC1yTF8tbGRGZVR6NGRWOU4xMEZyOTFyak43V1I4dnNRN0VDQU5GYVRNLXBYNEd3MDh5Z09jaVNxd3VGLU9QaU5QU2dsMkNVaXN3bnpJ?oc=5",
+     "time": "2026-10-16T21:33:26.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.1,
+   "headline": "Caminhoneiro é resgatado em meio a destroços de acidente na BR-381",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 2.3,
+   "trend": null,
+   "flags": [
+    "tragedia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Portal Diário do Aço",
+     "feed": "gnews_br",
+     "title": "Caminhoneiro é resgatado em meio a destroços de acidente na BR-381",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEFRZkZiUE54NHZMV2hydUxpOVZPaUFDMFZBNS1qUTNDOUdhbWdxcDY5N0lZMkFqaDd4YnY2Zk1fTkdSWEhfSFpjYloxbVVsVkcyTmhsdEFxZjhMODFqbHNZM3NvNVRKZDlDNFFTR2swaG9oOU5ST2ZpTS1NemdCTDFtVmR4ajZCUmZtTURkSHlnSWRhaVViWGFFcTBuTzZPUmJWcENEMmszcERPakpkVw?oc=5",
+     "time": "2026-10-17T12:57:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4,
+   "headline": "Ana Maria Braga revela já ter feito aborto: “Foi péssimo”",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 2.8,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Embora não tenha informado exatamente o período em que aconteceu, a apresentadora disse que, na época, enfrentava dificuldades financeiras",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_br",
+     "title": "Ana Maria Braga fala sobre sexo aos 77 anos e revela que chegou a pensar em namorar mulheres",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYU1ZcVRCNlo1LU1GSlNjaHVGWC1McEZncDJHb0ZQTGNweGV3RnRETDJSZDBYRGRfU18zRlJ6YzhPWjJ3Q2Q0emxJaTZnNFZpd2xGSnluTEV6dVVlS2RwU0kzWlF3VmlkREJ1c2RXdGI5SDFGZWlqVV83cDdhaUs4S1l5UW1Id1NBczZncEo0bVU0RDhSZmtJMXVoSm5rZlZaZXRVZjROYjFZYTY4ZndUNE5BQWZFak1HUTB6a1g1YXYxYnQ1UzJhckItS0NTaEhGaUpKZUxZaWxyMDg4NzBNN3M1TGQ0SGfSAfYBQVVfeXFMTzlkUWFaYzR6ZEMxcVpZNThmNThZdVZYVEI5ajRtV0ZRTG5uTU1rWG94aWsxeVFjcmxRTjkwOGk2b0I4UVNXNExBS0laTm5sS3owcFNzaFNPOFJQanVNXzVVM3ZkYTIyUWtQZzJiemU5WE1va2xyM0tINUhFUWdQVzQ5T3BaYjRzWms3U1JrQ05JTENsVzNGY2dPZnFDRGpkOGR6VkxDVHhPMENHTkJCaHRPNkxRUUpSNHJpRlhLdzdQTWZFRnZVQmpfWHJuMEZNa2xGMTZJMUUyMDNNbm1HLW00dUQ5NjM1eU1mdGl0VVowcEpaRm53?oc=5",
+     "time": "2026-10-16T20:44:01.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Ana Maria Braga revela já ter feito aborto: “Foi péssimo”",
+     "link": "https://www.cnnbrasil.com.br/pop/celebridades/ana-maria-braga-revela-ja-ter-feito-aborto-foi-pessimo/",
+     "time": "2026-10-17T12:26:28.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.98,
+   "headline": "Mais de 4,3 mil seções eleitorais mudaram de local para o 2º turno; veja como consultar onde votar",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 4.3,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Mais de 4,3 mil seções eleitorais mudaram de local para o 2º turno; veja como consultar onde votar",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZEJtM3g2cnc0TG9vcTJOMlVVcUZFOUVnZUp4Y0VuenRxQ2NfcjQwZjdDMThvUVZzeEZ4Mk5rVzlCcnlMWGRkRGZaWVdwdGFDMmh3bTJERjFTR2lieC1QZG1kdkZtWWNDZHJhaFZwODQzblpPcHlyUEpHOTMweFN2Mm5RTXpEUFhFbW55THZhV0RvbU5sZFd6emFxOGlZc1BoVktuaXM4NnU4NjkyWFRVaVRTYmhmOFdwZWxYNVZubDFRcHBROVVnc21pVkdkdnc3X2xybmI0NVV4TzFSUHo1REhQckJkZUc1Y1BNWXh6LVNteXRGWklNSdIBhwJBVV95cUxOV3RjWWttR3N0T2JqSFA4ZlhLSzdIbzNKQ2I0emtKbnBkXy1yMHlhNEg0azRrLWM0UjVjVHZQMVduMV9la2N5N0FCLVRLVl9hU1ZUR0ZqSGxHam5ZMUJpQnVieHA4dFdybUUzV1IxMnNoT3hwUTZ0Nk1WUG5DRkZpbklyRlhvU0R2Q3JtdWI3VTdjZVhSUkt1ZjR3VDg1QU1KU09ocEVXWmNXQ09lSDJhcndhdnhDTk9KVzU4MVRQMFd6R0pUOTFiSFMzTlVxcDRDcmtWdUVjMm9DYUxMMjUzWmNnMGhwR2dqYUNOTW9kaEZvQjdKc2tjVUtHcV9YQ3ZiUlhUSGxySQ?oc=5",
+     "time": "2026-10-17T10:56:34.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.92,
+   "headline": "Agência do Japão cancela alerta falso de terremoto de magnitude 9,9",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 4.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_world",
+     "title": "Agência do Japão cancela alerta falso de terremoto de magnitude 9,9",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWI3Q1VqUUZZeVVsZWpHVzZSV3JSTWlzTkRLOXJzaXBnR0pfN2tNQkdNdGk0QXpIOWNmbGdFWnNLRF9qYkU1Ukl6NHZQWWtBZ1BqakJFWEdmZm9MSnAyUktNNDNtVDZ1Qm1tWDU4RWYwV2p3endxSmdfdEswSUNIc1BYcmpNSnVKZ0pWUzdyV1Y2cnJKWnhzZXpyUzByd21SdWgtTGROWV9UWXowOEpXT2MzMU40ZTBxY0cydTBkZnQyRDRiWFRjVi04QnVGODYwVFdNaDBFcWY?oc=5",
+     "time": "2026-10-17T10:35:48.000Z"
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "score": 3.91,
+   "headline": "De caminhoneiros ao Exército do Lula: a estratégia digital de Janones",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.86,
+   "headline": "Fim da escala 6x1: veja como outros países da América Latina trabalham",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.7,
+   "headline": "Gabriela Prioli nega contrato com Master e comunicação com Vorcaro",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.64,
+   "headline": "Ataques russos matam 8 e deixam mais de 1 milhão sem luz na Ucrânia; 60 ficaram feridos",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 3.58,
+   "headline": "Drones 'assassinos' e tropas: o que está por trás do avanço militar dos EUA na América Latina",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 3.57,
+   "headline": "O que a eleição de uma estreante deputada federal de 24 anos do Rio revela sobre a onda de direita no Brasil",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 3.41,
+   "headline": "Três versões, propulsores de gás frio e 0 a 100 km em um segundo: O que se sabe sobre o novo Tesla Roadster; veja imagens",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.39,
+   "headline": "Rússia diz ter atingido maior siderúrgica da Ucrânia em ataque neste sábado",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 3.36,
+   "headline": "Poder360 abre acesso ao Agregador de Pesquisas mais completo da mídia",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 3.34,
+   "headline": "Como Flávio se saiu na sabatina da TV Globo? Colunistas do Valor analisam",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.27,
+   "headline": "Como a China prepara robôs humanoides para uso militar e patrulhamento; e qual versão já foi apresentada",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.23,
+   "headline": "Adolescente acorda durante o próprio velório na Guatemala",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.17,
+   "headline": "Guanaes explica dificuldade do Mirassol contra o Inter: “Não é tática, é emocional\"",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 3.17,
+   "headline": "Brasileira é encontrada morta dentro de carro capotado em Portugal",
+   "outlets": 6,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 3.16,
+   "headline": "Starlink tem uma 'irmã militar' controlada pelos EUA; entenda o que é a Starshield",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 3.04,
+   "headline": "Primeira-dama da Colômbia nega irregularidades em doações de US$ 17 milhões após terremoto",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 3.02,
+   "headline": "Mortes por doenças cardiovasculares devem aumentar 10,8% no Brasil até 2030",
+   "outlets": 5,
+   "flags": [
+    "violencia",
+    "saude"
+   ]
+  },
+  {
+   "score": 2.96,
+   "headline": "Fim de uma era: Modern Warfare 4 encerra a atual saga e dá espaço para uma nova",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.86,
+   "headline": "Cientistas sabiam que a ‘Geleira do Fim do Mundo’ estava derretendo, mas não perceberam o quão ‘agressivamente’",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.74,
+   "headline": "Papa fala ao telefone com Putin, oferece mediação na guerra e pede corredor humanitário",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.71,
+   "headline": "Atirador mata crianças de 5, 7 e 11 anos em escola nos EUA; o que se sabe",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.67,
+   "headline": "Seedorf não aparece no BID e tem estreia adiada como treinador do Corinthians",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.65,
+   "headline": "Paraguai desafia China ao manter elo com Taiwan e paga preço tecnológico",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.64,
+   "headline": "Tensões China-Filipinas disparam após diplomata chinês dizer que Pequim venceria “facilmente” um conflito",
+   "outlets": 5,
+   "flags": []
+  }
+ ],
+ "trendsWithoutStory": [
+  {
+   "term": "phil foden",
+   "traffic": 200,
+   "news": [
+    "“Ele vai marcar amanhã!”: Enzo Maresca confia em Phil Foden e elogia prodígio adolescente do Manchester City",
+    "Foden está pronto para assumir a responsabilidade e corresponder, diz Maresca",
+    "Manchester City vs Ipswich Town: Premier League preview, team news, stats & head-to-head"
+   ]
+  },
+  {
+   "term": "incêndio grave",
+   "traffic": 500,
+   "news": [
+    "VÍDEO: incêndio começa em restaurante e atinge cinco estabelecimentos no Centro de Manaus; fogo está confinado",
+    "Após incêndio no Centro de Manaus, comerciantes contabilizam prejuízos e iniciam limpeza",
+    "Incêndio atinge nove lojas no centro de Manaus"
+   ]
+  },
+  {
+   "term": "man city",
+   "traffic": 200,
+   "news": []
+  },
+  {
+   "term": "betis x barcelona",
+   "traffic": 200,
+   "news": [
+    "Flick cambia la rutina del Barça en una semana de órdago",
+    "El dato que amenaza al Betis: 3,2 goles por partido",
+    "Real Betis-Barça: Los de Pellegrini buscan acaban con el invicto culé"
+   ]
+  },
+  {
+   "term": "liverpool football club",
+   "traffic": 200,
+   "news": [
+    "Brentford vs Liverpool: Premier League preview, team news, stats & head-to-head",
+    "Team news: Confirmed Liverpool line-up v Brentford",
+    "Andrews on returning trio, 'vital' Ouattara and 'interesting stat'"
+   ]
+  },
+  {
+   "term": "borussia",
+   "traffic": 1000,
+   "news": [
+    "!$[IM[LIVE]~!! Union Berlin - BVB direkte übertragung 017.10.2026",
+    "Fussball: Bundesliga",
+    "Union Berlin – Borussia Dortmund im TV und Livestream: Hier siehst du das Spiel live"
+   ]
+  },
+  {
+   "term": "rc strasbourg x psg",
+   "traffic": 10000,
+   "news": [
+    "Strasbourg x PSG pela Ligue 1: onde assistir ao vivo, horário e escalação",
+    "Strasbourg x PSG: onde assistir, escalações e horário pelo Campeonato Francês",
+    "Todos jogos deste sábado (17) pelo Campeonato Francês"
+   ]
+  },
+  {
+   "term": "daizen maeda",
+   "traffic": 200,
+   "news": [
+    "Brentford vs Liverpool live: Plus, Premier League latest from Man City vs Ipswich",
+    "Premier League live: score, updates and analysis",
+    "WATCH Daizen Maeda score first goal for Ipswich since Celtic transfer"
+   ]
+  },
+  {
+   "term": "brentford",
+   "traffic": 200,
+   "news": [
+    "Manchester City v Ipswich, Brentford v Liverpool, and more: Football clockwatch - live",
+    "Brentford vs Liverpool: Premier League preview, team news, stats & head-to-head",
+    "Team news: Confirmed Liverpool line-up v Brentford"
+   ]
+  },
+  {
+   "term": "manchester city - ipswich",
+   "traffic": 200,
+   "news": [
+    "Manchester City vs Ipswich Town LIVE Score Updates in Premier League Match",
+    "~$!【Man City vs Ipswich】 Manchester City vs Ipswich Town Live Soccer Match",
+    "GAME PLAY@~ Man City vs Ipswich Town LIVE Free Broadcast ON Tv Channel 16 September ２０２6"
+   ]
+  }
+ ],
+ "curiosities": {
+  "onThisDay": [
+   {
+    "year": 1997,
+    "text": "Restos mortais de Che Guevara são enterrados em Cuba, trinta anos após sua morte.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Che Guevara",
+      "extract": "Ernesto Guevara de la Serna, mais conhecido como Che Guevara, foi um revolucionário marxista, médico, escritor, guerrilheiro, diplomata e teórico militar argentino. Uma figura importante da Revolução Cubana, seu rosto estilizado tornou-se um símbolo contracultural de rebeldia e insígnia global na cultura popular.",
+      "url": "https://pt.wikipedia.org/wiki/Che_Guevara",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/330px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Cuba",
+      "extract": "Cuba, oficialmente República de Cuba, é um país insular localizado no mar do Caribe, na América Central e Caribe. É um país que compreende a ilha de Cuba, bem como a Ilha da Juventude e vários arquipélagos menores. Cuba está localizada no norte do Caribe, onde o mar do Caribe, o Golfo do México e o Oceano Atlântico se encontram. Fica a leste da Península de Iucatã (México), a sul tanto do estado norte-americano da Flórida como das Bahamas, a oeste da Hispaniola, e a norte tanto da Jamaica como das Ilhas Caimão. Havana é a maior cidade e capital; outras grandes cidades incluem Santiago de Cuba e Camagüey. A área oficial da República de Cuba é de 109 884 km2. A ilha principal de Cuba é a maior ilha de Cuba e do Caribe, com uma área de 104 338 km2. Cuba é o segundo país mais populoso do Caribe, depois do Haiti, com mais de 11 milhões de habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Cuba",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/langpt-330px-Flag_of_Cuba.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1979,
+    "text": "Madre Teresa de Calcutá é laureada com o Prêmio Nobel da Paz.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Madre Teresa de Calcutá",
+      "extract": "Anjezë Gonxhe Bojaxhiu, M.C., conhecida como Madre Teresa de Calcutá ou Santa Teresa de Calcutá, foi uma religiosa católica de etnia albanesa naturalizada indiana, fundadora da congregação das Missionárias da Caridade, cujo carisma é o serviço aos mais pobres dos pobres por meio da vivência do Evangelho de Jesus Cristo. Em 2015, a congregação fundada por ela contava com mais de 5 mil membros em 139 países. Por seu serviço aos pobres, tornou-se conhecida ainda em vida pelo cognome de \"Santa das Sarjetas\".",
+      "url": "https://pt.wikipedia.org/wiki/Madre_Teresa_de_Calcut%C3%A1",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mother_Teresa_1.jpg/330px-Mother_Teresa_1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Prêmio Nobel da Paz",
+      "extract": "O Prêmio Nobel da Paz é um dos cinco prêmios Nobel criados pelo testamento do inventor, industrial e fabricante de armamentos sueco Alfred Nobel, ao lado dos prêmios de Química, Física, Fisiologia ou Medicina e Literatura. Concedido desde 1901, premia pessoas e organizações pelo trabalho pela fraternidade entre os povos, pela redução dos exércitos e pela promoção de acordos e congressos de paz.",
+      "url": "https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Nobel_da_Paz",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/President_Jimmy_Carter%27s_2002_Nobel_Peace_Prize_-_Bronze_Medal_-_At_Visitor%27s_Center_-_Plains_-_Georgia_-_USA_%2834208881752%29.jpg/330px-President_Jimmy_Carter%27s_2002_Nobel_Peace_Prize_-_Bronze_Medal_-_At_Visitor%27s_Center_-_Plains_-_Georgia_-_USA_%2834208881752%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1777,
+    "text": "Revolução Americana: os norte-americanos vencem a Batalha de Saratoga (na imagem).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Revolução Americana",
+      "extract": "A Revolução Americana (1765–1789) foi um movimento político nas Treze Colônias do Reino da Grã-Bretanha. Começou como uma rebelião e transformou-se em uma revolução, criando por fim os soberanos Estados Unidos, resultado da Guerra de Independência dos Estados Unidos (1775–1783) a ela associada. O Segundo Congresso Continental, atuando como governo provisório, criou o Exército Continental e nomeou George Washington seu comandante-em-chefe em 1775. No ano seguinte, o Congresso aprovou a Resolução Lee em 2 de julho e adotou por unanimidade a Declaração de Independência em 4 de julho. Durante a maior parte da guerra, o resultado pareceu incerto, mas uma vitória de Washington e do Exército Continental no Cerco de Yorktown, em 1781, levou o rei Jorge III e a coalizão Fox–North, então no governo, a negociar o fim do domínio colonial e o reconhecimento da soberania americana, formalizados no Tratado de Paris, assinado em 3 de setembro de 1783. A Constituição entrou em vigor em 1789, e a Declaração de Direitos foi ratificada em 1791.",
+      "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Americana",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/330px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Estados Unidos",
+      "extract": "Estados Unidos da América, ou simplesmente Estados Unidos ou América, são uma república constitucional federal composta por 50 estados e um distrito federal. A maior parte do país situa-se na região central da América do Norte, formada por 48 estados e o Distrito de Colúmbia, o distrito federal da capital. Banhado pelos oceanos Pacífico e Atlântico, faz fronteira com o Canadá ao norte e com o México ao sul. O estado do Alasca está no noroeste do continente, fazendo fronteira com o Canadá no leste e com a Rússia a oeste, através do estreito de Bering. O estado do Havaí é um arquipélago no Pacífico Central. O país também possui vários outros territórios no Caribe e no Oceano Pacífico. Com 9,37 milhões de km² de área e uma população de mais de 330 milhões de habitantes, o país é o quarto maior em área total, o quinto maior em área contígua e o terceiro em população. Os Estados Unidos são uma das nações mais multiculturais e etnicamente diversas do mundo, produto da forte imigração vinda de muitos países. Sua geografia e sistemas climáticos também são extremamente diversificados, com desertos, planícies, florestas e montanhas que abrigam uma grande variedade de espécies.",
+      "url": "https://pt.wikipedia.org/wiki/Estados_Unidos",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/langpt-330px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "events": [
+   {
+    "year": 1717,
+    "text": "Três pescadores encontram no Rio Paraíba do Sul a imagem de Nossa Senhora Aparecida, que anos depois foi proclamada \"Padroeira do Brasil\".",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Rio Paraíba do Sul",
+      "extract": "O rio Paraíba do Sul é um curso de água que banha os estados de São Paulo, Rio de Janeiro e Minas Gerais. O rio atravessa a conhecida região sócio-econômica do Vale do Paraíba, sendo o rio mais importante do estado do Rio de Janeiro. Sua nascente está localizada no município de Areias.",
+      "url": "https://pt.wikipedia.org/wiki/Rio_Para%C3%ADba_do_Sul",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Para%C3%ADba_do_Sul_River_in_Cruzeiro_city_S%C3%A3o_Paulo_State.jpg/330px-Para%C3%ADba_do_Sul_River_in_Cruzeiro_city_S%C3%A3o_Paulo_State.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Nossa Senhora Aparecida",
+      "extract": "Nossa Senhora da Conceição Aparecida, popularmente chamada Nossa Senhora Aparecida, é um dos títulos da Virgem Maria, mãe de Jesus Cristo, referente a sua aparição a três pescadores no Rio Paraíba do Sul, em outubro de 1717. É reconhecida oficialmente como a Padroeira do Brasil.",
+      "url": "https://pt.wikipedia.org/wiki/Nossa_Senhora_Aparecida",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8a/NS_Aparecida.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 2024,
+    "text": "Israel anuncia morte de Yahya Sinwar, líder do Hamas, em operação militar.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Israel",
+      "extract": "Israel, oficialmente Estado de Israel, é um país localizado no Oriente Médio, ao longo da costa oriental do mar Mediterrâneo. Faz fronteira com o Líbano ao norte, com a Síria a nordeste, com a Jordânia e a Cisjordânia a leste, com o Egito e a Faixa de Gaza ao sudoeste, e com o golfo de Acaba, no mar Vermelho, ao sul. Geograficamente, contém diversas características dentro de seu território relativamente pequeno. Israel é definido como um \"Estado Judeu e Democrático\" em suas Leis Básicas e é o único Estado de maioria judaica do mundo.",
+      "url": "https://pt.wikipedia.org/wiki/Israel",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/langpt-330px-Flag_of_Israel.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Morte de Yahya Sinwar",
+      "extract": "Em 17 de outubro de 2024, as Forças de Defesa de Israel (IDF) anunciaram que o militante e líder de fato do Hamas, Yahya Sinwar, foi morto no dia anterior em um tiroteio com a 828.ª Brigada Bislamach em Rafah, no sul da Faixa de Gaza, de acordo com as IDF e o Shin Bet. Foram disparados projéteis de tanque contra um prédio com armadilhas e um drone equipado com uma câmera foi trazido para garantir que o prédio estava vazio de militantes. A Rádio do Exército Israelense declarou que testes de DNA estavam sendo realizados para determinar se Sinwar havia sido morto. A Polícia de Israel disse em um comunicado que o corpo correspondia aos registros dentários e às impressões digitais de Sinwar. Sinwar, que era um dos homens mais procurados de Israel após o ataque de 7 de outubro, estava em um prédio com outras duas pessoas. A operação militar foi descrita como aleatória e não planejada com antecedência. Os investigadores que haviam interrogado Sinwar durante seu cativeiro anterior, bem como um dentista, foram chamados para identificar o corpo, que foi transferido para Israel.",
+      "url": "https://pt.wikipedia.org/wiki/Morte_de_Yahya_Sinwar",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Yahya_Sinwar._October_16%2C_2024._II_%28cropped%29.jpg/330px-Yahya_Sinwar._October_16%2C_2024._II_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2023,
+    "text": "Em Gaza, Palestina, o Bombardeio do Hospital Árabe Al-Ahli matou 471 pessoas, em um dos episódios mais mortíferos na guerra Israel-Hamas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Gaza",
+      "extract": "Gaza é uma cidade palestina na Faixa de Gaza, com uma população de 590 481 habitantes, o que a torna a maior cidade da região.",
+      "url": "https://pt.wikipedia.org/wiki/Gaza",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Gaza_City.JPG/330px-Gaza_City.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Estado da Palestina",
+      "extract": "Palestina, oficialmente Estado da Palestina, é um país de reconhecimento limitado situado no Oriente Médio. Reconhecido por 157 dos 193 Estados-membros da ONU, o país abrange a Cisjordânia ocupada por Israel e a Faixa de Gaza, incluíndo Jerusalém Oriental, que são coletivamente conhecidos como territórios palestinos ocupados, dentro da região geográfica e histórica mais ampla da Palestina. A Palestina designa Jerusalém Oriental como sua capital, mas seu centro administrativo está localizado na cidade de Ramala. A sua independência foi declarada em 15 de novembro de 1988 pela Organização para a Libertação da Palestina (OLP) e por seu governo no exílio em Argel, na Argélia. No entanto, a maioria das áreas reivindicadas pelos palestinos estão ocupadas por Israel desde a Guerra dos Seis Dias, em 1967. Após a Segunda Guerra Mundial, em 1947, as Nações Unidas adotaram um Plano para Partilha da Palestina, recomendando a criação de dois estados árabe e judeu independentes, com uma Jerusalém internacionalizada. Em 1993, os Acordos de Oslo estabeleceram a Autoridade Nacional Palestina, que realiza a administração sociopolítica de áreas delimitadas dos territórios, enquanto o Hamas controla a Faixa de Gaza.",
+      "url": "https://pt.wikipedia.org/wiki/Estado_da_Palestina",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/langpt-330px-Flag_of_Palestine.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2022,
+    "text": "Enchentes na Nigéria matam mais de 600 pessoas e deixam mais de 1,3 milhão de desabrigados, além de mais de 200 000 casas destruídas, total ou parcialmente.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Enchentes na Nigéria em 2022",
+      "extract": "As enchentes na Nigéria em 2022 são uma série de inundações e enchentes que estão a decorrer na Nigéria desde janeiro de 2022, e que já resultou na morte de mais de 600 pessoas, sendo que mais de 1,4 milhão ficaram desabrigadas. São as piores enchentes a atingir a Nigéria desde 2012, sendo que desta vez as inundações em certas áreas foram mais severas e mortais.",
+      "url": "https://pt.wikipedia.org/wiki/Enchentes_na_Nig%C3%A9ria_em_2022",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nigeria_English_Wikivoyage_regions_map.svg/langpt-330px-Nigeria_English_Wikivoyage_regions_map.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Nigéria",
+      "extract": "A Nigéria, oficialmente República Federal da Nigéria, é uma república constitucional federal que compreende 36 estados e o Território da Capital Federal. O país está localizado na África Ocidental e compartilha fronteiras terrestres com o Benim a oeste; com Chade e Camarões a leste, e com o Níger ao norte. Sua costa encontra-se ao sul, no Golfo da Guiné, no Oceano Atlântico.",
+      "url": "https://pt.wikipedia.org/wiki/Nig%C3%A9ria",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/langpt-330px-Flag_of_Nigeria.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2019,
+    "text": "Começa uma série de Protestos no Líbano.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Protestos no Líbano em 2019",
+      "extract": "Protestos no Líbano em 2019 são uma série contínua de protestos civis no Líbano, inicialmente desencadeados por impostos planejados sobre gasolina, tabaco e telefonemas online, como através do WhatsApp, mas expandiram-se rapidamente por todo o país para uma rejeição ao regime sectário, a economia estagnada, ao desemprego, a corrupção endêmica no setor público, a legislação que é percebida como uma forma de salvaguardar a classe dominante da prestação de contas e as falhas do governo em fornecer serviços básicos como eletricidade, água e saneamento. Os protestos eclodiram inicialmente em 17 de outubro de 2019.",
+      "url": "https://pt.wikipedia.org/wiki/Protestos_no_L%C3%ADbano_em_2019",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2019_Lebanese_protests_-_Beirut_5.jpg/330px-2019_Lebanese_protests_-_Beirut_5.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2018,
+    "text": "O uso recreativo da cannabis é legalizado no Canadá.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Cannabis (psicotrópico)",
+      "extract": "Cannabis, também conhecida por vários nomes populares, refere-se a várias drogas psicoativas e medicamentos derivados de plantas do gênero Cannabis. Farmacologicamente, o principal constituinte psicoativo desse tipo de planta é o tetrahidrocanabinol (THC), um dos 400 compostos da planta, incluindo outros canabinoides, como o canabidiol (CBD), canabinol (CBN) e tetrahidrocanabivarin (THCV).",
+      "url": "https://pt.wikipedia.org/wiki/Cannabis_(psicotr%C3%B3pico)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Cannabis_Plant.jpg/330px-Cannabis_Plant.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Canadá",
+      "extract": "Canadá ; em francês: Canada, pronunciado: [kanada]) é um país que ocupa grande parte da América do Norte e se estende desde o oceano Atlântico, a leste, até o oceano Pacífico, a oeste. Ao norte o país é limitado pelo oceano Ártico. É o segundo maior país do mundo em área total, superado apenas pela Rússia, e a sua fronteira comum com os Estados Unidos, no sul e no noroeste, é a mais longa fronteira terrestre do mundo.",
+      "url": "https://pt.wikipedia.org/wiki/Canad%C3%A1",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/langpt-330px-Flag_of_Canada_%28Pantone%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2018,
+    "text": "Igreja Ortodoxa Russa rompe relações com o Patriarcado Ecumênico de Constantinopla após a concessão de autocefalia à Igreja Ortodoxa Ucraniana. É a maior ruptura dentro da comunhão ortodoxa desde o cisma do Oriente no século XI.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Igreja Ortodoxa Russa",
+      "extract": "A Igreja Ortodoxa Russa ou Patriarcado de Moscou (português brasileiro) ou Moscovo (português europeu) é uma Igreja Ortodoxa autocéfala, sob a jurisdição do Patriarca de Moscou e Toda a Rússia. O Patriarcado de Moscou, assim como seu Primaz, está oficialmente em quinto lugar na ordem de precedência ortodoxa (díptico), imediatamente após os quatro antigos Patriarcados da Igreja Ortodoxa: Constantinopla, Alexandria, Antioquia e Jerusalém.",
+      "url": "https://pt.wikipedia.org/wiki/Igreja_Ortodoxa_Russa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Moscow_July_2011-7a.jpg/330px-Moscow_July_2011-7a.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Patriarcado Ecumênico de Constantinopla",
+      "extract": "O Patriarcado Ecumênico (português brasileiro) ou Patriarcado Ecuménico (português europeu) de Constantinopla ou Igreja Ortodoxa de Constantinopla é uma das quinze Igrejas Ortodoxas Autocéfalas. Devido à sua localização histórica como capital do antigo Império Romano Oriental (Bizantino) e ao seu papel como igreja-mãe da maioria das igrejas ortodoxas modernas, Constantinopla ocupa um lugar especial de honra dentro da Ortodoxia e serve como sede do Patriarca Ecumênico, Primaz da Ortodoxia, que goza do status de primus inter pares entre os prelados ortodoxos orientais do mundo, embora este seja um título mais honorífico, usado desde o século VII e que lhe confere poder decisório em caso de impasse. É amplamente reconhecida como representante espiritual honorário de todos os fiéis ortodoxos.",
+      "url": "https://pt.wikipedia.org/wiki/Patriarcado_Ecum%C3%AAnico_de_Constantinopla",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Coat_of_Arms_of_the_Ecumenical_Patriarchate_Constantinople_%28St._George%27s_Cathedral%2C_Istanbul%29.svg/langpt-330px-Coat_of_Arms_of_the_Ecumenical_Patriarchate_Constantinople_%28St._George%27s_Cathedral%2C_Istanbul%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2018,
+    "text": "Tiroteio e ataque à bomba em uma escola de Querche mata 20 pessoas e deixa outras 73 feridas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Massacre do Instituto Politécnico de Querche",
+      "extract": "O massacre do Instituto Politécnico de Querche foi um ataque ocorrido em 17 de outubro de 2018 em Querche, Crimeia. O estudante Vladislav Roslyakov, de 18 anos, matou 21 pessoas e feriu outras 73 antes de cometer suicídio.",
+      "url": "https://pt.wikipedia.org/wiki/Massacre_do_Instituto_Polit%C3%A9cnico_de_Querche",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Roslyakov_in_library.jpg/330px-Roslyakov_in_library.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2017,
+    "text": "Guerra Civil Síria: As Forças Democráticas Sírias capturam o último ponto de apoio do Estado Islâmico do Iraque e do Levante (EIIL) em Raca, marcando o fim da Batalha de Raca.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Guerra Civil Síria",
+      "extract": "A Guerra Civil na Síria foi um conflito interno na Síria, que começou como uma série de grandes protestos populares em 26 de janeiro de 2011 e progrediu para uma violenta revolta armada em 15 de março de 2011, influenciados por outros protestos simultâneos no mundo árabe. Enquanto a oposição alegou que seu objetivo era destituir o presidente Bashar al-Assad do poder e posteriormente instalar uma nova liderança mais democrática no país, o regime baathista dizia que estava apenas combatendo terroristas armados que visavam desestabilizar o país. Com o passar do tempo, a guerra deixou de ser uma simples \"luta por poder\" e passou também a abranger aspectos de natureza sectária e religiosa, com diversas facções que formam a oposição combatendo tanto o governo quanto umas às outras. Assim, o conflito acabou espalhando-se para a região, atingindo também países como Iraque e o Líbano, atiçando, especialmente, a rivalidade entre xiitas e sunitas. Em 8 de dezembro de 2024, após treze anos de guerra, Bashar al-Assad fugiu de Damasco, encerrando cinquenta e três anos de governo da Família Assad.",
+      "url": "https://pt.wikipedia.org/wiki/Guerra_Civil_S%C3%ADria",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Bombed_out_vehicles_Aleppo.jpg/330px-Bombed_out_vehicles_Aleppo.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Forças Democráticas Sírias",
+      "extract": "As Forças Democráticas Sírias, comumente abreviada de FDS, foram uma aliança de milícias de sírios curdos, árabes, assírios, armênios, turcos e circassianos que lutam na Guerra Civil Síria. Fundado em outubro de 2015, o grupo defendia um governo secular, democrático e federalista em território sírio. Seu objetivo era ampliar a \"revolução curda\" no norte da Síria, onde seus residentes se auto-governam. Alegam se basear na democracia direta e confederencialista. Muitos começaram a chamar a FDS como a principal força de defesa e combate do Curdistão Sírio.",
+      "url": "https://pt.wikipedia.org/wiki/For%C3%A7as_Democr%C3%A1ticas_S%C3%ADrias",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Flag_of_Syrian_Democratic_Forces.svg/langpt-330px-Flag_of_Syrian_Democratic_Forces.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2003,
+    "text": "Taipei 101, um arranha-céu de 101 andares em Taipé, se torna o maior arranha-céu do mundo.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Taipei 101",
+      "extract": "O Taipei 101 é um arranha-céu de 101 andares, localizado em Taipei, Taiwan. O edifício, projetado por C. Y. Lee e construído por KTRT Joint Venture foi o arranha-céu mais alto mundo superando as Petronas Towers, na Malásia, em 2003, e sendo superado pelo Burj Khalifa, nos Emirados Árabes Unidos, em 2010 e pelas Abraj Al Bait Towers na Arábia Saudita em 2011. O Taipei 101 recebeu o prêmio Emporis Skyscraper em 2004.",
+      "url": "https://pt.wikipedia.org/wiki/Taipei_101",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Taipei_101_logo.svg/langpt-330px-Taipei_101_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Taipé",
+      "extract": "Taipé, oficialmente conhecida como a Cidade de Taipé, é a capital e um município especial de Taiwan. Situada no extremo norte da ilha Formosa, a cidade é um enclave do município de Nova Taipé. Está cerca de 25 quilômetros a sudoeste da cidade portuária de Keelung. Taipé está localizada na bacia homônima, um antigo lago delimitado pelos dois vales relativamente estreitos dos rios Keelung e Xindian, que se juntam para formar o rio Tamsui ao longo da fronteira ocidental da cidade.",
+      "url": "https://pt.wikipedia.org/wiki/Taip%C3%A9",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Taipei_City_montage.PNG/330px-Taipei_City_montage.PNG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2001,
+    "text": "O ministro do Turismo de Israel, Rehavam Ze'evi, é assassinado por Hamdi Quran, tornando-se assim o israelense de mais alto escalão a ser morto por um palestino.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Rehavam Zeevi",
+      "extract": "Rehavam Zeevi, ex-general e político israelense.",
+      "url": "https://pt.wikipedia.org/wiki/Rehavam_Zeevi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Rehavam_Ze%27evi_%2800360101%29.jpg/330px-Rehavam_Ze%27evi_%2800360101%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1989,
+    "text": "O Politburo da Alemanha Oriental vota para remover Erich Honecker de seu cargo de secretário-geral do Partido Socialista Unificado da Alemanha (antecessor histórico do atual A Esquerda).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Politburo",
+      "extract": "Um politburo, também chamado de bureau político e burô político, é o comitê executivo dos partidos comunistas.",
+      "url": "https://pt.wikipedia.org/wiki/Politburo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Execute_346_Politburo_passes.jpg/330px-Execute_346_Politburo_passes.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Alemanha Oriental",
+      "extract": "República Democrática Alemã, comumente chamada de Alemanha Oriental, foi um Estado que existiu entre 1949 e 1990, período em que a parte oriental da Alemanha fazia parte do Bloco Oriental durante a Guerra Fria. Comumente descrito como um Estado comunista, o país descrevia-se como um \"Estado socialista dos trabalhadores e camponeses\". Consistia em território administrado e ocupado por forças soviéticas após o final da Segunda Guerra Mundial — a zona de ocupação soviética do Acordo de Potsdam, delimitada a leste pela linha Oder-Neisse. A zona soviética cercou Berlim Ocidental, mas não a incluiu; como resultado, ela permaneceu fora da jurisdição da RDA.",
+      "url": "https://pt.wikipedia.org/wiki/Alemanha_Oriental",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Flag_of_the_German_Democratic_Republic.svg/langpt-330px-Flag_of_the_German_Democratic_Republic.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1989,
+    "text": "O sismo de 6,9 Mw Loma Prieta sacode a área da Baía de São Francisco, Estados Unidos, matando sessenta e três pessoas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Sismo de Loma Prieta de 1989",
+      "extract": "O Sismo de Loma Prieta de 1989 ocorreu na região da Área da baía de São Francisco, Califórnia, Estados Unidos no dia 17 de Outubro de 1989 às 17h04 na hora local e teve magnitude de 6,9 na escala de magnitude de momento (Mw). O epicentro está localizado a 16 km ao nordeste de Santa Cruz, em uma seção na Falha de Santo André na montanha de Loma Prieta, localizada ao longo das Montanhas Santa Cruz. Teve duração de 8 a 15 segundos a uma profundidade de 19 km. Causou a morte de 63 pessoas e outras 3 757 ficaram feridas. O prejuízo total foi de cerca de US$ 5,6 a 6 bilhões.",
+      "url": "https://pt.wikipedia.org/wiki/Sismo_de_Loma_Prieta_de_1989",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Cypress_structure.jpeg/330px-Cypress_structure.jpeg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Baía de São Francisco",
+      "extract": "A Baía de São Francisco é um estuário raso e fértil que drena cerca de 40% dos cursos de água da Califórnia, que, fluindo através do rio Sacramento e do rio San Joaquin a partir das montanhas da Sierra Nevada, entram no oceano Pacífico. Tecnicamente, ambos os rios desaguam na baía de Suisun, a qual desagua no estreito de Carquinez para se unir ao rio Napa na entrada da baía de São Paulo, a qual conecta-se em sua extremidade sul à Baía de São Francisco, embora todo o grupo de baías interligadas seja muitas vezes citado como \"Baía de São Francisco\".",
+      "url": "https://pt.wikipedia.org/wiki/Ba%C3%ADa_de_S%C3%A3o_Francisco",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bay_Area_by_Sentinel-2%2C_2019-03-11_%28small_version%29.jpg/330px-Bay_Area_by_Sentinel-2%2C_2019-03-11_%28small_version%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1979,
+    "text": "Santa Teresa de Calcutá é agraciada com o Prêmio Nobel da Paz.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Madre Teresa de Calcutá",
+      "extract": "Anjezë Gonxhe Bojaxhiu, M.C., conhecida como Madre Teresa de Calcutá ou Santa Teresa de Calcutá, foi uma religiosa católica de etnia albanesa naturalizada indiana, fundadora da congregação das Missionárias da Caridade, cujo carisma é o serviço aos mais pobres dos pobres por meio da vivência do Evangelho de Jesus Cristo. Em 2015, a congregação fundada por ela contava com mais de 5 mil membros em 139 países. Por seu serviço aos pobres, tornou-se conhecida ainda em vida pelo cognome de \"Santa das Sarjetas\".",
+      "url": "https://pt.wikipedia.org/wiki/Madre_Teresa_de_Calcut%C3%A1",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mother_Teresa_1.jpg/330px-Mother_Teresa_1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1977,
+    "text": "O voo Lufthansa 181 pousa em Mogadíscio. Os reféns restantes são posteriormente resgatados.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Voo Lufthansa 181",
+      "extract": "Voo Lufthansa 181 foi um voo do Boeing 737-200 da empresa aérea alemã Lufthansa entre Palma de Maiorca na Espanha e Frankfurt na Alemanha, sequestrado em 13 de outubro de 1977 por quatro membros da Frente Popular para a Libertação da Palestina (PFLP). A aeronave, conhecida como Landshut, transportava 86 passageiros e cinco tripulantes, e durante cinco dias vagou entre a Europa, o Oriente Médio e a África, enquanto se desenrolavam as negociações, até ser invadida por um comando antiterrorista alemão em Mogadíscio, na Somália, na noite de 17 de outubro, os passageiros libertados ilesos e três dos quatro sequestradores mortos. O sequestro foi feito em apoio às ações do grupo extremista alemão Fração do Exército Vermelho, também conhecido como Grupo Baader-Meinhof e foi o ponto culminante da crise conhecida como Outono Alemão.",
+      "url": "https://pt.wikipedia.org/wiki/Voo_Lufthansa_181",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg/330px-D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "births": [
+   {
+    "year": 1996,
+    "text": "Pedro Novaes, ator e músico brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Pedro Novaes",
+      "extract": "Pedro Pena Novaes, é um ator, músico e modelo brasileiro. É filho dos atores Letícia Spiller e Marcello Novaes.",
+      "url": "https://pt.wikipedia.org/wiki/Pedro_Novaes",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pedro_Novaes.jpg/330px-Pedro_Novaes.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1994,
+    "text": "Pocah, cantora brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Pocah",
+      "extract": "Viviane de Queiroz Pereira, mais conhecida pelo seu nome artístico Pocah e anteriormente como MC Pocahontas, é uma cantora e compositora brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Pocah",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pocah_-_TVZ_2024.png/330px-Pocah_-_TVZ_2024.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1989,
+    "text": "Charles Oliveira, lutador brasileiro de artes marciais mistas.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Charles Oliveira",
+      "extract": "Charles Oliveira da Silva, mais conhecido como Charles do Bronx, é um lutador brasileiro de artes marciais mistas (MMA) e faixa preta de 4º grau de jiu-jitsu brasileiro. Oliveira atualmente compete na divisão peso-leve do Ultimate Fighting Championship (UFC), onde é ex-Campeão Peso Leve do UFC e atual detentor do simbólico Cinturão \"BMF\" do UFC. Em 20 de junho de 2026, ele ocupava a 3ª posição no peso-leve do Meta UFC Rankings e a 15ª posição no ranking peso por peso masculino do UFC.",
+      "url": "https://pt.wikipedia.org/wiki/Charles_Oliveira",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Charles_do_Bronxs_%28cropped%29.jpg/330px-Charles_do_Bronxs_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1988,
+    "text": "Wallyson, futebolista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Wallyson",
+      "extract": "Wallyson Ricardo Maciel Monteiro, é um futebolista brasileiro que atua como atacante. Atualmente, atua pelo ABC.",
+      "url": "https://pt.wikipedia.org/wiki/Wallyson",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Wallyson-ABC.jpg/330px-Wallyson-ABC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1976,
+    "text": "Iranildo, ex-futebolista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Iranildo (futebolista)",
+      "extract": "Iranildo Hermínio Ferreira é um ex-futebolista brasileiro que atuava como lateral ou meia.",
+      "url": "https://pt.wikipedia.org/wiki/Iranildo_(futebolista)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Iranildo_herminio_ferreira.jpg/330px-Iranildo_herminio_ferreira.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1974,
+    "text": "Bárbara Paz, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bárbara Paz",
+      "extract": "Bárbara Raquel Paz é uma atriz, diretora e produtora brasileira. Iniciou sua carreira de atriz no teatro, e tornou-se mais conhecida por seus papéis como mulheres complexas e emocionalmente instáveis na televisão. Paz é ganhadora de vários prêmios, incluindo quatro Grandes Otelo, dois Prêmios Guarani e um Kikito do Festival de Gramado, além de ter recebido indicações para um APCA, dois Prêmios Qualidade Brasil, um APTR e um Prêmio Shell.",
+      "url": "https://pt.wikipedia.org/wiki/B%C3%A1rbara_Paz",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/BARBARA_PREMIO_%28cropped%29.jpg/330px-BARBARA_PREMIO_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1966,
+    "text": "Mário Antônio da Silva, sacerdote católico brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Mário Antônio da Silva",
+      "extract": "Mário Antônio da Silva é um prelado brasileiro da Igreja Católica. É o atual arcebispo de Aparecida.",
+      "url": "https://pt.wikipedia.org/wiki/M%C3%A1rio_Ant%C3%B4nio_da_Silva",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Dom_M%C3%A1rio_Ant%C3%B4nio_da_Silva.jpg/330px-Dom_M%C3%A1rio_Ant%C3%B4nio_da_Silva.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1954,
+    "text": "Fafy Siqueira, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Fafy Siqueira",
+      "extract": "Fafy Siqueira, nome artístico de Fátima de Figueiredo, é uma atriz, humorista, imitadora, cantora, compositora e produtora brasileira. É conhecida do grande público pela sua versatilidade na atuação em diferentes áreas, como teatro, cinema e televisão. É mais conhecida por personagens marcantes de comédia em diversos programas humorísticos como Escolinha do Professor Raimundo e Zorra Total, Fafy teve seu talento reconhecido em diversas premiações. Também é reconhecida nacionalmente por participar de novelas, como Hipertensão, Mandala, Quem É Você?, Zazá, Cobras & Lagartos e Sangue Bom.",
+      "url": "https://pt.wikipedia.org/wiki/Fafy_Siqueira",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Fafy_Siqueira_02.jpg/330px-Fafy_Siqueira_02.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1947,
+    "text": "Nuno Leal Maia, ator brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Nuno Leal Maia",
+      "extract": "Nuno Leal Maia é um ator e treinador de futebol brasileiro. Graduado em artes cênicas na Escola de Comunicação e Artes da Universidade de São Paulo, seu primeiro trabalho foi em 1973, participando dos dois longas Anjo Loiro e A Virgem; contudo, foi no filme Ato de Violência, no qual viveu um presidiário que esquartejava mulheres, lhe garantiu o Prêmio Air France de Melhor Ator. Por outro lado, sua estreia na televisão deu-se início em 1976, interpretando Acioli na telenovela Estúpido Cupido; mas a consagração só veio em 1984, como Bertazzo em Vereda Tropical, sendo eleito Melhor Ator pelo Troféu APCA.",
+      "url": "https://pt.wikipedia.org/wiki/Nuno_Leal_Maia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Nuno_Leal_Maia_%28cropped%29.jpg/330px-Nuno_Leal_Maia_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1947,
+    "text": "Valdir Espinosa, futebolista e treinador de futebol brasileiro (m. 2020).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Valdir Espinosa",
+      "extract": "Valdir Atahualpa Ramires Espinosa foi um treinador e futebolista brasileiro que atuava como lateral-direito.",
+      "url": "https://pt.wikipedia.org/wiki/Valdir_Espinosa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/9/96/Valdir_Espinosa.jpg/330px-Valdir_Espinosa.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2020",
+      "extract": "2020 foi um ano bissexto do século XXI que começou numa quarta-feira, segundo o calendário gregoriano. As suas letras dominicais foram ED. A terça-feira de Carnaval ocorreu a 25 de fevereiro e o domingo de Páscoa a 12 de abril. Segundo o horóscopo chinês, foi o ano do Rato, começando a 25 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2020",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/AnoED.jpg/330px-AnoED.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1947,
+    "text": "Luís Carlos Galter, futebolista brasileiro (m. 2025).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Luís Carlos Galter",
+      "extract": "Luís Carlos Galter, foi um futebolista brasileiro. Atuava como zagueiro e se consagrou no Corinthians onde nunca foi campeão.",
+      "url": "https://pt.wikipedia.org/wiki/Lu%C3%ADs_Carlos_Galter",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Lu%C3%ADs_Carlos_G%C3%A1lter.png/330px-Lu%C3%ADs_Carlos_G%C3%A1lter.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2025",
+      "extract": "2025 foi um ano comum do século XXI que começou numa quarta-feira, segundo o calendário gregoriano. A sua letra dominical foi E. A terça-feira de Carnaval ocorreu a 4 de março e o domingo de Páscoa a 20 de abril. Segundo o horóscopo chinês, foi o ano da Serpente, começando a 29 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2025",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/AnoE.jpg/330px-AnoE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1940,
+    "text": "Castrinho, ator e humorista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Castrinho",
+      "extract": "Geraldo Freire de Castro Filho, mais conhecido como Castrinho, é um ator, humorista, cantor e político brasileiro. Ao longo de uma carreira com mais de seis décadas, ficou conhecido por seus trabalhos na comédia e parcerias com grandes nomes do humor como Chico Anysio. Trabalhou nas principais emissoras do país, como Rede Globo, TV Tupi, TV Excelsior e Record.",
+      "url": "https://pt.wikipedia.org/wiki/Castrinho",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/c/c4/Castrinho.png/330px-Castrinho.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1931,
+    "text": "José Alencar, político e empresário brasileiro (m. 2011).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "José Alencar",
+      "extract": "José Alencar Gomes da Silva foi um político e empresário brasileiro, filiado ao Partido Republicano Brasileiro (PRB). Entre 1 de janeiro de 2003 e 1 de janeiro de 2011 atuou como o 23.° vice-presidente do Brasil.",
+      "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Alencar",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jose_alencar_23_out_2007.jpg/330px-Jose_alencar_23_out_2007.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2011",
+      "extract": "2011 foi um ano comum do século XXI que começou num sábado, segundo o calendário gregoriano. A sua letra dominical foi B. A terça-feira de Carnaval ocorreu a 8 de março e o domingo de Páscoa a 24 de abril. Segundo o horóscopo chinês, foi o ano do Coelho, começando a 3 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2011",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/AnoB.jpg/330px-AnoB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1922,
+    "text": "Luiz Bonfá, músico brasileiro (m. 2001).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Luiz Bonfá",
+      "extract": "Luiz Floriano Bonfá foi um cantor, violonista e compositor brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Luiz_Bonf%C3%A1",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/LB_PARIS.jpg/330px-LB_PARIS.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2001",
+      "extract": "2001 foi um ano comum do século XXI que começou numa segunda-feira, segundo o calendário gregoriano. A sua letra dominical foi G. A terça-feira de Carnaval ocorreu a 27 de fevereiro e o domingo de Páscoa a 15 de abril. Segundo o horóscopo chinês, foi o ano da Serpente, começando a 24 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2001",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/AnoG.jpg/330px-AnoG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1847,
+    "text": "Chiquinha Gonzaga, compositora brasileira (m. 1935).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Chiquinha Gonzaga",
+      "extract": "Francisca Edviges Neves \"Chiquinha\" Gonzaga, foi uma compositora, instrumentista, maestrina e abolicionista brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Chiquinha_Gonzaga",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Chiquinha_6a.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1935",
+      "extract": "1935 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, a sua letra dominical foi F, começou em uma terça-feira e também terminou em uma terça-feira. A terça-feira de Carnaval ocorreu a 5 de março e o domingo de Páscoa a 21 de abril. Segundo o horóscopo chinês, foi o ano do Porco, começando a 4 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1935",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/AnoF.jpg/330px-AnoF.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "deaths": [
+   {
+    "year": 2019,
+    "text": "Maurício Sherman, ator e diretor brasileiro (n. 1931).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Maurício Sherman",
+      "extract": "Maurício Sherman Nizenbaum foi um produtor, ator, dublador, encenador e diretor de televisão brasileiro. Ao longo de sete décadas, trabalhou na TV Globo, dirigindo e produzindo uma série de programas e shows humorísticos, entre eles Balança mas Não Cai, Os Trapalhões e Zorra Total.",
+      "url": "https://pt.wikipedia.org/wiki/Maur%C3%ADcio_Sherman",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Maur%C3%ADcio_Sherman.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1931",
+      "extract": "1931 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi D, teve início a uma quinta-feira e terminou também a uma quinta-feira. Segundo o horóscopo chinês, foi o ano da Cabra, começando a 17 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1931",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/AnoD.jpg/330px-AnoD.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2006,
+    "text": "Sandra Regina Machado, política brasileira (n. 1964).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Sandra Regina Machado",
+      "extract": "Sandra Regina Machado Arantes do Nascimento Felinto foi uma política brasileira de Santos, São Paulo.",
+      "url": "https://pt.wikipedia.org/wiki/Sandra_Regina_Machado",
+      "thumb": "https://upload.wikimedia.org/wikipedia/pt/6/6e/Sandra_Arantes_do_Nascimento.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1964",
+      "extract": "1964 foi um ano bissexto do século XX que começou numa quarta-feira, segundo o calendário gregoriano. As suas letras dominicais foram ED. A terça-feira de Carnaval ocorreu a 11 de fevereiro e o domingo de Páscoa a 29 de março. Segundo o horóscopo chinês, foi o ano do Dragão, começando a 13 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1964",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/AnoED.jpg/330px-AnoED.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2002,
+    "text": "Yara Côrtes, atriz brasileira (n. 1921).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Yara Cortes",
+      "extract": "Odete Cipriano Serpa, mais conhecida como Yara Cortes, foi uma atriz brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Yara_Cortes",
+      "thumb": "https://upload.wikimedia.org/wikipedia/pt/c/c1/Yara_cortes.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1921",
+      "extract": "1921 foi um ano comum do século XX que começou num sábado, segundo o calendário gregoriano. A sua letra dominical foi B. A terça-feira de Carnaval ocorreu a 8 de fevereiro e o domingo de Páscoa a 27 de março. Segundo o horóscopo chinês, foi o ano do Galo, começando a 8 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1921",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/AnoB.jpg/330px-AnoB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2000,
+    "text": "João Agripino da Costa Doria Neto, publicitário, psicólogo, advogado e político brasileiro (n. 1919).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "João Doria Neto",
+      "extract": "João Agripino da Costa Doria Neto foi um publicitário, psicólogo, advogado e deputado federal brasileiro. Bacharel em direito, era filiado ao Partido Democrata Cristão (PDC). Também ficou conhecido por ter importado o Dia dos Namorados pro Brasil. É pai do ex-governador de São Paulo, João Doria Junior.",
+      "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Doria_Neto",
+      "thumb": "https://upload.wikimedia.org/wikipedia/pt/8/8b/Jo%C3%A3o_Agripino_da_Costa_Doria_Neto.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1919",
+      "extract": "1919 foi um ano comum do século XX que começou numa quarta-feira, segundo o calendário gregoriano. A sua letra dominical foi E. A terça-feira de Carnaval ocorreu a 4 de março e o domingo de Páscoa a 20 de abril. Segundo o horóscopo chinês, foi o ano da Cabra, começando a 1 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1919",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Map_of_Europe_in_01-01-1919.png/330px-Map_of_Europe_in_01-01-1919.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1999,
+    "text": "Hilton Gomes, jornalista brasileiro (n. 1924).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Hilton Gomes",
+      "extract": "Hilton Gomes de Sousa foi um jornalista brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Hilton_Gomes",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Hilton_Gomes%2C_sem_data.tif/lossy-page1-330px-Hilton_Gomes%2C_sem_data.tif.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1924",
+      "extract": "1924 foi um ano bissexto do século XX que começou numa terça-feira, segundo o calendário gregoriano. As suas letras dominicais foram FE. A terça-feira de Carnaval ocorreu a 4 de março e o domingo de Páscoa a 20 de abril. Segundo o horóscopo chinês, foi o ano do Rato, começando a 5 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1924",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AnoFE.jpg/330px-AnoFE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2007,
+    "text": "Francisco Egydio, cantor brasileiro (n. 1927).",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Francisco Egydio",
+      "extract": "Francisco Egydio foi um cantor brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Francisco_Egydio",
+      "thumb": null
+     },
+     {
+      "title": "1927",
+      "extract": "1927 foi um ano comum do século XX do calendário gregoriano, da Era de Cristo, e a sua letra dominical foi B, teve início a um sábado e terminou também a um sábado.",
+      "url": "https://pt.wikipedia.org/wiki/1927",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/AnoB.jpg/330px-AnoB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "text": "Tomiichi Murayama, político japonês (n. 1924).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Tomiichi Murayama",
+      "extract": "Tomiichi Murayama foi um político japonês que serviu como o Primeiro-ministro do Japão de 29 de junho de 1994 a 11 de janeiro de 1996. Ele liderou o Partido Socialista Japonês e foi responsável por mudar seu nome para o Partido Social Democrata do Japão em 1996. Ao se tornar primeiro-ministro, ele foi o primeiro líder socialista do Japão em quase cinquenta anos. Ele é mais lembrado hoje por seu discurso \"Por ocasião do 50.º aniversário do fim da guerra\", no qual ele se desculpou publicamente pelo domínio colonial e agressão do Japão. Murayama foi o Primeiro-ministro japonês vivo mais velho desde a morte de Yasuhiro Nakasone em 2019, até a sua própria morte. Com 101 anos e 228 dias, ele foi o segundo Primeiro-ministro mais longevo da história do Japão, tendo ultrapassado Nakasone que morreu aos 101 anos e 186 dias, e sendo ultrapassado por Naruhiko Higashikuni, que viveu até 102 anos e 48 dias.",
+      "url": "https://pt.wikipedia.org/wiki/Tomiichi_Murayama",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Tomiichi_Murayama_cropped_2_Tomiichi_Murayama_19940630.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1924",
+      "extract": "1924 foi um ano bissexto do século XX que começou numa terça-feira, segundo o calendário gregoriano. As suas letras dominicais foram FE. A terça-feira de Carnaval ocorreu a 4 de março e o domingo de Páscoa a 20 de abril. Segundo o horóscopo chinês, foi o ano do Rato, começando a 5 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1924",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AnoFE.jpg/330px-AnoFE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2024,
+    "text": "Mitzi Gaynor, atriz estadunidense (n. 1931).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Mitzi Gaynor",
+      "extract": "Mitzi Gaynor foi uma atriz, cantora e dançarina norte-americana. Gaynor recebeu o prêmio NATAS Emmy Award for Outstanding Entertainment Program/Special em 2010 por sua participação no documentário musical Mitzi Gaynor: Razzle Dazzle! The Special Years e outras homenagens pela sua carreira artística.",
+      "url": "https://pt.wikipedia.org/wiki/Mitzi_Gaynor",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mitzi_Gaynor_%22Mitzi_Zings_Into_Spring%22_%281977_CBS_press_photo%29.jpg/330px-Mitzi_Gaynor_%22Mitzi_Zings_Into_Spring%22_%281977_CBS_press_photo%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1931",
+      "extract": "1931 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi D, teve início a uma quinta-feira e terminou também a uma quinta-feira. Segundo o horóscopo chinês, foi o ano da Cabra, começando a 17 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1931",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/AnoD.jpg/330px-AnoD.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "holidays": [
+   {
+    "year": null,
+    "text": "Dia da Música Popular Brasileira",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "MPB",
+      "extract": "MPB, sigla derivada da expressão Música Popular Brasileira, é um gênero musical surgido no Brasil em meados da década de 1960. A MPB surgiu a partir de 1966 na cidade do Rio de Janeiro com a segunda geração da bossa nova, mas com uma forte influência do folclore brasileiro que já vinha desde 1932.",
+      "url": "https://pt.wikipedia.org/wiki/MPB",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Milton_Nascimento.jpg/330px-Milton_Nascimento.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia da Indústria Aeronáutica Brasileira",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Aeronáutica",
+      "extract": "Aeronáutica é a ciência envolvida no estudo, projeto, fabricação, operação e manutenção de máquinas capazes de sustentar voo atmosférico.",
+      "url": "https://pt.wikipedia.org/wiki/Aeron%C3%A1utica",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/An-225_Mriya.jpg/330px-An-225_Mriya.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário do município de Piraí, Rio de Janeiro",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Piraí",
+      "extract": "Piraí é um município localizado na região do Vale do Paraíba Fluminense, também conhecida como Médio Paraíba, na região Sul Fluminense do estado do Rio de Janeiro, Brasil. Situado a aproximadamente 89 km da capital estadual, o município possuía uma população de 27.474 habitantes, conforme o Censo Demográfico de 2022.",
+      "url": "https://pt.wikipedia.org/wiki/Pira%C3%AD",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Prefeitura_pirai.JPG/330px-Prefeitura_pirai.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Rio de Janeiro (estado)",
+      "extract": "Rio de Janeiro é uma das 27 unidades federativas do Brasil. Encontra-se situado a sudeste da Região Sudeste do país e possui divisas, ao norte e noroeste, com Minas Gerais; a nordeste, com o Espírito Santo; a leste e ao sul, com o Oceano Atlântico e a sudoeste, com São Paulo. Tem uma superfície de 43 750,425 km², equivalente à da Dinamarca, e abriga uma população de mais de 16 milhões de pessoas, correspondente à do Camboja. Os naturais do estado do Rio de Janeiro são chamados de fluminenses. A cidade do Rio de Janeiro é sua capital.",
+      "url": "https://pt.wikipedia.org/wiki/Rio_de_Janeiro_(estado)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bandeira_do_estado_do_Rio_de_Janeiro.svg/langpt-330px-Bandeira_do_estado_do_Rio_de_Janeiro.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Internacional para a Erradicação da Pobreza",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Dia Internacional para a Erradicação da Pobreza",
+      "extract": "Dia Internacional para a Erradicação da Pobreza é uma celebração internacional comemorada todos os anos em 17 de outubro em todo o mundo. A primeira comemoração do evento ocorreu em Paris, França, em 1987, quando 100 000 pessoas se reuniram na Praça dos Direitos Humanos e Liberdades em Trocadéro para homenagear as vítimas da pobreza, fome, violência e medo na inauguração de uma pedra comemorativa do Padre Joseph Wresinski, fundador do Movimento Internacional ATD Quarto Mundo. Em 1992, quatro anos após a morte de Wresinski, a Organização das Nações Unidas designaram oficialmente 17 de outubro como o Dia Internacional para a Erradicação da Pobreza.",
+      "url": "https://pt.wikipedia.org/wiki/Dia_Internacional_para_a_Erradica%C3%A7%C3%A3o_da_Pobreza",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Denkmal_Journ%C3%A9e_nationale_de_la_mis%C3%A8re_-_ADT_%28Libourne%29.jpg/330px-Denkmal_Journ%C3%A9e_nationale_de_la_mis%C3%A8re_-_ADT_%28Libourne%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Nacional da Vacinação",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Vacinação",
+      "extract": "Vacinação é a administração de uma vacina. As vacinas protegem o corpo de doenças infecto-contagiosas ou ajudam no tratamento contra essas doenças. Uma vacina é uma substância antigénica que estimula o sistema imunitário a desenvolver imunidade adquirida a determinado patógeno. Essa imunização previne ou atenua os efeitos de uma eventual infeção por esse patógeno. Quando uma grande percentagem de uma população é vacinada, desenvolve-se imunidade de grupo. A vacinação é o método mais eficaz na prevenção de doenças infecciosas, salvando milhões de vidas em cada ano. A sua eficácia e segurança encontra-se amplamente estudada e comprovada.",
+      "url": "https://pt.wikipedia.org/wiki/Vacina%C3%A7%C3%A3o",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vaccination-polio-india.jpg/330px-Vaccination-polio-india.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Nacional do Profissional de Propaganda",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Propaganda",
+      "extract": "Propaganda é uma forma de comunicação de massa usada principalmente para influenciar o público e persuadi-lo a promover uma agenda. A propaganda pode não ser objetiva e muitas vezes apresenta fatos seletivamente para incentivar uma percepção específica, ou usa linguagem tendenciosa para produzir uma resposta emocional em vez de racional à informação apresentada. A propaganda pode ser encontrada em uma ampla variedade de contextos diferentes.",
+      "url": "https://pt.wikipedia.org/wiki/Propaganda",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/I_Want_You_for_U.S._Army_by_James_Montgomery_Flagg.jpg/330px-I_Want_You_for_U.S._Army_by_James_Montgomery_Flagg.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia da Agricultura",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Agricultura",
+      "extract": "Agricultura é a prática de cultivar plantas e criar gado. Foi o principal desenvolvimento na ascensão da civilização humana sedentária, por meio da qual o uso de espécies domesticadas criou excedentes de alimentos que permitiram às pessoas viver nas cidades. A história da agricultura começou há milhares de anos. Depois de coletar grãos silvestres por pelo menos 105 mil anos, os primeiros agricultores começaram a plantá-los há cerca de 11,5 mil anos. Animais como porcos, ovelhas e bois foram domesticados há mais de 10 mil anos. As plantas foram cultivadas independentemente em pelo menos onze regiões do mundo. Desde o século XX, no entanto, a agricultura industrial baseada na monocultura em grande escala passou a dominar a produção agrícola, embora cerca de 2 bilhões de pessoas ainda dependiam da agricultura de subsistência.",
+      "url": "https://pt.wikipedia.org/wiki/Agricultura",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Maler_der_Grabkammer_des_Sennudem_001.jpg/330px-Maler_der_Grabkammer_des_Sennudem_001.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia do Eletricista",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Eletricista",
+      "extract": "Eletricista  é o profissional que atua na implementação e manutenção de instalações elétricas.",
+      "url": "https://pt.wikipedia.org/wiki/Eletricista",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Eletricistas.JPG/330px-Eletricistas.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "mostRead": [],
+  "imageOfDay": {
+   "title": "File:Purple beautyberry, October 2015 - Stacking.jpg",
+   "description": "Bagas roxas de Callicarpa dichotoma, Parque Daisen, Sakai, província de Osaka, Japão. Técnica do empilhamento de foco (focus stacking) de 4 imagens.",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Purple_beautyberry%2C_October_2015_-_Stacking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "artist": "Laitche",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Purple_beautyberry,_October_2015_-_Stacking.jpg"
+  }
+ },
+ "numbers": {
+  "fx": [
+   {
+    "code": "USD",
+    "name": "Dólar Americano",
+    "bid": 5.0627,
+    "change": -0.692429,
+    "at": "2026-10-16 18:01:12"
+   },
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "bid": 5.7041,
+    "change": -0.195967,
+    "at": "2026-10-16 18:09:29"
+   },
+   {
+    "code": "BTC",
+    "name": "Bitcoin",
+    "bid": 414513,
+    "change": -0.031,
+    "at": "2026-10-17 12:09:30"
+   }
+  ],
+  "selic": {
+   "value": 13.75,
+   "date": "04/11/2026"
+  },
+  "weather": [
+   {
+    "city": "São Paulo",
+    "max": 21.7,
+    "min": 15.6,
+    "rain": 100,
+    "sky": "pancadas"
+   },
+   {
+    "city": "Rio de Janeiro",
+    "max": 23.6,
+    "min": 20.6,
+    "rain": 99,
+    "sky": "trovoadas"
+   },
+   {
+    "city": "Brasília",
+    "max": 29.3,
+    "min": 19.4,
+    "rain": 87,
+    "sky": "garoa"
+   },
+   {
+    "city": "Salvador",
+    "max": 32.1,
+    "min": 25.2,
+    "rain": 6,
+    "sky": "nublado"
+   },
+   {
+    "city": "Manaus",
+    "max": 36,
+    "min": 28.5,
+    "rain": 71,
+    "sky": "garoa"
+   },
+   {
+    "city": "Porto Alegre",
+    "max": 20,
+    "min": 12.7,
+    "rain": 70,
+    "sky": "garoa"
+   }
+  ]
+ }
+}

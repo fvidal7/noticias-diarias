@@ -1,0 +1,1437 @@
+{
+ "engine": "chatterbox",
+ "voice": "assets/voices/locutor.wav",
+ "rate": 1,
+ "lines": {
+  "s00l0": {
+   "start": 0.55,
+   "end": 4.9404,
+   "words": [
+    {
+     "text": "Lula",
+     "start": 0.69,
+     "end": 0.871,
+     "score": 0.98
+    },
+    {
+     "text": "cobrou",
+     "start": 0.931,
+     "end": 1.151,
+     "score": 0.99
+    },
+    {
+     "text": "respeito,",
+     "start": 1.212,
+     "end": 1.713,
+     "score": 0.95
+    },
+    {
+     "text": "e",
+     "start": 1.873,
+     "end": 1.893,
+     "score": 1
+    },
+    {
+     "text": "Flávio",
+     "start": 2.013,
+     "end": 2.314,
+     "score": 1
+    },
+    {
+     "text": "recuou.",
+     "start": 2.374,
+     "end": 2.735,
+     "score": 1
+    },
+    {
+     "text": "O",
+     "start": 3.096,
+     "end": 3.116,
+     "score": 0.01
+    },
+    {
+     "text": "último",
+     "start": 3.176,
+     "end": 3.397,
+     "score": 0.95
+    },
+    {
+     "text": "debate,",
+     "start": 3.417,
+     "end": 3.778,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 3.918,
+     "end": 3.978,
+     "score": 1
+    },
+    {
+     "text": "cinco",
+     "start": 4.038,
+     "end": 4.239,
+     "score": 1
+    },
+    {
+     "text": "recortes.",
+     "start": 4.299,
+     "end": 4.9,
+     "score": 0.88
+    }
+   ]
+  },
+  "s01l0": {
+   "start": 5.5604,
+   "end": 8.9037,
+   "words": [
+    {
+     "text": "Flávio",
+     "start": 5.6814,
+     "end": 6.0234,
+     "score": 0.5
+    },
+    {
+     "text": "disse",
+     "start": 6.0844,
+     "end": 6.2854,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 6.3454,
+     "end": 6.4264,
+     "score": 1
+    },
+    {
+     "text": "Lula",
+     "start": 6.4864,
+     "end": 6.6484,
+     "score": 0.88
+    },
+    {
+     "text": "dá",
+     "start": 6.7284,
+     "end": 6.7894,
+     "score": 0.79
+    },
+    {
+     "text": "com",
+     "start": 6.9094,
+     "end": 7.0104,
+     "score": 1
+    },
+    {
+     "text": "uma",
+     "start": 7.0914,
+     "end": 7.2124,
+     "score": 1
+    },
+    {
+     "text": "mão",
+     "start": 7.2724,
+     "end": 7.3934,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 7.6954,
+     "end": 7.7154,
+     "score": 1
+    },
+    {
+     "text": "tira",
+     "start": 7.8164,
+     "end": 8.0174,
+     "score": 1
+    },
+    {
+     "text": "com",
+     "start": 8.0784,
+     "end": 8.1584,
+     "score": 1
+    },
+    {
+     "text": "os",
+     "start": 8.1984,
+     "end": 8.2594,
+     "score": 1
+    },
+    {
+     "text": "nove",
+     "start": 8.2994,
+     "end": 8.4604,
+     "score": 1
+    },
+    {
+     "text": "dedos.",
+     "start": 8.5414,
+     "end": 8.9034,
+     "score": 0.83
+    }
+   ]
+  },
+  "s01l1": {
+   "start": 9.1237,
+   "end": 14.1596,
+   "words": [
+    {
+     "text": "Lula,",
+     "start": 9.2037,
+     "end": 9.4447,
+     "score": 0.99
+    },
+    {
+     "text": "que",
+     "start": 9.7857,
+     "end": 9.8457,
+     "score": 1
+    },
+    {
+     "text": "perdeu",
+     "start": 9.9057,
+     "end": 10.1667,
+     "score": 0.98
+    },
+    {
+     "text": "o",
+     "start": 10.1867,
+     "end": 10.2067,
+     "score": 1
+    },
+    {
+     "text": "dedo",
+     "start": 10.2877,
+     "end": 10.4677,
+     "score": 1
+    },
+    {
+     "text": "numa",
+     "start": 10.5277,
+     "end": 10.6687,
+     "score": 0.98
+    },
+    {
+     "text": "prensa",
+     "start": 10.7687,
+     "end": 11.0297,
+     "score": 1
+    },
+    {
+     "text": "quando",
+     "start": 11.0897,
+     "end": 11.2507,
+     "score": 1
+    },
+    {
+     "text": "era",
+     "start": 11.2907,
+     "end": 11.3507,
+     "score": 1
+    },
+    {
+     "text": "metalúrgico,",
+     "start": 11.4107,
+     "end": 12.0327,
+     "score": 0.82
+    },
+    {
+     "text": "respondeu",
+     "start": 12.2337,
+     "end": 12.5547,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 12.5947,
+     "end": 12.6747,
+     "score": 0.98
+    },
+    {
+     "text": "Flávio",
+     "start": 12.7757,
+     "end": 13.0967,
+     "score": 0.71
+    },
+    {
+     "text": "nunca",
+     "start": 13.1367,
+     "end": 13.3167,
+     "score": 0.99
+    },
+    {
+     "text": "trabalhou",
+     "start": 13.3567,
+     "end": 13.6977,
+     "score": 0.96
+    },
+    {
+     "text": "na",
+     "start": 13.7187,
+     "end": 13.7787,
+     "score": 1
+    },
+    {
+     "text": "vida.",
+     "start": 13.8587,
+     "end": 14.0597,
+     "score": 1
+    }
+   ]
+  },
+  "s01l2": {
+   "start": 14.3796,
+   "end": 17.0332,
+   "words": [
+    {
+     "text": "No",
+     "start": 14.4806,
+     "end": 14.5606,
+     "score": 1
+    },
+    {
+     "text": "bloco",
+     "start": 14.6606,
+     "end": 14.9026,
+     "score": 1
+    },
+    {
+     "text": "seguinte,",
+     "start": 14.9826,
+     "end": 15.3846,
+     "score": 0.99
+    },
+    {
+     "text": "Flávio",
+     "start": 15.6866,
+     "end": 15.9476,
+     "score": 0.41
+    },
+    {
+     "text": "pediu",
+     "start": 16.0276,
+     "end": 16.2896,
+     "score": 1
+    },
+    {
+     "text": "desculpas.",
+     "start": 16.3296,
+     "end": 16.9726,
+     "score": 1
+    }
+   ]
+  },
+  "s02l0": {
+   "start": 18.0496,
+   "end": 24.5544,
+   "words": [
+    {
+     "text": "Lula",
+     "start": 18.1296,
+     "end": 18.3306,
+     "score": 0.98
+    },
+    {
+     "text": "perguntou",
+     "start": 18.3906,
+     "end": 18.7326,
+     "score": 1
+    },
+    {
+     "text": "por",
+     "start": 18.7926,
+     "end": 18.8926,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 18.9126,
+     "end": 19.0136,
+     "score": 0.97
+    },
+    {
+     "text": "Flávio",
+     "start": 19.1136,
+     "end": 19.3746,
+     "score": 0.58
+    },
+    {
+     "text": "defendeu",
+     "start": 19.4146,
+     "end": 19.7356,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 19.7766,
+     "end": 19.7966,
+     "score": 1
+    },
+    {
+     "text": "policial",
+     "start": 19.8366,
+     "end": 20.1576,
+     "score": 0.99
+    },
+    {
+     "text": "acusado",
+     "start": 20.1976,
+     "end": 20.5596,
+     "score": 0.98
+    },
+    {
+     "text": "de",
+     "start": 20.5996,
+     "end": 20.6596,
+     "score": 1
+    },
+    {
+     "text": "matar",
+     "start": 20.6996,
+     "end": 20.9406,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 20.9806,
+     "end": 21.0006,
+     "score": 1
+    },
+    {
+     "text": "menina",
+     "start": 21.0406,
+     "end": 21.3226,
+     "score": 1
+    },
+    {
+     "text": "Ana",
+     "start": 21.5426,
+     "end": 21.6636,
+     "score": 1
+    },
+    {
+     "text": "Clara,",
+     "start": 21.7436,
+     "end": 21.9846,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 22.1456,
+     "end": 22.2056,
+     "score": 0.96
+    },
+    {
+     "text": "5",
+     "start": 22.2856,
+     "end": 22.5066,
+     "score": 1
+    },
+    {
+     "text": "anos.",
+     "start": 22.5666,
+     "end": 22.8676,
+     "score": 1
+    },
+    {
+     "text": "A",
+     "start": 23.1496,
+     "end": 23.1696,
+     "score": 1
+    },
+    {
+     "text": "mãe",
+     "start": 23.2096,
+     "end": 23.3296,
+     "score": 1
+    },
+    {
+     "text": "dela",
+     "start": 23.3896,
+     "end": 23.5906,
+     "score": 1
+    },
+    {
+     "text": "estava",
+     "start": 23.6506,
+     "end": 23.8716,
+     "score": 1
+    },
+    {
+     "text": "na",
+     "start": 23.8916,
+     "end": 23.9526,
+     "score": 0.97
+    },
+    {
+     "text": "plateia.",
+     "start": 24.0126,
+     "end": 24.4336,
+     "score": 0.88
+    }
+   ]
+  },
+  "s02l1": {
+   "start": 24.7744,
+   "end": 30.8482,
+   "words": [
+    {
+     "text": "Flávio",
+     "start": 24.8744,
+     "end": 25.2154,
+     "score": 0.87
+    },
+    {
+     "text": "disse",
+     "start": 25.2754,
+     "end": 25.4964,
+     "score": 0.98
+    },
+    {
+     "text": "que",
+     "start": 25.5164,
+     "end": 25.5964,
+     "score": 1
+    },
+    {
+     "text": "acredita",
+     "start": 25.6364,
+     "end": 26.0374,
+     "score": 1
+    },
+    {
+     "text": "na",
+     "start": 26.0974,
+     "end": 26.1574,
+     "score": 1
+    },
+    {
+     "text": "inocência",
+     "start": 26.1974,
+     "end": 26.6184,
+     "score": 0.99
+    },
+    {
+     "text": "do",
+     "start": 26.6584,
+     "end": 26.6984,
+     "score": 1
+    },
+    {
+     "text": "policial,",
+     "start": 26.7794,
+     "end": 27.2604,
+     "score": 0.99
+    },
+    {
+     "text": "e",
+     "start": 27.6204,
+     "end": 27.6404,
+     "score": 1
+    },
+    {
+     "text": "Lula",
+     "start": 27.7414,
+     "end": 27.9414,
+     "score": 1
+    },
+    {
+     "text": "lembrou",
+     "start": 28.0014,
+     "end": 28.2624,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 28.3024,
+     "end": 28.3624,
+     "score": 0.8
+    },
+    {
+     "text": "medalha",
+     "start": 28.3824,
+     "end": 28.7234,
+     "score": 0.57
+    },
+    {
+     "text": "que",
+     "start": 28.7834,
+     "end": 28.8634,
+     "score": 1
+    },
+    {
+     "text": "ele",
+     "start": 28.8834,
+     "end": 28.9844,
+     "score": 1
+    },
+    {
+     "text": "deu",
+     "start": 29.0844,
+     "end": 29.2244,
+     "score": 1
+    },
+    {
+     "text": "ao",
+     "start": 29.2844,
+     "end": 29.3244,
+     "score": 1
+    },
+    {
+     "text": "miliciano",
+     "start": 29.3644,
+     "end": 29.8254,
+     "score": 0.87
+    },
+    {
+     "text": "Adriano",
+     "start": 29.8664,
+     "end": 30.1264,
+     "score": 0.91
+    },
+    {
+     "text": "da",
+     "start": 30.1864,
+     "end": 30.2464,
+     "score": 1
+    },
+    {
+     "text": "Nóbrega.",
+     "start": 30.3274,
+     "end": 30.7274,
+     "score": 0.86
+    }
+   ]
+  },
+  "s03l0": {
+   "start": 31.4682,
+   "end": 35.9875,
+   "words": [
+    {
+     "text": "Lula",
+     "start": 31.5682,
+     "end": 31.8302,
+     "score": 1
+    },
+    {
+     "text": "cobrou",
+     "start": 31.9102,
+     "end": 32.1912,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 32.2312,
+     "end": 32.2512,
+     "score": 1
+    },
+    {
+     "text": "voto",
+     "start": 32.3122,
+     "end": 32.5332,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 32.5732,
+     "end": 32.6332,
+     "score": 1
+    },
+    {
+     "text": "Flávio",
+     "start": 32.7542,
+     "end": 33.0352,
+     "score": 0.67
+    },
+    {
+     "text": "contra",
+     "start": 33.0952,
+     "end": 33.2962,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 33.3362,
+     "end": 33.3562,
+     "score": 1
+    },
+    {
+     "text": "licença-maternidade",
+     "start": 33.3762,
+     "end": 34.2802,
+     "score": 0.9
+    },
+    {
+     "text": "de",
+     "start": 34.3602,
+     "end": 34.4212,
+     "score": 1
+    },
+    {
+     "text": "seis",
+     "start": 34.5012,
+     "end": 34.7022,
+     "score": 0.99
+    },
+    {
+     "text": "meses,",
+     "start": 34.7622,
+     "end": 35.1842,
+     "score": 1
+    },
+    {
+     "text": "no",
+     "start": 35.5052,
+     "end": 35.5662,
+     "score": 1
+    },
+    {
+     "text": "Rio.",
+     "start": 35.6662,
+     "end": 35.8872,
+     "score": 0.96
+    }
+   ]
+  },
+  "s03l1": {
+   "start": 36.2075,
+   "end": 40.764,
+   "words": [
+    {
+     "text": "Flávio",
+     "start": 36.3485,
+     "end": 36.6495,
+     "score": 0.99
+    },
+    {
+     "text": "admitiu",
+     "start": 36.6695,
+     "end": 37.0705,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 37.1105,
+     "end": 37.1915,
+     "score": 0.91
+    },
+    {
+     "text": "errou,",
+     "start": 37.2315,
+     "end": 37.5125,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 37.8135,
+     "end": 37.8335,
+     "score": 1
+    },
+    {
+     "text": "Lula",
+     "start": 37.9135,
+     "end": 38.1145,
+     "score": 1
+    },
+    {
+     "text": "lembrou:",
+     "start": 38.1545,
+     "end": 38.5355,
+     "score": 0.97
+    },
+    {
+     "text": "quando",
+     "start": 38.7365,
+     "end": 38.9175,
+     "score": 0.96
+    },
+    {
+     "text": "pôde",
+     "start": 39.0175,
+     "end": 39.1785,
+     "score": 0.77
+    },
+    {
+     "text": "votar,",
+     "start": 39.2585,
+     "end": 39.6395,
+     "score": 0.98
+    },
+    {
+     "text": "não",
+     "start": 39.8005,
+     "end": 39.9005,
+     "score": 1
+    },
+    {
+     "text": "votou.",
+     "start": 39.9815,
+     "end": 40.3225,
+     "score": 1
+    }
+   ]
+  },
+  "s04l0": {
+   "start": 41.384,
+   "end": 48.1294,
+   "words": [
+    {
+     "text": "Flávio",
+     "start": 41.444,
+     "end": 41.724,
+     "score": 0.96
+    },
+    {
+     "text": "prometeu",
+     "start": 41.764,
+     "end": 42.105,
+     "score": 1
+    },
+    {
+     "text": "mínimo",
+     "start": 42.245,
+     "end": 42.545,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 42.585,
+     "end": 42.625,
+     "score": 1
+    },
+    {
+     "text": "aposentadorias",
+     "start": 42.665,
+     "end": 43.426,
+     "score": 0.98
+    },
+    {
+     "text": "acima",
+     "start": 43.486,
+     "end": 43.726,
+     "score": 1
+    },
+    {
+     "text": "da",
+     "start": 43.746,
+     "end": 43.806,
+     "score": 1
+    },
+    {
+     "text": "inflação,",
+     "start": 43.846,
+     "end": 44.266,
+     "score": 0.77
+    },
+    {
+     "text": "tarifa",
+     "start": 44.647,
+     "end": 44.927,
+     "score": 0.84
+    },
+    {
+     "text": "zero",
+     "start": 45.047,
+     "end": 45.247,
+     "score": 0.9
+    },
+    {
+     "text": "no",
+     "start": 45.287,
+     "end": 45.347,
+     "score": 1
+    },
+    {
+     "text": "fim",
+     "start": 45.407,
+     "end": 45.527,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 45.547,
+     "end": 45.587,
+     "score": 1
+    },
+    {
+     "text": "semana",
+     "start": 45.687,
+     "end": 46.068,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 46.408,
+     "end": 46.448,
+     "score": 1
+    },
+    {
+     "text": "comprar",
+     "start": 46.508,
+     "end": 46.788,
+     "score": 1
+    },
+    {
+     "text": "as",
+     "start": 46.848,
+     "end": 46.928,
+     "score": 1
+    },
+    {
+     "text": "dívidas",
+     "start": 46.988,
+     "end": 47.289,
+     "score": 0.99
+    },
+    {
+     "text": "das",
+     "start": 47.309,
+     "end": 47.449,
+     "score": 1
+    },
+    {
+     "text": "famílias.",
+     "start": 47.489,
+     "end": 48.069,
+     "score": 1
+    }
+   ]
+  },
+  "s04l1": {
+   "start": 48.3494,
+   "end": 51.8395,
+   "words": [
+    {
+     "text": "Lula",
+     "start": 48.4294,
+     "end": 48.6504,
+     "score": 1
+    },
+    {
+     "text": "perguntou",
+     "start": 48.7304,
+     "end": 49.1114,
+     "score": 0.96
+    },
+    {
+     "text": "se",
+     "start": 49.1514,
+     "end": 49.2324,
+     "score": 1
+    },
+    {
+     "text": "tudo",
+     "start": 49.3124,
+     "end": 49.4724,
+     "score": 1
+    },
+    {
+     "text": "isso",
+     "start": 49.5524,
+     "end": 49.6934,
+     "score": 1
+    },
+    {
+     "text": "cabe",
+     "start": 49.7934,
+     "end": 49.9744,
+     "score": 0.98
+    },
+    {
+     "text": "no",
+     "start": 50.0344,
+     "end": 50.0744,
+     "score": 1
+    },
+    {
+     "text": "tesouraço",
+     "start": 50.1544,
+     "end": 50.7364,
+     "score": 0.96
+    },
+    {
+     "text": "que",
+     "start": 50.7764,
+     "end": 50.8564,
+     "score": 1
+    },
+    {
+     "text": "Flávio",
+     "start": 50.9374,
+     "end": 51.2174,
+     "score": 1
+    },
+    {
+     "text": "promete.",
+     "start": 51.2774,
+     "end": 51.7194,
+     "score": 0.96
+    }
+   ]
+  },
+  "s04l2": {
+   "start": 52.0595,
+   "end": 56.961,
+   "words": [
+    {
+     "text": "Lula",
+     "start": 52.1805,
+     "end": 52.3805,
+     "score": 0.75
+    },
+    {
+     "text": "disse",
+     "start": 52.4415,
+     "end": 52.6625,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 52.7025,
+     "end": 52.7825,
+     "score": 1
+    },
+    {
+     "text": "Flávio",
+     "start": 52.9035,
+     "end": 53.1645,
+     "score": 0.97
+    },
+    {
+     "text": "consegue",
+     "start": 53.2045,
+     "end": 53.5465,
+     "score": 1
+    },
+    {
+     "text": "decorar,",
+     "start": 53.5865,
+     "end": 54.0485,
+     "score": 0.97
+    },
+    {
+     "text": "mas",
+     "start": 54.3495,
+     "end": 54.4705,
+     "score": 1
+    },
+    {
+     "text": "não",
+     "start": 54.4905,
+     "end": 54.5705,
+     "score": 1
+    },
+    {
+     "text": "consegue",
+     "start": 54.6105,
+     "end": 54.9325,
+     "score": 0.95
+    },
+    {
+     "text": "aprender,",
+     "start": 54.9725,
+     "end": 55.3945,
+     "score": 0.98
+    },
+    {
+     "text": "e",
+     "start": 55.6755,
+     "end": 55.6955,
+     "score": 1
+    },
+    {
+     "text": "mandou",
+     "start": 55.7555,
+     "end": 55.9765,
+     "score": 1
+    },
+    {
+     "text": "procurar",
+     "start": 56.0165,
+     "end": 56.3985,
+     "score": 1
+    },
+    {
+     "text": "no",
+     "start": 56.4385,
+     "end": 56.4995,
+     "score": 1
+    },
+    {
+     "text": "Google.",
+     "start": 56.5795,
+     "end": 56.8805,
+     "score": 0.91
+    }
+   ]
+  },
+  "s05l0": {
+   "start": 58.2995,
+   "end": 64.1225,
+   "words": [
+    {
+     "text": "No",
+     "start": 58.3995,
+     "end": 58.4605,
+     "score": 0.91
+    },
+    {
+     "text": "Estadão",
+     "start": 58.5205,
+     "end": 58.8415,
+     "score": 0.95
+    },
+    {
+     "text": "Verifica,",
+     "start": 58.9015,
+     "end": 59.3835,
+     "score": 1
+    },
+    {
+     "text": "Lula",
+     "start": 59.4845,
+     "end": 59.6845,
+     "score": 0.6
+    },
+    {
+     "text": "teve",
+     "start": 59.7455,
+     "end": 59.9055,
+     "score": 1
+    },
+    {
+     "text": "6",
+     "start": 60.0665,
+     "end": 60.2675,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 60.3075,
+     "end": 60.3475,
+     "score": 0.71
+    },
+    {
+     "text": "12",
+     "start": 60.4275,
+     "end": 60.6085,
+     "score": 1
+    },
+    {
+     "text": "falas",
+     "start": 60.7095,
+     "end": 60.9295,
+     "score": 1
+    },
+    {
+     "text": "verdadeiras.",
+     "start": 60.9705,
+     "end": 61.6325,
+     "score": 1
+    },
+    {
+     "text": "Flávio,",
+     "start": 61.8935,
+     "end": 62.2355,
+     "score": 0.92
+    },
+    {
+     "text": "4",
+     "start": 62.2955,
+     "end": 62.5765,
+     "score": 0.95
+    },
+    {
+     "text": "de",
+     "start": 62.5965,
+     "end": 62.6565,
+     "score": 0.99
+    },
+    {
+     "text": "15,",
+     "start": 62.7575,
+     "end": 63.0585,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 63.2185,
+     "end": 63.2395,
+     "score": 1
+    },
+    {
+     "text": "duas",
+     "start": 63.3195,
+     "end": 63.5405,
+     "score": 0.94
+    },
+    {
+     "text": "falsas.",
+     "start": 63.6005,
+     "end": 64.0825,
+     "score": 1
+    }
+   ]
+  },
+  "s05l1": {
+   "start": 64.3425,
+   "end": 68.5615,
+   "words": [
+    {
+     "text": "Uma",
+     "start": 64.4825,
+     "end": 64.5835,
+     "score": 0.99
+    },
+    {
+     "text": "das",
+     "start": 64.6235,
+     "end": 64.7635,
+     "score": 1
+    },
+    {
+     "text": "falsas:",
+     "start": 64.8235,
+     "end": 65.3645,
+     "score": 1
+    },
+    {
+     "text": "Flávio",
+     "start": 65.6255,
+     "end": 65.9065,
+     "score": 0.57
+    },
+    {
+     "text": "disse",
+     "start": 65.9665,
+     "end": 66.1865,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 66.2265,
+     "end": 66.3065,
+     "score": 0.94
+    },
+    {
+     "text": "o",
+     "start": 66.3265,
+     "end": 66.3475,
+     "score": 1
+    },
+    {
+     "text": "pai",
+     "start": 66.4075,
+     "end": 66.5275,
+     "score": 1
+    },
+    {
+     "text": "não",
+     "start": 66.5675,
+     "end": 66.6475,
+     "score": 1
+    },
+    {
+     "text": "debochou",
+     "start": 66.6875,
+     "end": 67.1685,
+     "score": 0.78
+    },
+    {
+     "text": "de",
+     "start": 67.2295,
+     "end": 67.2695,
+     "score": 1
+    },
+    {
+     "text": "quem",
+     "start": 67.3295,
+     "end": 67.4495,
+     "score": 0.99
+    },
+    {
+     "text": "tinha",
+     "start": 67.5095,
+     "end": 67.6705,
+     "score": 1
+    },
+    {
+     "text": "falta",
+     "start": 67.7505,
+     "end": 67.9705,
+     "score": 0.96
+    },
+    {
+     "text": "de",
+     "start": 68.0305,
+     "end": 68.0905,
+     "score": 1
+    },
+    {
+     "text": "ar.",
+     "start": 68.1915,
+     "end": 68.3115,
+     "score": 0.98
+    }
+   ]
+  },
+  "s06l0": {
+   "start": 69.9115,
+   "end": 74.7233,
+   "words": [
+    {
+     "text": "No",
+     "start": 70.0515,
+     "end": 70.1115,
+     "score": 0.96
+    },
+    {
+     "text": "Google,",
+     "start": 70.2125,
+     "end": 70.5335,
+     "score": 0.9
+    },
+    {
+     "text": "o",
+     "start": 70.9345,
+     "end": 70.9545,
+     "score": 1
+    },
+    {
+     "text": "Brasil",
+     "start": 70.9945,
+     "end": 71.2745,
+     "score": 1
+    },
+    {
+     "text": "foi",
+     "start": 71.3145,
+     "end": 71.4355,
+     "score": 0.67
+    },
+    {
+     "text": "checar",
+     "start": 71.4755,
+     "end": 71.7155,
+     "score": 0.98
+    },
+    {
+     "text": "os",
+     "start": 71.7765,
+     "end": 71.8565,
+     "score": 1
+    },
+    {
+     "text": "fatos",
+     "start": 71.9365,
+     "end": 72.3375,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 72.4575,
+     "end": 72.4775,
+     "score": 1
+    },
+    {
+     "text": "buscou",
+     "start": 72.5375,
+     "end": 72.7985,
+     "score": 1
+    },
+    {
+     "text": "Flávio",
+     "start": 72.8985,
+     "end": 73.1795,
+     "score": 0.5
+    },
+    {
+     "text": "e",
+     "start": 73.1995,
+     "end": 73.2195,
+     "score": 0
+    },
+    {
+     "text": "Vorcaro",
+     "start": 73.2395,
+     "end": 73.6805,
+     "score": 0.96
+    },
+    {
+     "text": "e",
+     "start": 73.8015,
+     "end": 73.8215,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 73.8815,
+     "end": 73.9015,
+     "score": 1
+    },
+    {
+     "text": "mãe",
+     "start": 73.9615,
+     "end": 74.0615,
+     "score": 0.97
+    },
+    {
+     "text": "de",
+     "start": 74.1015,
+     "end": 74.1615,
+     "score": 0.69
+    },
+    {
+     "text": "Ana",
+     "start": 74.2025,
+     "end": 74.3025,
+     "score": 0.94
+    },
+    {
+     "text": "Clara.",
+     "start": 74.3825,
+     "end": 74.6035,
+     "score": 1
+    }
+   ]
+  },
+  "s07l0": {
+   "start": 75.3433,
+   "end": 77.7596,
+   "words": [
+    {
+     "text": "Recorte",
+     "start": 75.3833,
+     "end": 75.7663,
+     "score": 1
+    },
+    {
+     "text": "Atual,",
+     "start": 75.8263,
+     "end": 76.1693,
+     "score": 1
+    },
+    {
+     "text": "eleições.",
+     "start": 76.2893,
+     "end": 76.9143,
+     "score": 1
+    },
+    {
+     "text": "Até",
+     "start": 77.1353,
+     "end": 77.2763,
+     "score": 1
+    },
+    {
+     "text": "amanhã.",
+     "start": 77.3363,
+     "end": 77.5783,
+     "score": 1
+    }
+   ]
+  }
+ },
+ "voiceEnd": 77.7596,
+ "sampleRate": 24000
+}

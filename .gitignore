@@ -1,0 +1,19 @@
+node_modules/
+.env
+# Episódios: guarda o texto (news.json, news.md, episode.json) e descarta mídia pesada
+episodes/*/out/
+episodes/*/audio/
+episodes/*/episode.assets.js
+*.mp4
+*.wav
+episodes/*/img/
+.venv/
+.venv-cb/
+assets/tts/
+assets/asr/
+assets/voices/
+docs/refs/amostra_chatterbox_clone_demo.wav
+docs/refs/amostra_locutor_local.m4a
+docs/refs/teste_sotaque_cfg.m4a
+docs/refs/teste_sotaque_v3.m4a
+*.log

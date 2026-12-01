@@ -1,0 +1,124 @@
+{
+  "_doc": "Edição 001 (a de 2026-10-11 foi teste e não foi ao ar), para publicar na segunda-feira 12/10 às 7h. Roteiro escrito no domingo à noite a partir de news.json (coleta das 23h). Pauta aprovada pelo usuário com o Esporte trocado para os dois clássicos. Revisão das 13h (revisao_13h/): a Rússia atacou usinas um dia depois da trégua; notícia 01 atualizada com aprovação do usuário (o clima ficou como estava).",
+  "date": "2026-10-12",
+  "edition": 1,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "theme": "oliva",
+  "voice": { "engine": "chatterbox", "voice": "assets/voices/locutor.wav", "model": "mtl-v3", "cfg": 0.3 },
+  "music": { "bpm": 92 },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Segunda-feira, 12 de outubro de 2026",
+      "items": ["Rússia ataca usinas após trégua", "Aviões contra o fogo no Amazonas", "Coreia do Norte dispara mísseis", "Microsoft pede freio para a IA", "Dia de clássicos no Brasileirão"],
+      "lines": [
+        { "say": "Segunda-feira, 12 de outubro, feriado de Nossa Senhora Aparecida. Os recortes de hoje.", "key": "feriado" }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Mundo",
+      "headline": "Rússia ataca usinas após trégua de Trump",
+      "sources": ["BBC News Brasil", "Folha", "Reuters"],
+      "lines": [
+        { "say": "Trump anunciou um cessar-fogo energético entre Rússia e Ucrânia.", "key": "cessar-fogo energético",
+          "show": [ { "type": "photo", "wiki": "Donald Trump", "variant": "small", "focus": [0.5, 0.3], "at": "Trump" } ] },
+        { "say": "Um dia depois, a Rússia atacou usinas ucranianas, e o Kremlin não confirmou a trégua.", "key": "atacou usinas",
+          "show": [ { "type": "circle", "word": "usinas", "at": "usinas" },
+                    { "type": "note", "label": "Ucrânia", "text": "Usinas atacadas um dia depois", "icon": "bolt-off", "at": "atacou" },
+                    { "type": "note", "label": "Kremlin", "text": "Não confirmou a trégua", "icon": "hourglass", "at": "Kremlin" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Brasil",
+      "headline": "Aviões combatem incêndios no Amazonas",
+      "sources": ["g1", "CNN Brasil", "Folha"],
+      "lines": [
+        { "say": "No Amazonas, aviões e helicópteros do governo federal começaram ontem a combater os incêndios florestais.", "key": "incêndios florestais",
+          "show": [ { "type": "map", "uf": "13", "pin": [-3.119, -60.022], "label": "Amazonas", "pinLabel": "Manaus", "at": "helicópteros" },
+                    { "type": "circle", "word": "incêndios", "at": "incêndios" } ] },
+        { "say": "O governo reconheceu situação de emergência em 36 cidades do estado.", "key": "36 cidades",
+          "show": [ { "type": "ticket", "label": "Emergência", "value": "36 cidades", "count": true, "note": "reconhecida pelo governo federal", "icon": "flame", "at": "emergência" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Ásia",
+      "headline": "Coreia do Norte dispara mísseis",
+      "sources": ["g1"],
+      "lines": [
+        { "say": "A Coreia do Norte disparou mísseis balísticos em direção ao mar, segundo a Coreia do Sul.", "key": "mísseis balísticos",
+          "show": [ { "type": "ticket", "label": "Lançamento", "value": "Mísseis balísticos", "note": "rumo às águas a leste do país", "icon": "rocket", "at": "mísseis" } ] },
+        { "say": "O Japão também detectou o lançamento, mais um de uma série recente de testes.", "key": "série recente",
+          "show": [ { "type": "checklist", "title": "Detectaram", "items": ["Coreia do Sul", "Japão"], "icon": "radar", "at": "Japão" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Tecnologia",
+      "headline": "CEO da Microsoft pede freio para a IA",
+      "sources": ["CNN Brasil"],
+      "lines": [
+        { "say": "O presidente da Microsoft, Satya Nadella, defendeu um freio de emergência para a inteligência artificial.", "key": "freio de emergência",
+          "show": [ { "type": "photo", "wiki": "Satya Nadella", "variant": "portrait", "focus": [0.5, 0.3], "at": "Satya" },
+                    { "type": "circle", "word": "freio", "at": "freio" } ] },
+        { "say": "Num artigo publicado no X, ele pediu reforços de segurança mais fortes para a tecnologia.", "key": "segurança",
+          "show": [ { "type": "note", "label": "Onde", "text": "Artigo no X", "icon": "shield-lock", "at": "artigo" },
+                    { "type": "stamp", "text": "Segurança", "on": "last", "at": "segurança" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Esporte",
+      "headline": "Dia de clássicos no Brasileirão",
+      "sources": ["UOL", "Folha", "CNN Brasil"],
+      "lines": [
+        { "say": "No Dérbi, o Palmeiras goleou o Corinthians por 4 a 1, a oitava derrota seguida do rival.", "key": "4 a 1",
+          "show": [ { "type": "ticket", "label": "Dérbi · São Paulo", "value": "4 x 1", "note": "Palmeiras x Corinthians", "icon": "ball-football", "at": "Palmeiras" },
+                    { "type": "stamp", "text": "8ª derrota", "on": "last", "at": "oitava" } ] },
+        { "say": "No Rio, o Flamengo venceu o Fluminense por 1 a 0 e segue líder.", "key": "segue líder",
+          "show": [ { "type": "ticket", "label": "Fla-Flu · Rio", "value": "1 x 0", "note": "Flamengo x Fluminense", "icon": "trophy", "at": "Flamengo" },
+                    { "type": "stamp", "text": "Líder", "on": "last", "at": "líder" } ] }
+      ]
+    },
+    {
+      "kind": "curio",
+      "label": "Neste dia",
+      "date": "12 · out",
+      "year": 1931,
+      "text": "É inaugurado o Cristo Redentor, no Rio de Janeiro",
+      "photo": { "wiki": "Cristo Redentor", "focus": [0.5, 0.35] },
+      "source": "Wikipédia",
+      "lines": [
+        { "say": "Neste dia, em 1931, era inaugurado o Cristo Redentor, no Rio de Janeiro.", "key": "Cristo Redentor",
+          "show": [ { "type": "stamp", "text": "95 anos", "at": "Cristo" } ] }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Clima no feriado",
+      "rows": [
+        { "label": "São Paulo", "value": "17–24°", "note": "trovoadas", "icon": "cloud-storm" },
+        { "label": "Rio", "value": "22–27°", "note": "garoa", "icon": "cloud-rain" },
+        { "label": "Brasília", "value": "21–33°", "note": "pancadas", "icon": "cloud-rain" },
+        { "label": "Porto Alegre", "value": "13–18°", "note": "pancadas", "icon": "cloud-rain" }
+      ],
+      "note": "Open-Meteo · previsão para 12/10",
+      "lines": [
+        { "say": "No feriado, a previsão é de trovoadas em São Paulo e calor de 33 graus em Brasília.", "key": "trovoadas" }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As notícias do dia, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "sources": ["BBC News Brasil", "Folha", "Reuters", "g1", "UOL", "CNN Brasil", "Wikipédia", "Wikimedia Commons", "Open-Meteo"],
+      "lines": [
+        { "say": "Recorte Atual. Bom feriado e até amanhã.", "key": "Recorte Atual",
+          "show": [ { "type": "stamp", "text": "Bom feriado", "at": "Bom" } ] }
+      ]
+    }
+  ]
+}

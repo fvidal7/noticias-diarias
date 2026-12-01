@@ -1,0 +1,736 @@
+{
+  "_doc": "Vídeo avulso, fora do Recorte Atual: O Botafogo na ditadura. Roteiro em roteiro.md (rascunho 8), fontes em pesquisa.md. Sem nome de canal (edition false, name com |, sem handle). Paleta alvinegro. A data é 20/6/1968 para a folhinha da capa mostrar o dia em que o campo virou prisão. A charge do Henfil, a capa do Jornal dos Sports e as páginas da Placar (Google Livros) não são livres: entram com crédito porque o vídeo é para o perfil pessoal, sem monetização.",
+  "date": "1968-06-20",
+  "edition": false,
+  "name": "O Botafogo|na ditadura",
+  "series": "1964–1985",
+  "theme": "alvinegro",
+  "chapters": 5,
+  "cover": {
+    "story": 2,
+    "photo": {
+      "commons": "Manifestação estudantil contra a Ditadura Militar 4.tif",
+      "focus": [
+        0.82,
+        0.66
+      ],
+      "zoom": 2
+    },
+    "headline": "O campo do Botafogo|virou prisão",
+    "stamp": "Presos",
+    "band": "Junho 1968"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Rio de Janeiro · 1964 a 1985",
+      "lines": [
+        {
+          "say": "Junho de 68: o campo do Botafogo vira prisão.",
+          "key": "vira prisão",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "Manifestação estudantil contra a Ditadura Militar 4.tif",
+              "variant": "wide",
+              "focus": [
+                0.5,
+                0.55
+              ],
+              "label": "Campo do Botafogo · 20/6/1968",
+              "at": "campo"
+            },
+            {
+              "type": "stamp",
+              "text": "Presos",
+              "on": "last",
+              "at": "prisão"
+            }
+          ]
+        },
+        {
+          "say": "A ditadura marcou o clube por décadas, do gramado à presidência.",
+          "key": "por décadas",
+          "show": [
+            {
+              "type": "circle",
+              "word": "ditadura",
+              "at": "ditadura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "chapter": 1,
+      "section": "1968",
+      "headline": "A sede invadida",
+      "sources": [
+        "Jornal dos Sports (1968)",
+        "LEME/UERJ",
+        "Diário do Rio"
+      ],
+      "lines": [
+        {
+          "say": "No dia 9 de junho, o Botafogo goleia o Vasco e é bicampeão carioca.",
+          "key": "bicampeão carioca",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Carioca 1968 · Maracanã",
+              "value": "4 x 0",
+              "note": "Botafogo bicampeão, 9 de junho",
+              "icon": "trophy",
+              "at": "Vasco"
+            }
+          ]
+        },
+        {
+          "say": "Onze dias depois, uns 200 estudantes fogem da polícia, e o presidente, Altemar Dutra de Castilho, abre as portas.",
+          "key": "abre as portas",
+          "show": [
+            {
+              "type": "note",
+              "label": "20 de junho de 1968",
+              "text": "200 estudantes pedem abrigo no clube",
+              "icon": "run",
+              "at": "estudantes"
+            },
+            {
+              "type": "note",
+              "label": "Presidente do Botafogo",
+              "text": "Altemar Dutra de Castilho abre as portas",
+              "icon": "door-enter",
+              "at": "Altemar"
+            }
+          ]
+        },
+        {
+          "say": "A PM e o DOPS invadem a sede: gás, vidros quebrados, cinco crianças no hospital.",
+          "key": "invadem a sede",
+          "show": [
+            {
+              "type": "circle",
+              "word": "invadida",
+              "at": "invadem"
+            },
+            {
+              "type": "note",
+              "label": "Cinco no hospital",
+              "text": "Crianças que ensaiavam a quadrilha junina",
+              "icon": "first-aid-kit",
+              "at": "crianças"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "chapter": 1,
+      "section": "1968",
+      "headline": "O campo vira prisão",
+      "sources": [
+        "Arquivo Nacional",
+        "Jornal dos Sports",
+        "O Globo"
+      ],
+      "lines": [
+        {
+          "say": "Altemar liga para o irmão, um general: isto tem de acabar neste país. Não adianta.",
+          "key": "Não adianta",
+          "show": [
+            {
+              "type": "photo",
+              "file": "img/altemar_telefone_js_1968.jpg",
+              "variant": "landscape",
+              "focus": [
+                0.45,
+                0.4
+              ],
+              "label": "Altemar ao telefone · 20/6/1968",
+              "author": "Sérgio Gomes/Jornal dos Sports",
+              "license": "Hemeroteca BN",
+              "at": "Altemar"
+            },
+            {
+              "type": "quote",
+              "text": "Isto tem de acabar neste país.",
+              "by": "Altemar Dutra de Castilho, 1968",
+              "at": "isto"
+            }
+          ]
+        },
+        {
+          "say": "No gramado, sob os refletores, centenas de estudantes são revistados e presos.",
+          "key": "revistados e presos",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "Manifestação estudantil contra a Ditadura Militar 4.tif",
+              "variant": "landscape",
+              "focus": [
+                0.82,
+                0.66
+              ],
+              "label": "No gramado · 20/6/1968",
+              "at": "gramado",
+              "zoom": 2
+            }
+          ]
+        },
+        {
+          "say": "No dia seguinte, o Jornal dos Sports estampa: polícia depredou o Botafogo. E chama o campo do bicampeão de campo de concentração.",
+          "key": "campo de concentração",
+          "show": [
+            {
+              "type": "photo",
+              "file": "img/js_capa_1968-06-21_bn.jpg",
+              "line": true,
+              "variant": "strip",
+              "author": "Jornal dos Sports, 21/6/1968",
+              "license": "Hemeroteca BN",
+              "kind": "capa",
+              "at": "estampa"
+            },
+            {
+              "type": "stamp",
+              "text": "Campo de concentração",
+              "at": "concentração"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "chapter": 1,
+      "section": "1968",
+      "headline": "A censura e as ruas",
+      "sources": [
+        "Correio da Manhã (1968)",
+        "Jornal dos Sports",
+        "UERJ"
+      ],
+      "lines": [
+        {
+          "say": "A censura manda a TV regravar o telejornal sobre o caso.",
+          "key": "regravar",
+          "show": [
+            {
+              "type": "note",
+              "label": "Censura · TV Continental",
+              "text": "O Jornal de Vanguarda tem de ser regravado",
+              "icon": "device-tv-off",
+              "at": "censura"
+            }
+          ]
+        },
+        {
+          "say": "E Henfil, flamenguista, desenha a polícia batendo nos estudantes no campo do rival.",
+          "key": "campo do rival",
+          "show": [
+            {
+              "type": "photo",
+              "file": "img/charge_henfil_js_1968-06-22_bn.jpg",
+              "line": true,
+              "variant": "landscape",
+              "author": "Henfil",
+              "license": "Jornal dos Sports, 22/6/1968",
+              "kind": "charge",
+              "at": "desenha"
+            }
+          ]
+        },
+        {
+          "say": "Seis dias depois, a violência daquela semana leva 100 mil às ruas.",
+          "key": "100 mil",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "26 de junho de 1968",
+              "value": "100 mil",
+              "note": "Passeata dos Cem Mil",
+              "count": true,
+              "icon": "users-group",
+              "at": "violência"
+            }
+          ]
+        },
+        {
+          "say": "Ninguém ali sabia: aquele título seria o último carioca por 21 anos, e aquele gramado tinha os dias contados.",
+          "key": "21 anos",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "21 anos de fila",
+              "at": "último"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "chapter": 2,
+      "section": "1970",
+      "headline": "O técnico comunista",
+      "sources": [
+        "Arquivo Nacional",
+        "Jovem Pan",
+        "O Povo",
+        "CartaCapital",
+        "Correio (BA)"
+      ],
+      "lines": [
+        {
+          "say": "Em 69, a seleção ganha um técnico botafoguense e comunista, que denuncia presos políticos no sorteio da Copa: João Saldanha.",
+          "key": "João Saldanha",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "João Saldanha é carregado em festa no Maracanã após o título carioca de 1957 do Botafogo.jpg",
+              "variant": "landscape",
+              "focus": [
+                0.22,
+                0.25
+              ],
+              "zoom": 1.5,
+              "label": "Botafogo campeão carioca · 1957",
+              "at": "técnico"
+            },
+            {
+              "type": "circle",
+              "word": "comunista",
+              "at": "comunista"
+            },
+            {
+              "type": "note",
+              "label": "Janeiro de 1970 · México",
+              "text": "Dossiê com mais de 3 mil presos políticos",
+              "icon": "file-alert",
+              "at": "denuncia"
+            }
+          ]
+        },
+        {
+          "say": "Quando dizem que Médici quer Dadá Maravilha, rebate: nem eu escalo ministério, nem o presidente escala time.",
+          "key": "escala time",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "Emílio Garrastazu Médici, presidente da República. (cropped and contrast enhanced).tif",
+              "variant": "small",
+              "focus": [
+                0.5,
+                0.3
+              ],
+              "label": "Médici",
+              "at": "Médici"
+            },
+            {
+              "type": "quote",
+              "text": "Nem eu escalo ministério, nem o presidente escala time.",
+              "by": "João Saldanha, 1970",
+              "at": "rebate"
+            }
+          ]
+        },
+        {
+          "say": "Em março de 70, é demitido.",
+          "key": "demitido",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Demitido",
+              "at": "demitido"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "chapter": 3,
+      "section": "1971",
+      "headline": "A barba proibida",
+      "sources": [
+        "Placar (1970-71)",
+        "JB",
+        "Tribuna de Minas",
+        "UFF"
+      ],
+      "lines": [
+        {
+          "say": "No vestiário, o meia Afonsinho é barrado pela diretoria por usar barba e cabelo comprido.",
+          "key": "barba e cabelo comprido",
+          "show": [
+            {
+              "type": "photo",
+              "file": "img/afonsinho_placar_1971.jpg",
+              "variant": "portrait",
+              "focus": [
+                0.5,
+                0.3
+              ],
+              "label": "Afonsinho · 1971",
+              "author": "Placar, 21/5/1971",
+              "license": "Abril",
+              "at": "Afonsinho"
+            },
+            {
+              "type": "stamp",
+              "text": "Barrado",
+              "on": "last",
+              "at": "barrado"
+            },
+            {
+              "type": "circle",
+              "word": "barba",
+              "at": "barba"
+            }
+          ]
+        },
+        {
+          "say": "Num Brasil sem liberdade, ele vai ao tribunal e conquista a sua: em 71, ganha o passe livre, o primeiro do país.",
+          "key": "passe livre",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Justiça desportiva · 1971",
+              "value": "Passe livre",
+              "note": "o primeiro no Brasil",
+              "icon": "scale",
+              "at": "passe"
+            },
+            {
+              "type": "photo",
+              "file": "img/placar_1971-05-21_manchete.png",
+              "line": true,
+              "variant": "landscape",
+              "author": "Placar, 21/5/1971",
+              "license": "Abril",
+              "kind": "manchete",
+              "at": "conquista"
+            }
+          ]
+        },
+        {
+          "say": "Saldanha e Afonsinho: dois nomes do Botafogo que viraram sinônimo de resistência.",
+          "key": "sinônimo de resistência",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Resistência",
+              "at": "sinônimo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "chapter": 4,
+      "section": "1976",
+      "headline": "A sede vendida",
+      "sources": [
+        "Placar (1981)",
+        "Diário do Rio",
+        "Comissão da Verdade",
+        "Congresso em Foco",
+        "Wikipédia"
+      ],
+      "lines": [
+        {
+          "say": "Em 68, a polícia entrou à força. Em 76, chega à presidência Charles Borer, irmão de um ex-chefe da polícia política.",
+          "key": "Charles Borer",
+          "show": [
+            {
+              "type": "photo",
+              "file": "img/borer_placar_1981.jpg",
+              "variant": "portrait",
+              "focus": [
+                0.5,
+                0.4
+              ],
+              "label": "Charles Borer · 1976–81",
+              "author": "Ignácio Ferreira/Placar",
+              "license": "Abril",
+              "at": "Borer"
+            }
+          ]
+        },
+        {
+          "say": "E não era novato: ele mesmo contou que, em 68, ajudou a eleger Altemar e virou diretor do clube.",
+          "key": "virou diretor",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Diretor em 68",
+              "on": "last",
+              "at": "68"
+            }
+          ]
+        },
+        {
+          "say": "O irmão, Cecil Borer, foi apontado pela Comissão da Verdade por crimes da ditadura.",
+          "key": "Comissão da Verdade",
+          "show": [
+            {
+              "type": "note",
+              "label": "Cecil Borer · DOPS, 1964",
+              "text": "Na lista dos 377 da Comissão da Verdade",
+              "icon": "fingerprint",
+              "at": "irmão"
+            }
+          ]
+        },
+        {
+          "say": "Na gestão dele, o clube vende General Severiano, sua casa desde 1913.",
+          "key": "General Severiano",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "Sede do Botafogo em General Severiano.jpg",
+              "variant": "landscape",
+              "label": "General Severiano · 1960",
+              "at": "vende"
+            },
+            {
+              "type": "stamp",
+              "text": "Vendido",
+              "on": "last",
+              "at": "casa"
+            }
+          ]
+        },
+        {
+          "say": "O comprador: a estatal Vale do Rio Doce.",
+          "key": "Vale do Rio Doce",
+          "show": [
+            {
+              "type": "note",
+              "label": "Venda de General Severiano",
+              "text": "Comprador: Vale do Rio Doce, então estatal",
+              "icon": "building-factory",
+              "at": "comprador"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "chapter": 4,
+      "section": "1976",
+      "headline": "A torcida contra Borer",
+      "sources": [
+        "Placar (1981)",
+        "Mundo Botafogo",
+        "CNB",
+        "Estadão"
+      ],
+      "lines": [
+        {
+          "say": "O gramado onde os estudantes foram presos é demolido.",
+          "key": "é demolido",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "Botafogo x Portuguesa-RJ em General Severiano.jpg",
+              "variant": "landscape",
+              "label": "O estádio, antes",
+              "at": "gramado"
+            },
+            {
+              "type": "stamp",
+              "text": "Demolido",
+              "on": "last",
+              "at": "demolido"
+            }
+          ]
+        },
+        {
+          "say": "Torcedores juntam milhares de assinaturas por um impeachment.",
+          "key": "milhares de assinaturas",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "Torcida do Botafogo nos anos 60, Maracanã.jpg",
+              "variant": "landscape",
+              "focus": [
+                0.5,
+                0.45
+              ],
+              "label": "Torcida do Botafogo · anos 60",
+              "at": "Torcedores"
+            }
+          ]
+        },
+        {
+          "say": "“Vale tudo em política”, disse Borer, que pediu três carros da PM para a reunião do impeachment.",
+          "key": "três carros da PM",
+          "show": [
+            {
+              "type": "photo",
+              "file": "img/placar_1981-01-30_p56_titulo.jpg",
+              "line": true,
+              "variant": "strip",
+              "author": "Placar, 30/1/1981",
+              "license": "Abril",
+              "kind": "revista",
+              "at": "disse"
+            }
+          ]
+        },
+        {
+          "say": "E o conselho, cheio de aliados de Borer, barra o pedido dos torcedores.",
+          "key": "barra o pedido",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Impeachment barrado",
+              "at": "conselho"
+            }
+          ]
+        },
+        {
+          "say": "Perguntado se seria lembrado como um presidente odiado, Borer responde: pouco me importa a torcida.",
+          "key": "pouco me importa a torcida",
+          "show": [
+            {
+              "type": "photo",
+              "file": "img/placar_1981-01-30_dupla.jpg",
+              "line": true,
+              "variant": "wide",
+              "author": "Placar, 30/1/1981",
+              "license": "Abril",
+              "kind": "revista",
+              "at": "Perguntado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "curio",
+      "label": "05/05 · 21 anos depois",
+      "date": "21 · jun",
+      "year": 1989,
+      "text": "Botafogo 1 x 0 Flamengo, gol de Maurício",
+      "shape": "33",
+      "source": "Lance!, Gazeta Esportiva, Museu Botafogo, UFSC",
+      "lines": [
+        {
+          "say": "O título carioca só volta em 21 de junho de 89, com gol de Maurício.",
+          "key": "Maurício"
+        },
+        {
+          "say": "Vinte e um anos e um dia depois de o campo virar prisão.",
+          "key": "um dia",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "21 anos e 1 dia",
+              "at": "Vinte"
+            }
+          ]
+        },
+        {
+          "say": "E quem presidia o clube era, de novo, Altemar Dutra de Castilho, o mesmo que abriu as portas em 1968.",
+          "key": "Altemar Dutra de Castilho",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Altemar",
+              "at": "Altemar"
+            }
+          ]
+        },
+        {
+          "say": "No mesmo ano, o Brasil volta a eleger um presidente pelo voto direto.",
+          "key": "voto direto",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Voto direto",
+              "at": "eleger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "A conta da sede",
+      "value": "R$ 8,6 mi",
+      "note": "Dívida com a Vale em 2023 · InfoMoney",
+      "lines": [
+        {
+          "say": "Em 2023, o clube ainda devia 8 milhões e 600 mil reais à Vale pela volta a General Severiano. A ditadura acabou em 85; a conta, não.",
+          "key": "a conta, não"
+        }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "A história que o placar não conta",
+      "cta": "",
+      "sourcesLabel": "Fontes",
+      "creditsLabel": "Imagens",
+      "sources": [
+        "Arquivo Nacional",
+        "Jornal dos Sports",
+        "O Globo",
+        "Tribuna da Imprensa",
+        "Correio da Manhã",
+        "LEME/UERJ",
+        "UERJ",
+        "Diário do Rio",
+        "Estadão",
+        "Jovem Pan",
+        "O Povo",
+        "CartaCapital",
+        "Correio (BA)",
+        "JB",
+        "Tribuna de Minas",
+        "UFF",
+        "Placar",
+        "Papo de Glorioso",
+        "CNB",
+        "Congresso em Foco",
+        "Wikipédia",
+        "Lance!",
+        "Gazeta Esportiva",
+        "InfoMoney",
+        "UFSC",
+        "Intercom",
+        "Museu Botafogo",
+        "Mundo Botafogo"
+      ],
+      "lines": [
+        {
+          "say": "A história que o placar não conta.",
+          "key": "placar",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "1964–1985",
+              "at": "história"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

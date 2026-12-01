@@ -1,0 +1,276 @@
+{
+  "_doc": "Série Eleições 2026, edição 2 (terça 13/10). Linha editorial em docs/editorial.md (série Eleições, 12/10): espaço livre entre os candidatos, só fatos atribuídos, texto sem adjetivo, mesmo tratamento de foto, fato principal do dia entra mesmo quando desfavorece Lula. Pesquisa só com registro no TSE, com dados completos no cupom e na legenda. Roteiro precisa de aprovação do usuário antes de gerar. Antes de publicar: se sair depois das 15h30, a terceira fala do TSE vira o resultado da reunião.",
+  "date": "2026-10-13",
+  "edition": 2,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "series": "Eleições 2026",
+  "theme": "arquivo",
+  "cover": {
+    "story": 2,
+    "headline": "TSE: vídeo,|canal e reunião",
+    "stamp": "Faltam 12 dias"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Terça-feira, 13 de outubro de 2026",
+      "items": [
+        "Faltam 12 dias para o 2º turno",
+        "Duas pesquisas, empate na margem",
+        "TSE: vídeo, canal e reunião",
+        "Lula lança pacote para MEIs",
+        "Flávio diz que vota pelo fim da 6x1"
+      ],
+      "lines": [
+        {
+          "say": "Duas pesquisas empatadas na margem e novas decisões do TSE. Os recortes desta terça.",
+          "key": "recortes"
+        }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Segundo turno · 25 de outubro",
+      "value": "12 dias",
+      "note": "contagem a partir de 13/10",
+      "lines": [
+        {
+          "say": "Faltam 12 dias para o segundo turno, em 25 de outubro.",
+          "key": "12 dias"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Pesquisas",
+      "headline": "Duas pesquisas, empate na margem",
+      "sources": [
+        "Poder360",
+        "CNN Brasil",
+        "UOL",
+        "Folha"
+      ],
+      "lines": [
+        {
+          "say": "Na pesquisa Nexus, Flávio tem 52 por cento dos válidos e Lula, 48, no limite da margem de erro.",
+          "key": "52 por cento",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Nexus/BTG · BR-07997/2026",
+              "value": "52 x 48",
+              "note": "Flávio x Lula, válidos, ±2",
+              "icon": "chart-bar",
+              "at": "Nexus"
+            }
+          ]
+        },
+        {
+          "say": "Na PoderData, Flávio tem 51 e Lula, 49: a diferença caiu de 6 para 2 pontos.",
+          "key": "de 6 para 2 pontos",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "PoderData/AYA · BR-01209/2026",
+              "value": "51 x 49",
+              "note": "Flávio x Lula, válidos, ±1,8",
+              "icon": "chart-line",
+              "at": "PoderData"
+            },
+            {
+              "type": "stamp",
+              "text": "Empate técnico",
+              "on": "last",
+              "at": "diferença"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Justiça Eleitoral",
+      "headline": "TSE: vídeo, canal e reunião",
+      "sources": [
+        "g1",
+        "Folha",
+        "Metrópoles",
+        "Agência Brasil",
+        "Correio"
+      ],
+      "lines": [
+        {
+          "say": "O ministro Marco Aurélio Bellizze mandou Flávio apagar um vídeo que ligava uso de drogas ao ato pró-Lula. As imagens eram do Chile.",
+          "key": "apagar um vídeo",
+          "show": [
+            {
+              "type": "note",
+              "label": "Ministro Marco Aurélio Bellizze",
+              "text": "Manda Flávio apagar vídeo enganoso",
+              "icon": "gavel",
+              "at": "Bellizze"
+            },
+            {
+              "type": "stamp",
+              "text": "Apagar",
+              "on": "last",
+              "at": "Chile"
+            }
+          ]
+        },
+        {
+          "say": "Já o presidente do TSE, Nunes Marques, voltou a suspender o canal Exército do Lula, até ele ser informado à Justiça Eleitoral.",
+          "key": "voltou a suspender",
+          "show": [
+            {
+              "type": "note",
+              "label": "Presidente Nunes Marques · hoje",
+              "text": "A pedido do PL, suspende de novo o canal",
+              "icon": "scale",
+              "at": "Nunes"
+            },
+            {
+              "type": "stamp",
+              "text": "Suspenso",
+              "on": "last",
+              "at": "Exército"
+            }
+          ]
+        },
+        {
+          "say": "À tarde, Nunes Marques reúne as duas campanhas para tentar um acordo sobre os canais.",
+          "key": "duas campanhas",
+          "show": [
+            {
+              "type": "note",
+              "label": "Hoje · 15h30",
+              "text": "Reunião com as duas campanhas",
+              "icon": "users",
+              "at": "reúne"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Campanha",
+      "headline": "Lula lança pacote para MEIs",
+      "sources": [
+        "InfoMoney",
+        "A Tarde",
+        "Revista Oeste"
+      ],
+      "lines": [
+        {
+          "say": "Lula lançou hoje, no Planalto, um pacote para microempreendedores, com crédito e renegociação de dívidas.",
+          "key": "microempreendedores",
+          "show": [
+            {
+              "type": "photo",
+              "wiki": "Luiz Inácio Lula da Silva",
+              "variant": "portrait",
+              "focus": [
+                0.5,
+                0.32
+              ],
+              "at": "Lula"
+            }
+          ]
+        },
+        {
+          "say": "O governo também quer subir o teto de faturamento para 140 mil reais, o que depende do Congresso.",
+          "key": "140 mil reais",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Teto do MEI · proposta",
+              "value": "R$ 140 mil",
+              "note": "até 2028 · hoje R$ 81 mil",
+              "icon": "cash",
+              "at": "teto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Campanha",
+      "headline": "Flávio diz que vota pelo fim da 6x1",
+      "sources": [
+        "Folha",
+        "UOL",
+        "SBT News"
+      ],
+      "lines": [
+        {
+          "say": "Flávio visitou o pai, Jair Bolsonaro, em prisão domiciliar, e depois disse que vai votar a favor do fim da escala 6x1.",
+          "key": "votar a favor",
+          "show": [
+            {
+              "type": "photo",
+              "wiki": "Flávio Bolsonaro",
+              "variant": "portrait",
+              "focus": [
+                0.5,
+                0.32
+              ],
+              "at": "Flávio"
+            },
+            {
+              "type": "note",
+              "label": "Escala 6x1",
+              "text": "Diz que vota a favor na quarta",
+              "icon": "checkbox",
+              "at": "votar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As eleições, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "disclaimer": "Narração gerada por IA. Conteúdo jornalístico, sem impulsionamento pago. Nexus/BTG: 10 a 12/10, 2.002 entrevistas, margem de 2 pontos, 95% de confiança, BR-07997/2026. PoderData/AYA: 10 a 12/10, 3.000 entrevistas, margem de 1,8 ponto, 95% de confiança, BR-01209/2026.",
+      "sources": [
+        "Poder360",
+        "CNN Brasil",
+        "UOL",
+        "Folha",
+        "g1",
+        "Metrópoles",
+        "Agência Brasil",
+        "Correio",
+        "InfoMoney",
+        "A Tarde",
+        "Revista Oeste",
+        "SBT News"
+      ],
+      "lines": [
+        {
+          "say": "Recorte Atual, eleições. Até amanhã.",
+          "key": "eleições",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Até amanhã",
+              "at": "Até"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

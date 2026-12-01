@@ -1,0 +1,39 @@
+{
+  "_doc": "Fontes lidas por news.mjs. kind: rss (portal), gnews (Google News: destaque editorial + lista de veículos), trends (buscas em alta). region: br | world. weight: quanto a cobertura desse veículo pesa no ranking. images: o que podemos fazer com as fotos do feed.",
+  "news": [
+    { "id": "gnews_br",      "name": "Google News Brasil",  "kind": "gnews", "region": "br",    "weight": 1.5, "images": "proibido", "url": "https://news.google.com/rss?hl=pt-BR&gl=BR&ceid=BR:pt-419" },
+    { "id": "gnews_world",   "name": "Google News Mundo",   "kind": "gnews", "region": "world", "weight": 1.5, "images": "proibido", "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=pt-BR&gl=BR&ceid=BR:pt-419" },
+    { "id": "agenciabrasil", "name": "Agência Brasil",      "kind": "rss",   "region": "br",    "weight": 1.2, "images": "CC BY 4.0 só quando o crédito é Agência Brasil/EBC (Foto: <autor>/Agência Brasil); fotos de Reuters, AFP, AP etc. republicadas por ela não", "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml" },
+    { "id": "g1",            "name": "g1",                  "kind": "rss",   "region": "br",    "weight": 1.0, "images": "proibido", "url": "https://g1.globo.com/rss/g1/" },
+    { "id": "folha",         "name": "Folha de S.Paulo",    "kind": "rss",   "region": "br",    "weight": 1.0, "images": "proibido", "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml" },
+    { "id": "estadao",       "name": "Estadão",             "kind": "rss",   "region": "br",    "weight": 1.0, "images": "proibido", "url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/brasil/?body=%7B%22layout%22:%22google-news%22%7D" },
+    { "id": "uol",           "name": "UOL",                 "kind": "rss",   "region": "br",    "weight": 0.8, "images": "proibido", "url": "https://rss.uol.com.br/feed/noticias.xml" },
+    { "id": "cnnbrasil",     "name": "CNN Brasil",          "kind": "rss",   "region": "br",    "weight": 0.8, "images": "proibido", "url": "https://www.cnnbrasil.com.br/feed/" },
+    { "id": "poder360",      "name": "Poder360",            "kind": "rss",   "region": "br",    "weight": 0.8, "images": "proibido", "url": "https://www.poder360.com.br/feed/" },
+    { "id": "bbcbrasil",     "name": "BBC News Brasil",     "kind": "rss",   "region": "world", "weight": 1.2, "images": "proibido", "url": "https://feeds.bbci.co.uk/portuguese/rss.xml" }
+  ],
+  "skip": [
+    "resultado d[oa] (concurso|sorteio)", "mega-sena|lotof[aá]cil|quina hoje|dupla sena|timemania|lotomania|dia de sorte|super sete|[+]milion[aá]ria|resultado da milion[aá]ria|resultado da federal|loteria",
+    "hor[oó]scopo", "onde assistir", "palpite", "ao vivo:", "^podcast", "^v[ií]deo:", "programa[cç][aã]o da tv"
+  ],
+  "trends": { "id": "trends_br", "name": "Google Trends Brasil", "url": "https://trends.google.com/trending/rss?geo=BR" },
+  "curiosities": {
+    "wikipedia": "https://api.wikimedia.org/feed/v1/wikipedia/pt/featured/{yyyy}/{mm}/{dd}",
+    "onThisDay": "https://api.wikimedia.org/feed/v1/wikipedia/pt/onthisday/all/{mm}/{dd}"
+  },
+  "numbers": {
+    "fx": "https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL,BTC-BRL",
+    "selic": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json",
+    "weather": {
+      "url": "https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&timezone=America/Sao_Paulo&start_date={date}&end_date={date}",
+      "cities": [
+        { "name": "São Paulo",      "lat": -23.55, "lon": -46.63 },
+        { "name": "Rio de Janeiro", "lat": -22.91, "lon": -43.17 },
+        { "name": "Brasília",       "lat": -15.79, "lon": -47.88 },
+        { "name": "Salvador",       "lat": -12.97, "lon": -38.50 },
+        { "name": "Manaus",         "lat": -3.12,  "lon": -60.02 },
+        { "name": "Porto Alegre",   "lat": -30.03, "lon": -51.23 }
+      ]
+    }
+  }
+}

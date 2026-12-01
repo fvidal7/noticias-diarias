@@ -1,0 +1,87 @@
+{
+  "_doc": "Série Eleições 2026, edição 1 (segunda 12/10). Regras: espaço igual para os dois lados, só fatos com fonte, pesquisa só com registro no TSE, só fotos oficiais dos candidatos (mesmo tamanho e tratamento), sem impulsionamento pago. Roteiro precisa de aprovação do usuário antes de gerar. Revisão das 13h: linha do TSE sobre a análise técnica do canal (segunda), aprovada pelo usuário.",
+  "date": "2026-10-12",
+  "edition": 1,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "series": "Eleições 2026",
+  "theme": "arquivo",
+  "cover": { "headline": "TSE: duas decisões|no domingo", "stamp": "Faltam 13 dias" },
+  "voice": { "engine": "chatterbox", "voice": "assets/voices/locutor.wav", "model": "mtl-v3", "cfg": 0.3 },
+  "music": { "bpm": 92 },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Segunda-feira, 12 de outubro de 2026",
+      "items": ["Faltam 13 dias para o 2º turno", "TSE: duas decisões no domingo", "O domingo de Lula e de Flávio"],
+      "lines": [
+        { "say": "Eleições 2026. Os recortes desta segunda-feira.", "key": "Eleições 2026" }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Segundo turno · 25 de outubro",
+      "value": "13 dias",
+      "note": "contagem a partir de 12/10",
+      "lines": [
+        { "say": "Faltam 13 dias para o segundo turno, marcado para 25 de outubro.", "key": "13 dias" }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Justiça Eleitoral",
+      "headline": "TSE: duas decisões no domingo",
+      "sources": ["Agência Brasil", "g1", "Folha", "UOL"],
+      "lines": [
+        { "say": "No TSE, o ministro André Mendonça proibiu anúncios pagos da campanha de Lula que dizem que Flávio é contra o fim da escala 6x1.", "key": "anúncios pagos",
+          "show": [ { "type": "note", "label": "Ministro André Mendonça", "text": "Proíbe anúncios pagos do PT sobre a 6x1", "icon": "gavel", "at": "Mendonça" },
+                    { "type": "stamp", "text": "Proibido", "on": "last", "at": "escala" } ] },
+        { "say": "Já o corregedor Villas Bôas Cueva derrubou a suspensão do canal Exército do Lula, no WhatsApp.", "key": "derrubou a suspensão",
+          "show": [ { "type": "note", "label": "Corregedor Villas Bôas Cueva", "text": "Libera canal pró-Lula no WhatsApp", "icon": "scale", "at": "corregedor" },
+                    { "type": "stamp", "text": "Liberado", "on": "last", "at": "WhatsApp" } ] },
+        { "say": "Nesta segunda, a área técnica do tribunal não achou no canal as notícias falsas citadas por Flávio, mas apontou riscos eleitorais.", "key": "não achou",
+          "show": [ { "type": "note", "label": "Área técnica do TSE · segunda", "text": "Sem notícias falsas; com riscos eleitorais", "icon": "file-search", "at": "área" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Campanha",
+      "headline": "Lula vai a ato na Avenida Paulista",
+      "sources": ["Agência Brasil", "Poder360", "Folha", "Rádio Itatiaia"],
+      "lines": [
+        { "say": "Lula participou ontem da Marcha pela Democracia, que ocupou a maior parte da Avenida Paulista.", "key": "Marcha pela Democracia",
+          "show": [ { "type": "photo", "wiki": "Luiz Inácio Lula da Silva", "variant": "portrait", "focus": [0.5, 0.32], "at": "Lula" },
+                    { "type": "circle", "word": "Paulista", "at": "Paulista" } ] },
+        { "say": "O ato foi organizado por movimentos sociais e por fandoms de diversos artistas.", "key": "movimentos sociais",
+          "show": [ { "type": "note", "label": "Organização", "text": "Movimentos sociais e fandoms", "icon": "users-group", "at": "organizado" } ] },
+        { "say": "O PT organizou 145 atos por Lula em todo o país.", "key": "145 atos",
+          "show": [ { "type": "ticket", "label": "Pelo país", "value": "145 atos", "count": true, "note": "organizados pelo PT", "icon": "map-pin", "at": "PT" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Campanha",
+      "headline": "Flávio reúne prefeitos em São Paulo",
+      "sources": ["g1", "Rádio Itatiaia", "Folha"],
+      "lines": [
+        { "say": "Flávio Bolsonaro se reuniu ontem com prefeitos paulistas, no centro de São Paulo.", "key": "prefeitos paulistas",
+          "show": [ { "type": "photo", "wiki": "Flávio Bolsonaro", "variant": "portrait", "focus": [0.5, 0.32], "at": "Flávio" },
+                    { "type": "circle", "word": "prefeitos", "at": "prefeitos" } ] },
+        { "say": "Tarcísio e o prefeito Ricardo Nunes confirmaram um ato pró-Flávio, também na Avenida Paulista.", "key": "ato pró-Flávio",
+          "show": [ { "type": "note", "label": "Ato confirmado", "text": "Pró-Flávio na Avenida Paulista", "icon": "speakerphone", "at": "Tarcísio" },
+                    { "type": "stamp", "text": "Confirmado", "on": "last", "at": "confirmaram" } ] }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As eleições, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "disclaimer": "Narração gerada por IA. Conteúdo jornalístico, sem impulsionamento pago.",
+      "sources": ["Agência Brasil", "g1", "Folha", "UOL", "Poder360", "Rádio Itatiaia"],
+      "lines": [
+        { "say": "Recorte Atual, eleições. Até amanhã.", "key": "eleições",
+          "show": [ { "type": "stamp", "text": "Até amanhã", "at": "Até" } ] }
+      ]
+    }
+  ]
+}

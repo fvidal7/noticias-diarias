@@ -1,0 +1,26 @@
+{
+ "s02l0": {
+  "say": "Na pesquisa Nexus, Flávio tem 52 por cento dos válidos e Lula, 48, no limite da margem de erro.",
+  "take": 2
+ },
+ "s02l1": {
+  "say": "Na PoderData, Flávio tem 51 e Lula, 49: a diferença caiu de 6 para 2 pontos.",
+  "take": 1
+ },
+ "s03l0": {
+  "say": "O ministro Marco Aurélio Bellizze mandou Flávio apagar um vídeo que ligava uso de drogas ao ato pró-Lula. As imagens eram do Chile.",
+  "take": 1
+ },
+ "s03l1": {
+  "say": "Já o presidente do TSE, Nunes Marques, voltou a suspender o canal Exército do Lula, até ele ser informado à Justiça Eleitoral.",
+  "take": 0
+ },
+ "s03l2": {
+  "say": "À tarde, Nunes Marques reúne as duas campanhas para tentar um acordo sobre os canais.",
+  "take": 1
+ },
+ "s04l0": {
+  "say": "Lula lançou hoje, no Planalto, um pacote para microempreendedores, com crédito e renegociação de dívidas.",
+  "take": 0
+ }
+}

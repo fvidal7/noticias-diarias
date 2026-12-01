@@ -1,0 +1,338 @@
+{
+  "_doc": "Especial do debate da Band (domingo 18/10), publicado segunda 19/10 (edição 6, Faltam 6 dias). Pauta e fontes em selecao.md. Pedido do usuário (18/10, ~23h): vídeo parcial a favor de Lula, com ênfase nas falas de Lula e nas falhas de Flávio, trazendo as propostas de Flávio, sem mentira e sem inventar nada. É exceção, só para este vídeo, à regra de CLAUDE.md e docs/editorial.md (sem enquadramento a favor de candidato). Toda frase segue atribuída e conferida: falas exatas na Band (até teu pai), no Poder360 (prisioneiro) e na Exame (prove que é honesto); placar final da Lupa, atualizado à 01h27 de 19/10 (41 checagens: Lula 9 de 17 verdadeiras e 2 falsas; Flávio 2 de 24 verdadeiras e 9 falsas); Google Trends às 22h40 (o '1 mi+' de 'flavio miliciano' é o total de todas as buscas do debate, por isso não entra). Capa com foto (a de Lula, no recorte 2) a pedido do usuário, contra a regra da série de capa sem foto; foto livre do debate não havia (Band e Estadão Conteúdo não são livres). Narração aprovada de ouvido pelo usuário em 19/10 (~10h40); tomadas travadas em takes.json. Ele disse que ia postar o out/debate.mp4 com a capa e a legenda.",
+  "date": "2026-10-19",
+  "edition": 6,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "series": "Eleições 2026",
+  "theme": "arquivo",
+  "cover": {
+    "story": 2,
+    "photo": true,
+    "headline": "Lula a Flávio:|“até teu pai”",
+    "stamp": "Faltam 6 dias"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Segunda-feira, 19 de outubro de 2026",
+      "items": [
+        "Lula cobra os R$ 134 milhões",
+        "Lula: “até teu pai”",
+        "As promessas de Flávio",
+        "A checagem da Lupa",
+        "Lula: “prove que é honesto”"
+      ],
+      "lines": [
+        {
+          "say": "Lula quer até o voto do pai de Flávio. O primeiro debate, em cinco recortes.",
+          "key": "recortes"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Banco Master",
+      "headline": "Lula cobra os R$ 134 milhões",
+      "sources": [
+        "Poder360",
+        "UOL",
+        "Jovem Pan",
+        "Intercept",
+        "SBT News"
+      ],
+      "lines": [
+        {
+          "say": "Lula cobrou de Flávio os 134 milhões negociados com Daniel Vorcaro para um filme sobre Jair.",
+          "key": "134 milhões",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Vorcaro · filme sobre Jair",
+              "value": "R$ 134 mi",
+              "note": "Flávio é investigado no STF",
+              "icon": "movie",
+              "at": "milhões"
+            }
+          ]
+        },
+        {
+          "say": "Flávio não explicou, e Lula provocou: vocês fizeram dele um banqueiro, eu fiz dele um prisioneiro.",
+          "key": "prisioneiro",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Sem resposta",
+              "on": "last",
+              "at": "explicou"
+            },
+            {
+              "type": "quote",
+              "text": "Vocês fizeram dele um banqueiro e eu fiz dele um prisioneiro.",
+              "by": "Lula, sobre Vorcaro",
+              "at": "provocou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "A frase da noite",
+      "headline": "Lula: “até teu pai”",
+      "sources": [
+        "Band",
+        "Perfil",
+        "Jornal Razão",
+        "Lupa"
+      ],
+      "lines": [
+        {
+          "say": "Flávio citou o voto dos presos, e Lula respondeu que quer o voto de todos, até o do pai dele.",
+          "key": "pai",
+          "show": [
+            {
+              "type": "note",
+              "label": "Flávio pergunta",
+              "text": "Por que 73% dos presidiários votaram em você?",
+              "icon": "message-question",
+              "at": "presos"
+            },
+            {
+              "type": "photo",
+              "wiki": "Luiz Inácio Lula da Silva",
+              "variant": "portrait",
+              "focus": [
+                0.5,
+                0.32
+              ],
+              "at": "Lula"
+            },
+            {
+              "type": "quote",
+              "text": "Eu quero que votem 100%, até teu pai.",
+              "by": "Lula, a Flávio",
+              "at": "todos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Propostas",
+      "headline": "As promessas de Flávio",
+      "sources": [
+        "Band",
+        "Exame",
+        "Estado de Minas",
+        "ND Mais"
+      ],
+      "lines": [
+        {
+          "say": "Flávio prometeu SUS padrão Einstein, um Ministério da Prosperidade e congelar dívidas das famílias por seis meses.",
+          "key": "Ministério da Prosperidade",
+          "show": [
+            {
+              "type": "photo",
+              "wiki": "Flávio Bolsonaro",
+              "variant": "portrait",
+              "focus": [
+                0.5,
+                0.32
+              ],
+              "at": "Flávio"
+            },
+            {
+              "type": "checklist",
+              "title": "Promessas",
+              "items": [
+                "SUS padrão Einstein",
+                "Novo ministério",
+                "Dívidas congeladas"
+              ],
+              "icon": "list-check",
+              "at": "prometeu"
+            }
+          ]
+        },
+        {
+          "say": "Lula perguntou se ele quer privatizar o SUS, e Flávio admitiu falhas na saúde no governo do pai.",
+          "key": "admitiu falhas",
+          "show": [
+            {
+              "type": "note",
+              "label": "Lula pergunta",
+              "text": "Ele quer privatizar o SUS?",
+              "icon": "stethoscope",
+              "at": "privatizar"
+            },
+            {
+              "type": "quote",
+              "text": "Deu o seu melhor.",
+              "by": "Flávio, sobre o pai na saúde",
+              "at": "admitiu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Checagem",
+      "headline": "A checagem da Lupa",
+      "sources": [
+        "Lupa"
+      ],
+      "lines": [
+        {
+          "say": "Na checagem da Lupa, Lula teve 9 de 17 falas confirmadas. Flávio, só 2 de 24.",
+          "key": "2 de 24",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Lula · checagem",
+              "value": "9 de 17",
+              "note": "verdadeiras · e 2 falsas",
+              "icon": "circle-check",
+              "at": "Lula"
+            },
+            {
+              "type": "ticket",
+              "label": "Flávio · checagem",
+              "value": "2 de 24",
+              "note": "verdadeiras · e 9 falsas",
+              "icon": "circle-x",
+              "at": "Flávio"
+            }
+          ]
+        },
+        {
+          "say": "Entre as falsas de Flávio, os 7 bilhões em viagens com Janja: é o gasto de todo o governo.",
+          "key": "todo o governo",
+          "show": [
+            {
+              "type": "note",
+              "label": "Flávio: R$ 7 bi com Janja",
+              "text": "O valor é das viagens de todo o governo",
+              "icon": "plane",
+              "at": "viagens"
+            },
+            {
+              "type": "stamp",
+              "text": "Falso",
+              "on": "last",
+              "at": "governo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "3º bloco",
+      "headline": "Lula: “prove que é honesto”",
+      "sources": [
+        "Poder360",
+        "Exame",
+        "Jornal Razão"
+      ],
+      "lines": [
+        {
+          "say": "Lula desafiou Flávio a abrir os sigilos das duas famílias, e Flávio não aceitou.",
+          "key": "sigilos",
+          "show": [
+            {
+              "type": "note",
+              "label": "O desafio de Lula",
+              "text": "Abrir os sigilos bancário e telefônico das duas famílias",
+              "icon": "lock-open",
+              "at": "sigilos"
+            },
+            {
+              "type": "stamp",
+              "text": "Não aceitou",
+              "on": "last",
+              "at": "aceitou"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Em alta no Google no debate",
+      "rows": [
+        {
+          "label": "134 milhões",
+          "value": "20 mil+",
+          "note": "“134 milhões filme bolsonaro”",
+          "icon": "movie"
+        },
+        {
+          "label": "Argentina",
+          "value": "20 mil+",
+          "note": "“como está a economia da Argentina”",
+          "icon": "world"
+        },
+        {
+          "label": "Presos votam?",
+          "value": "10 mil+",
+          "note": "“presos podem votar”",
+          "icon": "help"
+        }
+      ],
+      "note": "Google Trends · Brasil · 18/10, até 22h40",
+      "lines": [
+        {
+          "say": "No Google, o Brasil buscou os 134 milhões do filme, a Argentina de Milei e se preso pode votar.",
+          "key": "Google"
+        }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As eleições, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "disclaimer": "Narração gerada por IA. Sem impulsionamento pago.",
+      "sources": [
+        "Poder360",
+        "UOL",
+        "Jovem Pan",
+        "Intercept",
+        "SBT News",
+        "Band",
+        "Perfil",
+        "Jornal Razão",
+        "Exame",
+        "Estado de Minas",
+        "ND Mais",
+        "Lupa",
+        "Google Trends",
+        "Wikimedia Commons"
+      ],
+      "lines": [
+        {
+          "say": "Recorte Atual, eleições. Até amanhã.",
+          "key": "eleições",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Até amanhã",
+              "at": "Até"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

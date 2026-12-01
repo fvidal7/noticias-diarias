@@ -1,0 +1,77 @@
+{
+ "photos": {
+  "luiz-inacio-lula-da-silva": {
+   "file": "img/luiz-inacio-lula-da-silva.jpg",
+   "source": "Foto_oficial_de_Luiz_Inácio_Lula_da_Silva_(ombros)_denoise.jpg",
+   "author": "Ricardo Stuckert/PR",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(ombros)_denoise.jpg"
+  },
+  "flavio-bolsonaro": {
+   "file": "img/flavio-bolsonaro.jpg",
+   "source": "Foto_oficial_do_senador_Flávio_Bolsonaro_(v._AgSen)_(3x4).jpg",
+   "author": "Agência Senado",
+   "license": "Attribution",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_(v._AgSen)_(3x4).jpg"
+  }
+ },
+ "icons": {
+  "movie": [
+   "M4 6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12",
+   "M8 4l0 16",
+   "M16 4l0 16",
+   "M4 8l4 0",
+   "M4 16l4 0",
+   "M4 12l16 0",
+   "M16 8l4 0",
+   "M16 16l4 0"
+  ],
+  "message-question": [
+   "M8 9h8",
+   "M8 13h6",
+   "M14 18h-1l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4.5",
+   "M19 22v.01",
+   "M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483"
+  ],
+  "list-check": [
+   "M3.5 5.5l1.5 1.5l2.5 -2.5",
+   "M3.5 11.5l1.5 1.5l2.5 -2.5",
+   "M3.5 17.5l1.5 1.5l2.5 -2.5",
+   "M11 6l9 0",
+   "M11 12l9 0",
+   "M11 18l9 0"
+  ],
+  "stethoscope": [
+   "M6 4h-1a2 2 0 0 0 -2 2v3.5a5.5 5.5 0 0 0 11 0v-3.5a2 2 0 0 0 -2 -2h-1",
+   "M8 15a6 6 0 1 0 12 0v-3",
+   "M11 3v2",
+   "M6 3v2",
+   "M18 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+  ],
+  "circle-check": [
+   "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+   "M9 12l2 2l4 -4"
+  ],
+  "circle-x": [
+   "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+   "M10 10l4 4m0 -4l-4 4"
+  ],
+  "plane": [
+   "M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3l4 7"
+  ],
+  "world": [
+   "M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0",
+   "M3.6 9h16.8",
+   "M3.6 15h16.8",
+   "M11.5 3a17 17 0 0 0 0 18",
+   "M12.5 3a17 17 0 0 1 0 18"
+  ],
+  "help": [
+   "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+   "M12 17l0 .01",
+   "M12 13.5a1.5 1.5 0 0 1 1 -1.5a2.6 2.6 0 1 0 -3 -4"
+  ]
+ }
+}

@@ -1,0 +1,3194 @@
+{
+ "engine": "chatterbox",
+ "voice": "assets/voices/locutor.wav",
+ "rate": 1,
+ "lines": {
+  "s00l0": {
+   "start": 0.55,
+   "end": 4.054,
+   "take": 1,
+   "words": [
+    {
+     "text": "Junho",
+     "start": 0.731,
+     "end": 0.952,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 1.012,
+     "end": 1.072,
+     "score": 1
+    },
+    {
+     "text": "68:",
+     "start": 1.173,
+     "end": 2.016,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 2.278,
+     "end": 2.298,
+     "score": 1
+    },
+    {
+     "text": "campo",
+     "start": 2.378,
+     "end": 2.579,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 2.619,
+     "end": 2.659,
+     "score": 1
+    },
+    {
+     "text": "Botafogo",
+     "start": 2.719,
+     "end": 3.202,
+     "score": 1
+    },
+    {
+     "text": "vira",
+     "start": 3.262,
+     "end": 3.402,
+     "score": 0.99
+    },
+    {
+     "text": "prisão.",
+     "start": 3.503,
+     "end": 3.804,
+     "score": 0.99
+    }
+   ]
+  },
+  "s00l1": {
+   "start": 4.274,
+   "end": 7.8325,
+   "words": [
+    {
+     "text": "A",
+     "start": 4.354,
+     "end": 4.375,
+     "score": 1
+    },
+    {
+     "text": "ditadura",
+     "start": 4.435,
+     "end": 4.877,
+     "score": 1
+    },
+    {
+     "text": "marcou",
+     "start": 4.917,
+     "end": 5.179,
+     "score": 0.93
+    },
+    {
+     "text": "o",
+     "start": 5.219,
+     "end": 5.239,
+     "score": 1
+    },
+    {
+     "text": "clube",
+     "start": 5.34,
+     "end": 5.561,
+     "score": 1
+    },
+    {
+     "text": "por",
+     "start": 5.621,
+     "end": 5.742,
+     "score": 0.99
+    },
+    {
+     "text": "décadas,",
+     "start": 5.822,
+     "end": 6.385,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 6.626,
+     "end": 6.666,
+     "score": 1
+    },
+    {
+     "text": "gramado",
+     "start": 6.747,
+     "end": 7.069,
+     "score": 0.99
+    },
+    {
+     "text": "à",
+     "start": 7.109,
+     "end": 7.129,
+     "score": 0
+    },
+    {
+     "text": "presidência.",
+     "start": 7.169,
+     "end": 7.772,
+     "score": 1
+    }
+   ]
+  },
+  "s01l0": {
+   "start": 8.4525,
+   "end": 13.1195,
+   "words": [
+    {
+     "text": "No",
+     "start": 8.5325,
+     "end": 8.5925,
+     "score": 1
+    },
+    {
+     "text": "dia",
+     "start": 8.6925,
+     "end": 8.8335,
+     "score": 1
+    },
+    {
+     "text": "9",
+     "start": 8.9535,
+     "end": 9.1935,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 9.2535,
+     "end": 9.3135,
+     "score": 1
+    },
+    {
+     "text": "junho,",
+     "start": 9.4745,
+     "end": 9.7745,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 9.9545,
+     "end": 9.9945,
+     "score": 1
+    },
+    {
+     "text": "Botafogo",
+     "start": 10.0745,
+     "end": 10.6355,
+     "score": 1
+    },
+    {
+     "text": "goleia",
+     "start": 10.6955,
+     "end": 11.0765,
+     "score": 0.99
+    },
+    {
+     "text": "o",
+     "start": 11.1365,
+     "end": 11.1565,
+     "score": 1
+    },
+    {
+     "text": "Vasco",
+     "start": 11.2765,
+     "end": 11.6375,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 11.7775,
+     "end": 11.7975,
+     "score": 1
+    },
+    {
+     "text": "é",
+     "start": 11.8975,
+     "end": 11.9175,
+     "score": 0
+    },
+    {
+     "text": "bicampeão",
+     "start": 11.9575,
+     "end": 12.4385,
+     "score": 1
+    },
+    {
+     "text": "carioca.",
+     "start": 12.5385,
+     "end": 13.0195,
+     "score": 1
+    }
+   ]
+  },
+  "s01l1": {
+   "start": 13.3395,
+   "end": 20.0895,
+   "take": 2,
+   "words": [
+    {
+     "text": "Onze",
+     "start": 13.4195,
+     "end": 13.6395,
+     "score": 0.88
+    },
+    {
+     "text": "dias",
+     "start": 13.7205,
+     "end": 13.9005,
+     "score": 1
+    },
+    {
+     "text": "depois,",
+     "start": 13.9405,
+     "end": 14.4415,
+     "score": 1
+    },
+    {
+     "text": "uns",
+     "start": 14.6615,
+     "end": 14.7815,
+     "score": 1
+    },
+    {
+     "text": "200",
+     "start": 14.8415,
+     "end": 15.2625,
+     "score": 1
+    },
+    {
+     "text": "estudantes",
+     "start": 15.3025,
+     "end": 15.7635,
+     "score": 0.95
+    },
+    {
+     "text": "fogem",
+     "start": 15.8235,
+     "end": 16.0635,
+     "score": 0.99
+    },
+    {
+     "text": "da",
+     "start": 16.1035,
+     "end": 16.1435,
+     "score": 1
+    },
+    {
+     "text": "polícia,",
+     "start": 16.2235,
+     "end": 16.6445,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 17.0045,
+     "end": 17.0245,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 17.0655,
+     "end": 17.1055,
+     "score": 1
+    },
+    {
+     "text": "presidente,",
+     "start": 17.1455,
+     "end": 17.6255,
+     "score": 1
+    },
+    {
+     "text": "Altemar",
+     "start": 17.8065,
+     "end": 18.1665,
+     "score": 0.87
+    },
+    {
+     "text": "Dutra",
+     "start": 18.2265,
+     "end": 18.4275,
+     "score": 0.77
+    },
+    {
+     "text": "de",
+     "start": 18.4675,
+     "end": 18.5275,
+     "score": 1
+    },
+    {
+     "text": "Castilho,",
+     "start": 18.5875,
+     "end": 19.0885,
+     "score": 1
+    },
+    {
+     "text": "abre",
+     "start": 19.2885,
+     "end": 19.4085,
+     "score": 0.75
+    },
+    {
+     "text": "as",
+     "start": 19.4485,
+     "end": 19.5285,
+     "score": 0.97
+    },
+    {
+     "text": "portas.",
+     "start": 19.5885,
+     "end": 20.0295,
+     "score": 1
+    }
+   ]
+  },
+  "s01l2": {
+   "start": 20.3095,
+   "end": 25.5732,
+   "words": [
+    {
+     "text": "A",
+     "start": 20.3295,
+     "end": 20.3695,
+     "score": 0.94
+    },
+    {
+     "text": "PM",
+     "start": 20.4905,
+     "end": 20.9125,
+     "score": 0.5
+    },
+    {
+     "text": "e",
+     "start": 20.9925,
+     "end": 21.0125,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 21.0935,
+     "end": 21.1135,
+     "score": 1
+    },
+    {
+     "text": "DOPS",
+     "start": 21.1735,
+     "end": 21.4345,
+     "score": 0.68
+    },
+    {
+     "text": "invadem",
+     "start": 21.4945,
+     "end": 21.8365,
+     "score": 0.85
+    },
+    {
+     "text": "a",
+     "start": 21.8965,
+     "end": 21.9165,
+     "score": 1
+    },
+    {
+     "text": "sede:",
+     "start": 21.9975,
+     "end": 22.2385,
+     "score": 0.9
+    },
+    {
+     "text": "gás,",
+     "start": 22.6195,
+     "end": 22.9415,
+     "score": 0.98
+    },
+    {
+     "text": "vidros",
+     "start": 23.1225,
+     "end": 23.4035,
+     "score": 0.66
+    },
+    {
+     "text": "quebrados,",
+     "start": 23.4235,
+     "end": 23.9865,
+     "score": 0.97
+    },
+    {
+     "text": "cinco",
+     "start": 24.3475,
+     "end": 24.5485,
+     "score": 0.99
+    },
+    {
+     "text": "crianças",
+     "start": 24.6085,
+     "end": 24.9705,
+     "score": 0.97
+    },
+    {
+     "text": "no",
+     "start": 25.0105,
+     "end": 25.0705,
+     "score": 1
+    },
+    {
+     "text": "hospital.",
+     "start": 25.1115,
+     "end": 25.4725,
+     "score": 1
+    }
+   ]
+  },
+  "s02l0": {
+   "start": 26.3285,
+   "end": 31.0748,
+   "take": 1,
+   "words": [
+    {
+     "text": "Altemar",
+     "start": 26.4085,
+     "end": 26.8495,
+     "score": 0.95
+    },
+    {
+     "text": "liga",
+     "start": 26.9295,
+     "end": 27.1095,
+     "score": 1
+    },
+    {
+     "text": "para",
+     "start": 27.1695,
+     "end": 27.2695,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 27.3095,
+     "end": 27.3295,
+     "score": 0.99
+    },
+    {
+     "text": "irmão,",
+     "start": 27.3695,
+     "end": 27.5505,
+     "score": 0.9
+    },
+    {
+     "text": "um",
+     "start": 27.7905,
+     "end": 27.8505,
+     "score": 1
+    },
+    {
+     "text": "general:",
+     "start": 27.8905,
+     "end": 28.2715,
+     "score": 1
+    },
+    {
+     "text": "isto",
+     "start": 28.5315,
+     "end": 28.6915,
+     "score": 0.75
+    },
+    {
+     "text": "tem",
+     "start": 28.7515,
+     "end": 28.8515,
+     "score": 0.68
+    },
+    {
+     "text": "de",
+     "start": 28.8715,
+     "end": 28.9315,
+     "score": 0.83
+    },
+    {
+     "text": "acabar",
+     "start": 28.9925,
+     "end": 29.3725,
+     "score": 0.99
+    },
+    {
+     "text": "neste",
+     "start": 29.4525,
+     "end": 29.6725,
+     "score": 0.97
+    },
+    {
+     "text": "país.",
+     "start": 29.7735,
+     "end": 30.1735,
+     "score": 1
+    },
+    {
+     "text": "Não",
+     "start": 30.4335,
+     "end": 30.5145,
+     "score": 1
+    },
+    {
+     "text": "adianta.",
+     "start": 30.5745,
+     "end": 30.9345,
+     "score": 0.98
+    }
+   ]
+  },
+  "s02l1": {
+   "start": 31.2948,
+   "end": 36.1115,
+   "words": [
+    {
+     "text": "No",
+     "start": 31.3348,
+     "end": 31.3748,
+     "score": 1
+    },
+    {
+     "text": "gramado,",
+     "start": 31.4558,
+     "end": 31.9368,
+     "score": 1
+    },
+    {
+     "text": "sob",
+     "start": 32.0778,
+     "end": 32.1978,
+     "score": 1
+    },
+    {
+     "text": "os",
+     "start": 32.2778,
+     "end": 32.3388,
+     "score": 1
+    },
+    {
+     "text": "refletores,",
+     "start": 32.3788,
+     "end": 33.0408,
+     "score": 0.99
+    },
+    {
+     "text": "centenas",
+     "start": 33.4018,
+     "end": 33.9038,
+     "score": 0.94
+    },
+    {
+     "text": "de",
+     "start": 33.9638,
+     "end": 34.0038,
+     "score": 1
+    },
+    {
+     "text": "estudantes",
+     "start": 34.0448,
+     "end": 34.5858,
+     "score": 0.98
+    },
+    {
+     "text": "são",
+     "start": 34.6268,
+     "end": 34.7268,
+     "score": 0.92
+    },
+    {
+     "text": "revistados",
+     "start": 34.7868,
+     "end": 35.4288,
+     "score": 0.98
+    },
+    {
+     "text": "e",
+     "start": 35.4698,
+     "end": 35.5098,
+     "score": 0.79
+    },
+    {
+     "text": "presos.",
+     "start": 35.6098,
+     "end": 36.0518,
+     "score": 1
+    }
+   ]
+  },
+  "s02l2": {
+   "start": 36.3315,
+   "end": 42.7851,
+   "take": 1,
+   "words": [
+    {
+     "text": "No",
+     "start": 36.4515,
+     "end": 36.5115,
+     "score": 1
+    },
+    {
+     "text": "dia",
+     "start": 36.5725,
+     "end": 36.6925,
+     "score": 1
+    },
+    {
+     "text": "seguinte,",
+     "start": 36.7925,
+     "end": 37.1735,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 37.3535,
+     "end": 37.3735,
+     "score": 1
+    },
+    {
+     "text": "Jornal",
+     "start": 37.4335,
+     "end": 37.6745,
+     "score": 1
+    },
+    {
+     "text": "dos",
+     "start": 37.7145,
+     "end": 37.8345,
+     "score": 0.91
+    },
+    {
+     "text": "Sports",
+     "start": 37.8545,
+     "end": 38.1355,
+     "score": 0.83
+    },
+    {
+     "text": "estampa:",
+     "start": 38.1755,
+     "end": 38.5565,
+     "score": 0.99
+    },
+    {
+     "text": "polícia",
+     "start": 38.7565,
+     "end": 39.0775,
+     "score": 0.95
+    },
+    {
+     "text": "depredou",
+     "start": 39.1175,
+     "end": 39.5185,
+     "score": 0.97
+    },
+    {
+     "text": "o",
+     "start": 39.5585,
+     "end": 39.5785,
+     "score": 1
+    },
+    {
+     "text": "Botafogo.",
+     "start": 39.5985,
+     "end": 40.1595,
+     "score": 1
+    },
+    {
+     "text": "E",
+     "start": 40.4805,
+     "end": 40.5005,
+     "score": 1
+    },
+    {
+     "text": "chama",
+     "start": 40.5805,
+     "end": 40.7605,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 40.8005,
+     "end": 40.8205,
+     "score": 1
+    },
+    {
+     "text": "campo",
+     "start": 40.9015,
+     "end": 41.0815,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 41.1415,
+     "end": 41.2015,
+     "score": 0.96
+    },
+    {
+     "text": "bicampeão",
+     "start": 41.2415,
+     "end": 41.6425,
+     "score": 0.9
+    },
+    {
+     "text": "de",
+     "start": 41.7025,
+     "end": 41.7425,
+     "score": 1
+    },
+    {
+     "text": "campo",
+     "start": 41.8035,
+     "end": 41.9835,
+     "score": 0.93
+    },
+    {
+     "text": "de",
+     "start": 42.0035,
+     "end": 42.0435,
+     "score": 1
+    },
+    {
+     "text": "concentração.",
+     "start": 42.1035,
+     "end": 42.6645,
+     "score": 1
+    }
+   ]
+  },
+  "s03l0": {
+   "start": 43.8235,
+   "end": 47.1307,
+   "take": 1,
+   "words": [
+    {
+     "text": "A",
+     "start": 43.9035,
+     "end": 43.9235,
+     "score": 1
+    },
+    {
+     "text": "censura",
+     "start": 44.0035,
+     "end": 44.4045,
+     "score": 0.99
+    },
+    {
+     "text": "manda",
+     "start": 44.5045,
+     "end": 44.6855,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 44.7055,
+     "end": 44.7255,
+     "score": 0.04
+    },
+    {
+     "text": "TV",
+     "start": 44.7855,
+     "end": 45.0265,
+     "score": 0.56
+    },
+    {
+     "text": "regravar",
+     "start": 45.1465,
+     "end": 45.6475,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 45.6875,
+     "end": 45.7075,
+     "score": 1
+    },
+    {
+     "text": "telejornal",
+     "start": 45.7875,
+     "end": 46.3485,
+     "score": 0.99
+    },
+    {
+     "text": "sobre",
+     "start": 46.4495,
+     "end": 46.6295,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 46.6695,
+     "end": 46.6895,
+     "score": 1
+    },
+    {
+     "text": "caso.",
+     "start": 46.7495,
+     "end": 47.0505,
+     "score": 1
+    }
+   ]
+  },
+  "s03l1": {
+   "start": 47.3507,
+   "end": 51.6911,
+   "words": [
+    {
+     "text": "E",
+     "start": 47.4107,
+     "end": 47.4307,
+     "score": 0
+    },
+    {
+     "text": "Henfil,",
+     "start": 47.4917,
+     "end": 47.9137,
+     "score": 0.6
+    },
+    {
+     "text": "flamenguista,",
+     "start": 48.1747,
+     "end": 48.7977,
+     "score": 0.99
+    },
+    {
+     "text": "desenha",
+     "start": 49.0787,
+     "end": 49.3397,
+     "score": 0.96
+    },
+    {
+     "text": "a",
+     "start": 49.3807,
+     "end": 49.4007,
+     "score": 1
+    },
+    {
+     "text": "polícia",
+     "start": 49.4607,
+     "end": 49.7417,
+     "score": 1
+    },
+    {
+     "text": "batendo",
+     "start": 49.8027,
+     "end": 50.1637,
+     "score": 0.98
+    },
+    {
+     "text": "nos",
+     "start": 50.2037,
+     "end": 50.3247,
+     "score": 1
+    },
+    {
+     "text": "estudantes",
+     "start": 50.3647,
+     "end": 50.8067,
+     "score": 0.96
+    },
+    {
+     "text": "no",
+     "start": 50.8467,
+     "end": 50.9077,
+     "score": 0.94
+    },
+    {
+     "text": "campo",
+     "start": 50.9877,
+     "end": 51.1887,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 51.2287,
+     "end": 51.2897,
+     "score": 0.95
+    },
+    {
+     "text": "rival.",
+     "start": 51.3297,
+     "end": 51.5907,
+     "score": 0.82
+    }
+   ]
+  },
+  "s03l2": {
+   "start": 51.9111,
+   "end": 55.9796,
+   "words": [
+    {
+     "text": "Seis",
+     "start": 52.0111,
+     "end": 52.1921,
+     "score": 1
+    },
+    {
+     "text": "dias",
+     "start": 52.2321,
+     "end": 52.3921,
+     "score": 1
+    },
+    {
+     "text": "depois,",
+     "start": 52.4321,
+     "end": 52.9531,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 53.1341,
+     "end": 53.1541,
+     "score": 1
+    },
+    {
+     "text": "violência",
+     "start": 53.2141,
+     "end": 53.6751,
+     "score": 0.99
+    },
+    {
+     "text": "daquela",
+     "start": 53.7151,
+     "end": 53.9551,
+     "score": 1
+    },
+    {
+     "text": "semana",
+     "start": 54.0761,
+     "end": 54.4361,
+     "score": 0.99
+    },
+    {
+     "text": "leva",
+     "start": 54.5161,
+     "end": 54.7171,
+     "score": 1
+    },
+    {
+     "text": "100",
+     "start": 54.8571,
+     "end": 54.9971,
+     "score": 1
+    },
+    {
+     "text": "mil",
+     "start": 55.0981,
+     "end": 55.2781,
+     "score": 1
+    },
+    {
+     "text": "às",
+     "start": 55.3781,
+     "end": 55.4781,
+     "score": 0.53
+    },
+    {
+     "text": "ruas.",
+     "start": 55.5391,
+     "end": 55.8991,
+     "score": 1
+    }
+   ]
+  },
+  "s03l3": {
+   "start": 56.1996,
+   "end": 62.1725,
+   "words": [
+    {
+     "text": "Ninguém",
+     "start": 56.2596,
+     "end": 56.5206,
+     "score": 0.99
+    },
+    {
+     "text": "ali",
+     "start": 56.5606,
+     "end": 56.6806,
+     "score": 0.93
+    },
+    {
+     "text": "sabia:",
+     "start": 56.7806,
+     "end": 57.2016,
+     "score": 1
+    },
+    {
+     "text": "aquele",
+     "start": 57.4426,
+     "end": 57.6826,
+     "score": 0.99
+    },
+    {
+     "text": "título",
+     "start": 57.7826,
+     "end": 58.0636,
+     "score": 1
+    },
+    {
+     "text": "seria",
+     "start": 58.1436,
+     "end": 58.3646,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 58.4046,
+     "end": 58.4446,
+     "score": 1
+    },
+    {
+     "text": "último",
+     "start": 58.5246,
+     "end": 58.7656,
+     "score": 1
+    },
+    {
+     "text": "carioca",
+     "start": 58.8056,
+     "end": 59.2066,
+     "score": 1
+    },
+    {
+     "text": "por",
+     "start": 59.2666,
+     "end": 59.3866,
+     "score": 1
+    },
+    {
+     "text": "21",
+     "start": 59.4666,
+     "end": 59.8076,
+     "score": 0.05
+    },
+    {
+     "text": "anos,",
+     "start": 59.8676,
+     "end": 60.2086,
+     "score": 0.96
+    },
+    {
+     "text": "e",
+     "start": 60.3086,
+     "end": 60.3286,
+     "score": 1
+    },
+    {
+     "text": "aquele",
+     "start": 60.3886,
+     "end": 60.6096,
+     "score": 1
+    },
+    {
+     "text": "gramado",
+     "start": 60.6696,
+     "end": 61.1106,
+     "score": 1
+    },
+    {
+     "text": "tinha",
+     "start": 61.1906,
+     "end": 61.3506,
+     "score": 0.94
+    },
+    {
+     "text": "os",
+     "start": 61.3706,
+     "end": 61.4506,
+     "score": 0.95
+    },
+    {
+     "text": "dias",
+     "start": 61.4906,
+     "end": 61.6516,
+     "score": 0.46
+    },
+    {
+     "text": "contados.",
+     "start": 61.6716,
+     "end": 62.1726,
+     "score": 0.88
+    }
+   ]
+  },
+  "s04l0": {
+   "start": 62.7925,
+   "end": 70.4787,
+   "take": 2,
+   "words": [
+    {
+     "text": "Em",
+     "start": 62.8725,
+     "end": 62.9325,
+     "score": 1
+    },
+    {
+     "text": "69,",
+     "start": 63.0125,
+     "end": 63.7935,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 63.9935,
+     "end": 64.0135,
+     "score": 1
+    },
+    {
+     "text": "seleção",
+     "start": 64.0935,
+     "end": 64.4735,
+     "score": 0.98
+    },
+    {
+     "text": "ganha",
+     "start": 64.5735,
+     "end": 64.7345,
+     "score": 1
+    },
+    {
+     "text": "um",
+     "start": 64.7745,
+     "end": 64.8145,
+     "score": 1
+    },
+    {
+     "text": "técnico",
+     "start": 64.8945,
+     "end": 65.2745,
+     "score": 1
+    },
+    {
+     "text": "botafoguense",
+     "start": 65.3545,
+     "end": 66.0155,
+     "score": 0.81
+    },
+    {
+     "text": "e",
+     "start": 66.0355,
+     "end": 66.0555,
+     "score": 0
+    },
+    {
+     "text": "comunista,",
+     "start": 66.0955,
+     "end": 66.5955,
+     "score": 0.96
+    },
+    {
+     "text": "que",
+     "start": 66.7955,
+     "end": 66.8555,
+     "score": 1
+    },
+    {
+     "text": "denuncia",
+     "start": 66.9155,
+     "end": 67.3365,
+     "score": 0.99
+    },
+    {
+     "text": "presos",
+     "start": 67.4365,
+     "end": 67.7365,
+     "score": 0.86
+    },
+    {
+     "text": "políticos",
+     "start": 67.8165,
+     "end": 68.2565,
+     "score": 0.97
+    },
+    {
+     "text": "no",
+     "start": 68.2965,
+     "end": 68.3775,
+     "score": 1
+    },
+    {
+     "text": "sorteio",
+     "start": 68.4575,
+     "end": 68.8375,
+     "score": 0.96
+    },
+    {
+     "text": "da",
+     "start": 68.8575,
+     "end": 68.9175,
+     "score": 1
+    },
+    {
+     "text": "Copa:",
+     "start": 69.0175,
+     "end": 69.2775,
+     "score": 1
+    },
+    {
+     "text": "João",
+     "start": 69.6185,
+     "end": 69.8185,
+     "score": 0.91
+    },
+    {
+     "text": "Saldanha.",
+     "start": 69.9585,
+     "end": 70.3585,
+     "score": 0.97
+    }
+   ]
+  },
+  "s04l1": {
+   "start": 70.6987,
+   "end": 76.5643,
+   "take": 1,
+   "words": [
+    {
+     "text": "Quando",
+     "start": 70.7187,
+     "end": 70.8987,
+     "score": 0.92
+    },
+    {
+     "text": "dizem",
+     "start": 70.9787,
+     "end": 71.1987,
+     "score": 0.99
+    },
+    {
+     "text": "que",
+     "start": 71.2397,
+     "end": 71.3197,
+     "score": 1
+    },
+    {
+     "text": "Médici",
+     "start": 71.3997,
+     "end": 71.7197,
+     "score": 0.67
+    },
+    {
+     "text": "quer",
+     "start": 71.7997,
+     "end": 71.9397,
+     "score": 0.94
+    },
+    {
+     "text": "Dadá",
+     "start": 71.9997,
+     "end": 72.2197,
+     "score": 0.75
+    },
+    {
+     "text": "Maravilha,",
+     "start": 72.3407,
+     "end": 72.8607,
+     "score": 0.84
+    },
+    {
+     "text": "rebate:",
+     "start": 72.9607,
+     "end": 73.3817,
+     "score": 1
+    },
+    {
+     "text": "nem",
+     "start": 73.6417,
+     "end": 73.7817,
+     "score": 1
+    },
+    {
+     "text": "eu",
+     "start": 73.8617,
+     "end": 73.9417,
+     "score": 1
+    },
+    {
+     "text": "escalo",
+     "start": 74.0017,
+     "end": 74.2617,
+     "score": 0.94
+    },
+    {
+     "text": "ministério,",
+     "start": 74.3217,
+     "end": 74.8827,
+     "score": 0.95
+    },
+    {
+     "text": "nem",
+     "start": 75.2027,
+     "end": 75.3027,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 75.3627,
+     "end": 75.3827,
+     "score": 1
+    },
+    {
+     "text": "presidente",
+     "start": 75.4237,
+     "end": 75.8037,
+     "score": 1
+    },
+    {
+     "text": "escala",
+     "start": 75.8637,
+     "end": 76.1037,
+     "score": 1
+    },
+    {
+     "text": "time.",
+     "start": 76.2037,
+     "end": 76.4447,
+     "score": 1
+    }
+   ]
+  },
+  "s04l2": {
+   "start": 76.7843,
+   "end": 78.9325,
+   "words": [
+    {
+     "text": "Em",
+     "start": 76.8843,
+     "end": 76.9453,
+     "score": 0.67
+    },
+    {
+     "text": "março",
+     "start": 77.0253,
+     "end": 77.2863,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 77.3263,
+     "end": 77.3863,
+     "score": 1
+    },
+    {
+     "text": "70,",
+     "start": 77.4873,
+     "end": 77.9693,
+     "score": 1
+    },
+    {
+     "text": "é",
+     "start": 78.2093,
+     "end": 78.2303,
+     "score": 1
+    },
+    {
+     "text": "demitido.",
+     "start": 78.2903,
+     "end": 78.8123,
+     "score": 1
+    }
+   ]
+  },
+  "s05l0": {
+   "start": 80.0103,
+   "end": 84.0913,
+   "words": [
+    {
+     "text": "No",
+     "start": 80.1513,
+     "end": 80.2113,
+     "score": 1
+    },
+    {
+     "text": "vestiário,",
+     "start": 80.2513,
+     "end": 80.6943,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 80.7143,
+     "end": 80.7343,
+     "score": 0
+    },
+    {
+     "text": "meia",
+     "start": 80.7543,
+     "end": 80.9153,
+     "score": 0.99
+    },
+    {
+     "text": "Afonsinho",
+     "start": 80.9353,
+     "end": 81.3373,
+     "score": 0.73
+    },
+    {
+     "text": "é",
+     "start": 81.3573,
+     "end": 81.3773,
+     "score": 0
+    },
+    {
+     "text": "barrado",
+     "start": 81.4373,
+     "end": 81.6993,
+     "score": 1
+    },
+    {
+     "text": "pela",
+     "start": 81.7393,
+     "end": 81.8603,
+     "score": 1
+    },
+    {
+     "text": "diretoria",
+     "start": 81.9203,
+     "end": 82.4023,
+     "score": 1
+    },
+    {
+     "text": "por",
+     "start": 82.4833,
+     "end": 82.5833,
+     "score": 1
+    },
+    {
+     "text": "usar",
+     "start": 82.6033,
+     "end": 82.7843,
+     "score": 0.97
+    },
+    {
+     "text": "barba",
+     "start": 82.8853,
+     "end": 83.1463,
+     "score": 0.96
+    },
+    {
+     "text": "e",
+     "start": 83.1863,
+     "end": 83.2063,
+     "score": 1
+    },
+    {
+     "text": "cabelo",
+     "start": 83.2673,
+     "end": 83.5483,
+     "score": 1
+    },
+    {
+     "text": "comprido.",
+     "start": 83.6093,
+     "end": 83.9903,
+     "score": 1
+    }
+   ]
+  },
+  "s05l1": {
+   "start": 84.3113,
+   "end": 90.606,
+   "words": [
+    {
+     "text": "Num",
+     "start": 84.3713,
+     "end": 84.4713,
+     "score": 0.5
+    },
+    {
+     "text": "Brasil",
+     "start": 84.5113,
+     "end": 84.7723,
+     "score": 1
+    },
+    {
+     "text": "sem",
+     "start": 84.8323,
+     "end": 84.9523,
+     "score": 1
+    },
+    {
+     "text": "liberdade,",
+     "start": 84.9733,
+     "end": 85.5143,
+     "score": 0.95
+    },
+    {
+     "text": "ele",
+     "start": 85.7143,
+     "end": 85.8143,
+     "score": 0.99
+    },
+    {
+     "text": "vai",
+     "start": 85.8753,
+     "end": 85.9753,
+     "score": 1
+    },
+    {
+     "text": "ao",
+     "start": 85.9953,
+     "end": 86.0553,
+     "score": 1
+    },
+    {
+     "text": "tribunal",
+     "start": 86.0753,
+     "end": 86.4363,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 86.4963,
+     "end": 86.5163,
+     "score": 1
+    },
+    {
+     "text": "conquista",
+     "start": 86.5563,
+     "end": 86.9973,
+     "score": 0.93
+    },
+    {
+     "text": "a",
+     "start": 87.0373,
+     "end": 87.0573,
+     "score": 0
+    },
+    {
+     "text": "sua:",
+     "start": 87.1583,
+     "end": 87.3783,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 87.5183,
+     "end": 87.5993,
+     "score": 1
+    },
+    {
+     "text": "71,",
+     "start": 87.6593,
+     "end": 88.2603,
+     "score": 0.98
+    },
+    {
+     "text": "ganha",
+     "start": 88.6613,
+     "end": 88.8213,
+     "score": 0.96
+    },
+    {
+     "text": "o",
+     "start": 88.8823,
+     "end": 88.9023,
+     "score": 1
+    },
+    {
+     "text": "passe",
+     "start": 88.9423,
+     "end": 89.1823,
+     "score": 0.91
+    },
+    {
+     "text": "livre,",
+     "start": 89.2633,
+     "end": 89.5233,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 89.5633,
+     "end": 89.5833,
+     "score": 0.94
+    },
+    {
+     "text": "primeiro",
+     "start": 89.6433,
+     "end": 89.9643,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 90.0043,
+     "end": 90.0643,
+     "score": 1
+    },
+    {
+     "text": "país.",
+     "start": 90.1453,
+     "end": 90.5453,
+     "score": 1
+    }
+   ]
+  },
+  "s05l2": {
+   "start": 90.826,
+   "end": 95.2654,
+   "words": [
+    {
+     "text": "Saldanha",
+     "start": 90.866,
+     "end": 91.268,
+     "score": 0.84
+    },
+    {
+     "text": "e",
+     "start": 91.288,
+     "end": 91.308,
+     "score": 0.28
+    },
+    {
+     "text": "Afonsinho:",
+     "start": 91.348,
+     "end": 91.931,
+     "score": 0.76
+    },
+    {
+     "text": "dois",
+     "start": 92.272,
+     "end": 92.453,
+     "score": 1
+    },
+    {
+     "text": "nomes",
+     "start": 92.493,
+     "end": 92.714,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 92.754,
+     "end": 92.815,
+     "score": 1
+    },
+    {
+     "text": "Botafogo",
+     "start": 92.875,
+     "end": 93.417,
+     "score": 0.99
+    },
+    {
+     "text": "que",
+     "start": 93.458,
+     "end": 93.538,
+     "score": 1
+    },
+    {
+     "text": "viraram",
+     "start": 93.598,
+     "end": 93.859,
+     "score": 0.98
+    },
+    {
+     "text": "sinônimo",
+     "start": 93.96,
+     "end": 94.382,
+     "score": 0.97
+    },
+    {
+     "text": "de",
+     "start": 94.442,
+     "end": 94.482,
+     "score": 1
+    },
+    {
+     "text": "resistência.",
+     "start": 94.542,
+     "end": 95.165,
+     "score": 1
+    }
+   ]
+  },
+  "s06l0": {
+   "start": 95.8854,
+   "end": 104.5128,
+   "words": [
+    {
+     "text": "Em",
+     "start": 96.0254,
+     "end": 96.1054,
+     "score": 1
+    },
+    {
+     "text": "68,",
+     "start": 96.1854,
+     "end": 97.1864,
+     "score": 0.96
+    },
+    {
+     "text": "a",
+     "start": 97.6064,
+     "end": 97.6474,
+     "score": 0.95
+    },
+    {
+     "text": "polícia",
+     "start": 97.7274,
+     "end": 98.0274,
+     "score": 0.8
+    },
+    {
+     "text": "entrou",
+     "start": 98.0674,
+     "end": 98.2874,
+     "score": 0.96
+    },
+    {
+     "text": "à",
+     "start": 98.3074,
+     "end": 98.3274,
+     "score": 0
+    },
+    {
+     "text": "força.",
+     "start": 98.4474,
+     "end": 98.8084,
+     "score": 1
+    },
+    {
+     "text": "Em",
+     "start": 99.2484,
+     "end": 99.3284,
+     "score": 1
+    },
+    {
+     "text": "76,",
+     "start": 99.4084,
+     "end": 100.1894,
+     "score": 0.91
+    },
+    {
+     "text": "chega",
+     "start": 100.3694,
+     "end": 100.5494,
+     "score": 0.99
+    },
+    {
+     "text": "à",
+     "start": 100.5894,
+     "end": 100.6094,
+     "score": 0.89
+    },
+    {
+     "text": "presidência",
+     "start": 100.6694,
+     "end": 101.1904,
+     "score": 1
+    },
+    {
+     "text": "Charles",
+     "start": 101.2904,
+     "end": 101.5904,
+     "score": 0.93
+    },
+    {
+     "text": "Borer,",
+     "start": 101.6504,
+     "end": 101.9904,
+     "score": 0.92
+    },
+    {
+     "text": "irmão",
+     "start": 102.3914,
+     "end": 102.6314,
+     "score": 0.72
+    },
+    {
+     "text": "de",
+     "start": 102.6914,
+     "end": 102.7514,
+     "score": 1
+    },
+    {
+     "text": "um",
+     "start": 102.7914,
+     "end": 102.8314,
+     "score": 1
+    },
+    {
+     "text": "ex-chefe",
+     "start": 102.9314,
+     "end": 103.3114,
+     "score": 0.86
+    },
+    {
+     "text": "da",
+     "start": 103.3714,
+     "end": 103.4114,
+     "score": 1
+    },
+    {
+     "text": "polícia",
+     "start": 103.4924,
+     "end": 103.8124,
+     "score": 0.98
+    },
+    {
+     "text": "política.",
+     "start": 103.8724,
+     "end": 104.3724,
+     "score": 1
+    }
+   ]
+  },
+  "s06l1": {
+   "start": 104.7328,
+   "end": 110.9904,
+   "words": [
+    {
+     "text": "E",
+     "start": 104.7928,
+     "end": 104.8128,
+     "score": 1
+    },
+    {
+     "text": "não",
+     "start": 104.8928,
+     "end": 104.9938,
+     "score": 1
+    },
+    {
+     "text": "era",
+     "start": 105.0538,
+     "end": 105.1338,
+     "score": 1
+    },
+    {
+     "text": "novato:",
+     "start": 105.1938,
+     "end": 105.6148,
+     "score": 0.98
+    },
+    {
+     "text": "ele",
+     "start": 105.9158,
+     "end": 106.0368,
+     "score": 1
+    },
+    {
+     "text": "mesmo",
+     "start": 106.0968,
+     "end": 106.3168,
+     "score": 1
+    },
+    {
+     "text": "contou",
+     "start": 106.3778,
+     "end": 106.6778,
+     "score": 0.98
+    },
+    {
+     "text": "que,",
+     "start": 106.7588,
+     "end": 106.8388,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 106.9388,
+     "end": 106.9988,
+     "score": 1
+    },
+    {
+     "text": "68,",
+     "start": 107.0998,
+     "end": 107.9218,
+     "score": 1
+    },
+    {
+     "text": "ajudou",
+     "start": 108.1228,
+     "end": 108.4028,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 108.4428,
+     "end": 108.4638,
+     "score": 1
+    },
+    {
+     "text": "eleger",
+     "start": 108.5038,
+     "end": 108.8038,
+     "score": 0.84
+    },
+    {
+     "text": "Altemar",
+     "start": 108.8248,
+     "end": 109.2258,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 109.3658,
+     "end": 109.3858,
+     "score": 1
+    },
+    {
+     "text": "virou",
+     "start": 109.4458,
+     "end": 109.6268,
+     "score": 0.97
+    },
+    {
+     "text": "diretor",
+     "start": 109.7268,
+     "end": 110.1078,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 110.1678,
+     "end": 110.2278,
+     "score": 1
+    },
+    {
+     "text": "clube.",
+     "start": 110.3088,
+     "end": 110.5688,
+     "score": 0.96
+    }
+   ]
+  },
+  "s06l2": {
+   "start": 111.2104,
+   "end": 115.9583,
+   "take": 1,
+   "words": [
+    {
+     "text": "O",
+     "start": 111.2704,
+     "end": 111.2904,
+     "score": 1
+    },
+    {
+     "text": "irmão,",
+     "start": 111.3504,
+     "end": 111.6314,
+     "score": 0.96
+    },
+    {
+     "text": "Cecil",
+     "start": 111.8714,
+     "end": 112.1724,
+     "score": 0.66
+    },
+    {
+     "text": "Borer,",
+     "start": 112.2324,
+     "end": 112.5324,
+     "score": 1
+    },
+    {
+     "text": "foi",
+     "start": 112.8334,
+     "end": 112.9334,
+     "score": 1
+    },
+    {
+     "text": "apontado",
+     "start": 112.9734,
+     "end": 113.4544,
+     "score": 1
+    },
+    {
+     "text": "pela",
+     "start": 113.5144,
+     "end": 113.6544,
+     "score": 1
+    },
+    {
+     "text": "Comissão",
+     "start": 113.7144,
+     "end": 114.0354,
+     "score": 1
+    },
+    {
+     "text": "da",
+     "start": 114.0554,
+     "end": 114.1154,
+     "score": 1
+    },
+    {
+     "text": "Verdade",
+     "start": 114.1754,
+     "end": 114.5964,
+     "score": 1
+    },
+    {
+     "text": "por",
+     "start": 114.7364,
+     "end": 114.8364,
+     "score": 1
+    },
+    {
+     "text": "crimes",
+     "start": 114.9364,
+     "end": 115.2174,
+     "score": 1
+    },
+    {
+     "text": "da",
+     "start": 115.2374,
+     "end": 115.2974,
+     "score": 1
+    },
+    {
+     "text": "ditadura.",
+     "start": 115.3574,
+     "end": 115.8384,
+     "score": 1
+    }
+   ]
+  },
+  "s06l3": {
+   "start": 116.1783,
+   "end": 121.2937,
+   "words": [
+    {
+     "text": "Na",
+     "start": 116.3183,
+     "end": 116.3793,
+     "score": 1
+    },
+    {
+     "text": "gestão",
+     "start": 116.4593,
+     "end": 116.7403,
+     "score": 1
+    },
+    {
+     "text": "dele,",
+     "start": 116.8203,
+     "end": 117.0613,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 117.2413,
+     "end": 117.2613,
+     "score": 1
+    },
+    {
+     "text": "clube",
+     "start": 117.3623,
+     "end": 117.6023,
+     "score": 1
+    },
+    {
+     "text": "vende",
+     "start": 117.6833,
+     "end": 117.9033,
+     "score": 0.81
+    },
+    {
+     "text": "General",
+     "start": 117.9633,
+     "end": 118.3043,
+     "score": 0.94
+    },
+    {
+     "text": "Severiano,",
+     "start": 118.3853,
+     "end": 118.9263,
+     "score": 0.88
+    },
+    {
+     "text": "sua",
+     "start": 119.3073,
+     "end": 119.4283,
+     "score": 1
+    },
+    {
+     "text": "casa",
+     "start": 119.4883,
+     "end": 119.7093,
+     "score": 0.97
+    },
+    {
+     "text": "desde",
+     "start": 119.8093,
+     "end": 120.0103,
+     "score": 0.81
+    },
+    {
+     "text": "1913.",
+     "start": 120.0503,
+     "end": 121.1733,
+     "score": 1
+    }
+   ]
+  },
+  "s06l4": {
+   "start": 121.5137,
+   "end": 123.9044,
+   "words": [
+    {
+     "text": "O",
+     "start": 121.5737,
+     "end": 121.5937,
+     "score": 1
+    },
+    {
+     "text": "comprador:",
+     "start": 121.6547,
+     "end": 122.1567,
+     "score": 0.97
+    },
+    {
+     "text": "a",
+     "start": 122.5587,
+     "end": 122.5787,
+     "score": 1
+    },
+    {
+     "text": "estatal",
+     "start": 122.6187,
+     "end": 122.9807,
+     "score": 0.96
+    },
+    {
+     "text": "Vale",
+     "start": 123.0607,
+     "end": 123.2217,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 123.2617,
+     "end": 123.3217,
+     "score": 1
+    },
+    {
+     "text": "Rio",
+     "start": 123.3817,
+     "end": 123.5027,
+     "score": 1
+    },
+    {
+     "text": "Doce.",
+     "start": 123.5427,
+     "end": 123.8237,
+     "score": 1
+    }
+   ]
+  },
+  "s07l0": {
+   "start": 124.5244,
+   "end": 127.3987,
+   "words": [
+    {
+     "text": "O",
+     "start": 124.5844,
+     "end": 124.6044,
+     "score": 1
+    },
+    {
+     "text": "gramado",
+     "start": 124.6654,
+     "end": 125.0274,
+     "score": 1
+    },
+    {
+     "text": "onde",
+     "start": 125.1074,
+     "end": 125.2284,
+     "score": 0.94
+    },
+    {
+     "text": "os",
+     "start": 125.2484,
+     "end": 125.3284,
+     "score": 1
+    },
+    {
+     "text": "estudantes",
+     "start": 125.3684,
+     "end": 125.9314,
+     "score": 1
+    },
+    {
+     "text": "foram",
+     "start": 125.9714,
+     "end": 126.1924,
+     "score": 0.95
+    },
+    {
+     "text": "presos",
+     "start": 126.2734,
+     "end": 126.6754,
+     "score": 0.99
+    },
+    {
+     "text": "é",
+     "start": 126.7154,
+     "end": 126.7354,
+     "score": 0.13
+    },
+    {
+     "text": "demolido.",
+     "start": 126.7954,
+     "end": 127.2584,
+     "score": 1
+    }
+   ]
+  },
+  "s07l1": {
+   "start": 127.6187,
+   "end": 130.8557,
+   "words": [
+    {
+     "text": "Torcedores",
+     "start": 127.7197,
+     "end": 128.2018,
+     "score": 0.99
+    },
+    {
+     "text": "juntam",
+     "start": 128.2417,
+     "end": 128.4837,
+     "score": 1
+    },
+    {
+     "text": "milhares",
+     "start": 128.5237,
+     "end": 128.8858,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 128.9257,
+     "end": 128.9857,
+     "score": 1
+    },
+    {
+     "text": "assinaturas",
+     "start": 129.0257,
+     "end": 129.6087,
+     "score": 1
+    },
+    {
+     "text": "por",
+     "start": 129.6898,
+     "end": 129.7697,
+     "score": 1
+    },
+    {
+     "text": "um",
+     "start": 129.8307,
+     "end": 129.8907,
+     "score": 1
+    },
+    {
+     "text": "impeachment.",
+     "start": 129.9507,
+     "end": 130.6947,
+     "score": 0.73
+    }
+   ]
+  },
+  "s07l2": {
+   "start": 131.0757,
+   "end": 136.0143,
+   "words": [
+    {
+     "text": "“Vale",
+     "start": 131.1757,
+     "end": 131.3367,
+     "score": 1
+    },
+    {
+     "text": "tudo",
+     "start": 131.4167,
+     "end": 131.5377,
+     "score": 0.76
+    },
+    {
+     "text": "em",
+     "start": 131.5777,
+     "end": 131.6377,
+     "score": 0.84
+    },
+    {
+     "text": "política”,",
+     "start": 131.6777,
+     "end": 132.1397,
+     "score": 0.96
+    },
+    {
+     "text": "disse",
+     "start": 132.1797,
+     "end": 132.3607,
+     "score": 0.99
+    },
+    {
+     "text": "Borer,",
+     "start": 132.4207,
+     "end": 132.7017,
+     "score": 0.95
+    },
+    {
+     "text": "que",
+     "start": 132.9827,
+     "end": 133.0627,
+     "score": 0.92
+    },
+    {
+     "text": "pediu",
+     "start": 133.1237,
+     "end": 133.3447,
+     "score": 1
+    },
+    {
+     "text": "três",
+     "start": 133.4247,
+     "end": 133.6257,
+     "score": 1
+    },
+    {
+     "text": "carros",
+     "start": 133.6657,
+     "end": 133.9067,
+     "score": 0.86
+    },
+    {
+     "text": "da",
+     "start": 133.9267,
+     "end": 133.9867,
+     "score": 1
+    },
+    {
+     "text": "PM",
+     "start": 134.1067,
+     "end": 134.5887,
+     "score": 0.54
+    },
+    {
+     "text": "para",
+     "start": 134.6487,
+     "end": 134.7697,
+     "score": 0.96
+    },
+    {
+     "text": "a",
+     "start": 134.7897,
+     "end": 134.8097,
+     "score": 0.57
+    },
+    {
+     "text": "reunião",
+     "start": 134.8497,
+     "end": 135.1307,
+     "score": 0.96
+    },
+    {
+     "text": "do",
+     "start": 135.1917,
+     "end": 135.2317,
+     "score": 0.77
+    },
+    {
+     "text": "impeachment.",
+     "start": 135.2717,
+     "end": 135.8737,
+     "score": 0.58
+    }
+   ]
+  },
+  "s07l3": {
+   "start": 136.2343,
+   "end": 140.112,
+   "words": [
+    {
+     "text": "E",
+     "start": 136.3553,
+     "end": 136.3753,
+     "score": 0.99
+    },
+    {
+     "text": "o",
+     "start": 136.3953,
+     "end": 136.4153,
+     "score": 0.79
+    },
+    {
+     "text": "conselho,",
+     "start": 136.4553,
+     "end": 136.8773,
+     "score": 0.98
+    },
+    {
+     "text": "cheio",
+     "start": 137.0783,
+     "end": 137.2593,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 137.2793,
+     "end": 137.3393,
+     "score": 1
+    },
+    {
+     "text": "aliados",
+     "start": 137.3593,
+     "end": 137.6613,
+     "score": 0.92
+    },
+    {
+     "text": "de",
+     "start": 137.6813,
+     "end": 137.7413,
+     "score": 0.98
+    },
+    {
+     "text": "Borer,",
+     "start": 137.7813,
+     "end": 138.0623,
+     "score": 0.8
+    },
+    {
+     "text": "barra",
+     "start": 138.2833,
+     "end": 138.4643,
+     "score": 0.92
+    },
+    {
+     "text": "o",
+     "start": 138.5043,
+     "end": 138.5243,
+     "score": 1
+    },
+    {
+     "text": "pedido",
+     "start": 138.5653,
+     "end": 138.8863,
+     "score": 1
+    },
+    {
+     "text": "dos",
+     "start": 138.9463,
+     "end": 139.0673,
+     "score": 1
+    },
+    {
+     "text": "torcedores.",
+     "start": 139.1273,
+     "end": 139.8103,
+     "score": 0.9
+    }
+   ]
+  },
+  "s07l4": {
+   "start": 140.332,
+   "end": 145.1501,
+   "words": [
+    {
+     "text": "Perguntado",
+     "start": 140.372,
+     "end": 140.874,
+     "score": 1
+    },
+    {
+     "text": "se",
+     "start": 140.954,
+     "end": 141.015,
+     "score": 1
+    },
+    {
+     "text": "seria",
+     "start": 141.095,
+     "end": 141.316,
+     "score": 0.99
+    },
+    {
+     "text": "lembrado",
+     "start": 141.376,
+     "end": 141.717,
+     "score": 0.97
+    },
+    {
+     "text": "como",
+     "start": 141.777,
+     "end": 141.918,
+     "score": 1
+    },
+    {
+     "text": "um",
+     "start": 141.958,
+     "end": 141.998,
+     "score": 1
+    },
+    {
+     "text": "presidente",
+     "start": 142.018,
+     "end": 142.44,
+     "score": 0.97
+    },
+    {
+     "text": "odiado,",
+     "start": 142.5,
+     "end": 142.922,
+     "score": 1
+    },
+    {
+     "text": "Borer",
+     "start": 143.082,
+     "end": 143.323,
+     "score": 0.79
+    },
+    {
+     "text": "responde:",
+     "start": 143.343,
+     "end": 143.765,
+     "score": 1
+    },
+    {
+     "text": "pouco",
+     "start": 143.926,
+     "end": 144.126,
+     "score": 1
+    },
+    {
+     "text": "me",
+     "start": 144.166,
+     "end": 144.207,
+     "score": 1
+    },
+    {
+     "text": "importa",
+     "start": 144.247,
+     "end": 144.568,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 144.608,
+     "end": 144.628,
+     "score": 0.17
+    },
+    {
+     "text": "torcida.",
+     "start": 144.648,
+     "end": 145.03,
+     "score": 0.86
+    }
+   ]
+  },
+  "s08l0": {
+   "start": 145.7701,
+   "end": 150.7161,
+   "take": 2,
+   "words": [
+    {
+     "text": "O",
+     "start": 145.8901,
+     "end": 145.9101,
+     "score": 1
+    },
+    {
+     "text": "título",
+     "start": 145.9911,
+     "end": 146.2721,
+     "score": 0.83
+    },
+    {
+     "text": "carioca",
+     "start": 146.3321,
+     "end": 146.7531,
+     "score": 0.94
+    },
+    {
+     "text": "só",
+     "start": 146.8541,
+     "end": 146.9141,
+     "score": 1
+    },
+    {
+     "text": "volta",
+     "start": 147.0141,
+     "end": 147.2351,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 147.2751,
+     "end": 147.3351,
+     "score": 1
+    },
+    {
+     "text": "21",
+     "start": 147.4161,
+     "end": 147.8371,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 147.8771,
+     "end": 147.9581,
+     "score": 0.98
+    },
+    {
+     "text": "junho",
+     "start": 148.0381,
+     "end": 148.2591,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 148.2991,
+     "end": 148.3591,
+     "score": 0.99
+    },
+    {
+     "text": "89,",
+     "start": 148.4191,
+     "end": 149.0811,
+     "score": 0.87
+    },
+    {
+     "text": "com",
+     "start": 149.4631,
+     "end": 149.5631,
+     "score": 1
+    },
+    {
+     "text": "gol",
+     "start": 149.6431,
+     "end": 149.8041,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 149.8641,
+     "end": 149.9241,
+     "score": 1
+    },
+    {
+     "text": "Maurício.",
+     "start": 149.9851,
+     "end": 150.4661,
+     "score": 1
+    }
+   ]
+  },
+  "s08l1": {
+   "start": 150.9361,
+   "end": 154.1311,
+   "take": 1,
+   "words": [
+    {
+     "text": "Vinte",
+     "start": 151.0561,
+     "end": 151.2971,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 151.3371,
+     "end": 151.3571,
+     "score": 1
+    },
+    {
+     "text": "um",
+     "start": 151.4371,
+     "end": 151.4771,
+     "score": 0.94
+    },
+    {
+     "text": "anos",
+     "start": 151.5771,
+     "end": 151.8181,
+     "score": 0.91
+    },
+    {
+     "text": "e",
+     "start": 151.8781,
+     "end": 151.8981,
+     "score": 1
+    },
+    {
+     "text": "um",
+     "start": 151.9581,
+     "end": 151.9981,
+     "score": 1
+    },
+    {
+     "text": "dia",
+     "start": 152.1181,
+     "end": 152.2981,
+     "score": 1
+    },
+    {
+     "text": "depois",
+     "start": 152.5391,
+     "end": 152.7991,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 152.8191,
+     "end": 152.8591,
+     "score": 0.29
+    },
+    {
+     "text": "o",
+     "start": 152.8791,
+     "end": 152.8991,
+     "score": 1
+    },
+    {
+     "text": "campo",
+     "start": 152.9601,
+     "end": 153.2001,
+     "score": 1
+    },
+    {
+     "text": "virar",
+     "start": 153.2601,
+     "end": 153.5001,
+     "score": 1
+    },
+    {
+     "text": "prisão.",
+     "start": 153.5811,
+     "end": 153.8811,
+     "score": 0.99
+    }
+   ]
+  },
+  "s08l2": {
+   "start": 154.3511,
+   "end": 161.3635,
+   "words": [
+    {
+     "text": "E",
+     "start": 154.4111,
+     "end": 154.4311,
+     "score": 1
+    },
+    {
+     "text": "quem",
+     "start": 154.5111,
+     "end": 154.6521,
+     "score": 1
+    },
+    {
+     "text": "presidia",
+     "start": 154.7121,
+     "end": 155.0921,
+     "score": 0.87
+    },
+    {
+     "text": "o",
+     "start": 155.1121,
+     "end": 155.1321,
+     "score": 0
+    },
+    {
+     "text": "clube",
+     "start": 155.1721,
+     "end": 155.4731,
+     "score": 0.87
+    },
+    {
+     "text": "era,",
+     "start": 155.5931,
+     "end": 155.7531,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 155.9941,
+     "end": 156.0541,
+     "score": 1
+    },
+    {
+     "text": "novo,",
+     "start": 156.1341,
+     "end": 156.4551,
+     "score": 1
+    },
+    {
+     "text": "Altemar",
+     "start": 156.7951,
+     "end": 157.1561,
+     "score": 0.83
+    },
+    {
+     "text": "Dutra",
+     "start": 157.2361,
+     "end": 157.4971,
+     "score": 0.82
+    },
+    {
+     "text": "de",
+     "start": 157.5371,
+     "end": 157.5771,
+     "score": 1
+    },
+    {
+     "text": "Castilho,",
+     "start": 157.6371,
+     "end": 158.1181,
+     "score": 0.95
+    },
+    {
+     "text": "o",
+     "start": 158.4581,
+     "end": 158.4781,
+     "score": 1
+    },
+    {
+     "text": "mesmo",
+     "start": 158.5381,
+     "end": 158.7591,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 158.7991,
+     "end": 158.8591,
+     "score": 1
+    },
+    {
+     "text": "abriu",
+     "start": 158.8991,
+     "end": 159.0591,
+     "score": 0.92
+    },
+    {
+     "text": "as",
+     "start": 159.0791,
+     "end": 159.1401,
+     "score": 1
+    },
+    {
+     "text": "portas",
+     "start": 159.2001,
+     "end": 159.4601,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 159.5001,
+     "end": 159.5601,
+     "score": 1
+    },
+    {
+     "text": "1968.",
+     "start": 159.6001,
+     "end": 161.2431,
+     "score": 0.98
+    }
+   ]
+  },
+  "s08l3": {
+   "start": 161.5835,
+   "end": 165.1242,
+   "words": [
+    {
+     "text": "No",
+     "start": 161.6235,
+     "end": 161.6845,
+     "score": 1
+    },
+    {
+     "text": "mesmo",
+     "start": 161.7445,
+     "end": 161.9855,
+     "score": 1
+    },
+    {
+     "text": "ano,",
+     "start": 162.1065,
+     "end": 162.2875,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 162.6295,
+     "end": 162.6495,
+     "score": 1
+    },
+    {
+     "text": "Brasil",
+     "start": 162.7105,
+     "end": 163.0315,
+     "score": 1
+    },
+    {
+     "text": "volta",
+     "start": 163.1525,
+     "end": 163.3735,
+     "score": 0.92
+    },
+    {
+     "text": "a",
+     "start": 163.4145,
+     "end": 163.4345,
+     "score": 0
+    },
+    {
+     "text": "eleger",
+     "start": 163.4545,
+     "end": 163.7365,
+     "score": 0.97
+    },
+    {
+     "text": "um",
+     "start": 163.7765,
+     "end": 163.8165,
+     "score": 1
+    },
+    {
+     "text": "presidente",
+     "start": 163.8565,
+     "end": 164.2795,
+     "score": 1
+    },
+    {
+     "text": "pelo",
+     "start": 164.3395,
+     "end": 164.4805,
+     "score": 1
+    },
+    {
+     "text": "voto",
+     "start": 164.5405,
+     "end": 164.7415,
+     "score": 1
+    },
+    {
+     "text": "direto.",
+     "start": 164.7825,
+     "end": 165.1245,
+     "score": 0.75
+    }
+   ]
+  },
+  "s09l0": {
+   "start": 165.7442,
+   "end": 174.7929,
+   "take": 1,
+   "words": [
+    {
+     "text": "Em",
+     "start": 165.8042,
+     "end": 165.8842,
+     "score": 1
+    },
+    {
+     "text": "2023,",
+     "start": 165.9442,
+     "end": 167.1052,
+     "score": 0.79
+    },
+    {
+     "text": "o",
+     "start": 167.2852,
+     "end": 167.3062,
+     "score": 1
+    },
+    {
+     "text": "clube",
+     "start": 167.4062,
+     "end": 167.6462,
+     "score": 1
+    },
+    {
+     "text": "ainda",
+     "start": 167.6862,
+     "end": 167.8462,
+     "score": 1
+    },
+    {
+     "text": "devia",
+     "start": 167.9262,
+     "end": 168.2062,
+     "score": 0.94
+    },
+    {
+     "text": "8",
+     "start": 168.2862,
+     "end": 168.4472,
+     "score": 1
+    },
+    {
+     "text": "milhões",
+     "start": 168.5072,
+     "end": 168.8272,
+     "score": 0.97
+    },
+    {
+     "text": "e",
+     "start": 168.8872,
+     "end": 168.9072,
+     "score": 1
+    },
+    {
+     "text": "600",
+     "start": 168.9672,
+     "end": 169.3882,
+     "score": 0.9
+    },
+    {
+     "text": "mil",
+     "start": 169.4282,
+     "end": 169.5282,
+     "score": 1
+    },
+    {
+     "text": "reais",
+     "start": 169.6082,
+     "end": 169.8882,
+     "score": 1
+    },
+    {
+     "text": "à",
+     "start": 169.9682,
+     "end": 169.9882,
+     "score": 0
+    },
+    {
+     "text": "Vale",
+     "start": 170.0882,
+     "end": 170.3682,
+     "score": 0.97
+    },
+    {
+     "text": "pela",
+     "start": 170.4292,
+     "end": 170.6092,
+     "score": 1
+    },
+    {
+     "text": "volta",
+     "start": 170.7092,
+     "end": 170.9492,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 170.9692,
+     "end": 170.9892,
+     "score": 0
+    },
+    {
+     "text": "General",
+     "start": 171.0292,
+     "end": 171.3492,
+     "score": 0.99
+    },
+    {
+     "text": "Severiano.",
+     "start": 171.4092,
+     "end": 171.9102,
+     "score": 0.88
+    },
+    {
+     "text": "A",
+     "start": 172.2702,
+     "end": 172.2902,
+     "score": 1
+    },
+    {
+     "text": "ditadura",
+     "start": 172.3502,
+     "end": 172.7712,
+     "score": 1
+    },
+    {
+     "text": "acabou",
+     "start": 172.7912,
+     "end": 173.1112,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 173.1512,
+     "end": 173.2312,
+     "score": 0.97
+    },
+    {
+     "text": "85;",
+     "start": 173.2512,
+     "end": 173.9722,
+     "score": 0.75
+    },
+    {
+     "text": "a",
+     "start": 174.0922,
+     "end": 174.1122,
+     "score": 0.9
+    },
+    {
+     "text": "conta,",
+     "start": 174.2122,
+     "end": 174.4922,
+     "score": 1
+    },
+    {
+     "text": "não.",
+     "start": 174.5732,
+     "end": 174.6732,
+     "score": 1
+    }
+   ]
+  },
+  "s10l0": {
+   "start": 175.4129,
+   "end": 177.0521,
+   "words": [
+    {
+     "text": "A",
+     "start": 175.4939,
+     "end": 175.5339,
+     "score": 0.84
+    },
+    {
+     "text": "história",
+     "start": 175.5749,
+     "end": 175.8579,
+     "score": 0.98
+    },
+    {
+     "text": "que",
+     "start": 175.8989,
+     "end": 175.9589,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 175.9999,
+     "end": 176.0199,
+     "score": 0.99
+    },
+    {
+     "text": "placar",
+     "start": 176.0809,
+     "end": 176.3839,
+     "score": 1
+    },
+    {
+     "text": "não",
+     "start": 176.4249,
+     "end": 176.5259,
+     "score": 1
+    },
+    {
+     "text": "conta.",
+     "start": 176.6269,
+     "end": 176.9309,
+     "score": 1
+    }
+   ]
+  }
+ },
+ "voiceEnd": 177.0521,
+ "sampleRate": 24000
+}

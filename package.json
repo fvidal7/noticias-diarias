@@ -1,0 +1,14 @@
+{
+  "name": "noticias-diarias",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reel diário de notícias e curiosidades, gerado com a engine de motion do MotionTest",
+  "scripts": {
+    "news": "node news.mjs",
+    "engine:diff": "node tools/engine-diff.mjs"
+  },
+  "devDependencies": {
+    "@tabler/icons": "^3.49.0",
+    "playwright": "^1.64.0"
+  }
+}

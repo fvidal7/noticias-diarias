@@ -1,0 +1,1159 @@
+{
+ "engine": "chatterbox",
+ "voice": "assets/voices/locutor.wav",
+ "rate": 1,
+ "lines": {
+  "s00l0": {
+   "start": 0.55,
+   "end": 5.8445,
+   "words": [
+    {
+     "text": "Duas",
+     "start": 0.73,
+     "end": 0.911,
+     "score": 1
+    },
+    {
+     "text": "pesquisas",
+     "start": 0.971,
+     "end": 1.372,
+     "score": 0.92
+    },
+    {
+     "text": "empatadas",
+     "start": 1.432,
+     "end": 1.854,
+     "score": 0.93
+    },
+    {
+     "text": "na",
+     "start": 1.894,
+     "end": 1.954,
+     "score": 1
+    },
+    {
+     "text": "margem",
+     "start": 2.034,
+     "end": 2.315,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 2.355,
+     "end": 2.375,
+     "score": 1
+    },
+    {
+     "text": "novas",
+     "start": 2.415,
+     "end": 2.656,
+     "score": 0.99
+    },
+    {
+     "text": "decisões",
+     "start": 2.696,
+     "end": 3.097,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 3.137,
+     "end": 3.197,
+     "score": 1
+    },
+    {
+     "text": "TSE.",
+     "start": 3.298,
+     "end": 3.919,
+     "score": 0.5
+    },
+    {
+     "text": "Os",
+     "start": 4.32,
+     "end": 4.401,
+     "score": 1
+    },
+    {
+     "text": "recortes",
+     "start": 4.461,
+     "end": 4.942,
+     "score": 1
+    },
+    {
+     "text": "desta",
+     "start": 5.002,
+     "end": 5.223,
+     "score": 1
+    },
+    {
+     "text": "terça.",
+     "start": 5.343,
+     "end": 5.704,
+     "score": 0.98
+    }
+   ]
+  },
+  "s01l0": {
+   "start": 6.4645,
+   "end": 10.388,
+   "words": [
+    {
+     "text": "Faltam",
+     "start": 6.5855,
+     "end": 6.9275,
+     "score": 1
+    },
+    {
+     "text": "12",
+     "start": 7.0275,
+     "end": 7.2695,
+     "score": 1
+    },
+    {
+     "text": "dias",
+     "start": 7.3905,
+     "end": 7.6715,
+     "score": 1
+    },
+    {
+     "text": "para",
+     "start": 7.7325,
+     "end": 7.8525,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 7.8935,
+     "end": 7.9335,
+     "score": 0.98
+    },
+    {
+     "text": "segundo",
+     "start": 7.9935,
+     "end": 8.3155,
+     "score": 1
+    },
+    {
+     "text": "turno,",
+     "start": 8.4165,
+     "end": 8.6975,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 8.9995,
+     "end": 9.0805,
+     "score": 1
+    },
+    {
+     "text": "25",
+     "start": 9.1605,
+     "end": 9.7445,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 9.7845,
+     "end": 9.8445,
+     "score": 0.91
+    },
+    {
+     "text": "outubro.",
+     "start": 9.8845,
+     "end": 10.2875,
+     "score": 1
+    }
+   ]
+  },
+  "s02l0": {
+   "start": 11.008,
+   "end": 17.7062,
+   "take": 2,
+   "words": [
+    {
+     "text": "Na",
+     "start": 11.068,
+     "end": 11.128,
+     "score": 1
+    },
+    {
+     "text": "pesquisa",
+     "start": 11.188,
+     "end": 11.61,
+     "score": 0.96
+    },
+    {
+     "text": "Nexus,",
+     "start": 11.69,
+     "end": 12.191,
+     "score": 0.95
+    },
+    {
+     "text": "Flávio",
+     "start": 12.352,
+     "end": 12.652,
+     "score": 0.87
+    },
+    {
+     "text": "tem",
+     "start": 12.693,
+     "end": 12.793,
+     "score": 1
+    },
+    {
+     "text": "52",
+     "start": 12.873,
+     "end": 13.575,
+     "score": 0.94
+    },
+    {
+     "text": "por",
+     "start": 13.635,
+     "end": 13.735,
+     "score": 0.88
+    },
+    {
+     "text": "cento",
+     "start": 13.836,
+     "end": 14.016,
+     "score": 1
+    },
+    {
+     "text": "dos",
+     "start": 14.076,
+     "end": 14.237,
+     "score": 1
+    },
+    {
+     "text": "válidos",
+     "start": 14.277,
+     "end": 14.658,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 14.698,
+     "end": 14.738,
+     "score": 0.99
+    },
+    {
+     "text": "Lula,",
+     "start": 14.818,
+     "end": 15.059,
+     "score": 0.75
+    },
+    {
+     "text": "48,",
+     "start": 15.219,
+     "end": 16.062,
+     "score": 0.94
+    },
+    {
+     "text": "no",
+     "start": 16.302,
+     "end": 16.383,
+     "score": 0.8
+    },
+    {
+     "text": "limite",
+     "start": 16.423,
+     "end": 16.703,
+     "score": 1
+    },
+    {
+     "text": "da",
+     "start": 16.784,
+     "end": 16.844,
+     "score": 1
+    },
+    {
+     "text": "margem",
+     "start": 16.924,
+     "end": 17.205,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 17.245,
+     "end": 17.305,
+     "score": 1
+    },
+    {
+     "text": "erro.",
+     "start": 17.405,
+     "end": 17.606,
+     "score": 1
+    }
+   ]
+  },
+  "s02l1": {
+   "start": 17.9262,
+   "end": 23.5673,
+   "take": 1,
+   "words": [
+    {
+     "text": "Na",
+     "start": 17.9662,
+     "end": 18.0262,
+     "score": 0.94
+    },
+    {
+     "text": "PoderData,",
+     "start": 18.1072,
+     "end": 18.6092,
+     "score": 1
+    },
+    {
+     "text": "Flávio",
+     "start": 18.7092,
+     "end": 19.0302,
+     "score": 0.73
+    },
+    {
+     "text": "tem",
+     "start": 19.0702,
+     "end": 19.1712,
+     "score": 1
+    },
+    {
+     "text": "51",
+     "start": 19.2312,
+     "end": 19.8132,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 20.1142,
+     "end": 20.1342,
+     "score": 1
+    },
+    {
+     "text": "Lula,",
+     "start": 20.2152,
+     "end": 20.4762,
+     "score": 1
+    },
+    {
+     "text": "49:",
+     "start": 20.6562,
+     "end": 21.3792,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 21.5402,
+     "end": 21.5602,
+     "score": 1
+    },
+    {
+     "text": "diferença",
+     "start": 21.6002,
+     "end": 22.0012,
+     "score": 0.99
+    },
+    {
+     "text": "caiu",
+     "start": 22.0622,
+     "end": 22.2822,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 22.3232,
+     "end": 22.3832,
+     "score": 1
+    },
+    {
+     "text": "6",
+     "start": 22.4832,
+     "end": 22.6842,
+     "score": 1
+    },
+    {
+     "text": "para",
+     "start": 22.7442,
+     "end": 22.8852,
+     "score": 0.91
+    },
+    {
+     "text": "2",
+     "start": 22.9452,
+     "end": 23.1052,
+     "score": 0.98
+    },
+    {
+     "text": "pontos.",
+     "start": 23.1662,
+     "end": 23.5272,
+     "score": 1
+    }
+   ]
+  },
+  "s03l0": {
+   "start": 24.1873,
+   "end": 30.9017,
+   "take": 1,
+   "words": [
+    {
+     "text": "O",
+     "start": 24.2473,
+     "end": 24.2673,
+     "score": 1
+    },
+    {
+     "text": "ministro",
+     "start": 24.3273,
+     "end": 24.7483,
+     "score": 1
+    },
+    {
+     "text": "Marco",
+     "start": 24.8283,
+     "end": 25.0693,
+     "score": 0.98
+    },
+    {
+     "text": "Aurélio",
+     "start": 25.1093,
+     "end": 25.3903,
+     "score": 0.57
+    },
+    {
+     "text": "Bellizze",
+     "start": 25.4503,
+     "end": 25.8713,
+     "score": 0.63
+    },
+    {
+     "text": "mandou",
+     "start": 25.9313,
+     "end": 26.1513,
+     "score": 1
+    },
+    {
+     "text": "Flávio",
+     "start": 26.2313,
+     "end": 26.5723,
+     "score": 0.67
+    },
+    {
+     "text": "apagar",
+     "start": 26.5923,
+     "end": 26.8533,
+     "score": 0.87
+    },
+    {
+     "text": "um",
+     "start": 26.8933,
+     "end": 26.9333,
+     "score": 1
+    },
+    {
+     "text": "vídeo",
+     "start": 27.0333,
+     "end": 27.2543,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 27.2943,
+     "end": 27.3543,
+     "score": 1
+    },
+    {
+     "text": "ligava",
+     "start": 27.3743,
+     "end": 27.6543,
+     "score": 0.99
+    },
+    {
+     "text": "uso",
+     "start": 27.8153,
+     "end": 27.9553,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 28.0153,
+     "end": 28.0753,
+     "score": 1
+    },
+    {
+     "text": "drogas",
+     "start": 28.1553,
+     "end": 28.4763,
+     "score": 1
+    },
+    {
+     "text": "ao",
+     "start": 28.5363,
+     "end": 28.5963,
+     "score": 1
+    },
+    {
+     "text": "ato",
+     "start": 28.6573,
+     "end": 28.7973,
+     "score": 1
+    },
+    {
+     "text": "pró-Lula.",
+     "start": 28.8573,
+     "end": 29.2583,
+     "score": 0.71
+    },
+    {
+     "text": "As",
+     "start": 29.6193,
+     "end": 29.6993,
+     "score": 1
+    },
+    {
+     "text": "imagens",
+     "start": 29.7593,
+     "end": 30.1403,
+     "score": 0.94
+    },
+    {
+     "text": "eram",
+     "start": 30.1803,
+     "end": 30.3203,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 30.3603,
+     "end": 30.4203,
+     "score": 1
+    },
+    {
+     "text": "Chile.",
+     "start": 30.5213,
+     "end": 30.7613,
+     "score": 0.96
+    }
+   ]
+  },
+  "s03l1": {
+   "start": 31.1217,
+   "end": 38.1669,
+   "words": [
+    {
+     "text": "Já",
+     "start": 31.2017,
+     "end": 31.2617,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 31.3417,
+     "end": 31.3617,
+     "score": 1
+    },
+    {
+     "text": "presidente",
+     "start": 31.4017,
+     "end": 31.8227,
+     "score": 0.98
+    },
+    {
+     "text": "do",
+     "start": 31.8827,
+     "end": 31.9427,
+     "score": 1
+    },
+    {
+     "text": "TSE,",
+     "start": 32.0427,
+     "end": 32.6427,
+     "score": 0
+    },
+    {
+     "text": "Nunes",
+     "start": 32.9427,
+     "end": 33.1637,
+     "score": 0.8
+    },
+    {
+     "text": "Marques,",
+     "start": 33.2237,
+     "end": 33.6437,
+     "score": 0.45
+    },
+    {
+     "text": "voltou",
+     "start": 33.8637,
+     "end": 34.1437,
+     "score": 0.95
+    },
+    {
+     "text": "a",
+     "start": 34.1637,
+     "end": 34.1837,
+     "score": 1
+    },
+    {
+     "text": "suspender",
+     "start": 34.2437,
+     "end": 34.6247,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 34.6647,
+     "end": 34.6847,
+     "score": 1
+    },
+    {
+     "text": "canal",
+     "start": 34.7247,
+     "end": 34.9647,
+     "score": 0.98
+    },
+    {
+     "text": "Exército",
+     "start": 35.0447,
+     "end": 35.4247,
+     "score": 0.99
+    },
+    {
+     "text": "do",
+     "start": 35.4647,
+     "end": 35.5247,
+     "score": 1
+    },
+    {
+     "text": "Lula,",
+     "start": 35.6047,
+     "end": 35.8047,
+     "score": 1
+    },
+    {
+     "text": "até",
+     "start": 36.1457,
+     "end": 36.2657,
+     "score": 1
+    },
+    {
+     "text": "ele",
+     "start": 36.3457,
+     "end": 36.4257,
+     "score": 1
+    },
+    {
+     "text": "ser",
+     "start": 36.5057,
+     "end": 36.6257,
+     "score": 0.94
+    },
+    {
+     "text": "informado",
+     "start": 36.6657,
+     "end": 37.0857,
+     "score": 0.96
+    },
+    {
+     "text": "à",
+     "start": 37.1457,
+     "end": 37.1667,
+     "score": 0.06
+    },
+    {
+     "text": "Justiça",
+     "start": 37.2067,
+     "end": 37.5867,
+     "score": 0.74
+    },
+    {
+     "text": "Eleitoral.",
+     "start": 37.6067,
+     "end": 38.0467,
+     "score": 0.98
+    }
+   ]
+  },
+  "s03l2": {
+   "start": 38.3869,
+   "end": 43.2761,
+   "take": 1,
+   "words": [
+    {
+     "text": "À",
+     "start": 38.5269,
+     "end": 38.5469,
+     "score": 0
+    },
+    {
+     "text": "tarde,",
+     "start": 38.6879,
+     "end": 39.0279,
+     "score": 0.99
+    },
+    {
+     "text": "Nunes",
+     "start": 39.4089,
+     "end": 39.6689,
+     "score": 0.8
+    },
+    {
+     "text": "Marques",
+     "start": 39.7699,
+     "end": 40.1299,
+     "score": 0.62
+    },
+    {
+     "text": "reúne",
+     "start": 40.1899,
+     "end": 40.5109,
+     "score": 1
+    },
+    {
+     "text": "as",
+     "start": 40.5509,
+     "end": 40.6109,
+     "score": 0.99
+    },
+    {
+     "text": "duas",
+     "start": 40.6709,
+     "end": 40.8319,
+     "score": 1
+    },
+    {
+     "text": "campanhas",
+     "start": 40.8919,
+     "end": 41.3529,
+     "score": 1
+    },
+    {
+     "text": "para",
+     "start": 41.3929,
+     "end": 41.5329,
+     "score": 1
+    },
+    {
+     "text": "tentar",
+     "start": 41.5929,
+     "end": 41.8739,
+     "score": 1
+    },
+    {
+     "text": "um",
+     "start": 41.9339,
+     "end": 41.9739,
+     "score": 1
+    },
+    {
+     "text": "acordo",
+     "start": 42.0339,
+     "end": 42.3549,
+     "score": 1
+    },
+    {
+     "text": "sobre",
+     "start": 42.4349,
+     "end": 42.5749,
+     "score": 0.61
+    },
+    {
+     "text": "os",
+     "start": 42.6149,
+     "end": 42.6749,
+     "score": 1
+    },
+    {
+     "text": "canais.",
+     "start": 42.7149,
+     "end": 43.2359,
+     "score": 1
+    }
+   ]
+  },
+  "s04l0": {
+   "start": 43.8961,
+   "end": 49.5688,
+   "words": [
+    {
+     "text": "Lula",
+     "start": 43.9361,
+     "end": 44.1161,
+     "score": 0.85
+    },
+    {
+     "text": "lançou",
+     "start": 44.1771,
+     "end": 44.5171,
+     "score": 1
+    },
+    {
+     "text": "hoje,",
+     "start": 44.5781,
+     "end": 44.7581,
+     "score": 1
+    },
+    {
+     "text": "no",
+     "start": 44.8181,
+     "end": 44.8781,
+     "score": 1
+    },
+    {
+     "text": "Planalto,",
+     "start": 44.9381,
+     "end": 45.3791,
+     "score": 0.88
+    },
+    {
+     "text": "um",
+     "start": 45.6801,
+     "end": 45.7401,
+     "score": 1
+    },
+    {
+     "text": "pacote",
+     "start": 45.8001,
+     "end": 46.1211,
+     "score": 0.98
+    },
+    {
+     "text": "para",
+     "start": 46.1811,
+     "end": 46.3211,
+     "score": 0.99
+    },
+    {
+     "text": "microempreendedores,",
+     "start": 46.3821,
+     "end": 47.3441,
+     "score": 1
+    },
+    {
+     "text": "com",
+     "start": 47.5841,
+     "end": 47.6841,
+     "score": 1
+    },
+    {
+     "text": "crédito",
+     "start": 47.7851,
+     "end": 48.2061,
+     "score": 0.94
+    },
+    {
+     "text": "e",
+     "start": 48.2461,
+     "end": 48.2661,
+     "score": 1
+    },
+    {
+     "text": "renegociação",
+     "start": 48.3061,
+     "end": 48.9071,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 48.9471,
+     "end": 49.0071,
+     "score": 1
+    },
+    {
+     "text": "dívidas.",
+     "start": 49.0881,
+     "end": 49.5291,
+     "score": 1
+    }
+   ]
+  },
+  "s04l1": {
+   "start": 49.7888,
+   "end": 55.3212,
+   "words": [
+    {
+     "text": "O",
+     "start": 49.8888,
+     "end": 49.9087,
+     "score": 1
+    },
+    {
+     "text": "governo",
+     "start": 49.9888,
+     "end": 50.3498,
+     "score": 0.98
+    },
+    {
+     "text": "também",
+     "start": 50.4498,
+     "end": 50.7107,
+     "score": 0.99
+    },
+    {
+     "text": "quer",
+     "start": 50.7508,
+     "end": 50.8907,
+     "score": 0.97
+    },
+    {
+     "text": "subir",
+     "start": 50.9517,
+     "end": 51.1917,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 51.2317,
+     "end": 51.2518,
+     "score": 1
+    },
+    {
+     "text": "teto",
+     "start": 51.3528,
+     "end": 51.5528,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 51.5928,
+     "end": 51.6527,
+     "score": 1
+    },
+    {
+     "text": "faturamento",
+     "start": 51.7127,
+     "end": 52.2338,
+     "score": 0.96
+    },
+    {
+     "text": "para",
+     "start": 52.2948,
+     "end": 52.4348,
+     "score": 1
+    },
+    {
+     "text": "140",
+     "start": 52.6148,
+     "end": 53.2167,
+     "score": 0.97
+    },
+    {
+     "text": "mil",
+     "start": 53.2968,
+     "end": 53.3967,
+     "score": 1
+    },
+    {
+     "text": "reais,",
+     "start": 53.4768,
+     "end": 53.8578,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 54.1587,
+     "end": 54.1788,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 54.2188,
+     "end": 54.2987,
+     "score": 1
+    },
+    {
+     "text": "depende",
+     "start": 54.3387,
+     "end": 54.6397,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 54.6797,
+     "end": 54.7398,
+     "score": 1
+    },
+    {
+     "text": "Congresso.",
+     "start": 54.7998,
+     "end": 55.2608,
+     "score": 1
+    }
+   ]
+  },
+  "s05l0": {
+   "start": 55.9412,
+   "end": 63.0293,
+   "words": [
+    {
+     "text": "Flávio",
+     "start": 55.9812,
+     "end": 56.3212,
+     "score": 0.86
+    },
+    {
+     "text": "visitou",
+     "start": 56.3822,
+     "end": 56.7222,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 56.7622,
+     "end": 56.7822,
+     "score": 1
+    },
+    {
+     "text": "pai,",
+     "start": 56.8822,
+     "end": 57.0622,
+     "score": 1
+    },
+    {
+     "text": "Jair",
+     "start": 57.4432,
+     "end": 57.6832,
+     "score": 0.83
+    },
+    {
+     "text": "Bolsonaro,",
+     "start": 57.7432,
+     "end": 58.3242,
+     "score": 0.9
+    },
+    {
+     "text": "em",
+     "start": 58.6842,
+     "end": 58.7442,
+     "score": 0.94
+    },
+    {
+     "text": "prisão",
+     "start": 58.7642,
+     "end": 59.0052,
+     "score": 0.98
+    },
+    {
+     "text": "domiciliar,",
+     "start": 59.0452,
+     "end": 59.6452,
+     "score": 0.8
+    },
+    {
+     "text": "e",
+     "start": 59.9862,
+     "end": 60.0062,
+     "score": 1
+    },
+    {
+     "text": "depois",
+     "start": 60.0662,
+     "end": 60.3462,
+     "score": 1
+    },
+    {
+     "text": "disse",
+     "start": 60.3862,
+     "end": 60.5862,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 60.6062,
+     "end": 60.7062,
+     "score": 1
+    },
+    {
+     "text": "vai",
+     "start": 60.7472,
+     "end": 60.8272,
+     "score": 0.97
+    },
+    {
+     "text": "votar",
+     "start": 60.8872,
+     "end": 61.1272,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 61.1672,
+     "end": 61.2072,
+     "score": 1
+    },
+    {
+     "text": "favor",
+     "start": 61.2472,
+     "end": 61.5872,
+     "score": 0.92
+    },
+    {
+     "text": "do",
+     "start": 61.6482,
+     "end": 61.6882,
+     "score": 1
+    },
+    {
+     "text": "fim",
+     "start": 61.7682,
+     "end": 61.8682,
+     "score": 1
+    },
+    {
+     "text": "da",
+     "start": 61.9082,
+     "end": 61.9482,
+     "score": 0.96
+    },
+    {
+     "text": "escala",
+     "start": 62.0082,
+     "end": 62.2882,
+     "score": 0.99
+    },
+    {
+     "text": "6x1.",
+     "start": 62.3882,
+     "end": 62.9092,
+     "score": 0.99
+    }
+   ]
+  },
+  "s06l0": {
+   "start": 63.6493,
+   "end": 66.0655,
+   "words": [
+    {
+     "text": "Recorte",
+     "start": 63.6893,
+     "end": 64.0722,
+     "score": 1
+    },
+    {
+     "text": "Atual,",
+     "start": 64.1322,
+     "end": 64.4753,
+     "score": 1
+    },
+    {
+     "text": "eleições.",
+     "start": 64.5953,
+     "end": 65.2203,
+     "score": 1
+    },
+    {
+     "text": "Até",
+     "start": 65.4412,
+     "end": 65.5823,
+     "score": 1
+    },
+    {
+     "text": "amanhã.",
+     "start": 65.6423,
+     "end": 65.8843,
+     "score": 1
+    }
+   ]
+  }
+ },
+ "voiceEnd": 66.0655,
+ "sampleRate": 24000
+}

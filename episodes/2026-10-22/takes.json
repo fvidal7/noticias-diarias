@@ -1,0 +1,72 @@
+{
+ "s01l1": {
+  "say": "Nesta sexta, depois do Jornal Nacional, a Globo faz o último debate entre os dois antes da votação.",
+  "take": 1,
+  "manual": true
+ },
+ "s01l2": {
+  "say": "Os dois também assinaram um acordo para abrir os próprios sigilos bancário, fiscal e telefônico.",
+  "take": 0,
+  "manual": true
+ },
+ "s02l0": {
+  "say": "Horas depois de aceitar voltar a negociar a paz, a Rússia lançou pelo menos 21 mísseis balísticos contra Kiev, segundo a Ucrânia.",
+  "take": 0,
+  "manual": true
+ },
+ "s02l1": {
+  "say": "Prédios, a rede de energia e o metrô foram atingidos. Ainda não há data para a nova negociação.",
+  "take": 0,
+  "manual": true
+ },
+ "s03l0": {
+  "say": "O Palmeiras perdeu para o Fluminense em casa, mas venceu nos pênaltis e vai à sua oitava final de Libertadores.",
+  "take": 0,
+  "manual": true
+ },
+ "s03l1": {
+  "say": "A decisão é em 28 de novembro, no Estádio Centenário, em Montevidéu.",
+  "take": 0,
+  "manual": true
+ },
+ "s04l0": {
+  "say": "No Tibete, um terremoto de magnitude 7 deixou pelo menos 16 mortos, segundo a imprensa oficial chinesa.",
+  "take": 0,
+  "manual": true
+ },
+ "s04l1": {
+  "say": "Na Austrália, um repórter de TV pulou numa enchente e ajudou a tirar um motorista de um carro que afundava.",
+  "take": 0,
+  "manual": true
+ },
+ "s04l2": {
+  "say": "Na França, um paciente com a imunidade baixa foi o primeiro caso humano conhecido do vírus Shamonda, que afeta o gado. Ele morreu.",
+  "take": 1,
+  "manual": true
+ },
+ "s05l0": {
+  "say": "Neste dia, em 1797, o francês Garnerin fez o primeiro salto de paraquedas a partir de um balão, sobre Paris.",
+  "take": 1,
+  "manual": true
+ },
+ "s05l1": {
+  "say": "Hoje também é o Dia do Paraquedista.",
+  "take": 0,
+  "manual": true
+ },
+ "s07l0": {
+  "say": "Recorte Atual. Até amanhã.",
+  "take": 0,
+  "manual": true
+ },
+ "s00l0": {
+  "say": "Empate entre Lula e Flávio, mísseis em Kiev e o Palmeiras na final. Os recortes desta quinta.",
+  "take": 0,
+  "manual": true
+ },
+ "s01l0": {
+  "say": "A três dias do segundo turno, o Datafolha mostra Flávio Bolsonaro e Lula com 50 por cento dos votos válidos cada um.",
+  "take": 1,
+  "manual": true
+ }
+}

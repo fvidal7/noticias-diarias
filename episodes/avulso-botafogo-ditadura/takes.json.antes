@@ -1,0 +1,58 @@
+{
+ "s00l0": {
+  "say": "Junho de 68: o campo do Botafogo vira prisão.",
+  "take": 1
+ },
+ "s01l1": {
+  "say": "Onze dias depois, uns 200 estudantes fogem da polícia, e o presidente, Altemar Dutra de Castilho, abre as portas.",
+  "take": 2
+ },
+ "s01l2": {
+  "say": "A PM e o DOPS invadem a sede: gás, vidros quebrados, cinco crianças no hospital.",
+  "take": 0
+ },
+ "s02l0": {
+  "say": "Altemar liga para o irmão, um general: isto tem de acabar neste país. Não adianta.",
+  "take": 1
+ },
+ "s02l2": {
+  "say": "No dia seguinte, o Jornal dos Sports estampa: polícia depredou o Botafogo. E chama o campo do bicampeão de campo de concentração.",
+  "take": 1
+ },
+ "s03l0": {
+  "say": "A censura manda a TV regravar o telejornal sobre o caso.",
+  "take": 1
+ },
+ "s04l0": {
+  "say": "Em 69, a seleção ganha um técnico botafoguense e comunista, que denuncia presos políticos no sorteio da Copa: João Saldanha.",
+  "take": 2
+ },
+ "s04l1": {
+  "say": "Quando dizem que Médici quer Dadá Maravilha, rebate: nem eu escalo ministério, nem o presidente escala time.",
+  "take": 1
+ },
+ "s06l0": {
+  "say": "Em 68, a polícia entrou à força. Em 76, um policial ligado ao serviço secreto da ditadura chega à presidência: Charles Borer.",
+  "take": 0
+ },
+ "s06l1": {
+  "say": "Irmão de um ex-chefe do DOPS apontado pela Comissão da Verdade por crimes da ditadura.",
+  "take": 0
+ },
+ "s07l2": {
+  "say": "A resposta de Borer: pouco me importa a torcida.",
+  "take": 1
+ },
+ "s08l0": {
+  "say": "O título carioca só volta em 21 de junho de 89, com gol de Maurício.",
+  "take": 2
+ },
+ "s08l1": {
+  "say": "Vinte e um anos e um dia depois de o campo virar prisão.",
+  "take": 1
+ },
+ "s09l0": {
+  "say": "Em 2023, o clube ainda devia 8 milhões e 600 mil reais à Vale pela volta a General Severiano. A ditadura acabou em 85; a conta, não.",
+  "take": 1
+ }
+}

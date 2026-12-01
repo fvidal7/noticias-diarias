@@ -1,0 +1,1244 @@
+{
+ "engine": "chatterbox",
+ "voice": "assets/voices/locutor.wav",
+ "rate": 1,
+ "lines": {
+  "s00l0": {
+   "start": 0.55,
+   "end": 5.654,
+   "words": [
+    {
+     "text": "Segunda-feira,",
+     "start": 0.711,
+     "end": 1.334,
+     "score": 0.97
+    },
+    {
+     "text": "12",
+     "start": 1.595,
+     "end": 1.776,
+     "score": 0.97
+    },
+    {
+     "text": "de",
+     "start": 1.836,
+     "end": 1.876,
+     "score": 1
+    },
+    {
+     "text": "outubro,",
+     "start": 1.916,
+     "end": 2.298,
+     "score": 1
+    },
+    {
+     "text": "feriado",
+     "start": 2.62,
+     "end": 3.002,
+     "score": 0.86
+    },
+    {
+     "text": "de",
+     "start": 3.062,
+     "end": 3.102,
+     "score": 1
+    },
+    {
+     "text": "Nossa",
+     "start": 3.142,
+     "end": 3.363,
+     "score": 1
+    },
+    {
+     "text": "Senhora",
+     "start": 3.464,
+     "end": 3.765,
+     "score": 0.98
+    },
+    {
+     "text": "Aparecida.",
+     "start": 3.805,
+     "end": 4.328,
+     "score": 1
+    },
+    {
+     "text": "Os",
+     "start": 4.69,
+     "end": 4.77,
+     "score": 1
+    },
+    {
+     "text": "recortes",
+     "start": 4.81,
+     "end": 5.212,
+     "score": 0.89
+    },
+    {
+     "text": "de",
+     "start": 5.252,
+     "end": 5.292,
+     "score": 1
+    },
+    {
+     "text": "hoje.",
+     "start": 5.353,
+     "end": 5.594,
+     "score": 1
+    }
+   ]
+  },
+  "s01l0": {
+   "start": 6.274,
+   "end": 9.4352,
+   "words": [
+    {
+     "text": "Trump",
+     "start": 6.314,
+     "end": 6.576,
+     "score": 0.95
+    },
+    {
+     "text": "anunciou",
+     "start": 6.616,
+     "end": 7.039,
+     "score": 0.98
+    },
+    {
+     "text": "um",
+     "start": 7.079,
+     "end": 7.12,
+     "score": 0.91
+    },
+    {
+     "text": "cessar-fogo",
+     "start": 7.16,
+     "end": 7.683,
+     "score": 0.78
+    },
+    {
+     "text": "energético",
+     "start": 7.724,
+     "end": 8.267,
+     "score": 1
+    },
+    {
+     "text": "entre",
+     "start": 8.288,
+     "end": 8.449,
+     "score": 0.94
+    },
+    {
+     "text": "Rússia",
+     "start": 8.569,
+     "end": 8.831,
+     "score": 0.59
+    },
+    {
+     "text": "e",
+     "start": 8.871,
+     "end": 8.892,
+     "score": 1
+    },
+    {
+     "text": "Ucrânia.",
+     "start": 8.972,
+     "end": 9.435,
+     "score": 0.71
+    }
+   ]
+  },
+  "s01l1": {
+   "start": 9.6552,
+   "end": 13.9239,
+   "words": [
+    {
+     "text": "Um",
+     "start": 9.7152,
+     "end": 9.7752,
+     "score": 1
+    },
+    {
+     "text": "dia",
+     "start": 9.8152,
+     "end": 9.9562,
+     "score": 1
+    },
+    {
+     "text": "depois,",
+     "start": 9.9962,
+     "end": 10.3562,
+     "score": 0.94
+    },
+    {
+     "text": "a",
+     "start": 10.3962,
+     "end": 10.4372,
+     "score": 0.9
+    },
+    {
+     "text": "Rússia",
+     "start": 10.4972,
+     "end": 10.6772,
+     "score": 0.51
+    },
+    {
+     "text": "atacou",
+     "start": 10.6972,
+     "end": 10.9782,
+     "score": 1
+    },
+    {
+     "text": "usinas",
+     "start": 11.0182,
+     "end": 11.3582,
+     "score": 0.71
+    },
+    {
+     "text": "ucranianas,",
+     "start": 11.3992,
+     "end": 12.1202,
+     "score": 0.81
+    },
+    {
+     "text": "e",
+     "start": 12.2602,
+     "end": 12.2802,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 12.3602,
+     "end": 12.4012,
+     "score": 1
+    },
+    {
+     "text": "Kremlin",
+     "start": 12.4612,
+     "end": 12.7812,
+     "score": 0.76
+    },
+    {
+     "text": "não",
+     "start": 12.8212,
+     "end": 12.9022,
+     "score": 0.92
+    },
+    {
+     "text": "confirmou",
+     "start": 12.9622,
+     "end": 13.3422,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 13.3622,
+     "end": 13.4032,
+     "score": 0.93
+    },
+    {
+     "text": "trégua.",
+     "start": 13.4632,
+     "end": 13.7832,
+     "score": 0.83
+    }
+   ]
+  },
+  "s02l0": {
+   "start": 14.5439,
+   "end": 20.5994,
+   "words": [
+    {
+     "text": "No",
+     "start": 14.5839,
+     "end": 14.6439,
+     "score": 0.96
+    },
+    {
+     "text": "Amazonas,",
+     "start": 14.6839,
+     "end": 15.3659,
+     "score": 1
+    },
+    {
+     "text": "aviões",
+     "start": 15.5469,
+     "end": 16.0479,
+     "score": 0.97
+    },
+    {
+     "text": "e",
+     "start": 16.1479,
+     "end": 16.1679,
+     "score": 1
+    },
+    {
+     "text": "helicópteros",
+     "start": 16.2279,
+     "end": 16.8899,
+     "score": 0.99
+    },
+    {
+     "text": "do",
+     "start": 16.9299,
+     "end": 16.9899,
+     "score": 1
+    },
+    {
+     "text": "governo",
+     "start": 17.0499,
+     "end": 17.3509,
+     "score": 0.99
+    },
+    {
+     "text": "federal",
+     "start": 17.4109,
+     "end": 17.7919,
+     "score": 1
+    },
+    {
+     "text": "começaram",
+     "start": 18.1329,
+     "end": 18.5939,
+     "score": 0.98
+    },
+    {
+     "text": "ontem",
+     "start": 18.6949,
+     "end": 18.8749,
+     "score": 0.98
+    },
+    {
+     "text": "a",
+     "start": 18.8949,
+     "end": 18.9149,
+     "score": 1
+    },
+    {
+     "text": "combater",
+     "start": 18.9549,
+     "end": 19.3559,
+     "score": 0.99
+    },
+    {
+     "text": "os",
+     "start": 19.3959,
+     "end": 19.4569,
+     "score": 1
+    },
+    {
+     "text": "incêndios",
+     "start": 19.5169,
+     "end": 19.9179,
+     "score": 1
+    },
+    {
+     "text": "florestais.",
+     "start": 19.9779,
+     "end": 20.5389,
+     "score": 0.99
+    }
+   ]
+  },
+  "s02l1": {
+   "start": 20.8194,
+   "end": 24.5982,
+   "words": [
+    {
+     "text": "O",
+     "start": 20.8594,
+     "end": 20.8794,
+     "score": 1
+    },
+    {
+     "text": "governo",
+     "start": 20.9404,
+     "end": 21.2414,
+     "score": 1
+    },
+    {
+     "text": "reconheceu",
+     "start": 21.2814,
+     "end": 21.7644,
+     "score": 0.99
+    },
+    {
+     "text": "situação",
+     "start": 21.8444,
+     "end": 22.2264,
+     "score": 0.99
+    },
+    {
+     "text": "de",
+     "start": 22.2664,
+     "end": 22.3274,
+     "score": 1
+    },
+    {
+     "text": "emergência",
+     "start": 22.3474,
+     "end": 22.9094,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 22.9504,
+     "end": 22.9904,
+     "score": 1
+    },
+    {
+     "text": "36",
+     "start": 23.0704,
+     "end": 23.6134,
+     "score": 0.98
+    },
+    {
+     "text": "cidades",
+     "start": 23.6534,
+     "end": 24.0154,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 24.0754,
+     "end": 24.1154,
+     "score": 1
+    },
+    {
+     "text": "estado.",
+     "start": 24.1564,
+     "end": 24.4974,
+     "score": 0.99
+    }
+   ]
+  },
+  "s03l0": {
+   "start": 25.2182,
+   "end": 29.74,
+   "words": [
+    {
+     "text": "A",
+     "start": 25.3792,
+     "end": 25.3992,
+     "score": 1
+    },
+    {
+     "text": "Coreia",
+     "start": 25.4592,
+     "end": 25.6802,
+     "score": 0.76
+    },
+    {
+     "text": "do",
+     "start": 25.7412,
+     "end": 25.8012,
+     "score": 1
+    },
+    {
+     "text": "Norte",
+     "start": 25.8812,
+     "end": 26.1222,
+     "score": 0.98
+    },
+    {
+     "text": "disparou",
+     "start": 26.1632,
+     "end": 26.6052,
+     "score": 0.85
+    },
+    {
+     "text": "mísseis",
+     "start": 26.6852,
+     "end": 26.9872,
+     "score": 0.94
+    },
+    {
+     "text": "balísticos",
+     "start": 27.0472,
+     "end": 27.5692,
+     "score": 0.96
+    },
+    {
+     "text": "em",
+     "start": 27.6102,
+     "end": 27.6702,
+     "score": 1
+    },
+    {
+     "text": "direção",
+     "start": 27.7102,
+     "end": 28.0522,
+     "score": 1
+    },
+    {
+     "text": "ao",
+     "start": 28.1322,
+     "end": 28.1922,
+     "score": 1
+    },
+    {
+     "text": "mar,",
+     "start": 28.2732,
+     "end": 28.4332,
+     "score": 1
+    },
+    {
+     "text": "segundo",
+     "start": 28.6342,
+     "end": 28.8962,
+     "score": 0.88
+    },
+    {
+     "text": "a",
+     "start": 28.9162,
+     "end": 28.9362,
+     "score": 0
+    },
+    {
+     "text": "Coreia",
+     "start": 28.9962,
+     "end": 29.2982,
+     "score": 0.83
+    },
+    {
+     "text": "do",
+     "start": 29.3582,
+     "end": 29.4182,
+     "score": 1
+    },
+    {
+     "text": "Sul.",
+     "start": 29.5392,
+     "end": 29.6592,
+     "score": 1
+    }
+   ]
+  },
+  "s03l1": {
+   "start": 29.96,
+   "end": 34.033,
+   "words": [
+    {
+     "text": "O",
+     "start": 30.04,
+     "end": 30.06,
+     "score": 1
+    },
+    {
+     "text": "Japão",
+     "start": 30.121,
+     "end": 30.421,
+     "score": 1
+    },
+    {
+     "text": "também",
+     "start": 30.522,
+     "end": 30.742,
+     "score": 1
+    },
+    {
+     "text": "detectou",
+     "start": 30.783,
+     "end": 31.204,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 31.244,
+     "end": 31.264,
+     "score": 1
+    },
+    {
+     "text": "lançamento,",
+     "start": 31.304,
+     "end": 31.846,
+     "score": 1
+    },
+    {
+     "text": "mais",
+     "start": 32.067,
+     "end": 32.267,
+     "score": 0.75
+    },
+    {
+     "text": "um",
+     "start": 32.328,
+     "end": 32.408,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 32.448,
+     "end": 32.508,
+     "score": 1
+    },
+    {
+     "text": "uma",
+     "start": 32.568,
+     "end": 32.669,
+     "score": 0.99
+    },
+    {
+     "text": "série",
+     "start": 32.769,
+     "end": 32.97,
+     "score": 1
+    },
+    {
+     "text": "recente",
+     "start": 33.01,
+     "end": 33.331,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 33.391,
+     "end": 33.451,
+     "score": 1
+    },
+    {
+     "text": "testes.",
+     "start": 33.531,
+     "end": 33.993,
+     "score": 0.94
+    }
+   ]
+  },
+  "s04l0": {
+   "start": 34.653,
+   "end": 39.6572,
+   "take": 1,
+   "words": [
+    {
+     "text": "O",
+     "start": 34.713,
+     "end": 34.733,
+     "score": 1
+    },
+    {
+     "text": "presidente",
+     "start": 34.814,
+     "end": 35.176,
+     "score": 0.98
+    },
+    {
+     "text": "da",
+     "start": 35.236,
+     "end": 35.276,
+     "score": 1
+    },
+    {
+     "text": "Microsoft,",
+     "start": 35.356,
+     "end": 36,
+     "score": 0.98
+    },
+    {
+     "text": "Satya",
+     "start": 36.2,
+     "end": 36.422,
+     "score": 0.6
+    },
+    {
+     "text": "Nadella,",
+     "start": 36.462,
+     "end": 36.864,
+     "score": 0.86
+    },
+    {
+     "text": "defendeu",
+     "start": 37.185,
+     "end": 37.547,
+     "score": 0.98
+    },
+    {
+     "text": "um",
+     "start": 37.587,
+     "end": 37.627,
+     "score": 1
+    },
+    {
+     "text": "freio",
+     "start": 37.708,
+     "end": 37.889,
+     "score": 0.66
+    },
+    {
+     "text": "de",
+     "start": 37.909,
+     "end": 37.949,
+     "score": 1
+    },
+    {
+     "text": "emergência",
+     "start": 37.989,
+     "end": 38.431,
+     "score": 0.97
+    },
+    {
+     "text": "para",
+     "start": 38.472,
+     "end": 38.592,
+     "score": 0.99
+    },
+    {
+     "text": "a",
+     "start": 38.612,
+     "end": 38.632,
+     "score": 0.13
+    },
+    {
+     "text": "inteligência",
+     "start": 38.652,
+     "end": 39.074,
+     "score": 1
+    },
+    {
+     "text": "artificial.",
+     "start": 39.115,
+     "end": 39.577,
+     "score": 1
+    }
+   ]
+  },
+  "s04l1": {
+   "start": 39.8772,
+   "end": 44.7545,
+   "take": 2,
+   "words": [
+    {
+     "text": "Num",
+     "start": 40.0172,
+     "end": 40.1382,
+     "score": 1
+    },
+    {
+     "text": "artigo",
+     "start": 40.1982,
+     "end": 40.4992,
+     "score": 1
+    },
+    {
+     "text": "publicado",
+     "start": 40.5592,
+     "end": 40.9812,
+     "score": 0.97
+    },
+    {
+     "text": "no",
+     "start": 41.0412,
+     "end": 41.1212,
+     "score": 1
+    },
+    {
+     "text": "X,",
+     "start": 41.2222,
+     "end": 41.4832,
+     "score": 0.86
+    },
+    {
+     "text": "ele",
+     "start": 41.6232,
+     "end": 41.7242,
+     "score": 1
+    },
+    {
+     "text": "pediu",
+     "start": 41.8242,
+     "end": 42.0852,
+     "score": 1
+    },
+    {
+     "text": "reforços",
+     "start": 42.1252,
+     "end": 42.5872,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 42.6072,
+     "end": 42.6672,
+     "score": 0.67
+    },
+    {
+     "text": "segurança",
+     "start": 42.7272,
+     "end": 43.1292,
+     "score": 0.98
+    },
+    {
+     "text": "mais",
+     "start": 43.1692,
+     "end": 43.3492,
+     "score": 1
+    },
+    {
+     "text": "fortes",
+     "start": 43.4302,
+     "end": 43.7312,
+     "score": 0.94
+    },
+    {
+     "text": "para",
+     "start": 43.7912,
+     "end": 43.9112,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 43.9512,
+     "end": 43.9712,
+     "score": 0
+    },
+    {
+     "text": "tecnologia.",
+     "start": 44.0122,
+     "end": 44.6342,
+     "score": 0.94
+    }
+   ]
+  },
+  "s05l0": {
+   "start": 45.3745,
+   "end": 50.8618,
+   "take": 2,
+   "words": [
+    {
+     "text": "No",
+     "start": 45.4545,
+     "end": 45.5145,
+     "score": 1
+    },
+    {
+     "text": "Dérbi,",
+     "start": 45.6145,
+     "end": 45.9555,
+     "score": 0.67
+    },
+    {
+     "text": "o",
+     "start": 46.1755,
+     "end": 46.2155,
+     "score": 0.99
+    },
+    {
+     "text": "Palmeiras",
+     "start": 46.2955,
+     "end": 46.6765,
+     "score": 0.93
+    },
+    {
+     "text": "goleou",
+     "start": 46.7365,
+     "end": 47.0365,
+     "score": 0.83
+    },
+    {
+     "text": "o",
+     "start": 47.0565,
+     "end": 47.0765,
+     "score": 0
+    },
+    {
+     "text": "Corinthians",
+     "start": 47.1365,
+     "end": 47.6775,
+     "score": 0.82
+    },
+    {
+     "text": "por",
+     "start": 47.7375,
+     "end": 47.8375,
+     "score": 0.94
+    },
+    {
+     "text": "4",
+     "start": 47.9175,
+     "end": 48.1985,
+     "score": 0.99
+    },
+    {
+     "text": "a",
+     "start": 48.2185,
+     "end": 48.2385,
+     "score": 1
+    },
+    {
+     "text": "1,",
+     "start": 48.3585,
+     "end": 48.4385,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 48.8195,
+     "end": 48.8395,
+     "score": 1
+    },
+    {
+     "text": "oitava",
+     "start": 48.8995,
+     "end": 49.2195,
+     "score": 0.93
+    },
+    {
+     "text": "derrota",
+     "start": 49.2795,
+     "end": 49.6005,
+     "score": 0.98
+    },
+    {
+     "text": "seguida",
+     "start": 49.7205,
+     "end": 49.9605,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 50.0205,
+     "end": 50.0605,
+     "score": 1
+    },
+    {
+     "text": "rival.",
+     "start": 50.1205,
+     "end": 50.4215,
+     "score": 1
+    }
+   ]
+  },
+  "s05l1": {
+   "start": 51.0818,
+   "end": 54.3755,
+   "take": 2,
+   "words": [
+    {
+     "text": "No",
+     "start": 51.1418,
+     "end": 51.2028,
+     "score": 1
+    },
+    {
+     "text": "Rio,",
+     "start": 51.3028,
+     "end": 51.4838,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 51.6438,
+     "end": 51.6638,
+     "score": 1
+    },
+    {
+     "text": "Flamengo",
+     "start": 51.7248,
+     "end": 52.0858,
+     "score": 1
+    },
+    {
+     "text": "venceu",
+     "start": 52.1458,
+     "end": 52.4078,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 52.4478,
+     "end": 52.4678,
+     "score": 0.2
+    },
+    {
+     "text": "Fluminense",
+     "start": 52.4878,
+     "end": 52.9498,
+     "score": 0.83
+    },
+    {
+     "text": "por",
+     "start": 53.0098,
+     "end": 53.1098,
+     "score": 1
+    },
+    {
+     "text": "1",
+     "start": 53.1508,
+     "end": 53.2108,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 53.2708,
+     "end": 53.2908,
+     "score": 1
+    },
+    {
+     "text": "0",
+     "start": 53.4118,
+     "end": 53.6528,
+     "score": 0.99
+    },
+    {
+     "text": "e",
+     "start": 53.6928,
+     "end": 53.7128,
+     "score": 0.99
+    },
+    {
+     "text": "segue",
+     "start": 53.7728,
+     "end": 53.9538,
+     "score": 0.6
+    },
+    {
+     "text": "líder.",
+     "start": 54.0138,
+     "end": 54.2948,
+     "score": 0.83
+    }
+   ]
+  },
+  "s06l0": {
+   "start": 55.7338,
+   "end": 60.9516,
+   "take": 1,
+   "words": [
+    {
+     "text": "Neste",
+     "start": 55.7938,
+     "end": 56.0148,
+     "score": 1
+    },
+    {
+     "text": "dia,",
+     "start": 56.1148,
+     "end": 56.3158,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 56.7168,
+     "end": 56.7978,
+     "score": 1
+    },
+    {
+     "text": "1931,",
+     "start": 56.8578,
+     "end": 58.0818,
+     "score": 0.99
+    },
+    {
+     "text": "era",
+     "start": 58.5028,
+     "end": 58.5838,
+     "score": 0.98
+    },
+    {
+     "text": "inaugurado",
+     "start": 58.6038,
+     "end": 59.1058,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 59.1258,
+     "end": 59.1458,
+     "score": 0
+    },
+    {
+     "text": "Cristo",
+     "start": 59.2258,
+     "end": 59.4868,
+     "score": 1
+    },
+    {
+     "text": "Redentor,",
+     "start": 59.5268,
+     "end": 59.9478,
+     "score": 0.96
+    },
+    {
+     "text": "no",
+     "start": 60.1288,
+     "end": 60.1888,
+     "score": 1
+    },
+    {
+     "text": "Rio",
+     "start": 60.2488,
+     "end": 60.3898,
+     "score": 0.9
+    },
+    {
+     "text": "de",
+     "start": 60.4098,
+     "end": 60.4698,
+     "score": 1
+    },
+    {
+     "text": "Janeiro.",
+     "start": 60.5298,
+     "end": 60.8718,
+     "score": 0.96
+    }
+   ]
+  },
+  "s07l0": {
+   "start": 61.5716,
+   "end": 66.4302,
+   "words": [
+    {
+     "text": "No",
+     "start": 61.6716,
+     "end": 61.7326,
+     "score": 1
+    },
+    {
+     "text": "feriado,",
+     "start": 61.8126,
+     "end": 62.2746,
+     "score": 0.98
+    },
+    {
+     "text": "a",
+     "start": 62.5356,
+     "end": 62.5556,
+     "score": 1
+    },
+    {
+     "text": "previsão",
+     "start": 62.6156,
+     "end": 62.9766,
+     "score": 1
+    },
+    {
+     "text": "é",
+     "start": 63.0376,
+     "end": 63.0576,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 63.1176,
+     "end": 63.1576,
+     "score": 0.41
+    },
+    {
+     "text": "trovoadas",
+     "start": 63.2376,
+     "end": 63.7596,
+     "score": 0.85
+    },
+    {
+     "text": "em",
+     "start": 63.8006,
+     "end": 63.8806,
+     "score": 0.93
+    },
+    {
+     "text": "São",
+     "start": 63.9406,
+     "end": 64.0206,
+     "score": 0.99
+    },
+    {
+     "text": "Paulo",
+     "start": 64.1216,
+     "end": 64.3426,
+     "score": 0.99
+    },
+    {
+     "text": "e",
+     "start": 64.3826,
+     "end": 64.4026,
+     "score": 1
+    },
+    {
+     "text": "calor",
+     "start": 64.4426,
+     "end": 64.7036,
+     "score": 0.8
+    },
+    {
+     "text": "de",
+     "start": 64.7636,
+     "end": 64.8036,
+     "score": 1
+    },
+    {
+     "text": "33",
+     "start": 64.9246,
+     "end": 65.4666,
+     "score": 1
+    },
+    {
+     "text": "graus",
+     "start": 65.5266,
+     "end": 65.7676,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 65.8076,
+     "end": 65.8676,
+     "score": 1
+    },
+    {
+     "text": "Brasília.",
+     "start": 65.9086,
+     "end": 66.3296,
+     "score": 0.78
+    }
+   ]
+  },
+  "s08l0": {
+   "start": 67.0502,
+   "end": 69.556,
+   "words": [
+    {
+     "text": "Recorte",
+     "start": 67.1102,
+     "end": 67.4512,
+     "score": 1
+    },
+    {
+     "text": "Atual.",
+     "start": 67.4912,
+     "end": 67.8122,
+     "score": 1
+    },
+    {
+     "text": "Bom",
+     "start": 68.1122,
+     "end": 68.2532,
+     "score": 1
+    },
+    {
+     "text": "feriado",
+     "start": 68.3332,
+     "end": 68.7742,
+     "score": 1
+    },
+    {
+     "text": "e",
+     "start": 68.8342,
+     "end": 68.8542,
+     "score": 1
+    },
+    {
+     "text": "até",
+     "start": 68.8942,
+     "end": 69.0352,
+     "score": 1
+    },
+    {
+     "text": "amanhã.",
+     "start": 69.0952,
+     "end": 69.3552,
+     "score": 0.99
+    }
+   ]
+  }
+ },
+ "voiceEnd": 69.556,
+ "sampleRate": 24000
+}

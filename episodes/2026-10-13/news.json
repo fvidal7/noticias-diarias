@@ -1,0 +1,2460 @@
+{
+ "date": "2026-10-13",
+ "collectedAt": "2026-10-13T13:56:44.636Z",
+ "windowHours": 24,
+ "status": {
+  "gnews_br": "ok, 34 itens, 29 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "agenciabrasil": "ok, 10 itens, 10 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "gnews_world": "ok, 61 itens, 39 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "folha": "ok, 100 itens, 99 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "g1": "ok, 100 itens, 98 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "poder360": "ok, 10 itens, 10 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "uol": "ok, 15 itens, 15 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "estadao": "ok, 20 itens, 13 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "bbcbrasil": "ok, 27 itens, 16 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "fx": "ok",
+  "cnnbrasil": "ok, 60 itens, 60 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "selic": "ok",
+  "trends_br": "ok",
+  "clima": "ok",
+  "wikipedia": "ok"
+ },
+ "stories": [
+  {
+   "score": 7.98,
+   "headline": "O acidente em montanha-russa do Six Flags que deixou um morto e vários feridos nos Estados Unidos",
+   "region": "world",
+   "outlets": 7,
+   "ageHours": 1.2,
+   "trend": null,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ],
+   "review": true,
+   "summary": "Uma pessoa morreu e várias outras ficaram feridas após um incidente em uma montanha-russa de um parque de diversões no estado da Geórgia, nos Estados Unidos . Leia mais (10/13/2026 - 09h45)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "BBC",
+     "feed": "gnews_world",
+     "title": "O acidente na montanha-russa do Six Flags que deixou um morto e vários feridos",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rU1hsT3pUbmdHYW93WWlmN1lNOW9GZGg1SnFiNzN1dmJPQm1IYVRkYkQ2Z2syenVROUVDcnF4T2txdGpQX21yM19DOUxhMWxFaGJuRW9MMm8xZWUwcXBJaEFLQdIBaEFVX3lxTE40dGJ6cG9tRzJzUk9mTXJSeVk4T3ZxQ0hmYjJsUFdOMk8wY2hTM3hydDlNMTNRRmlLY0x5QkdQZHBuNnRDNi1rdmMtZ051YVZKRnk3blJiV0dhZ01mZkEyTmRWYnY4cEhB?oc=5",
+     "time": "2026-10-13T10:02:28.000Z"
+    },
+    {
+     "outlet": "BBC",
+     "feed": "gnews_br",
+     "title": "O acidente na montanha-russa do Six Flags que deixou um morto e vários feridos",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rU1hsT3pUbmdHYW93WWlmN1lNOW9GZGg1SnFiNzN1dmJPQm1IYVRkYkQ2Z2syenVROUVDcnF4T2txdGpQX21yM19DOUxhMWxFaGJuRW9MMm8xZWUwcXBJaEFLQdIBaEFVX3lxTE40dGJ6cG9tRzJzUk9mTXJSeVk4T3ZxQ0hmYjJsUFdOMk8wY2hTM3hydDlNMTNRRmlLY0x5QkdQZHBuNnRDNi1rdmMtZ051YVZKRnk3blJiV0dhZ01mZkEyTmRWYnY4cEhB?oc=5",
+     "time": "2026-10-13T10:02:28.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "O acidente em montanha-russa do Six Flags que deixou um morto e vários feridos nos Estados Unidos",
+     "link": "https://www.bbc.com/portuguese/articles/c3eweg0dqy89o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-13T09:56:49.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "O acidente em montanha-russa do Six Flags que deixou um morto e vários feridos nos Estados Unidos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/o-acidente-em-montanha-russa-do-six-flags-que-deixou-um-morto-e-varios-feridos-nos-estados-unidos.shtml",
+     "time": "2026-10-13T12:45:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 7.17,
+   "headline": "Missa na Basílica de Aparecida pede orações pela saúde do papa Leão XIV durante cirurgia",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.7,
+   "trend": null,
+   "flags": [
+    "saude"
+   ],
+   "review": true,
+   "summary": "Missa na Basílica de Aparecida pede orações pela saúde do papa Leão XIV durante cirurgia Fiéis que participavam de uma missa no Santuário Nacional de Aparecida, no interior de São Paulo, foram convidados a rezar pela saúde do papa Leão XIV nesta terça-feira (13), data em que o pontífice passará por uma cirurgia para retirar um nódulo no pulmão, em Roma, na Itália. A prece foi feita pelo padre Ferdinando Mancilio, prefeito da Igreja do Santuário Nacional, durante a celebração das 6h45, na Basílica. Na oração eucarística, ele pediu pela saúde do pontífice e mencionou o procedimento cirúrgico. “Q",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Chanceler do Vaticano diz estar 'preocupado' com cirurgia de Leão XIV, mas que papa está 'sereno'",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXE1V2ZBYTlUREE0ZUJxRG1aMlVKYWZsR1k5dkpnNXdmTnlrZWFDcHJsTll3VldkZzVWWnp6Q2dBSlJ6SkVMWkhtb1ZjNkFUNXFXNUszMVpJcHdkYjBrOWFPcHFveWFBa0NkVE5CMEkxNnVSUVlSN283Z0JGYzlpakk2N0tNV2tVWVNiZUgyUG1MbGNqWnZRdXloZ1I4eHhC0gGvAUFVX3lxTE12aEc4Xzlac1d4NWJydkYzeUVJNGstcDZaNHRWWjdTYUJqWlFMOUdNcGxYM2RTdnpHUXZQeU4yYnNnQVpVWmR0aTY1bFN1NU5CTFJiR1RnNUNQSXFGTUM1TXBHTFpDaHdlbnI5VEhkNlV1TTdXQ1QwSUhORS0wdmdndWlFRXc1Q19sOWdBSDJJUHpFaFV3WnFKWGZjWDFYdjBnZk9YRlROVEQwM1dxd2M?oc=5",
+     "time": "2026-10-13T11:24:29.000Z"
+    },
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Chanceler do Vaticano diz estar 'preocupado' com cirurgia de Leão XIV, mas que papa está 'sereno'",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXE1V2ZBYTlUREE0ZUJxRG1aMlVKYWZsR1k5dkpnNXdmTnlrZWFDcHJsTll3VldkZzVWWnp6Q2dBSlJ6SkVMWkhtb1ZjNkFUNXFXNUszMVpJcHdkYjBrOWFPcHFveWFBa0NkVE5CMEkxNnVSUVlSN283Z0JGYzlpakk2N0tNV2tVWVNiZUgyUG1MbGNqWnZRdXloZ1I4eHhC0gGvAUFVX3lxTE12aEc4Xzlac1d4NWJydkYzeUVJNGstcDZaNHRWWjdTYUJqWlFMOUdNcGxYM2RTdnpHUXZQeU4yYnNnQVpVWmR0aTY1bFN1NU5CTFJiR1RnNUNQSXFGTUM1TXBHTFpDaHdlbnI5VEhkNlV1TTdXQ1QwSUhORS0wdmdndWlFRXc1Q19sOWdBSDJJUHpFaFV3WnFKWGZjWDFYdjBnZk9YRlROVEQwM1dxd2M?oc=5",
+     "time": "2026-10-13T11:24:29.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Missa na Basílica de Aparecida pede orações pela saúde do papa Leão XIV durante cirurgia",
+     "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/10/13/missa-na-basilica-de-aparecida-pede-oracoes-pela-saude-do-papa-leao-xiv-durante-cirurgia.ghtml",
+     "time": "2026-10-13T12:17:29.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Papa Leão XIV passará por cirurgia na tarde desta terça (13), diz Vaticano",
+     "link": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-passara-por-cirurgia-na-tarde-desta-terca-13-diz-vaticano/",
+     "time": "2026-10-13T11:07:26.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Cirurgia do Papa Leão XIV: saiba como descobrir um nódulo pulmonar",
+     "link": "https://www.cnnbrasil.com.br/saude/cirurgia-do-papa-leao-xiv-saiba-como-descobrir-um-nodulo-pulmonar/",
+     "time": "2026-10-13T11:05:14.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.8,
+   "headline": "Por que TSE mandou Flávio Bolsonaro apagar vídeo enganoso que associa uso de drogas a ato pró-Lula na Paulista",
+   "region": "br",
+   "outlets": 8,
+   "ageHours": 4.1,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "O portal de um sistema da Ancine , a Agência Nacional de Cinema , sofreu uma invasão de hackers, nesta segunda (12), e exibiu, por cerca de uma hora, uma tela com xingamentos contra o presidente Lula ( PT ) e pessoas nordestinas. Como imagem de fundo, havia uma montagem com Flávio Bolsonaro (PL) fazendo sinal de arma com as mãos, a deputada federal Ju?lia Zanatta , também do Partido Liberal, com um chicote, e um mapa da região Nordeste em vermelho. Leia mais (10/12/2026 - 19h59)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "TSE manda Flávio Bolsonaro apagar vídeo enganoso sobre ato pró-Lula na Paulista; ministro vê 'grave manipulação'",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPME12WjZwT25xaEVDd3FYaFJsbVpYX0tJYURiRW5oUjZUb2RDZVdmVEdxQlU1MEg5YXNtaVBPbHBqY21oR2hyZEJyVkd4X0UwbVRsbzNQWF9uNnc5S2w3VzhETXQ2R1BxTFA1YmV0STlhbEpPZHVwOWF0NkdIUGhodGdEQWpHSVJPRHRFb1hYeTd2RWVWUDRxRGJJdFgza2tnRmhjTHB3UGxWZXl0ekRwelNXei1OeTVFMktqbXdoNTZYVlJob2haT1k5SncydjUzZDNPWW1PdlI1U0HSAeoBQVVfeXFMUDBZbThKeUdyZGY0N1c3OWZpYXNlSVlwS2ZSZXBtUXlEWTJ2a0JLeUUySmVHZ20wa19aTFVXaG5OYmtBMDdobFdJOUJ6N3FmU0poalRwdEpPd1Y1V2Y3WkRocUVSN0J6dE9lby1rTFM1ZVkzOW40WEJZeUsyQ2dfUGJsUmRBbDdwQ0VSMHR3NmhuVV9kWDJsRjRtUHp2MzM3bEtIYUdfb0FoMTNkSEdKUy1BaHVtQm9Wa3p4ZGhSLTJEUHdWZXNFTk9RRUZ1NWRsMEcyc2tOVWNGUzdxRFpWUUNJQjE0VjdreWVn?oc=5",
+     "time": "2026-10-12T23:39:06.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Por que TSE mandou Flávio Bolsonaro apagar vídeo enganoso que associa uso de drogas a ato pró-Lula na Paulista",
+     "link": "https://www.bbc.com/portuguese/articles/c95yngxzd73no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-13T01:52:49.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "BTG/Nexus: Flávio Bolsonaro tem 52% dos votos válidos, e Lula, 48%",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/btgnexus-flavio-bolsonaro-tem-52-dos-votos-validos-e-lula-48.shtml",
+     "time": "2026-10-13T09:51:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Flávio Bolsonaro supera votos do pai em todas as rendas, e Lula cresce entre mais ricos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/flavio-bolsonaro-supera-votos-do-pai-em-todas-as-rendas-e-lula-cresce-entre-mais-ricos.shtml",
+     "time": "2026-10-13T02:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "TSE manda Flávio e aliados removerem vídeo falso sobre uso de cocaína por menina em ato pró-Lula",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/10/tse-manda-flavio-e-aliados-removerem-video-falso-sobre-uso-de-cocaina-por-menina-em-ato-pro-lula.shtml",
+     "time": "2026-10-12T23:20:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Site da Ancine é invadido e exibe xingamentos a Lula e foto de Flávio Bolsonaro",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/10/site-da-ancine-e-invadido-e-exibe-foto-de-flavio-bolsonaro-e-xingamentos-a-lula.shtml",
+     "time": "2026-10-12T22:59:00.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Flávio lidera entre homens e evangélicos, mostra BTG/Nexus; Lula, entre mulheres e católicos",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/10/13/flavio-lidera-entre-homens-e-evangelicos-mostra-btgnexus-lula-entre-mulheres-e-catolicos.htm",
+     "time": null
+    }
+   ]
+  },
+  {
+   "score": 6.35,
+   "headline": "Morre RJ Mitte, ator de 'Breaking Bad' que usou carreira para dar visibilidade a pessoas com deficiência",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 1.1,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Bryan Cranston, 70, lamentou a morte de RJ Mitte , ator que interpretou seu filho na série \"Breaking Bad\" . Em uma publicação no Instagram na segunda-feira (12), o intérprete de Walter White afirmou estar profundamente abalado com a perda do colega, que morreu aos 34 anos. Leia mais (10/13/2026 - 09h05)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Omelete",
+     "feed": "gnews_br",
+     "title": "RJ Mitte | Causa da morte do ator de Breaking Bad é revelada",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcmQ5bkRnc3JXWGVyVm1tVC1OOTNHOHhmb1hCeFNfUk5RMkVTbjVxdS0tWlprR3UzSHprTV9XTVl6SmtZcW82RVJXRGx3LVZvUk5rYXdMRUROY3lHenA0c01uU0pVdlU3SGpWWTV6SWxaZlp6cDdYdlRORjRYbGdzTW9xU1pnV1BDaVVYV1B0enhxa0xqdlplellibw?oc=5",
+     "time": "2026-10-13T12:23:00.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Morre RJ Mitte, ator de 'Breaking Bad' que usou carreira para dar visibilidade a pessoas com deficiência",
+     "link": "https://www.bbc.com/portuguese/articles/cke8r4yqg9zmo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-13T07:53:27.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Bryan Cranston lamenta morte de ator de 'Breaking Bad' e faz apelo sobre saúde mental",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/10/bryan-cranston-lamenta-morte-de-ator-de-breaking-bad-e-faz-apelo-sobre-saude-mental.shtml",
+     "time": "2026-10-13T12:05:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Elenco de “Breaking Bad” lamenta morte de RJ Mitte: “Coração partido”",
+     "link": "https://www.cnnbrasil.com.br/pop/celebridades/elenco-de-breaking-bad-lamenta-morte-de-rj-mitte-coracao-partido/",
+     "time": "2026-10-13T12:52:41.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Bryan Cranston lamenta morte de “filho” em “Breaking Bad”: “Eu o amava”",
+     "link": "https://www.cnnbrasil.com.br/pop/celebridades/bryan-cranston-lamenta-morte-de-filho-em-breaking-bad-eu-o-amava/",
+     "time": "2026-10-13T12:40:50.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.33,
+   "headline": "Justiça determina que Vasco x Boca Juniors volte a ser no Maracanã",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 1.6,
+   "trend": {
+    "term": "tjrj",
+    "traffic": 2000
+   },
+   "flags": [],
+   "review": false,
+   "summary": "Decisão judicial reverte liminar anterior; partida de volta da semifinal da Copa Sul-Americana está marcada para próxima terça-feira (20)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "ESPN Brasil",
+     "feed": "gnews_br",
+     "title": "Justiça decide que Vasco x Boca Juniors será no Maracanã",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQmFRaUltZldqQnpUcy1LOUlRb2J1WG1xcTZlWHNDalZTNFA3OVMtZnFKelpXMVllR0V3ZXpIZFlzZ3B6ZUk4ak15aU11QmVKS1hRS1dlZE1ZN1hTbDhmRXdQZDVtOGhHX2Z2MFliUm10bzg1UFhEeGRDNlAtdFNOQzZWMnZfNzd4NlBvc2FodmM0UHcxbUZTNVBwZmRzNVRfTE9EVHlhU2o4eEhiaFhZRVkycThHdw?oc=5",
+     "time": "2026-10-13T11:13:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Justiça determina que Vasco x Boca Juniors volte a ser no Maracanã",
+     "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/sulamericana/justica-determina-que-vasco-x-boca-juniors-volte-a-ser-no-maracana/",
+     "time": "2026-10-13T12:17:58.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Vasco visita Boca Juniors de olho em vantagem e por sonho na Sul-Americana",
+     "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/sulamericana/vasco-visita-boca-juniors-de-olho-em-vantagem-e-por-sonho-na-sul-americana/",
+     "time": "2026-10-13T10:53:54.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.91,
+   "headline": "Pesquisa PoderData/Aya: leia os resultados de Lula e Flávio no 2º turno",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 1.8,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "Foram ouvidos 3.000 eleitores, entre os dias 10 e 12 de outubro; margem de erro do levantamento é de 1,8 ponto percentual, com intervalo de confiança de 95%",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_br",
+     "title": "Lula reage e vai a 49% contra 51% de Flávio, diz PoderData/Aya",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMWJldWVDcnJRNGVQaEh0SC1oZzdYREhGZEQ2MWxlMTFUQi1scHF4LWFrMGdHZURaZUlYZnJDbFBsb3JDS3poLUoyMnVFMjVjcDlmSmN2VHF4T2Y2SF9lMnRTZ2pKeVRwaGxJZDB0MjlGMVdmY2dZT3hSa29xa0NGckVWQTRjZUFUOG5VeU9nZkhGVFd2OFFNa21TWWY4clM0SFZmSA?oc=5",
+     "time": "2026-10-13T10:16:21.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Pesquisa PoderData/Aya: leia os resultados de Lula e Flávio no 2º turno",
+     "link": "https://www.poder360.com.br/poderdata/pesquisa-poderdata-aya-leia-os-resultados-de-lula-e-flavio-no-2o-turno-2/",
+     "time": "2026-10-13T12:11:14.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "PoderData/AYA: Governo Lula é desaprovado por 50%; 44% aprovam",
+     "link": "https://www.cnnbrasil.com.br/politica/poderdata-aya-governo-lula-e-desaprovado-por-50-44-aprovam/",
+     "time": "2026-10-13T11:19:12.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Gerp: 49% dos brasileiros desaprovam governo Lula; 45% aprovam",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/gerp-49-dos-brasileiros-desaprovam-governo-lula-45-aprovam/",
+     "time": "2026-10-13T11:02:35.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Gerp: Flávio tem 55% dos votos válidos no 2º turno; Lula, 45%",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/gerp-flavio-tem-55-dos-votos-validos-no-2o-turno-lula-45/",
+     "time": "2026-10-13T11:01:32.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "PoderData/AYA: Lula é rejeitado por 46%; Flávio, por 44%",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/poderdata-aya-lula-e-rejeitado-por-46-flavio-por-44/",
+     "time": "2026-10-13T10:59:10.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.52,
+   "headline": "Focus eleva projeção de inflação para 5,2% em 2026; reduz câmbio e Selic",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 1.3,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Índice apresentou alta de 0,21 ponto percentual, indo par 5,22%; Selic e câmbio registraram queda nos resultados desta semana com estimativa de encerrar o ano em 13,25% e R$ 5,15",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "InfoMoney",
+     "feed": "gnews_br",
+     "title": "Boletim Focus eleva projeção de inflação para 5,22% em 2026 e reduz câmbio",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbFdfTGhzSVR4dnlaOWhRTFVKbHg1TWx5ZnZnRFRQMWVIQXd5TmhReUs0cEdwZ0RmcU5PSzg1X2VxNGpPbmVkWHZNTDhfRVhFUW5ORjBTUDl0MnpQVFlraFNXcU13UG1IMVJpYVpXdm5zRHhkdktza3BhRnUwNHM0VU5McUhwTVQ4ZFRheTNrYnpvanVnM1N4TmJMWVVDSnZVMS1OcF8tRFctTlJ4VEFTbdIBtgFBVV95cUxNNnN3Tzh5cmxQUUtMc1Rfb2VXclVPY0ludkNHLUE3Wm1MMVFIVURwcGNxdTBYdDdSTFJnclFOYW1ZOXBUZFA0MWVxVmZPenB5SFFjejVBemF6MWphamtuVzQ4cW10X0VVbG1GTFg5YjFwNkVpc1dsTE44eV9YRXk3bmgyR2hiczlGOE5SZFRmd1QzSlJ3UUlvdVV0aVNaSnFNRi1XUzE1a0dOdFVaaHVjdkRHRjFzQQ?oc=5",
+     "time": "2026-10-13T11:46:06.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Focus eleva projeção de inflação para 5,2% em 2026; reduz câmbio e Selic",
+     "link": "https://www.poder360.com.br/poder-economia/focus-eleva-projecao-de-inflacao-para-52-em-2026-reduz-cambio-e-selic/",
+     "time": "2026-10-13T12:38:40.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Focus: Mercado eleva estimativa da inflação pela 4ª semana seguida",
+     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/focus-mercado-eleva-estimativa-da-inflacao-pela-4a-semana-seguida/",
+     "time": "2026-10-13T12:26:52.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.96,
+   "headline": "Nunes Marques suspende liminar de Cueva, determina retirada do ar do canal 'Exército do Lula' até ser registrado no TSE",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.1,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "Ministro Kassio Nunes Marques Luiz Roberto/TSE Em meio à crise no Tribunal Superior Eleitoral (TSE), o presidente da Corte, Nunes Marques, suspendeu nesta terça-feira (13) a decisão do corregedor-geral da Justiça Eleitoral, Ricardo Villas Bôas Cueva, que havia autorizado o funcionamento do canal “Exército do Lula”, no WhatsApp. Com isso, o canal deverá ficar fora do ar até que sua situação seja regularizada perante a Justiça Eleitoral. Em outra decisão nesta terça, Nunes Marques reconheceu que o canal vinha sendo utilizado na propaganda eleitoral sem que seu endereço tivesse sido comunicado à ",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Estadão",
+     "feed": "gnews_br",
+     "title": "Nunes Marques apontou descumprimento de acordo com TSE pela Meta ao derrubar ‘Exército do Lula’",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa0NpUlIweXA4ZmY3OHQ5dDFPd3NYNWNDR0xIaXJaSlA5MHlGVnNjNzZYT3dBNk9SaWVaZUw2RGQtTjZBZU1yRXk1OUZ0cjNPNTZLZ3hVRkU0X2hLYkRUY3U3YlhSNEpIRUV4V1RCYkZ4ZWRQRnVMUXVJR0RsWW4ybXJLRVJ1R2U4T0VRQWZ4OEJRYnc2c0hLNzlWd0VGSGVaajZDcHRXQVhuMEdCMU4yNFlnOXk4Nm1qUFoxdUVzclRpRUFJdEZrY2txQlNOLW1TRjJpNFN30gHbAUFVX3lxTFB5aW9qU3UwNW8zdGlzNFJHQmxXYlVyV3hRVTR3WkxNYW4wdnV1Q08yZFBrMWNHWDF2cHVOaDJMb2dNMnlnbGhkSDR1ZjJrSUwzOFJ4Z1VFUlJwcHJXNnBNSGZqRnFlM2J6cHBfSHFUOEtOdGdULTJLT1hJeVBfMW1DM1ZrcVU3STdFc0J0RlRRRkFmWllKZUN4eGp6SVdzaXJFVG9uWDVRTEt6bXR2TzZrZ2xXT0tScmRzRFU2aWVpRFlOWFQ1RktaZVV0Vnl6YU1fYWdlT055VlFXRQ?oc=5",
+     "time": "2026-10-12T21:51:28.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Nunes Marques suspende liminar de Cueva, determina retirada do ar do canal 'Exército do Lula' até ser registrado no TSE",
+     "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/10/13/para-encerrar-crise-nunes-marques-vai-tentar-acordo-com-campanhas-e-pedir-para-canais-serem-registrados-no-tse.ghtml",
+     "time": "2026-10-13T12:51:16.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.9,
+   "headline": "O que o FMI prevê para a economia brasileira em 2027 — e os desafios para retomar crescimento",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 3.5,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Assim como analistas de mercado no Brasil, Fundo Monetário Internacional prevê que crescimento da economia brasileira vai perder fôlego no próximo ano.",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "O que o FMI prevê para a economia brasileira em 2027 — e os desafios para retomar o crescimento",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX0RNc2MtWDQwQUwwSllMTlFRQzZLUU1jSFQwc2ZSZy1EemFOWmItMlNHd2xPT1BGM3h3dVNIYmowRnRyNDVmamZNUERCQnN5M3laUTFUX0J1X0ZodVpGOUhKbW1pZkNoUjBldElPX0UxZlRYSFBuU1ZUT2NkVmVveU83Rkt2UGpyanJQR2U5Q0hXUjJhWmlCR3FwWG0yTWdCdlBjdV9Gcm9SMS11SHpnMjIyT21NTFBrOVFzX3dhMlB2OXhnRl9PeXU1R1ZVWlBsQjBXU0s4em5HNzQ0S1Bz0gHuAUFVX3lxTFBzRHhkOEJSclhGWVRpOWIzcXJ4b2FKbW9XYU1wZGN6ZDVhVEoxWTFZY0NLVjVWR3BuQ2VZSGZjRjdkUmR4aDFueWR5b1BDeHVGV3V2TjA3TldXdmNUbDYxWEQwMmtBYjRzTGEwVFlORnBDcXduTUJPbkVBVmFqSE5TWXFxUy00cnZKS3dqT2l5akZ1UkdJWGtMODhaSFNVTnd3Mng5LW5pRnk4NU54UkVqcGlTTWlSQTZfSF8wMUcybG1GS0dUQUthc1pydTNGSmJyc2FIU3RkbVhfc0lFYnRwbTVfZTh2bnQ3OEowRFE?oc=5",
+     "time": "2026-10-13T10:26:33.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "O que o FMI prevê para a economia brasileira em 2027 — e os desafios para retomar crescimento",
+     "link": "https://www.bbc.com/portuguese/articles/cmn06w5dz3lxo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-13T09:43:04.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.56,
+   "headline": "Trump quer reunião entre Zelensky e Putin: \"Resolver essa guerra ridícula\"",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 16,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "Trump quer reunião entre Zelensky e Putin: \"Resolver essa guerra ridícula\"",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTVueS1Ja2VLMGxVZ0kxbEd4YWxaLU1vTlloYUFYXzlUWWI0N3FIUDh1UUtleUZJcVYxOXV0c05ZNDZJSl9GRktPOWxReEhTTmRtM2RZUWg0RzZCc0dvd3JXTjBFUTNBRndFbTRlcEh6cU1ickxDNTUtanVHZFdVbVlkMjNpbktCY0cyVmRmWFhNclBRQXY5emVFTkFlWjQ3MWtjd1VGSzE5ZVdsNDNUQUsxM1JwZw?oc=5",
+     "time": "2026-10-12T21:55:25.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "Trump quer reunião entre Zelensky e Putin: \"Resolver essa guerra ridícula\"",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTVueS1Ja2VLMGxVZ0kxbEd4YWxaLU1vTlloYUFYXzlUWWI0N3FIUDh1UUtleUZJcVYxOXV0c05ZNDZJSl9GRktPOWxReEhTTmRtM2RZUWg0RzZCc0dvd3JXTjBFUTNBRndFbTRlcEh6cU1ickxDNTUtanVHZFdVbVlkMjNpbktCY0cyVmRmWFhNclBRQXY5emVFTkFlWjQ3MWtjd1VGSzE5ZVdsNDNUQUsxM1JwZw?oc=5",
+     "time": "2026-10-12T21:55:25.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.46,
+   "headline": "“A Fazenda 18”: Erthal discute com Tina e diz: “Se esfregou em todo mundo”",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 2.1,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "O desentendimento entre o ator e influenciadora se deu após Murilo Dias dizer que a modelo havia feito fofoca sobre o ex-galã de \"Malhação\"",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Notícias da TV",
+     "feed": "gnews_br",
+     "title": "Daniel Erthal acusa Tina de assédio em A Fazenda 18: 'Botou a bunda na minha cara'",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT3UwSGJBeE85VThoYkg5SGMyR3N2aThvRmVMVE05WURqc1pCYkpRRnlWRGN1RDJYaVE4WGVpTVFvM0xmZm96b0dxdzFHRWFnaXlhUnVSMTlvWk5OcHB3VDY0VERTaUJGSV9PSlF1SzRFUlg4eDhzM3VfUjZxbEFGcWpveW5OcUVranlfOWd2T2Fyc3M4Y2ZiaGxGdlh6MkMwVFZyYVg2ZElvaXZ1aFBvMVNrRjNWd2EzeER0eXhiTzU4dHU1c2dUME0zaHU0aTN1cnfSAeABQVVfeXFMUGFGM3Q3RVZFOWtIVWRleXFaSkFZXy1KZDlnbHQ5b1dmUWxLODVTai1jSWRfRy0wMDYxbEE2T05LQ2NLcjEwNHhIWkRWQ1gzY3lVaXNEa1lqWHFYRkltRlZnYmYzVmFxX1A4YTJDY1NscTMtQ3RaaWF0Yk9aZl9RV3VwUjJqaDdhelNJLWxKcXJSZHlBSmdSdU9EYk85S3Bab3RKQktVSkhsVEZlMDhHNVEtVEh6YXhNcFVmcndJVmpyN3ZKR0dvOHVDUWhYOWhnamp5djQwS2ZpRVd3bkJSZWM?oc=5",
+     "time": "2026-10-13T11:53:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "“A Fazenda 18”: Erthal discute com Tina e diz: “Se esfregou em todo mundo”",
+     "link": "https://www.cnnbrasil.com.br/pop/realities/a-fazenda-18-erthal-discute-com-tina-e-diz-se-esfregou-em-todo-mundo/",
+     "time": "2026-10-13T11:02:54.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.42,
+   "headline": "Rússia não ataca alvos energéticos da Ucrânia após “trégua” de Trump",
+   "region": "world",
+   "outlets": 6,
+   "ageHours": 1.4,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Moscou concentrou ataques noturnos na infraestrutura de transporte e logística sem mencionar instalações elétricas em seu resumo diário",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Observador",
+     "feed": "gnews_world",
+     "title": "Menos bots russos? Ucrânia tem novo alvo e ataca centros de dados da Yandex, a Google da Rússia",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObTJRazdFQndYeF9wOHNTaTc3bnNOV2ExUS1MMTZUeWpyRnFvOGhfMFlfNTZLcTQ4dWhxd1FPdDJyODZ3TzByd1BzcUFNOHFneXhZbVhDUjVtNzhfdGlDcVNxTV90c0x4eFBTYml6UmhYQTNQSmdnVkpMX1FQaXQwaHZlZy1Td1VRV3lQamN3Qk9IWmV5UUxRaExVdmFPXzJMLVNiRWpLSWFXaUFHd1FQUGw2dmNMSVUtUHFKaUpxZEt1ampMQkE?oc=5",
+     "time": "2026-10-12T18:40:33.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Rússia não ataca alvos energéticos da Ucrânia após “trégua” de Trump",
+     "link": "https://www.cnnbrasil.com.br/internacional/russia-nao-ataca-alvos-energeticos-da-ucrania-apos-tregua-de-trump/",
+     "time": "2026-10-13T12:35:23.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.23,
+   "headline": "'Castlevania: Belmont's Curse' vampiriza outros títulos para se renovar",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 6.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Era uma vez um ser antiquíssimo, com um passado de glórias e tormentos, que, de tempos em tempos, vai atrás de sangue vivo para rejuvenescer. A sina do Drácula parece, hoje, ter algo a ver com os rumos da franquia quarentona \"Castlevania\" , que volta à praça, nesta quinta (15), com \"Belmont's Curse\". Leia mais (10/13/2026 - 04h01)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "gnews_br",
+     "title": "'Castlevania: Belmont's Curse' vampiriza outros títulos para se renovar",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTHpUY2w3c183c3VJSG1haXM2UkNfMUdabUVfd3AwOFBfUlJYRnFBQ2M2T0pRWjVyTjBqNkl0NGpneTZ4M3Q3d18wdHF3RUVyVER5QkVsaGVBR005VU5DS2ZkdzBuSzROVWV2UW5wTV9NRjMzbFJXcHM3Tm52NFpjdHJ6VzJYNmdMZ2xVUmEyVWhMUmZlRVQ0aldFUFhZQTVkeE5QcjZQN1BRbjZyRkx3dTd5LVcwdmhRUkFwZHJn?oc=5",
+     "time": "2026-10-13T07:01:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "'Castlevania: Belmont's Curse' vampiriza outros títulos para se renovar",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/10/castlevania-belmonts-curse-vampiriza-outros-titulos-para-se-renovar.shtml",
+     "time": "2026-10-13T07:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.22,
+   "headline": "Carlos Juliano Barros: Como funciona o pagamento por hora nos EUA defendido por Flávio Bolsonaro",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Economia",
+     "feed": "gnews_br",
+     "title": "Carlos Juliano Barros: Como funciona o pagamento por hora nos EUA defendido por Flávio Bolsonaro",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNnhRZnNpdFRKakZiX0F5M2FQUHhkZVh3TVYwM3N3WHA2YzdrLTE3QkMxVXNJa2FyejZBeW1ldHJfUFpmaFpSUF9nT09YM2xxaUt4UHlacVRhNnI3c3VoQVl2MlhQUzY5Y3pqTUduOXpVd3FaQ013eU1xY3pJd1RSZDZhalljeGF2NThVR1dYLWUwZERnc0JIRTNMTTFnRHdHNDQ5djV3ZlctUjhldk02VU96VVRneWM0bXljSkFNZzRIOEsyRmlrc3pFeE1sbnJRalhMSUgwVE5jbW9GSFdz?oc=5",
+     "time": "2026-10-13T12:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.11,
+   "headline": "Agenda dos candidatos: Lula anuncia medidas para MEIs e Flávio volta a visitar Bolsonaro",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 3.2,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CartaCapital",
+     "feed": "gnews_br",
+     "title": "Agenda dos candidatos: Lula anuncia medidas para MEIs e Flávio volta a visitar Bolsonaro",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaVFsaDhJRkpUTGo3NFZXbEZteTRDV1Vrb3ZUZ21wSl9LemJ4VFlWUUstU25ITzkybXlrQ1Ewd3E1bTByTmdEdnd1Wm1rRDF5emlJQWVwZ25nR3hGeTZuZk85RXNiWkdUN3VHbTV4ZTdaN2RhSGtkRFQ5RjJjWkZlUUR1WXJ3cnpHYVZZWjV4V19IM2pLVGNMN2ZOQm11YS1oLUFweHFwWnNfM2NBOTlNZXBDZ3hPMU9icFQ1T0FxZ3VRUVU1SUk0OQ?oc=5",
+     "time": "2026-10-13T10:43:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.99,
+   "headline": "Carlos Madeiro: Nova rota do PCC e CV usa Amapá para mandar cocaína para a Europa",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 1.4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_world",
+     "title": "Carlos Madeiro: Nova rota do PCC e CV usa Amapá para mandar cocaína para a Europa",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSjdwd1FDUl9TRFBuS1FDdzI3YzRNS3B5Y2hZVTZMb3RJa2x1V2l0dGFfSndQbGZRRnVGRU50WHUxSmN4MmpsZ2pHRE83c3JyRXQ4b01JX2JzYUFFUVlHc0xoNTlveFJqNnhRTDhLeG0zTnRpaDl4a0tsRU9zX0I0WjlpYUp3S3JCSzhoM015SjJRWHZjdlh2OHppSWNBUWswRThlMmdnV25tVkdMTEFoUER6bVFrOG5kNkhZM25pVmkyMXN4TktrRzhXdw?oc=5",
+     "time": "2026-10-13T12:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.97,
+   "headline": "Fim da escala 6x1: confira próximos passos da tramitação no Senado",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 0.3,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "A Proposta de Emenda à Constituição (PEC) 221/2019, que acaba com a escala de seis dias de trabalho para um de descanso (escala 6x1), entrou na reta final de tramitação no Senado Federal. Após ser aprovada pela Câmara dos Deputados e pela Comissão de Constituição e Justiça (CCJ) do Senado , a matéria está em discussão no plenário da Casa e tem votação em primeiro turno prevista para quarta-feira (14). Notícias relacionadas: Alcolumbre marca votação da PEC pelo fim da 6x1 para quarta-feira. Entenda PEC que acaba com escala 6x1: mais tempo livre e mesmo salário. A PEC 221/2019 prevê a redução da",
+   "image": {
+    "url": "https://imagens.ebc.com.br/bZIW1eXUY89j6er23wAZ4El326Y=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/01/0d9a7206.jpg?itok=tNqnZgEa",
+    "license": "CC BY 4.0 só quando o crédito é Agência Brasil/EBC (Foto: <autor>/Agência Brasil); fotos de Reuters, AFP, AP etc. republicadas por ela não"
+   },
+   "sources": [
+    {
+     "outlet": "Agência Brasil",
+     "feed": "agenciabrasil",
+     "title": "Fim da escala 6x1: confira próximos passos da tramitação no Senado",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/fim-da-escala-6x1-confira-proximos-passos-da-tramitacao-no-senado",
+     "time": "2026-10-13T13:13:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Flávio Bolsonaro diz que vai votar a favor do fim da escala 6x1",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/flavio-bolsonaro-diz-que-vai-votar-a-favor-do-fim-da-escala-6x1.shtml",
+     "time": "2026-10-13T13:41:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Fim da escala 6x1 volta ao Senado nesta terça (13), com disputa entre governo e oposição; veja o que pode mudar",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/fim-da-escala-6x1-volta-ao-senado-nesta-terca-13-com-disputa-entre-governo-e-oposicao-veja-o-que-pode-mudar.shtml",
+     "time": "2026-10-13T07:00:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Flávio Bolsonaro faz primeira visita ao ex-presidente Jair Bolsonaro após fim de restrições do STF",
+     "link": "https://g1.globo.com/politica/noticia/2026/10/13/flavio-bolsonaro-visita-jair-bolsonaro.ghtml",
+     "time": "2026-10-13T12:44:48.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Flávio Bolsonaro diz que vai votar a favor do fim da escala 6x1",
+     "link": "https://www1.folha.uol.com.br/mercado/2026/10/flavio-bolsonaro-diz-que-vai-votar-a-favor-do-fim-da-escala-6x1.shtml",
+     "time": null
+    }
+   ]
+  },
+  {
+   "score": 3.96,
+   "headline": "Polícia alemã investiga crime sexual que teria sido praticado com robô; entenda o caso",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 20.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_world",
+     "title": "Polícia alemã investiga crime sexual que teria sido praticado com robô; entenda o caso",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOemNQSDlqOWgwUm91TUJaTllqY1VoT3BqaXJfQzlpOXl3a2pMalZ6cWVET0lEa285YnZvMjl6T1ZwNG9TOS0yQW5HWkdLZFBIbFFVdU1hRTNqUllxVEtJeEFCRkxmbVJsNG9ZTWNfRWY1VWxWOTlpWXFqOHVtamxFMDJUQ2t6MmRoVC02QUgxZURKY1psQVJDUmp3TlE5MVA4eEMxUzlvcnVncjk5b3RKZWRLZldtNHlZMURGaElseUhBdHh5SHd4Znl4dnhWQnFiTGxjbWVidkQzdWRqZ0xiNNIB7wFBVV95cUxNNTNLZzczQmJPSERNNjdQS3BjQzZkLTFOd3cycHh5UUJoZWJuTUVnVHAtaEpac3pQMmozN0dqVkhJbXlaS3FOQnhBRkVNaXNGOEowOEpPSnNWM29SNnFwY2pKdG9iN0trRmNZc2MwYnRiUGI5UmhNVVdIeVhhRWxteElESmNmNVNfX2E4UkJlaXFRRHl3SDU5RjFiekFUTmZCYThXUS1wdTg0bmRoQk1CNTdLRHYwaVVaZ3pWd1lGLVFNYzJ6dUFPYlg5Y1phSXdxTXhGWFJzamVMU2k4Vkh6d1BZOEFwLVZhdDdDY0Qtcw?oc=5",
+     "time": "2026-10-12T17:15:21.000Z"
+    },
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_br",
+     "title": "Polícia alemã investiga crime sexual que teria sido praticado com robô; entenda o caso",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOemNQSDlqOWgwUm91TUJaTllqY1VoT3BqaXJfQzlpOXl3a2pMalZ6cWVET0lEa285YnZvMjl6T1ZwNG9TOS0yQW5HWkdLZFBIbFFVdU1hRTNqUllxVEtJeEFCRkxmbVJsNG9ZTWNfRWY1VWxWOTlpWXFqOHVtamxFMDJUQ2t6MmRoVC02QUgxZURKY1psQVJDUmp3TlE5MVA4eEMxUzlvcnVncjk5b3RKZWRLZldtNHlZMURGaElseUhBdHh5SHd4Znl4dnhWQnFiTGxjbWVidkQzdWRqZ0xiNNIB7wFBVV95cUxNNTNLZzczQmJPSERNNjdQS3BjQzZkLTFOd3cycHh5UUJoZWJuTUVnVHAtaEpac3pQMmozN0dqVkhJbXlaS3FOQnhBRkVNaXNGOEowOEpPSnNWM29SNnFwY2pKdG9iN0trRmNZc2MwYnRiUGI5UmhNVVdIeVhhRWxteElESmNmNVNfX2E4UkJlaXFRRHl3SDU5RjFiekFUTmZCYThXUS1wdTg0bmRoQk1CNTdLRHYwaVVaZ3pWd1lGLVFNYzJ6dUFPYlg5Y1phSXdxTXhGWFJzamVMU2k4Vkh6d1BZOEFwLVZhdDdDY0Qtcw?oc=5",
+     "time": "2026-10-12T17:15:21.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.85,
+   "headline": "Drones atingem navios no Mar Negro e afundam embarcação perto da Bulgária; 11 estão desaparecidos",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 5.4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Drones atingem navios no Mar Negro e afundam embarcação perto da Bulgária; 11 estão desaparecidos",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSHFPUllfdnRYclNPZXpHN1AyX1JtUkxRLXA0OWdsbktCYnU4NS1uX2JXQkE1MTE2Ym1oNkV4VEVvd2ZxdGtaNHJkYjZGNl8zZ1ZqTGJPRXNvNUt3Z0hmTUxaZGdhYmIxX3dKdGhYN0VkdW8wNFoxVXNRN3lTc2g3MktINUhPV1lKSXdUbHZOb24xWU9pQXM2cDVjZ1ktV1AydkZvYkUxMW1BaS0tMEZidks3RHF3aHZoaHowNDlBZXA5ejDSAdIBQVVfeXFMTVFrbVJaVV90dXA4OFNQNUhlZlZqQUVmY05yM29CSlRBOG56T1ZSam1objh3c2lNU3N1MlhRT2J6SS1kQ1ZnMm8yaE5WeUJjN0xtY2pEWkZwTWJmT0wwZXB2dlZHdzFpaFpBNmdBd0lnQXpvakJGcnFJR1FZLWJyeWZNYXMxSjN3Z1UzSGQ3clNQc2diYUw1azdSaEtkVmtyd2JFUXZobkpGQS13Q0E2bmFWNWVWYi1VNjlfT25aSlU3QkJZZlgxVlh4VzNHMzdTZDFR?oc=5",
+     "time": "2026-10-13T08:35:12.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.84,
+   "headline": "Ipsos: Nível de conservadorismo do brasileiro atinge o maior índice desde 2018 e impulsiona Flávio",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 5.4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Estadão",
+     "feed": "gnews_br",
+     "title": "Ipsos: Nível de conservadorismo do brasileiro atinge o maior índice desde 2018 e impulsiona Flávio",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZktFRjNZMnFrcW9LTzlCbEhxV2ZJYk84OXo1T3N2TlVQTnItaTBuZmV0dFd4S0hfWFZtaEJaTnFveVlMeVRqc1NBV2oxMWdOLUJuNEdabVlDdmV2U29EQTgtYjJGdGI5QWxHdkhXZU1ZYnFRVUtEeXNHTjlVcWFPQUlmNTltdFBRNm1uTVY5ZW4yUHNBci1oVTNxUG1TLVhNODY4Vk5IQ2hDdEM5YVFuV20xVG53T3A4OVN6VnlLd2JZM2FNd1pmT05BZy1TOWFWelUzakZfMzZ0VXPSAeABQVVfeXFMT2NYY1FhWEVyUF81eXdvWHVlSHdsdi1IbHNZUUNVVlJQNjF6TDFOZnM4TDNHTFp2aG56OHRLT0w3OXYzckZuLVB3emkybEgzbDJrMlJvY3VVaV8tZUJmdXUzcWRwV3pvMzZzWGllcFJpOXRmZjA4R2s4ZlRnUk4wZmFSMDZrY1lqYnZPdUw5MVBpRHV6OVFXcUtfSnV2Z01xOFhxeWRSbXlBU25CcXNLbW93RzdUVFBJeUNqcVE1NkFmNDBuOVlZUUFQd3d2MzZJZlI5d1FkWTU1TVUta3R4TWM?oc=5",
+     "time": "2026-10-13T08:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.84,
+   "headline": "FMI reduz projeções de crescimento para América Latina",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 1.5,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "O Fundo Monetário Internacional (FMI) revisou para baixo as previsões de crescimento para a América Latina e o Caribe para este ano e o próximo. Em seu relatório Perspectiva Econômica Global, divulgado nesta terça-feira (13) em Bangcoc, afirmou que a maior parte da região está se beneficiando pouco do boom da inteligência artificia (IA), que tem ajudado outras economias a absorver o choque energético causado pela guerra no Oriente Médio. O FMI projetou um crescimento regional de 2,3% neste ano. O índice representa queda em relação ao crescimento de 2,5% previsto para 2025 e à previsão de julho",
+   "image": {
+    "url": "https://imagens.ebc.com.br/wkxBWfMSCSAEv19yGtAWnFCug9g=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2020-03-25t183005z_1_lynxmpeg2o254_rtroptp_3_macro-fmi-alivio.jpg?itok=u8s6zIoQ",
+    "license": "CC BY 4.0 só quando o crédito é Agência Brasil/EBC (Foto: <autor>/Agência Brasil); fotos de Reuters, AFP, AP etc. republicadas por ela não"
+   },
+   "sources": [
+    {
+     "outlet": "Agência Brasil",
+     "feed": "agenciabrasil",
+     "title": "FMI reduz projeções de crescimento para América Latina",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/fmi-reduz-projecoes-de-crescimento-para-america-latina",
+     "time": "2026-10-13T12:24:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "América Latina deve estar atenta com inflação, alerta economista-chefe do FMI",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/america-latina-deve-estar-atenta-com-inflacao-alerta-economista-chefe-do-fmi.shtml",
+     "time": "2026-10-13T10:24:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "FMI reduz projeção de crescimento do Brasil, mas eleva a da economia global",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/fmi-reduz-projecao-de-crescimento-do-brasil-mas-eleva-a-da-economia-global.shtml",
+     "time": "2026-10-13T02:00:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "IA impulsiona crescimento global e leva FMI a elevar projeção para 2026",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/10/13/ia-impulsiona-crescimento-global-e-leva-fmi-a-elevar-projecao-para-2026.ghtml",
+     "time": "2026-10-13T12:09:59.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "FMI mantém projeção de crescimento global em 3,1% em2026 e eleva o de 2027",
+     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fmi-mantem-projecao-de-crescimento-global-em-31-em2026-e-eleva-o-de-2027/",
+     "time": "2026-10-13T11:14:31.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.79,
+   "headline": "Lula edita MP que determina autenticação e bloqueio de chamada telefônica e mensagens massivas",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 2.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_br",
+     "title": "Lula edita MP que determina autenticação e bloqueio de chamada telefônica e mensagens massivas",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeUlwb1dLUl9kZmdXODJodnNYNFNJTGxGck1fdlYweklmVTh3UDN2VWllVTB6bjdrTmVrUzhCYnVlc2RoTU9CVkMtWVZ4OGVBSVhVS0JwNVdNZjdSYkJOaGdvYzhfSUZmYUstOU8xQWRnSTZyM0FpVkFDYXBaUV9rbHd4cXA1NGFETkxLT29LbUgxNmxIaFRSUmN1MzVBckVJX1RIalNJcG01cGN4RFRiY3ZMUWhZUmh6U2xHQ2pDcHhoaTZfOW9iRHg0clkyV3F4ejA3bVNOdGRuYmNGLUpzQ25Zcm5RMDA1a0VxLVA3bm1SektLVlNNYWR1aFBfZw?oc=5",
+     "time": "2026-10-13T11:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.66,
+   "headline": "Natália Portinari: Vorcaro era sócio oculto de agência de prostituição e recrutou refugiadas",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 3.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_br",
+     "title": "Natália Portinari: Vorcaro era sócio oculto de agência de prostituição e recrutou refugiadas",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaDUweUxNMnh2cndLQVRSbTg1ZDZUbGFoSkJQeHI4VENJcWhiUHVZbFo1dWdGNHNSS1prV3ViMUxZUndUSGxNeGRBVVNqZ011RHRCUWRQTU1XcEd0ZURuVWdISzFCQmhUdWx4cFA2RXBNZTFDWi1MWmJNcDZmdnFmeHptR0JFUC1iUHhUbmU5OGFxVmw1bzlwazAzRVVfSkh2ZTE0ZjM0MlZYTllKMFFCcVR0eFFkaHpwVTJ0TnlremtBNXZnTGd3SjB2R19Kazl1cUh1ZmRjdFdSQQ?oc=5",
+     "time": "2026-10-13T10:05:35.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.65,
+   "headline": "PL deve liberar voto sobre fim da 6 X 1 no Senado",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 4.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_br",
+     "title": "PL deve liberar voto sobre fim da 6 X 1 no Senado",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTJvWmlJYl8zZkRFQjZfbE94UTJzWnQ2TWo2MDlVUnU1M0FGRnB1Z1VXTnBiX1VJc0twaUFoQ2FMRFQyOTExOU50bFhTLTBEVkhvWTZYMTZSNmtmUjNWYWZLcTZMdGtRZ1VHWUJKX3kwOGN1UU9mb0VJc0NsZGEwWUxNTTZhd2xXUVFSTnlkNjFqQ1dzQWN5anl2dV9UbjA?oc=5",
+     "time": "2026-10-13T09:03:59.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.42,
+   "headline": "Heloisa Périssé, Nívea Maria e mais atores entram para o elenco de 'Avenida Brasil 2'",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 4.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Tribuna do Norte",
+     "feed": "gnews_br",
+     "title": "Heloisa Périssé, Nívea Maria e mais atores entram para o elenco de 'Avenida Brasil 2'",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY1MwNjREcWNPNWcwMFJKX3JkZFRlQkVqTlZ0dndCWi0zamNsajRpXzc5TEYxUFJFWVd2bXd5WDJBcWVuZ1RRU3JBWGF5aXJyY3ZRMi01QzJpSlBBZ0JVYXgtRUEzb3pTTmQ5aEFRel9RUnZneVVCMWlsc1JQSk5rX3hlMTVUNFM2bGl1cTMycXNVdXlNYXBTeldjTHFWOE9QTUJqUHZQb2d6Z2g4WW9IVjktVE0yWWJ6U0FV?oc=5",
+     "time": "2026-10-13T09:01:32.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.39,
+   "headline": "Se o Tennessee tentará executar Christa Pike novamente, é uma questão em aberto; veja o porquê",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 8.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "R7",
+     "feed": "gnews_world",
+     "title": "Se o Tennessee tentará executar Christa Pike novamente, é uma questão em aberto; veja o porquê",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORDJjQjg1US1qRG9ackh6b0NZVmF3TU5lSVJKWWVQNkd1eTBkNEswcWEzaUNWdTg3Y0pmS1dpak4td0VuaGRUb3dqS3lkWi1TeEVjdjFiNkgtbm5YVXo2S19YUVBSNVlSWUs3Y0VTT3locWhIeUZfNEt2dXMxY3dEd2NqUnNXUmJyb2ZOUm56eDZSNFNDSlp1MnpWQmRqaVI2WnJXM2lZTEd5Q1VmblpBMmpFTFNVNEFfYTVhUkt1ZmY5U2N4SUE3LXFCcnZOSy1BVXZqZDAtcw?oc=5",
+     "time": "2026-10-13T05:00:01.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.38,
+   "headline": "Presidente eleito terá de encarar desafio de nova reforma da previdência",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 5.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Valor Econômico",
+     "feed": "gnews_br",
+     "title": "Presidente eleito terá de encarar desafio de nova reforma da previdência",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTzQzd3NDdG9GZVBUSEo0bXExWTRFMmxjR3ZrUXB6allDYjZkb29lR1M2endWSHFXM1NkRDhFTkF5RTZnZkdBYzM0Vm5BV1hmTV9ieHF3QThNeTlFa281Y2xyenZMT3ZSMkpxZlJ3RWszRjF5OHI3LVBfX2RXcGNYcGtoUHZ6bVBQSzNkREpQY3JZNy1SS0NTUzFRdEUwNzRuS0ZJYXRYeExackZqZTE5X2stWVRqaDJpVU9EdDN4V1ZMcElFRlhz0gHWAUFVX3lxTFBGQk52eVVaTVFoS3NvekpLc0JwMVNBY2FheVZ6SlVzTWFRQnhuelp6UlZ1TThma1gwVkpNYXBIak9ldkhBSXRfd1VVY2tXZ2RSaWZMQS1UVkMyX01oaGxHSVB1ZHctc3UwUHdCeWhTZWdCdzFBcWp5Z2VtN19oT2hwV0JXUlZfeVJ0eXlxZVQtN3R4cXg0RlRudTEwa0FlS2lvQmVRZ29FTV82am9wRnRkNGlZS01WOEF0TmJqaVRsVGczNTVTdDNMTDlKRjJIMWFycmxMVWc?oc=5",
+     "time": "2026-10-13T08:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.31,
+   "headline": "Seedorf tem data para chegar ao Brasil e comandar primeiro treino no Corinthians",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 5,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Tribuna do Norte",
+     "feed": "gnews_br",
+     "title": "Seedorf tem data para chegar ao Brasil e comandar primeiro treino no Corinthians",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMDhObk84WjJ2RjZ6YmRCclJiUzZxd2h1RjJoTlFubUNNSy1LaUJHOXZfT2JMckE0OUx5cjBoRW1fdFUxNngtZEp2M2h3LXg4MWdpM0Q1QnZBMFlZZ3FqOWJwMlI2YnNsY3FVN2Q3Y1RVZjhvdnhwYU5SYTVCQW52cExzYmt5bDNyM1RCRnJOeXZNbmlscE9hZzEwVHVHQ3JtVXhIc1ctaWNGRGV4SWZDcmpTMGVQXzJmSVg1dQ?oc=5",
+     "time": "2026-10-13T08:59:10.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.3,
+   "headline": "Em meio a ameaças, Otan detalha plano para proteger aliados europeus de possível ataque da Rússia",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 10.9,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_world",
+     "title": "Em meio a ameaças, Otan detalha plano para proteger aliados europeus de possível ataque da Rússia",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPODNvR2RVT2RWSl9uZlJFWVQxOVhETmtHTXFvd0pwU1ZQS1hzcFNmbWpoRVRSbm1UQ0pRRmVfVmtFdFBwTktkTVRPbXVqRmswOUpvVDRhek5lOERWREdCd2NQd0xqdVh5bV9za0p2Y3dzSkt4bzl0dlpCbk1QLVo4NFdKMzBpbzc2b05IdndWRGU4el9zelUwUDJyVVhrbHZtblFCaGN2aE1mOW1VYzJTRTdlTm9GZzExMWxJOWtDNU9jMFplQklXM0FhODY1ZzhSMXl3NW51TU9pZFctQmJlUk9TMG1WWUnSAfYBQVVfeXFMTjBqZmYwa2ZTWllVc1I1UnZzS3FST01pZ0xyVkRzVExabTVVYkIxMkJuT3hCNHlzWm1FaEZ1aG9oNzZKT0RQZVJsN3dUcWxsNElZb0pqZDlMN3M1d2xLaDNLYl9wMFpXZGgwb18tMF9temZFREpmUXBwOW9VeFpaWWpXa0RQb25mUnduTV9DMEs1MWpBWUh5OHdRMmRJRUJ4ZW1xMGJ2VUhZRmtMcW9uQ05yNFRUcG5GQW9xV1ZWQUF3RDNNcFNvOTJJOGFiRzJpcTA2X3E3V0dfRl9PRnVQVm1taWdBR0dmcURReWNCWHA4NURmdnNR?oc=5",
+     "time": "2026-10-13T03:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.29,
+   "headline": "One UI 9: bug trava celulares e impede inicialização após o update; saiba como corrigir",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "TudoCelular.com",
+     "feed": "gnews_br",
+     "title": "One UI 9: bug trava celulares e impede inicialização após o update; saiba como corrigir",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVmYwUy10SGIwSmFDczJLankwQ0VFYTBDU3I5Nk1oQlQwbHU4YmJMQnh4ZXF3MjdYeUxQNjZUdTE2WTdqUFRUVDZ5RUZuWVFKNThROElERU5BTUtESHZ4MnREQndnR3d5QzFsLUk2LUJCMzk1cHNEN2haU0FHcG9JYTRxRzRZZlpTeE8zcDk3OHRlX0lUb2hFSHc3UkpVZWlyTW9peEN1dEo?oc=5",
+     "time": "2026-10-13T09:56:08.000Z"
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "score": 3.17,
+   "headline": "Como estabilizar uma economia? Os vencedores do Nobel têm a fórmula",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.13,
+   "headline": "Bragantino x Cruzeiro é o jogo com mais finalizações e chutes a gol no Brasileirão; veja ranking",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 3.08,
+   "headline": "Trump diz que está considerando demitir a embaixadora dos EUA na Grécia após conduta imprópria",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.07,
+   "headline": "Trump critica deputada democrata, mas nega envolvimento em ação do ICE",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.99,
+   "headline": "Panamá volta a ser atingido por tremor de magnitude 6,1, diz USGS",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.98,
+   "headline": "Netinho, um dos principais cantores do axé music, morre aos 60 anos",
+   "outlets": 1,
+   "flags": [
+    "violencia",
+    "saude"
+   ]
+  },
+  {
+   "score": 2.83,
+   "headline": "Alpinista celebra chegada ao topo de montanha de 3.960 metros e morre durante descida",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.81,
+   "headline": "Nepal: deslizamento de terra deixa estrangeiros isolados e causa destruição",
+   "outlets": 5,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 2.8,
+   "headline": "Musk gastou US$ 276 milhões desde julho para ajudar partido de Trump nas eleições de meio de mandato nos EUA",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.76,
+   "headline": "Falta pouco: Veja quais são os últimos feriados até o final de 2026",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2.75,
+   "headline": "Athletico amassa a Chapecoense e retoma a terceira posição do Brasileirão",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.67,
+   "headline": "Vaza análise interna do PL e clima é de alerta total para Flávio",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2.67,
+   "headline": "Garota acorda em caixão na Guatemala durante velório; veja",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.63,
+   "headline": "Governo Netanyahu acelera expansão de assentamentos antes da eleição",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 2.59,
+   "headline": "Novo vídeo vazado do GTA 6 mostra Lucia totalmente nua, o que desperta ceticismo entre os fãs",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.53,
+   "headline": "'A Casa dos Segredos': a luxuosa mansão usada pelo Reino Unido para espionar generais nazistas e que mudou a história da 2ª Guerra Mundial",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.52,
+   "headline": "Próximo feriado nacional será em novembro; veja datas estaduais e municipais",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2.48,
+   "headline": "Mercosul deve voltar atenções para acordo com China em meio a tarifas dos EUA",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2.39,
+   "headline": "Irã nega envolvimento em tentativa de atentado a base aérea no Reino Unido após acusação de premiê britânico",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.37,
+   "headline": "Tigre que matou homem no Reino Unido não será sacrificado, diz zoológico",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.28,
+   "headline": "Burnham diz que a Rússia interferiu no referendo do “Brexit”",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.23,
+   "headline": "Adolescente de 14 anos usa espingarda e atira em diretor e professora dentro de escola",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.19,
+   "headline": "Trump usa a máquina pública a seu favor às vésperas de eleição",
+   "outlets": 5,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 2.16,
+   "headline": "4 apps pagos estão de graça para baixar na Play Store; confira",
+   "outlets": 3,
+   "flags": []
+  },
+  {
+   "score": 2.14,
+   "headline": "Por que Alexandre de Moraes decidiu autorizar visitas de Flávio a Jair Bolsonaro após 3 meses de proibição",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 2.14,
+   "headline": "As críticas a Trump por seu plano de importar diesel russo: 'Um porto seguro financeiro para a Rússia enquanto mata civis na Ucrânia'",
+   "outlets": 2,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.12,
+   "headline": "Confira a agenda dos presidenciáveis nesta segunda-feira (13)",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 2.11,
+   "headline": "Bombardeio contra acampamento guerrilheiro deixa quatro mortos na Colômbia",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.07,
+   "headline": "Kate Middleton e princesa Charlotte surpreendem passageiros durante passeio de metrô em Londres",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 1.98,
+   "headline": "Celso Portiolli pode ser substituído pelo filho de Fausto Silva",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.96,
+   "headline": "Incêndio em trem-bala suspende tráfego de linha entre Madri e Barcelona; vídeo",
+   "outlets": 4,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 1.92,
+   "headline": "Trump cogita rebatizar oceano Atlântico ou Pacífico como 'oceano Trump'",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 1.92,
+   "headline": "Flávio Bolsonaro aparece 4 pontos à frente de Lula na disputa do 2º turno no agregador da BBC",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.85,
+   "headline": "Ataque a faca em supermercado deixa ao menos 8 feridos na Coreia do Sul",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.78,
+   "headline": "Kassio volta a censurar canal de Janones e diz que Lula pode ser responsabilizado por uso",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.75,
+   "headline": "Dólar abre em alta com Flávio à frente de Lula em nova pesquisa eleitoral",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.75,
+   "headline": "Menino de 10 anos tem pescoço cortado por linha com cerol enquanto brincava com bicicleta no feriado do Dia das Crianças, no Paraná",
+   "outlets": 2,
+   "flags": [
+    "saude"
+   ]
+  },
+  {
+   "score": 1.72,
+   "headline": "Trump tentou redesenhar o mapa eleitoral e isso pode dar terrivelmente errado",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.72,
+   "headline": "Prefeitura de São Joaquim da Barra, SP, abre concurso com salários de até R$ 10,1 mil; veja como participar",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.71,
+   "headline": "Papa Leão 14 dá entrada em hospital; cirurgia para retirar nódulo do pulmão ocorrerá nesta terça (13)",
+   "outlets": 2,
+   "flags": [
+    "saude"
+   ]
+  },
+  {
+   "score": 1.71,
+   "headline": "Greta Thunberg se junta a estudantes em protestos na França",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.64,
+   "headline": "'Entre dois mundos': repórter testa carro anfíbio que mergulha na água",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.6,
+   "headline": "'Congelei tecido dos meus ovários aos 17 anos por causa de um câncer. Agora, aos 44, sou mãe'",
+   "outlets": 2,
+   "flags": [
+    "saude"
+   ]
+  },
+  {
+   "score": 1.55,
+   "headline": "Cientistas revelam afundamento do solo global; Cidade do México tem rebaixamento de 21 cm por ano em algumas regiões",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.54,
+   "headline": "Incêndio destrói mercado de alimentos mais antigo de Paris - 12/10/2026 - Mundo",
+   "outlets": 1,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 1.54,
+   "headline": "PR: Menina faz sinal universal de socorro e é salva de tentativa de estupro",
+   "outlets": 2,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.49,
+   "headline": "EUA: Homem que estava com o filho é a vítima de acidente com montanha-russa",
+   "outlets": 2,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ]
+  },
+  {
+   "score": 1.47,
+   "headline": "Índice global de pobreza aumenta pela primeira vez em 16 anos, segundo a ONU",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.45,
+   "headline": "Trave de futebol cai e mata menina de 3 anos durante festa do Dia das Crianças no Paraná",
+   "outlets": 2,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.4,
+   "headline": "Mexicano é atropelado por agentes do ICE no Texas: 'Não foi um acidente', diz advogada",
+   "outlets": 1,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 1.17,
+   "headline": "Vitória do Bragantino sobre o Cruzeiro fecha a rodada do Brasileiro",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.17,
+   "headline": "Executiva que comanda o Signal contesta previsões de 'apocalipse de IA' e diz que risco é o uso descuidado da inteligência artificial",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.15,
+   "headline": "Medida provisória quer coibir excesso de chamadas e golpes telefônicos",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.14,
+   "headline": "Polícia investiga ligação de policiais com facção criminosa",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.13,
+   "headline": "Norma amplia exigências para atendimento ao consumidor; saiba quais",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.13,
+   "headline": "Chuvas diminuem no país, mas temporal persiste na Região Sul",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.11,
+   "headline": "Norte-americanos ganham Nobel de Economia",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.1,
+   "headline": "Ajuste de Milei reduz número de novos aposentados em 53% na Argentina",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.09,
+   "headline": "O que está por trás do fechamento de milhares de empresas na Argentina sob governo Milei",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.06,
+   "headline": "Os relatos de quem teve post político bloqueado no Instagram nestas eleições: 'Ninguém deveria perder o direito de se manifestar'",
+   "outlets": 1,
+   "flags": []
+  }
+ ],
+ "trendsWithoutStory": [
+  {
+   "term": "movi3",
+   "traffic": 200,
+   "news": [
+    "Movida (MOVI3): lucro líquido dispara 117% e vai a R$ 152,1 milhões no 3º trimestre",
+    "Movida registra lucro líquido de R$152,1 no 3º tri",
+    "Movida (MOVI3) tem lucro líquido de R$ 152,1 milhões no 3T26, alta de 117%, mostra prévia de resultados"
+   ]
+  },
+  {
+   "term": "ponte",
+   "traffic": 200,
+   "news": [
+    "Maior ponte cantiléver do mundo tem vão de 549 metros e estrutura formada por cerca de 60 mil toneladas de aço",
+    "Ponte sobre o Córrego do Moinho chega a 83% de execução e entra na reta final",
+    "Após interdição por risco de desabamento, ponte de Cuiabá chega a 83% e deve ser liberada nas próximas semanas"
+   ]
+  },
+  {
+   "term": "assas",
+   "traffic": 200,
+   "news": [
+    "INA campus et Paris-Panthéon-Assas s'associent : ce qui change pour les étudiants et les futurs diplômés",
+    "Audiovisuel : INA campus intègre l’Université d’Assas et proposera un MBA en 2027",
+    "INA campus intègre l’université Paris-Panthéon-Assas"
+   ]
+  },
+  {
+   "term": "carolina kasting",
+   "traffic": 500,
+   "news": [
+    "Carolina Kasting fala do período longe da TV, da filha atriz e do tratamento para distúrbio de imagem",
+    "Por onde anda? Carolina Kasting quebra silêncio sobre afastamento das novelas"
+   ]
+  },
+  {
+   "term": "concurso público",
+   "traffic": 2000,
+   "news": []
+  },
+  {
+   "term": "califórnia",
+   "traffic": 200,
+   "news": [
+    "Ondas devastadoras atingem casas na Califórnia: 'É algo sem precedentes', diz prefeito",
+    "Ondas gigantes, terremoto e temporais provocam destruição em países banhados pelo Pacífico",
+    "Ondas gigantes atingem Sul da Califórnia com tempestade Rachel"
+   ]
+  },
+  {
+   "term": "trt1",
+   "traffic": 500,
+   "news": [
+    "Galatasaray, FC Barcelona Maçı İçin Taraftarları Tribünde Birleşmeye Çağırıyor",
+    "Pau Cubarsi: Yamal, dünyanın en iyisi",
+    "‘G.Saray büyük takım hücumda çok iyiler’"
+   ]
+  }
+ ],
+ "curiosities": {
+  "onThisDay": [
+   {
+    "year": 1917,
+    "text": "Acontece o Milagre do Sol, na Cova da Iria, em Fátima, Portugal.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Milagre do Sol",
+      "extract": "Milagre do Sol foi um acontecimento ocorrido no dia 13 de outubro de 1917 no terreno da Cova da Iria, perto de Fátima, em Portugal. As estimativas do tamanho da multidão variam de \"trinta a quarenta mil\" por Avelino de Almeida, escrevendo para o jornal português O Século, a cem mil, segundo estimativa de José de Almeida Garrett, professor de ciências naturais na Universidade de Coimbra; ambos presenciaram o referido acontecimento.",
+      "url": "https://pt.wikipedia.org/wiki/Milagre_do_Sol",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/People_looking_miracle_sun.jpg/330px-People_looking_miracle_sun.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Cova da Iria",
+      "extract": "A Cova da Iria é um lugar na cidade e freguesia de Fátima, no concelho de Ourém, distrito de Santarém, situada na província da Beira Litoral, na região Oeste e Vale do Tejo e NUT3 do Médio Tejo, em Portugal, celebrizado pelas aparições de Nossa Senhora de Fátima aos três pastorinhos de Fátima em 1917.",
+      "url": "https://pt.wikipedia.org/wiki/Cova_da_Iria",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Fatima-02-1983-gje.jpg/330px-Fatima-02-1983-gje.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1399,
+    "text": "Henrique IV é coroado como Rei da Inglaterra, dando fim ao reinado de Ricardo II.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Henrique IV de Inglaterra",
+      "extract": "Henrique IV, também chamado de Henrique de Bolingbroke, foi o Rei da Inglaterra de 1399 até sua morte. Era filho de João de Gante, 1.º Duque de Lencastre, e neto do rei Eduardo III, tendo tomado o trono depois de depor seu primo Ricardo II. Henrique IV da Inglaterra governou como rei de 1399 a 1413. Conhecido como Henrique Bolingbroke, duque de Lancaster antes de se tornar rei, Henrique entrou em confronto com seu primo Ricardo II da Inglaterra e foi exilado em 1397. Retornando à Inglaterra com um pequeno exército no verão de 1399, Henrique tornou-se rei quando o apoio de Ricardo entrou em colapso. Iniciando seu reinado com o assassinato de seu antecessor, Henrique enfrentaria grandes rebeliões na Inglaterra e no País de Gales, e ele frequentemente entrava em conflito com o Parlamento, particularmente o \"Longo Parlamento\" de 1406. Henrique foi o primeiro dos reis da Casa de Lancastre e foi sucedido por seu filho Henrique V da Inglaterra.",
+      "url": "https://pt.wikipedia.org/wiki/Henrique_IV_de_Inglaterra",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Illumination_of_Henry_IV_%28cropped%29.jpg/330px-Illumination_of_Henry_IV_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Coroação",
+      "extract": "A coroação é o ato de colocação ou concessão de uma coroa sobre a cabeça de um monarca. O termo geralmente também se refere não apenas à coroação física, mas à cerimônia em que ocorre o ato de coroação, juntamente com a apresentação de outros itens de regalia, marcando a investidura formal de um monarca com poder real. Além da coroação, uma cerimônia de coroação pode incluir muitos outros rituais, como a tomada de votos especiais pelo monarca, a colocação e apresentação de regalias ao monarca e atos de homenagem pelos súditos do novo governante e a realização de outros atos rituais. de significado especial para a nação em particular. Em certas denominações cristãs, como luteranismo e anglicanismo, a coroação é um rito. Como tal, as coroações de estilo ocidental geralmente incluem a unção do monarca com óleo sagrado, ou crisma, como costuma ser chamado; o significado religioso do ritual de unção segue exemplos encontrados na Bíblia. A consorte do monarca também pode ser coroada, simultaneamente com o monarca ou como um evento separado.",
+      "url": "https://pt.wikipedia.org/wiki/Coroa%C3%A7%C3%A3o",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Karl_den_store_krons_av_leo_III.jpg/330px-Karl_den_store_krons_av_leo_III.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2010,
+    "text": "O acidente na mina San José, no Chile, termina quando todos os 33 mineiros presos chegam à superfície após um recorde de 69 dias no subsolo.",
+    "brazil": false,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Acidente na mina San José em 2010",
+      "extract": "O acidente na mina San José em 2010 refere-se a um acidente com 33 trabalhadores soterrados em uma mina a 688 metros de profundidade ocorrido no Chile, em 5 de agosto de 2010.",
+      "url": "https://pt.wikipedia.org/wiki/Acidente_na_mina_San_Jos%C3%A9_em_2010",
+      "thumb": null
+     },
+     {
+      "title": "Chile",
+      "extract": "Chile, oficialmente República do Chile, é um país localizado na América do Sul que ocupa uma longa e estreita faixa costeira encravada entre a cordilheira dos Andes e o Oceano Pacífico. Faz fronteira ao norte com o Peru, a nordeste com a Bolívia, a leste com a Argentina e a Passagem de Drake, a ponta mais meridional do país. O Pacífico forma toda a fronteira oeste do país, com um litoral que se estende por 6435 km. Com quase 20 milhões de habitantes, o Chile compreende alguns territórios ultramarinos, como o Arquipélago Juan Fernández, as Ilhas Desventuradas, a ilha Sala y Gómez e a ilha de Páscoa, sendo que as duas últimas estão localizadas na Polinésia. O Chile reclama a soberania de 1 250 000 quilômetros quadrados de território na Antártida. É um dos dois únicos países da América do Sul que não têm uma fronteira comum com o Brasil, junto com o Equador.",
+      "url": "https://pt.wikipedia.org/wiki/Chile",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langpt-330px-Flag_of_Chile.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "events": [
+   {
+    "year": 1867,
+    "text": "Estrada de Ferro Central do Brasil chega a Entre Rios, hoje Três Rios, Rio de Janeiro, no entroncamento com a Estrada de Rodagem União e Indústria.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Estrada de Ferro Central do Brasil",
+      "extract": "A Estrada de Ferro Central do Brasil foi uma das principais ferrovias do Brasil, ligando as então províncias do Rio de Janeiro, São Paulo, Minas Gerais e a então capital do país. Anteriormente à Proclamação da República, em 1889, a ferrovia denominava-se Estrada de Ferro D. Pedro II.",
+      "url": "https://pt.wikipedia.org/wiki/Estrada_de_Ferro_Central_do_Brasil",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Logo_da_Estrada_de_Ferro_Central_do_Brasil_em_1957.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "Três Rios",
+      "extract": "Três Rios é um município brasileiro do estado do Rio de Janeiro. Pertence à Região Geográfica Intermediária de Petrópolis e à Região Geográfica Imediata de Três Rios-Paraíba do Sul. Localiza-se cerca de 125 km ao norte da capital do estado. Segundo o Instituto Brasileiro de Geografia e Estatística (IBGE), sua população estimada para 1.º de julho de 2021 era de 82 468 habitantes, ocupando uma área de 322 843 km². A cidade faz parte do eixo industrial das cidades próximas à BR-040 e das próximas à BR-393.",
+      "url": "https://pt.wikipedia.org/wiki/Tr%C3%AAs_Rios",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Tr%C3%AAs_Rios.jpg/330px-Tr%C3%AAs_Rios.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2018,
+    "text": "Furacão Leslie chega a Portugal como um ciclone extratropical com ventos de 110 quilômetros por hora, causando 15 mortes.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Furacão Leslie (2018)",
+      "extract": "Leslie foi um ciclone tropical atlântico formado a 22 de Setembro de 2018, atingindo Portugal Continental a 13 de Outubro do mesmo ano. Foi a terceira vez que um furacão atingiu o território continental de Portugal, sendo este o mais forte desde 1842. É um dos ciclones tropicais atlânticos com maior longevidade já registados. Leslie caracteriza-se como um grande e errático ciclone tropical, de grande longevidade, sendo a décima segunda tempestade nomeada, e o sexto furacão da temporada de furacões no Atlântico de 2018.",
+      "url": "https://pt.wikipedia.org/wiki/Furac%C3%A3o_Leslie_(2018)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Leslie_2018-10-11_1515Z.jpg/330px-Leslie_2018-10-11_1515Z.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Portugal",
+      "extract": "Portugal, oficialmente República Portuguesa, é um país soberano unitário localizado no sudoeste da Europa, cujo território se situa na zona ocidental da Península Ibérica e em arquipélagos no Atlântico Norte. O território português tem uma área total de 92 090 km², sendo delimitado a norte e leste pela Espanha e a sul e oeste pelo oceano Atlântico, compreendendo uma parte continental e duas regiões autónomas: os arquipélagos dos Açores e da Madeira. Portugal é a nação mais a ocidente do continente europeu. O nome do país provém da sua segunda maior cidade, Porto, cujo nome latino-celta era Portus Cale.",
+      "url": "https://pt.wikipedia.org/wiki/Portugal",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/langpt-330px-Flag_of_Portugal_%28official%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2016,
+    "text": "As Maldivas anunciam sua decisão de se retirar da Comunidade das Nações.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Maldivas",
+      "extract": "A República das Maldivas é um pequeno país insular situado no oceano Índico ao sudoeste do Sri Lanca e da Índia, ao sul do continente asiático, constituído por 1 196 ilhas, das quais 203 são habitadas, localizadas a cerca de 450 km ao sul da península do Decão. A sua única fronteira real é com o território indiano das Laquedivas, a norte, mas são também os vizinhos mais próximos do Arquipélago de Chagos, um conjunto de ilhas localizadas ao sul das Maldivas.",
+      "url": "https://pt.wikipedia.org/wiki/Maldivas",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Maldives.svg/langpt-330px-Flag_of_Maldives.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Commonwealth",
+      "extract": "Comunidade das Nações, frequentemente referida como Comunidade Britânica ou simplesmente a Commonwealth, é uma associação internacional de 56 Estados-membros, a grande maioria dos quais são antigos territórios de seu predecessor, o Império Britânico. Eles estão ligados pelo uso da língua inglesa e por seus vínculos culturais e históricos. Suas principais instituições são o Secretariado da Commonwealth, voltado às relações intergovernamentais, e a Fundação Commonwealth, voltada às relações não governamentais entre as nações-membros. Além disso, numerosas organizações intergovernamentais e civis são oficialmente reconhecidas pelo Secretariado.",
+      "url": "https://pt.wikipedia.org/wiki/Commonwealth",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/c/c9/Commonwealth_Flag_2013.svg/langpt-330px-Commonwealth_Flag_2013.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1993,
+    "text": "Pelo menos 60 pessoas morrem no leste de Papua-Nova Guiné quando uma série de terremotos abalam a Cordilheira de Finisterra, provocando grandes deslizamentos de terra.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Papua-Nova Guiné",
+      "extract": "Papua-Nova Guiné, Papua Nova Guiné ou Papuásia-Nova Guiné, oficialmente Estado Independente da Papua-Nova Guiné, é um país da Oceania que ocupa a metade oriental da Ilha da Nova Guiné, e uma série de ilhas e arquipélagos, a leste e a nordeste, embora sempre na Melanésia. A única fronteira terrestre que tem é com as províncias indonésias de Alta Papua, Papua e Papua Meridional, a oeste, mas tem fronteiras marítimas com Palau e os Estados Federados da Micronésia, a norte, com as Ilhas Salomão, a sudeste, e com a Austrália, através do mar de Coral, estreito de Torres e mar de Arafura, a sul. A sua capital é Porto Moresby.",
+      "url": "https://pt.wikipedia.org/wiki/Papua-Nova_Guin%C3%A9",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/langpt-330px-Flag_of_Papua_New_Guinea.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Sismo",
+      "extract": "Sismo é um tremor da superfície da Terra causado pela liberação súbita de energia em seu interior, que gera ondas sísmicas. O fenômeno também é chamado de terremoto, termo corrente no Brasil, terramoto, empregado em Portugal, abalo sísmico ou tremor de terra.",
+      "url": "https://pt.wikipedia.org/wiki/Sismo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Quake_epicenters_1963-98.png/330px-Quake_epicenters_1963-98.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1990,
+    "text": "Forças sírias atacam áreas livres do Líbano, removendo o general Michel Aoun do palácio presidencial.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Michel Aoun",
+      "extract": "Michel Naim Aoun foi presidente do Líbano entre 2016 e 2022 e líder do Movimento Patriótico Livre, uma coalizão de maioria cristã, com uma visão secular da política.",
+      "url": "https://pt.wikipedia.org/wiki/Michel_Aoun",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Michel_Aoun%2C_February_2020_%28cropped%29.jpg/330px-Michel_Aoun%2C_February_2020_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1982,
+    "text": "Começa a formação do reservatório da Usina Hidrelétrica de Itaipu, extinguindo as Sete Quedas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Usina Hidrelétrica de Itaipu",
+      "extract": "Usina Hidrelétrica de Itaipu é uma hidrelétrica binacional localizada no Rio Paraná, na fronteira entre o Brasil e o Paraguai. A barragem foi construída pelos dois países entre 1975 e 1982. O nome Itaipu foi tirado de uma ilha que existia perto do local de construção. Na língua tupi, o termo significa \"pedra na qual a água faz barulho\", através da junção dos termos itá (pedra), i (água) e pu (barulho). Quando foi concluída, era a maior barragem do mundo, título que manteve por 21 anos até a construção da Hidrelétrica das Três Gargantas, na China, em 2003.",
+      "url": "https://pt.wikipedia.org/wiki/Usina_Hidrel%C3%A9trica_de_Itaipu",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Itaipu_geral.jpg/330px-Itaipu_geral.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Salto de Sete Quedas",
+      "extract": "O Salto de Sete Quedas, também chamado Sete Quedas do Rio Paraná, foram as maiores cachoeiras do mundo em volume de água com 13,3 mil m³/segundo, sendo o dobro de volume d'água das Cataratas do Niágara, na divisa EUA/Canadá, e treze vezes mais caudalosas que as Victoria Falls na Zâmbia. Seu som poderia ser ouvido a 30 km de distância, seu canal principal possuía 4 km de comprimento e profundidades que variavam entre 140 e 170 metros. Eram constituídas por dezenove saltos, que poderiam ser agrupados em sete grupos, razão da denominação Sete Quedas. As quedas eram um sucesso turístico e Guaíra chegou a ser a cidade mais visitada do Brasil, superando até mesmo o Rio de Janeiro.",
+      "url": "https://pt.wikipedia.org/wiki/Salto_de_Sete_Quedas",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Salto_das_Sete_Quedas.jpg/330px-Salto_das_Sete_Quedas.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1977,
+    "text": "Sequestro do voo Lufthansa 181 pela Frente Popular para a Libertação da Palestina.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Voo Lufthansa 181",
+      "extract": "Voo Lufthansa 181 foi um voo do Boeing 737-200 da empresa aérea alemã Lufthansa entre Palma de Maiorca na Espanha e Frankfurt na Alemanha, sequestrado em 13 de outubro de 1977 por quatro membros da Frente Popular para a Libertação da Palestina (PFLP). A aeronave, conhecida como Landshut, transportava 86 passageiros e cinco tripulantes, e durante cinco dias vagou entre a Europa, o Oriente Médio e a África, enquanto se desenrolavam as negociações, até ser invadida por um comando antiterrorista alemão em Mogadíscio, na Somália, na noite de 17 de outubro, os passageiros libertados ilesos e três dos quatro sequestradores mortos. O sequestro foi feito em apoio às ações do grupo extremista alemão Fração do Exército Vermelho, também conhecido como Grupo Baader-Meinhof e foi o ponto culminante da crise conhecida como Outono Alemão.",
+      "url": "https://pt.wikipedia.org/wiki/Voo_Lufthansa_181",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg/330px-D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Frente Popular para a Libertação da Palestina",
+      "extract": "A Frente Popular para a Libertação da Palestina ou FPLP é uma organização política e militar palestiniana de orientação marxista-leninista fundada em 1967. Outrora uma importante organização, a Frente Popular para a Libertação da Palestina perdeu importância nos anos 90, tendo ressurgido durante a Segunda Intifada, iniciada em Setembro de 2000. A União Europeia e os Estados Unidos classificam a organização como terrorista.",
+      "url": "https://pt.wikipedia.org/wiki/Frente_Popular_para_a_Liberta%C3%A7%C3%A3o_da_Palestina",
+      "thumb": "https://upload.wikimedia.org/wikipedia/pt/a/a5/Logo_da_PFLP.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 1976,
+    "text": "Um Boeing 707 da Lloyd Aéreo Boliviano cai após decolar do Aeroporto El Trompillo em Santa Cruz de la Sierra, Bolívia, matando 91 pessoas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Boeing 707",
+      "extract": "O Boeing 707 é um avião comercial a jato quadrimotor de porte médio e fuselagem estreita desenvolvido e produzido pela Boeing entre os anos de 1958 e 1979. Possuía uma capacidade de 140 até 219 passageiros, com autonomia de 2 500 a 5 750 milhas náuticas.",
+      "url": "https://pt.wikipedia.org/wiki/Boeing_707",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Boeing_707-321B_Pan_Am_Freer.jpg/330px-Boeing_707-321B_Pan_Am_Freer.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Lloyd Aéreo Boliviano",
+      "extract": "Lloyd Aéreo Boliviano, também conhecida como LAB Airlines, foi uma companhia aérea nacional da Bolívia, com sede em Cochabamba. Operava em rotas de passageiros e de carga com destinos nacionais e internacionais até ser extinta em 2007.",
+      "url": "https://pt.wikipedia.org/wiki/Lloyd_A%C3%A9reo_Boliviano",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lloyd_A%C3%A9reo_Boliviano_logo.svg/langpt-330px-Lloyd_A%C3%A9reo_Boliviano_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1972,
+    "text": "O voo Força Aérea Uruguaia 571 cai nas montanhas dos Andes. 28 pessoas sobrevivem ao acidente. Todos, exceto 16, sucumbem antes do resgate em 23 de dezembro.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Voo Força Aérea Uruguaia 571",
+      "extract": "O Voo Força Aérea Uruguaia 571 faz referência um voo que transportava quarenta e cinco pessoas, incluindo os pilotos, uma equipe de rugby com seus amigos, familiares e associados, que caiu no Monte Seler, no Chile, na Cordilheira dos Andes em 13 de outubro de 1972.",
+      "url": "https://pt.wikipedia.org/wiki/Voo_For%C3%A7a_A%C3%A9rea_Uruguaia_571",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Crash_site.JPG/330px-Crash_site.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1970,
+    "text": "A República das Ilhas Fiji são admitidas como Estado-Membro da ONU.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Fiji",
+      "extract": "A República das Fiji ou das Fíji, por vezes escrito Fidji, anteriormente conhecida como República das Ilhas Fiji, é um país insular da Oceania, composto por 332 ilhas no Oceano Pacífico. Fíji faz fronteira marítima com Tuvalu e com o território francês de Wallis e Futuna a norte, com Tonga a leste, e com o território francês da Nova Caledónia, com Vanuatu e com as Ilhas Salomão a oeste. A sul, a terra mais próxima corresponde às ilhas neozelandesas de Kermadec, mas estão bastante afastadas.",
+      "url": "https://pt.wikipedia.org/wiki/Fiji",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Fiji.svg/langpt-330px-Flag_of_Fiji.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Estados-membros das Nações Unidas",
+      "extract": "Há 193 Estados-membros das Nações Unidas, e apenas Estados podem ser membros plenos e participar de sua Assembleia Geral. Outros organismos intergovernamentais e algumas entidades legalmente reconhecidas podem participar como observadores, com direito a voz mas sem direito a voto.",
+      "url": "https://pt.wikipedia.org/wiki/Estados-membros_das_Na%C3%A7%C3%B5es_Unidas",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/UNITED_NATIONS_MEMBER_STATES.djvu/page1-330px-UNITED_NATIONS_MEMBER_STATES.djvu.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1949,
+    "text": "É fundada oficialmente a Jovens Pioneiros da China, organização infanto-juvenil ligada ao Partido Comunista da China.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Jovens Pioneiros da China",
+      "extract": "Jovens Pioneiros da China é uma organização juvenil de massa para crianças de seis a quatorze anos da República Popular da China. Os Jovens Pioneiros da China são dirigidos pela Liga da Juventude Comunista, uma organização de jovens mais velhos que pertence ao Partido Comunista da China. Os Jovens Pioneiros da China são semelhantes aos Movimento de Pioneiros que existem ou existiram em muitos países comunistas ao redor do mundo.",
+      "url": "https://pt.wikipedia.org/wiki/Jovens_Pioneiros_da_China",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%E4%B8%AD%E5%9B%BD%E5%B0%91%E5%B9%B4%E5%85%88%E9%94%8B%E9%98%9F%E9%98%9F%E6%97%97_%28%E5%A4%A7%E9%98%9F%E6%97%97%29.svg/langpt-330px-%E4%B8%AD%E5%9B%BD%E5%B0%91%E5%B9%B4%E5%85%88%E9%94%8B%E9%98%9F%E9%98%9F%E6%97%97_%28%E5%A4%A7%E9%98%9F%E6%97%97%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Partido Comunista da China",
+      "extract": "Partido Comunista da China, também conhecido como Partido Comunista Chinês, é o partido político fundador e único no governo da República Popular da China (RPC). O PCCh lidera outros oito partidos menores legalmente autorizados na Frente Unida. O PCCh foi fundado em 1921, com a ajuda do Gabinete do Extremo Oriente do Partido Comunista da União Soviética e do Secretariado do Extremo Oriente da Internacional Comunista. O partido cresceu rapidamente, e em 1949 levou o governo nacionalista do Kuomintang (KMT) da China continental para Taiwan após a Guerra Civil Chinesa, levando ao estabelecimento da República Popular da China a 1 de outubro de 1949. Controla as forças armadas do país, o Exército de Libertação Popular (ELP).",
+      "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_da_China",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Danghui.svg/langpt-330px-Danghui.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1946,
+    "text": "A França adota a constituição da Quarta República.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Quarta República Francesa",
+      "extract": "A Quarta República Francesa foi um governo republicano francês que administrou seu país de 1946 a 1958. É para muitos o renascimento da Terceira República (1870–1940), e enfrentou os mesmos problemas desta, como corrupção, autoritarismo e colonialismo.",
+      "url": "https://pt.wikipedia.org/wiki/Quarta_Rep%C3%BAblica_Francesa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langpt-330px-Flag_of_France.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1943,
+    "text": "Segunda Guerra Mundial: O novo governo italiano se une aos aliados e declara guerra à Alemanha.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Segunda Guerra Mundial",
+      "extract": "Segunda Guerra Mundial foi um conflito militar global que durou de 1939 a 1945, envolvendo a maioria das nações do mundo — incluindo todas as grandes potências — organizadas em duas alianças militares opostas: os Aliados e o Eixo. Foi a guerra mais abrangente da história, com mais de 100 milhões de militares mobilizados. Em estado de \"guerra total\", os principais envolvidos dedicaram toda sua capacidade econômica, industrial e científica a serviço dos esforços de guerra, deixando de lado a distinção entre recursos civis e militares. Marcado por um número significante de ataques contra civis, incluindo o Holocausto e a única vez em que armas nucleares foram utilizadas em combate, foi o conflito mais letal da história da humanidade, que resultou na morte de 50-70 milhões de pessoas.",
+      "url": "https://pt.wikipedia.org/wiki/Segunda_Guerra_Mundial",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/NRAWanjialing1.jpg/330px-NRAWanjialing1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Alemanha",
+      "extract": "Alemanha, oficialmente República Federal da Alemanha, é um país localizado na Europa Central. É limitado, a norte, pelo mar do Norte, Dinamarca e mar Báltico; a leste, pela Polônia e Chéquia; a sul, pela Áustria e Suíça e, a oeste, pela França, Luxemburgo, Bélgica e Países Baixos. O território da Alemanha abrange 357 021 quilômetros quadrados e é influenciado por um clima temperado sazonal. Com 83,5 milhões de habitantes, no final de 2025, o país tem a maior população da União Europeia e é também o lar da terceira maior população de migrantes internacionais em todo o mundo.",
+      "url": "https://pt.wikipedia.org/wiki/Alemanha",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/langpt-330px-Flag_of_Germany.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1923,
+    "text": "Ancara se torna a capital da Turquia, substituindo Constantinopla (atual Istambul) após a queda do Império Otomano.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ancara",
+      "extract": "Ancara ) anteriormente conhecida como Ancira e Angora, é a capital da Turquia, localizada na área metropolitana e província homônima, na região da Anatólia Central. O conjunto dos distritos que a malha urbana da cidade ocupa, na totalidade ou parcialmente, tem 3 991 km² e em dezembro de 2021 tinha 4 748 898 habitantes. É a segunda maior cidade do país em população, atrás apenas de Istambul.",
+      "url": "https://pt.wikipedia.org/wiki/Ancara",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ankara_from_bus_station.jpg/330px-Ankara_from_bus_station.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Turquia",
+      "extract": "Turquia, cujo nome oficial é República da Turquia ), é um país transcontinental, com a maior parte de seu território localizada na Ásia Ocidental e uma parte menor na Europa Oriental, estendendo-se pela península da Anatólia e pela Trácia Oriental na região dos Bálcãs. É um dos seis estados independentes cuja população é maioritariamente turca. Faz fronteira com oito países: a noroeste com a Bulgária, a oeste com a Grécia, a nordeste com a Geórgia, a Arménia e o enclave de Naquichevão do Azerbaijão, a leste com o Irão e a sudeste com o Iraque e a Síria. O mar Mediterrâneo e o Chipre situam-se a sul, o mar Egeu a sudoeste-oeste e o mar Negro a norte. O mar de Mármara, o Bósforo e o Dardanelos demarcam a fronteira entre a Trácia e a Anatólia e separam a Europa da Ásia.",
+      "url": "https://pt.wikipedia.org/wiki/Turquia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/langpt-330px-Flag_of_Turkey.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1921,
+    "text": "As repúblicas soviéticas assinam o Tratado de Carse para formalizar as fronteiras entre a Turquia e os estados do sul do Cáucaso.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Tratado de Carse",
+      "extract": "O Tratado de Carse ou Tratado de Kars foi um tratado que estabeleceu as fronteiras entre a Turquia e as três repúblicas transcaucásias da União Soviética, que hoje são as repúblicas independentes da Armênia, Geórgia e Azerbaijão. O tratado foi assinado na cidade de Carse em 13 de outubro de 1921.",
+      "url": "https://pt.wikipedia.org/wiki/Tratado_de_Carse",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/1921_Treaty_of_Kars_map.png/330px-1921_Treaty_of_Kars_map.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "births": [
+   {
+    "year": 1994,
+    "text": "Camilla de Lucas, influenciadora digital brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Camilla de Lucas",
+      "extract": "Camilla Jesus Santos de Lucas é uma influenciadora digital e youtuber brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Camilla_de_Lucas",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Camilla_de_Lucas_in_2021_02.png/330px-Camilla_de_Lucas_in_2021_02.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1992,
+    "text": "Arthur Maia, futebolista brasileiro (m. 2016).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Arthur Maia (futebolista)",
+      "extract": "Arthur Brasiliano Maia, mais conhecido como Arthur Maia foi um futebolista brasileiro que atuou como meia. Sua última atuação foi pelo Chapecoense, emprestado pelo Vitória.",
+      "url": "https://pt.wikipedia.org/wiki/Arthur_Maia_(futebolista)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/7/7d/Arthur_Maia_%28futebolista%29.jpg/330px-Arthur_Maia_%28futebolista%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2016",
+      "extract": "2016 foi um ano bissexto do século XXI que começou numa sexta-feira, segundo o calendário gregoriano. As suas letras dominicais foram CB. A terça-feira de Carnaval ocorreu a 9 de fevereiro e o domingo de Páscoa a 27 de março. Segundo o horóscopo chinês, foi o ano do Macaco, começando a 8 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2016",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/AnoCB.jpg/330px-AnoCB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1975,
+    "text": "Patrícia Lucchesi, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Patrícia Lucchesi",
+      "extract": "Patrícia Lucchesi é uma atriz brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Patr%C3%ADcia_Lucchesi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Patricialucchesi2024.jpg/330px-Patricialucchesi2024.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1962,
+    "text": "Margareth Menezes, cantora, atriz e política brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Margareth Menezes",
+      "extract": "Margareth Menezes da Purificação Costa é uma cantora, compositora, atriz e política brasileira. Em 2023, tornou-se ministra da Cultura do Brasil no governo Lula. É ganhadora de dois troféus Caymmi, dois troféus Imprensa, quatro troféus Dodô e Osmar, além de ter sido indicada para o GRAMMY Awards e GRAMMY Latino. Contabiliza 21 turnês mundiais, e foi considerada pelo jornal Los Angeles Times, como a \"Aretha Franklin brasileira\".",
+      "url": "https://pt.wikipedia.org/wiki/Margareth_Menezes",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/01.01.2023_-_Posse_de_Margareth_Menezes%2C_Ministra_de_Estado_da_Cultura_%2852623993649%29_%28cropped%29.jpg/330px-01.01.2023_-_Posse_de_Margareth_Menezes%2C_Ministra_de_Estado_da_Cultura_%2852623993649%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1955,
+    "text": "João Leite, ex-futebolista e político brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "João Leite (político)",
+      "extract": "João Leite da Silva Neto é um político e ex-futebolista brasileiro, filiado ao Partido da Social Democracia Brasileira. Teve grande destaque no Atlético Mineiro nas décadas de 70 e 80, atuando como goleiro.",
+      "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Leite_(pol%C3%ADtico)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Deputado_Jo%C3%A3o_Leite.jpg/330px-Deputado_Jo%C3%A3o_Leite.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1952,
+    "text": "Kiko, músico brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Kiko (músico)",
+      "extract": "Eurico Pereira da Silva Filho, mais conhecido como Kiko, é um guitarrista brasileiro membro do grupo Roupa Nova.",
+      "url": "https://pt.wikipedia.org/wiki/Kiko_(m%C3%BAsico)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Roupanova-10_%28cropped%29.jpg/330px-Roupanova-10_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1949,
+    "text": "Fagner, cantor, compositor, instrumentista, ator e produtor brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Fagner",
+      "extract": "Raimundo Fagner Cândido Lopes é um cantor, compositor, instrumentista, ator e produtor brasileiro, e um dos integrantes do chamado Pessoal do Ceará. Possui origem libanesa.",
+      "url": "https://pt.wikipedia.org/wiki/Fagner",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/A%C3%A9cio_Neves_na_Feira_de_S%C3%A3o_Cristov%C3%A3o_2_%28cropped%29.jpg/330px-A%C3%A9cio_Neves_na_Feira_de_S%C3%A3o_Cristov%C3%A3o_2_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1947,
+    "text": "Roberto Irineu Marinho, empresário brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Roberto Irineu Marinho",
+      "extract": "Roberto Irineu Marinho GOIH • ComMM é um empresário brasileiro e vice-presidente do Conselho de Administração do Grupo Globo.",
+      "url": "https://pt.wikipedia.org/wiki/Roberto_Irineu_Marinho",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Roberto_Irineu_Marinho.jpg/330px-Roberto_Irineu_Marinho.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1922,
+    "text": "Gilberto Mendes, compositor erudito, professor e escritor brasileiro (m. 2016).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Gilberto Mendes",
+      "extract": "Gilberto Ambrósio Garcia Mendes foi compositor, professor universitário e autor de livros e artigos sobre música, um dos principais nomes da música contemporânea brasileira de vanguarda.",
+      "url": "https://pt.wikipedia.org/wiki/Gilberto_Mendes",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Gilberto_Ambr%C3%B3sio_Garcia_Mendes_%28cropped%29.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "2016",
+      "extract": "2016 foi um ano bissexto do século XXI que começou numa sexta-feira, segundo o calendário gregoriano. As suas letras dominicais foram CB. A terça-feira de Carnaval ocorreu a 9 de fevereiro e o domingo de Páscoa a 27 de março. Segundo o horóscopo chinês, foi o ano do Macaco, começando a 8 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2016",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/AnoCB.jpg/330px-AnoCB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1989,
+    "text": "Breno, futebolista brasileiro.",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Breno (futebolista)",
+      "extract": "Breno Vinícius Rodrigues Borges, mais conhecido apenas como Breno, é um ex-futebolista brasileiro que atuou como zagueiro.",
+      "url": "https://pt.wikipedia.org/wiki/Breno_(futebolista)",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1984,
+    "text": "Aílton, futebolista brasileiro.",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Aílton (futebolista)",
+      "extract": "Aílton do Nascimento Correia ou simplesmente Aílton,, é um futebolista brasileiro que atuava como meia.",
+      "url": "https://pt.wikipedia.org/wiki/A%C3%ADlton_(futebolista)",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1982,
+    "text": "Marcela Lopez, ginasta brasileira.",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Marcela Lopez",
+      "extract": "Marcela Lopez é uma ginasta brasileira. Disputa competições de ginástica aeróbica.",
+      "url": "https://pt.wikipedia.org/wiki/Marcela_Lopez",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1981,
+    "text": "Andrade, futebolista brasileiro.",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Andrade (futebolista)",
+      "extract": "João Henrique Andrade do Amaral, mais conhecido como Andrade é um ex-futebolista brasileiro que atuava como volante.",
+      "url": "https://pt.wikipedia.org/wiki/Andrade_(futebolista)",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1960,
+    "text": "Nico Rezende, cantor e compositor brasileiro.",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Nico Rezende",
+      "extract": "Antonio Martins Correia Filho, mais conhecido como Nico Rezende, é um cantor e compositor brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Nico_Rezende",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1954,
+    "text": "Marcelo Costa Santos, cantor, compositor, violonista e ator brasileiro.",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Marcelo Costa Santos",
+      "extract": "Marcelo Costa Santos é um cantor, compositor, violonista e ator brasileiro. Iniciou a carreira artística na década de 1970. Como ator, atuou no filme Minha Namorada, sob direção de Zelito Viana e Armando Costa. e no filme A Viúva Virgem, de 1972, dirigido por Pedro Carlos Rovai. Seu primeiro disco foi gravado em 1976.",
+      "url": "https://pt.wikipedia.org/wiki/Marcelo_Costa_Santos",
+      "thumb": null
+     }
+    ]
+   }
+  ],
+  "deaths": [
+   {
+    "year": 2024,
+    "text": "Washington Olivetto, publicitário brasileiro (n. 1951).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Washington Olivetto",
+      "extract": "Washington Olivetto foi um publicitário brasileiro. Considerado um dos nomes mais influentes da propaganda nacional, foi o único publicitário não anglo-saxão incluído no Hall of Fame do The One Club de New York e premiado com o Lifetime Achievement do Clio Awards.",
+      "url": "https://pt.wikipedia.org/wiki/Washington_Olivetto",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Washington_Olivetto_%28cropped%29.jpg/330px-Washington_Olivetto_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1951",
+      "extract": "1951 foi um ano comum do século XX que começou numa segunda-feira, segundo o calendário gregoriano. A sua letra dominical foi G. A terça-feira de Carnaval ocorreu a 6 de fevereiro e o domingo de Páscoa a 25 de março. Segundo o horóscopo chinês, foi o ano do Coelho, começando a 6 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1951",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Getulio_Vargas_%281930%29.jpg/330px-Getulio_Vargas_%281930%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2016,
+    "text": "Flávio Gikovate, psiquiatra e escritor brasileiro (n. 1943).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Flávio Gikovate",
+      "extract": "Flávio Gikovate foi um médico psiquiatra, psicoterapeuta, e escritor brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Gikovate",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Fl%C3%A1vio_Gikovate.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1943",
+      "extract": "1943 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi C, teve 52 semanas, início a uma sexta-feira e terminou também a uma sexta-feira. Segundo o horóscopo chinês, foi o ano da Cabra, começando e 5 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1943",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1968,
+    "text": "Manuel Bandeira, poeta brasileiro (n. 1886).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Manuel Bandeira",
+      "extract": "Manuel Carneiro de Sousa Bandeira Filho foi um poeta, crítico literário e de arte, professor e tradutor brasileiro, considerado um dos maiores expoentes da poesia brasileira e uma figura-chave do modernismo no Brasil. Sua obra poética, marcada pelo seu sofrimento decorrente da tuberculose, notabilizou-se pelo emprego do verso livre, pela oralidade e pela coloquialidade, e frequentemente abordava o erotismo, o pessimismo, a liberdade e a morte.",
+      "url": "https://pt.wikipedia.org/wiki/Manuel_Bandeira",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Carlos_Drummond_de_Andrade_e_Manuel_Bandeira_%28cropped%29.tif/lossy-page1-330px-Carlos_Drummond_de_Andrade_e_Manuel_Bandeira_%28cropped%29.tif.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1886",
+      "extract": "1886 foi um ano comum do século XIX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi C, totalizando 52 semanas, com início a uma sexta-feira e terminou também a uma sexta-feira.",
+      "url": "https://pt.wikipedia.org/wiki/1886",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2013,
+    "text": "Adélia Teixeira de Carvalho, religiosa e vidente católica brasileira (n. 1922).",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Irmã Adélia",
+      "extract": "Maria da Luz Teixeira de Carvalho, conhecida por Irmã Adélia, foi uma camponesa que disse ter visto Nossa Senhora no Sítio Cimbres, onde morava, e tornou-se religiosa das Damas da Instrução Cristã.",
+      "url": "https://pt.wikipedia.org/wiki/Irm%C3%A3_Ad%C3%A9lia",
+      "thumb": null
+     },
+     {
+      "title": "1922",
+      "extract": "1922 foi um ano comum do século XX que começou num domingo, segundo o calendário gregoriano. A sua letra dominical foi A. A terça-feira de Carnaval ocorreu a 28 de fevereiro e o domingo de Páscoa a 16 de abril. Segundo o horóscopo chinês, foi o ano do Cão, começando a 28 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1922",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/AnoA.jpg/330px-AnoA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2008,
+    "text": "Bertha Rosanova, bailarina brasileira (n. 1930).",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Bertha Rosanova",
+      "extract": "Bertha Rozenblat mais conhecida pelo seu nome artístico Bertha Rosanova foi uma bailarina brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Bertha_Rosanova",
+      "thumb": null
+     },
+     {
+      "title": "1930",
+      "extract": "1930 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi E, teve início a uma quarta-feira e terminou também a uma quarta-feira. Segundo o horóscopo chinês, foi o ano do Cavalo, começando a 30 de janeiro.",
+      "url": "https://pt.wikipedia.org/wiki/1930",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/AnoE.jpg/330px-AnoE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1987,
+    "text": "Apolo Corrêa, ator brasileiro (n. 1901).",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Apolo Correia",
+      "extract": "Manoel Tiburcio Correia de Araújo ou Apolo Correia foi um ator e comediante brasileiro, que se tornou famoso nos anos 50, ao lado de Brandão Filho, no programa Tancredo e Trancado, na Rádio Nacional do Rio de Janeiro.",
+      "url": "https://pt.wikipedia.org/wiki/Apolo_Correia",
+      "thumb": null
+     },
+     {
+      "title": "1901",
+      "extract": "1901 foi um ano comum do século XX que começou numa terça-feira, segundo o calendário gregoriano. A sua letra dominical foi F. A terça-feira de Carnaval ocorreu a 19 de fevereiro e o domingo de Páscoa a 7 de abril. Segundo o horóscopo chinês, foi o ano do Boi, começando a 19 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1901",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/AnoF.jpg/330px-AnoF.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2016,
+    "text": "Bhumibol Adulyadej, rei da Tailândia (n. 1927).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bhumibol Adulyadej",
+      "extract": "Bhumibol Adulyadej, cognominado \"o Grande\", foi o nono monarca da dinastia Chakri, intitulado Rama IX, reinando de 1946 até sua morte em 2016. Ele é o terceiro monarca soberano com reinado mais longo verificado na história mundial depois de Luís XIV da França e rainha Isabel II do Reino Unido, reinando por 70 anos e 126 dias. Seu reinado de mais de 70 anos é o reinado mais longo de qualquer monarca tailandês e o governo nativo mais longo de qualquer soberano asiático.",
+      "url": "https://pt.wikipedia.org/wiki/Bhumibol_Adulyadej",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Aankomst_Koning_Bhumibol_en_Koningin_Sirikit_te_Den_Haag%2C_Koning_Bhumibol%2C_Bestanddeelnr_911-6993_%28cropped%29.jpg/330px-Aankomst_Koning_Bhumibol_en_Koningin_Sirikit_te_Den_Haag%2C_Koning_Bhumibol%2C_Bestanddeelnr_911-6993_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1927",
+      "extract": "1927 foi um ano comum do século XX do calendário gregoriano, da Era de Cristo, e a sua letra dominical foi B, teve início a um sábado e terminou também a um sábado.",
+      "url": "https://pt.wikipedia.org/wiki/1927",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/AnoB.jpg/330px-AnoB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2014,
+    "text": "Antonio Cafiero, político argentino (n. 1922).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Antonio Cafiero",
+      "extract": "Antonio Francisco Cafiero foi um político argentino do Partido Justicialista. Cafiero ocupou vários cargos importantes ao longo de sua carreira, incluindo, principalmente, o governo da Província de Buenos Aires de 1987 a 1991, o Gabinete sob o presidente interino Eduardo Camaño de 2001 a 2002 e uma cadeira no Senado da Nação de 1993 a 2005.",
+      "url": "https://pt.wikipedia.org/wiki/Antonio_Cafiero",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Antonio_Cafiero_1988.png/330px-Antonio_Cafiero_1988.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1922",
+      "extract": "1922 foi um ano comum do século XX que começou num domingo, segundo o calendário gregoriano. A sua letra dominical foi A. A terça-feira de Carnaval ocorreu a 28 de fevereiro e o domingo de Páscoa a 16 de abril. Segundo o horóscopo chinês, foi o ano do Cão, começando a 28 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1922",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/AnoA.jpg/330px-AnoA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "holidays": [
+   {
+    "year": null,
+    "text": "Dia Internacional para a Redução de Catástrofes",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Dia Internacional para a Redução de Catástrofes",
+      "extract": "O Dia Internacional para a Redução de Catástrofes, é um dia internacional que incentiva todos os cidadãos e governos a participarem na construção de comunidades e nações mais resilientes a desastres. A Assembleia Geral das Nações Unidas designou o dia 13 de outubro como o Dia Internacional para a Redução de Desastres Naturais como parte de sua proclamação da Década Internacional para a Redução de Desastres Naturais.",
+      "url": "https://pt.wikipedia.org/wiki/Dia_Internacional_para_a_Redu%C3%A7%C3%A3o_de_Cat%C3%A1strofes",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/US_Navy_050102-N-9593M-040_A_village_near_the_coast_of_Sumatra_lays_in_ruin_after_the_Tsunami_that_struck_South_East_Asia.jpg/330px-US_Navy_050102-N-9593M-040_A_village_near_the_coast_of_Sumatra_lays_in_ruin_after_the_Tsunami_that_struck_South_East_Asia.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Mundial do Escritor",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Escritor",
+      "extract": "Escritor é uma pessoa que utiliza palavras escritas, com várias técnicas e uso de vários estilos, para comunicar ou passar ideias.",
+      "url": "https://pt.wikipedia.org/wiki/Escritor",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Francisco_de_Goya_y_Lucientes_-_Gaspar_Melchor_de_Jovellanos.jpg/330px-Francisco_de_Goya_y_Lucientes_-_Gaspar_Melchor_de_Jovellanos.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Mundial da Trombose",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Trombose",
+      "extract": "Trombose é a formação de um trombo no interior do coração ou de um vaso sanguíneo num indivíduo vivo. Tromboembolia seria o termo usado para descrever tanto a trombose quanto sua complicação que seria o embolismo. Já os coágulos sanguíneos ocorrem, num indivíduo vivo, fora do sistema cardiovascular ou, num indivíduo morto dentro dos vasos e no coração.",
+      "url": "https://pt.wikipedia.org/wiki/Trombose",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Deep_vein_thrombosis_of_the_right_leg.jpg/330px-Deep_vein_thrombosis_of_the_right_leg.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Nacional do Fisioterapeuta",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Fisioterapia",
+      "extract": "Fisioterapia é uma ciência da saúde aplicada ao estudo, diagnóstico, prevenção e tratamento de disfunções cinéticas funcionais de órgãos e sistemas. Ela estuda, diagnostica, previne e trata os distúrbios, entre outros, cinético-funcionais decorrentes de alterações de órgãos e sistemas humanos. Sua gestão necessita do entendimento das estruturas e funções do corpo humano.",
+      "url": "https://pt.wikipedia.org/wiki/Fisioterapia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Polio_physical_therapy.jpg/330px-Polio_physical_therapy.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia do Terapeuta Ocupacional",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Terapia ocupacional",
+      "extract": "A terapia ocupacional é uma profissão da área da saúde e da reabilitação que atua na promoção da saúde e do bem-estar por meio da ocupação. O principal objetivo da profissão é capacitar as pessoas para participarem das atividades da vida diária que elas desejam, precisam ou devem realizar. Os terapeutas ocupacionais alcançam esse resultado trabalhando em colaboração com pessoas e comunidades para melhorar sua capacidade de engajamento nas ocupações que valorizam, ou modificando a ocupação e o ambiente para melhor apoiar a sua participação.",
+      "url": "https://pt.wikipedia.org/wiki/Terapia_ocupacional",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Logo_Terapia_ocupacional_novo_logo_terapia_ocupacional_bras%C3%A3o_terapia_ocupacional_2017.png/330px-Logo_Terapia_ocupacional_novo_logo_terapia_ocupacional_bras%C3%A3o_terapia_ocupacional_2017.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário dos municípios de União dos Palmares e Viçosa, Alagoas",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "União dos Palmares",
+      "extract": "União dos Palmares é um município brasileiro localizado no estado de Alagoas. Pertencente à Região Imediata de União dos Palmares e à Região Intermediária de Maceió, localiza-se a norte da capital do estado, distando desta cerca de 73 quilômetros e faz limite com as cidades de Santana do Mundaú, São José da Laje, Ibateguara, Branquinha e Joaquim Gomes. Sua população segundo o Censo 2022 do IBGE é de 59.280 habitantes, figurando como o sexto mais populoso do estado de Alagoas e o primeiro de sua microrregião. Sua área é de aproximadamente 420 km², sendo que 26,251 km² estão em perímetro urbano. Cidade polo da região da zona da mata alagoana. Banhada pelo Rio Mundaú. É considerada uma das principais cidades de Alagoas e é conhecida como \"Terra da Liberdade\" por se localizar no seu território a Serra da Barriga, local onde se localizou o Mocambo do Macadao, sede do Quilombo dos Palmares (1590-1694), símbolo de resistência à escravidão e berço do herói nacional Zumbi dos Palmares. A cidade também é a terra natal do poeta Jorge de Lima, conhecido como o príncipe dos poetas alagoanos.",
+      "url": "https://pt.wikipedia.org/wiki/Uni%C3%A3o_dos_Palmares",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Quilombo_Muqu%C3%A9m_-_Uni%C3%A3o_dos_Palmares_-_20221227161304.jpg/330px-Quilombo_Muqu%C3%A9m_-_Uni%C3%A3o_dos_Palmares_-_20221227161304.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Viçosa (Alagoas)",
+      "extract": "Viçosa é um município brasileiro do estado de Alagoas. Localizado a 86 quilômetros da capital Maceió. Foi fundado em 1790 por Manoel Francisco. Elevado à categoria de Vila em 13 de Outubro de 1831 e à categoria de cidade em 16 de Maio de 1892. Sua população atual é de 26 249 habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Vi%C3%A7osa_(Alagoas)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Igreja_do_Ros%C3%A1rio.jpg/330px-Igreja_do_Ros%C3%A1rio.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário dos municípios de Graça Aranha, Maranhão",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Graça Aranha (Maranhão)",
+      "extract": "Graça Aranha é um município brasileiro do estado do Maranhão. Sua população estimada em 2022 era de 6.023 habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Gra%C3%A7a_Aranha_(Maranh%C3%A3o)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Pra%C3%A7a_Vov%C3%B3_Rita%2C_Gra%C3%A7a_Aranha%2C_Maranh%C3%A3o%2C_em_2021.jpg%22.jpg/330px-Pra%C3%A7a_Vov%C3%B3_Rita%2C_Gra%C3%A7a_Aranha%2C_Maranh%C3%A3o%2C_em_2021.jpg%22.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Maranhão",
+      "extract": "Maranhão é uma das 27 unidades federativas do Brasil. Encontra-se situado a oeste da região Nordeste. Possui como limites: ao norte, com o oceano Atlântico. A leste, com o Piauí. Ao sul e a sudoeste, com o Tocantins. E a oeste, com o Pará. Abriga uma superfície de 331 937,450 km², com cerca de sete milhões de moradores. Possui a parte leste subordinada ao Nordeste geoeconômico e o oeste compreendido pela Amazônia Legal. São Luís é a capital. Conta com 217 municípios. São Luís, Imperatriz, São José de Ribamar, Timon, Caxias, Paço do Lumiar, Codó, Bacabal e Açailândia são as principais cidades.",
+      "url": "https://pt.wikipedia.org/wiki/Maranh%C3%A3o",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Bandeira_do_Maranh%C3%A3o.svg/langpt-330px-Bandeira_do_Maranh%C3%A3o.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário dos municípios de Treze Tílias e Porto Belo, Santa Catarina",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Treze Tílias",
+      "extract": "Treze Tílias é um município localizado no oeste do estado de Santa Catarina, na região Sul do Brasil. Sua população em 2024, conforme estimativas do IBGE, era de 9.308 habitantes. Situa-se na Região Geográfica Intermediária de Chapecó e na Região Geográfica Imediata de Joaçaba. Conhecida como \"Tirol Brasileiro\",ou também como \"a cidade mais austríaca do Brasil\" a cidade foi fundada por austríacos em 1933. Localiza-se a 425 km da capital estadual, Florianópolis, e a 175 km de Chapecó.",
+      "url": "https://pt.wikipedia.org/wiki/Treze_T%C3%ADlias",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Igreja_de_Treze_T%C3%ADlias.jpg/330px-Igreja_de_Treze_T%C3%ADlias.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Porto Belo",
+      "extract": "Porto Belo é um município brasileiro do Estado de Santa Catarina. Localiza-se a uma latitude 27º09'28\" sul e a uma longitude 48º33'11\" oeste, estando a uma altitude de 10 metros ao nível do mar. Sua população é de 21.388 habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Porto_Belo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Av._Gov_Celso_Ramos_-_panoramio.jpg/330px-Av._Gov_Celso_Ramos_-_panoramio.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "mostRead": [
+   {
+    "title": "RJ Mitte",
+    "extract": "Roy Frank Mitte III, conhecido profissionalmente como RJ Mitte, foi um ator e produtor cinematográfico norte-americano. Tornou-se conhecido internacionalmente por interpretar Walter White Jr., também chamado de Flynn, na série de televisão Breaking Bad (2008–2013). Mitte tinha paralisia cerebral, assim como o personagem, e usou sua experiência pessoal para defender maior representação de pessoas com deficiência na indústria do entretenimento.",
+    "url": "https://pt.wikipedia.org/wiki/RJ_Mitte",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/RJ_Mitte_by_Gage_Skidmore_3.jpg/330px-RJ_Mitte_by_Gage_Skidmore_3.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 31048
+   },
+   {
+    "title": "Nossa Senhora Aparecida",
+    "extract": "Nossa Senhora da Conceição Aparecida, popularmente chamada Nossa Senhora Aparecida, é um dos títulos da Virgem Maria, mãe de Jesus Cristo, referente a sua aparição a três pescadores no Rio Paraíba do Sul, em outubro de 1717. É reconhecida oficialmente como a Padroeira do Brasil.",
+    "url": "https://pt.wikipedia.org/wiki/Nossa_Senhora_Aparecida",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8a/NS_Aparecida.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "views": 23845
+   },
+   {
+    "title": "Clarence Seedorf",
+    "extract": "Clarence Clyde Seedorf é um treinador e ex-futebolista surinamês naturalizado neerlandês que atuava como meio-campista. Comanda o Corinthians.",
+    "url": "https://pt.wikipedia.org/wiki/Clarence_Seedorf",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Clarence_Seedorf_Introductory_Press_Conferences%2C_2_June_2025_-_40_%28cropped%29.jpg/330px-Clarence_Seedorf_Introductory_Press_Conferences%2C_2_June_2025_-_40_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 18079
+   },
+   {
+    "title": "Luiz Inácio Lula da Silva",
+    "extract": "Luiz Inácio Lula da Silva, conhecido mononimamente como Lula, é um ex-metalúrgico, ex-sindicalista e político brasileiro, filiado ao Partido dos Trabalhadores (PT). É o 39.º presidente do Brasil desde 2023, tendo sido também o 35.º a ocupar o cargo, entre 2003 e 2011.",
+    "url": "https://pt.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg/330px-Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 11633
+   },
+   {
+    "title": "Flávio Bolsonaro",
+    "extract": "Flávio Nantes Bolsonaro é um empresário, advogado e político brasileiro, filiado ao Partido Liberal (PL) e atual senador da República pelo Rio de Janeiro. É o filho mais velho do 38º presidente do Brasil, Jair Bolsonaro, e possui graduação em Direito pela Universidade Candido Mendes (UCAM) e especializações em políticas públicas pelo Instituto Universitário de Pesquisas do Rio de Janeiro (IUPERJ) e em empreendedorismo pela Fundação Getulio Vargas (FGV).",
+    "url": "https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Bolsonaro",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_%28v._AgSen%29_%283x4%29.jpg/330px-Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_%28v._AgSen%29_%283x4%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 11581
+   },
+   {
+    "title": "Jair Bolsonaro",
+    "extract": "Jair Messias Bolsonaro é um ex-militar e político brasileiro, filiado ao Partido Liberal (PL). Foi o 38.º presidente do Brasil, de 1.º de janeiro de 2019 a 1.º de janeiro de 2023, tendo sido eleito pelo Partido Social Liberal (PSL) nas eleições de 2018. Anteriormente, foi deputado federal pelo Rio de Janeiro entre 1991 e 2018, eleito por diversos partidos. Nasceu em Glicério, mas passou a adolescência em Eldorado, no interior de São Paulo. Começou sua carreira militar no município fluminense de Resende após formar-se na Academia Militar das Agulhas Negras (AMAN) em 1977. Serviu nos grupos de artilharia de campanha e paraquedismo do Exército Brasileiro.",
+    "url": "https://pt.wikipedia.org/wiki/Jair_Bolsonaro",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Jair_Bolsonaro_2019_Portrait_%283x4_cropped_center%29.jpg/330px-Jair_Bolsonaro_2019_Portrait_%283x4_cropped_center%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 9875
+   },
+   {
+    "title": "Lista de presidentes do Brasil",
+    "extract": "Esta lista de presidentes do Brasil compreende todas as pessoas que exerceram a chefia de governo e de Estado no país desde a Proclamação da República, em 15 de novembro de 1889. A lista inclui também aqueles que, tendo sido eleitos, não exerceram o mandato por morte ou impedimento, bem como as duas juntas militares provisórias.",
+    "url": "https://pt.wikipedia.org/wiki/Lista_de_presidentes_do_Brasil",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Flag_of_the_President_of_Brazil.svg/langpt-330px-Flag_of_the_President_of_Brazil.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 9272
+   },
+   {
+    "title": "Che Guevara",
+    "extract": "Ernesto Guevara de la Serna, mais conhecido como Che Guevara, foi um revolucionário marxista, médico, escritor, guerrilheiro, diplomata e teórico militar argentino. Uma figura importante da Revolução Cubana, seu rosto estilizado tornou-se um símbolo contracultural de rebeldia e insígnia global na cultura popular.",
+    "url": "https://pt.wikipedia.org/wiki/Che_Guevara",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/330px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 7205
+   },
+   {
+    "title": "Gabriel Paulista",
+    "extract": "Gabriel Armando de Abreu, mais conhecido como Gabriel Paulista, é um futebolista brasileiro que atua como zagueiro. Joga pelo Corinthians.",
+    "url": "https://pt.wikipedia.org/wiki/Gabriel_Paulista",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Gabriel_Paulista_2026_%28cropped%29.jpg/330px-Gabriel_Paulista_2026_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 7071
+   },
+   {
+    "title": "Nikolas Ferreira",
+    "extract": "Nikolas Ferreira de Oliveira é um político brasileiro, filiado ao Partido Liberal (PL) e atualmente deputado federal pelo estado de Minas Gerais. Anteriormente, foi vereador de Belo Horizonte de 2021 a 2023. É formado em direito pela PUC-Minas e identificado com a direita conservadora. Coordenador do movimento Direita Minas, foi eleito vereador de Belo Horizonte em 2020, com a segunda maior votação, atrás apenas de Duda Salabert. Nas eleições de 2022, foi o deputado federal mais votado da história de Minas Gerais e o mais votado do Brasil naquelas eleições. Nas eleições de 2026, foi reeleito com mais de 3,1 milhões de votos, superando o recorde nacional de votação para deputado federal, que pertencia a Eduardo Bolsonaro desde 2018 — marca também ultrapassada, no mesmo pleito, por Lucas Pavanato (PL-SP).",
+    "url": "https://pt.wikipedia.org/wiki/Nikolas_Ferreira",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Nikolas_Ferreira_in_2023_%28cropped%29.jpg/330px-Nikolas_Ferreira_in_2023_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 6870
+   }
+  ],
+  "imageOfDay": {
+   "title": "File:Desert elephant (Loxodonta africana) spraying sand.jpg",
+   "description": "Elefante-da-savana (Loxodonta africana), em Damaralândia, Namíbia, joga areia sobre si mesmo enquanto protege seu filhote adormecido. Ele cobriu o filhote com um galho.",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Desert_elephant_%28Loxodonta_africana%29_spraying_sand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "artist": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Desert_elephant_(Loxodonta_africana)_spraying_sand.jpg"
+  }
+ },
+ "numbers": {
+  "fx": [
+   {
+    "code": "USD",
+    "name": "Dólar Americano",
+    "bid": 5.0151,
+    "change": 0.577583,
+    "at": "2026-10-13 10:50:21"
+   },
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "bid": 5.6108,
+    "change": 0.853807,
+    "at": "2026-10-13 10:49:32"
+   },
+   {
+    "code": "BTC",
+    "name": "Bitcoin",
+    "bid": 418778,
+    "change": 0.746,
+    "at": "2026-10-13 10:50:23"
+   }
+  ],
+  "selic": {
+   "value": 13.75,
+   "date": "04/11/2026"
+  },
+  "weather": [
+   {
+    "city": "São Paulo",
+    "max": 28.2,
+    "min": 17.4,
+    "rain": 80,
+    "sky": "pancadas"
+   },
+   {
+    "city": "Rio de Janeiro",
+    "max": 26.5,
+    "min": 22.2,
+    "rain": 16,
+    "sky": "garoa"
+   },
+   {
+    "city": "Brasília",
+    "max": 30.2,
+    "min": 19.4,
+    "rain": 70,
+    "sky": "garoa"
+   },
+   {
+    "city": "Salvador",
+    "max": 29.5,
+    "min": 24.3,
+    "rain": 20,
+    "sky": "garoa"
+   },
+   {
+    "city": "Manaus",
+    "max": 34.9,
+    "min": 27.8,
+    "rain": 82,
+    "sky": "garoa"
+   },
+   {
+    "city": "Porto Alegre",
+    "max": 21.4,
+    "min": 13.9,
+    "rain": 82,
+    "sky": "garoa"
+   }
+  ]
+ }
+}

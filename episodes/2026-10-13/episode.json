@@ -1,0 +1,350 @@
+{
+  "_doc": "Edição 002, terça 13/10. Roteiro escrito às 11h30 a partir de news.json (coletas das 8h04 e 10h56) e conferência na web; pauta aprovada pelo usuário (selecao.md). Antes de publicar: boletim do papa depois da cirurgia (atualizar a notícia 01 se sair); se publicar depois das 23h, trocar a notícia 05 pelo resultado de Boca x Vasco.",
+  "date": "2026-10-13",
+  "edition": 2,
+  "name": "Recorte Atual",
+  "handle": "@recorte_atual",
+  "theme": "oliva",
+  "cover": {
+    "headline": "Papa Leão XIV|é operado hoje"
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": "assets/voices/locutor.wav",
+    "model": "mtl-v3",
+    "cfg": 0.3
+  },
+  "music": {
+    "bpm": 92
+  },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Terça-feira, 13 de outubro de 2026",
+      "items": [
+        "Papa Leão XIV é operado hoje",
+        "Morre Netinho, a voz de “Milla”",
+        "Senado vota amanhã o fim da 6x1",
+        "FMI corta previsão do PIB",
+        "Vasco encara o Boca na Bombonera"
+      ],
+      "lines": [
+        {
+          "say": "A cirurgia do papa, a morte de Netinho e a 6x1 no Senado. Os recortes desta terça.",
+          "key": "recortes"
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Mundo",
+      "headline": "Papa Leão XIV é operado hoje",
+      "sources": [
+        "g1",
+        "CNN Brasil",
+        "Vatican News"
+      ],
+      "lines": [
+        {
+          "say": "O papa Leão 14 foi internado hoje em Roma para retirar um nódulo do pulmão.",
+          "key": "nódulo do pulmão",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "Pope Leo XIV 2.jpg",
+              "variant": "portrait",
+              "focus": [
+                0.45,
+                0.22
+              ],
+              "at": "papa"
+            },
+            {
+              "type": "note",
+              "label": "Hospital Gemelli · Roma",
+              "text": "Cirurgia nesta terça à tarde",
+              "icon": "building-hospital",
+              "at": "internado"
+            }
+          ]
+        },
+        {
+          "say": "Em Aparecida, a missa da manhã pediu orações por ele.",
+          "key": "Aparecida",
+          "show": [
+            {
+              "type": "note",
+              "label": "Santuário de Aparecida",
+              "text": "Missa com orações pelo papa",
+              "icon": "building-church",
+              "at": "Aparecida"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Cultura",
+      "headline": "Morre Netinho, a voz de “Milla”",
+      "sources": [
+        "Metrópoles",
+        "A Tarde",
+        "Bahia Notícias"
+      ],
+      "lines": [
+        {
+          "say": "Morreu hoje, em Salvador, aos 60 anos, o cantor Netinho, um dos grandes nomes do axé.",
+          "key": "Netinho",
+          "show": [
+            {
+              "type": "photo",
+              "commons": "Netinho 2019.jpg",
+              "variant": "portrait",
+              "focus": [
+                0.6,
+                0.2
+              ],
+              "at": "Netinho"
+            }
+          ]
+        },
+        {
+          "say": "Ele tratava um linfoma e ficou famoso com a música Milla, de 1996.",
+          "key": "Milla",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "O maior sucesso",
+              "value": "Milla",
+              "note": "1996 · axé music",
+              "icon": "music",
+              "at": "Milla"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Brasil",
+      "headline": "Senado vota amanhã o fim da 6x1",
+      "sources": [
+        "Agência Brasil",
+        "Folha",
+        "CNN Brasil",
+        "Poder360"
+      ],
+      "lines": [
+        {
+          "say": "O Senado vota amanhã, em primeiro turno, a proposta que acaba com a escala 6x1.",
+          "key": "escala 6x1",
+          "show": [
+            {
+              "type": "note",
+              "label": "Plenário do Senado",
+              "text": "Votação em 1º turno nesta quarta",
+              "icon": "calendar-event",
+              "at": "primeiro"
+            },
+            {
+              "type": "circle",
+              "word": "6x1",
+              "at": "escala"
+            }
+          ]
+        },
+        {
+          "say": "Ela precisa de 49 dos 81 votos.",
+          "key": "49 dos 81",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Para aprovar",
+              "value": "49 de 81",
+              "count": true,
+              "note": "votos no Senado · três quintos",
+              "icon": "building-bank",
+              "at": "49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Economia",
+      "headline": "FMI corta previsão do PIB brasileiro",
+      "sources": [
+        "g1",
+        "Folha",
+        "BBC News Brasil",
+        "Agência Brasil"
+      ],
+      "lines": [
+        {
+          "say": "O Fundo Monetário Internacional reduziu a previsão de crescimento do Brasil neste ano para 2 vírgula 2 por cento.",
+          "key": "2 vírgula 2 por cento",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "PIB 2026 · FMI",
+              "value": "2,2%",
+              "note": "era 2,4% em julho",
+              "icon": "trending-down",
+              "at": "reduziu"
+            }
+          ]
+        },
+        {
+          "say": "Para o ano que vem, caiu para 1 vírgula 9, com juros altos e incerteza global.",
+          "key": "juros altos",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "PIB 2027 · FMI",
+              "value": "1,9%",
+              "note": "era 2,2% em julho",
+              "icon": "trending-down",
+              "at": "ano"
+            },
+            {
+              "type": "stamp",
+              "text": "Corte",
+              "on": "last",
+              "at": "juros"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Esporte",
+      "headline": "Vasco encara o Boca na Bombonera",
+      "sources": [
+        "ESPN Brasil",
+        "CNN Brasil",
+        "Metrópoles"
+      ],
+      "lines": [
+        {
+          "say": "O Vasco enfrenta o Boca hoje à noite, em Buenos Aires, no jogo de ida da semifinal da Sul-Americana.",
+          "key": "semifinal",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Sul-Americana · semifinal",
+              "value": "Boca x Vasco",
+              "note": "hoje · 21h30 · Bombonera",
+              "icon": "ball-football",
+              "at": "Vasco"
+            }
+          ]
+        },
+        {
+          "say": "A volta, no dia 20, será no Maracanã, decidiu hoje a Justiça do Rio.",
+          "key": "Maracanã",
+          "show": [
+            {
+              "type": "ticket",
+              "label": "Volta · dia 20",
+              "value": "Maracanã",
+              "note": "decisão da Justiça do Rio, hoje",
+              "icon": "gavel",
+              "at": "Maracanã"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "curio",
+      "label": "Neste dia",
+      "date": "13 · out",
+      "year": 1982,
+      "text": "Itaipu começa a encher e cobre as Sete Quedas",
+      "photo": {
+        "commons": "203 - O salto nº 14 de Guaíra.jpg",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "source": "Wikipédia",
+      "lines": [
+        {
+          "say": "Neste dia, em 1982, começava a se formar o lago de Itaipu, que cobriu as Sete Quedas.",
+          "key": "Sete Quedas",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "44 anos",
+              "at": "Sete"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Inflação prevista para 2026",
+      "value": "5,22%",
+      "series": [
+        {
+          "d": "28/09",
+          "v": 4.99
+        },
+        {
+          "d": "05/10",
+          "v": 5.01
+        },
+        {
+          "d": "13/10",
+          "v": 5.22
+        }
+      ],
+      "note": "Boletim Focus · Banco Central · teto da meta: 4,5%",
+      "lines": [
+        {
+          "say": "O mercado prevê inflação de mais de 5 por cento neste ano, acima do teto da meta.",
+          "key": "5 por cento"
+        }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As notícias do dia, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "sources": [
+        "g1",
+        "CNN Brasil",
+        "Vatican News",
+        "Metrópoles",
+        "A Tarde",
+        "Bahia Notícias",
+        "Agência Brasil",
+        "Folha",
+        "Poder360",
+        "BBC News Brasil",
+        "ESPN Brasil",
+        "Banco Central",
+        "Wikipédia",
+        "Wikimedia Commons"
+      ],
+      "lines": [
+        {
+          "say": "Recorte Atual. Até amanhã.",
+          "key": "Recorte Atual",
+          "show": [
+            {
+              "type": "stamp",
+              "text": "Até amanhã",
+              "at": "Até"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

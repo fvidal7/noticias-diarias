@@ -1,0 +1,26 @@
+{
+ "s02l2": {
+  "say": "Servidores públicos ficam de fora, porque seguem regras próprias.",
+  "take": 1
+ },
+ "s03l0": {
+  "say": "A Polícia Federal prendeu hoje Márcio Canella, o segundo deputado estadual mais votado do Rio.",
+  "take": 2
+ },
+ "s04l0": {
+  "say": "O Palmeiras venceu o Fluminense por 2 a 1, no Maracanã, na ida da semifinal da Libertadores.",
+  "take": 1
+ },
+ "s05l1": {
+  "say": "Segundo Zelenski, os russos continuaram atacando a energia ucraniana durante a pausa.",
+  "take": 2
+ },
+ "s06l0": {
+  "say": "Em 1827, Dom Pedro Primeiro mandou criar escolas de primeiras letras. Daí vem o Dia do Professor.",
+  "take": 1
+ },
+ "s07l0": {
+  "say": "Segundo o Ministério do Trabalho, quase 15 milhões de vínculos ainda estão na escala 6x1.",
+  "take": 1
+ }
+}

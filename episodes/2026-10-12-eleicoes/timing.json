@@ -1,0 +1,979 @@
+{
+ "engine": "chatterbox",
+ "voice": "assets/voices/locutor.wav",
+ "rate": 1,
+ "lines": {
+  "s00l0": {
+   "start": 0.55,
+   "end": 4.1625,
+   "words": [
+    {
+     "text": "Eleições",
+     "start": 0.67,
+     "end": 1.132,
+     "score": 0.92
+    },
+    {
+     "text": "2026.",
+     "start": 1.192,
+     "end": 2.416,
+     "score": 0.93
+    },
+    {
+     "text": "Os",
+     "start": 2.537,
+     "end": 2.617,
+     "score": 1
+    },
+    {
+     "text": "recortes",
+     "start": 2.657,
+     "end": 3.079,
+     "score": 1
+    },
+    {
+     "text": "desta",
+     "start": 3.119,
+     "end": 3.34,
+     "score": 1
+    },
+    {
+     "text": "segunda-feira.",
+     "start": 3.42,
+     "end": 4.042,
+     "score": 0.95
+    }
+   ]
+  },
+  "s01l0": {
+   "start": 4.7825,
+   "end": 8.4302,
+   "words": [
+    {
+     "text": "Faltam",
+     "start": 4.8225,
+     "end": 5.0835,
+     "score": 0.97
+    },
+    {
+     "text": "13",
+     "start": 5.1635,
+     "end": 5.4435,
+     "score": 0.8
+    },
+    {
+     "text": "dias",
+     "start": 5.5045,
+     "end": 5.7445,
+     "score": 1
+    },
+    {
+     "text": "para",
+     "start": 5.7845,
+     "end": 5.9045,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 5.9245,
+     "end": 5.9655,
+     "score": 0.94
+    },
+    {
+     "text": "segundo",
+     "start": 6.0055,
+     "end": 6.2655,
+     "score": 1
+    },
+    {
+     "text": "turno,",
+     "start": 6.3855,
+     "end": 6.6265,
+     "score": 0.9
+    },
+    {
+     "text": "marcado",
+     "start": 6.7265,
+     "end": 7.0275,
+     "score": 1
+    },
+    {
+     "text": "para",
+     "start": 7.0675,
+     "end": 7.1875,
+     "score": 1
+    },
+    {
+     "text": "25",
+     "start": 7.2875,
+     "end": 7.8085,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 7.8495,
+     "end": 7.8895,
+     "score": 1
+    },
+    {
+     "text": "outubro.",
+     "start": 7.9495,
+     "end": 8.3305,
+     "score": 0.98
+    }
+   ]
+  },
+  "s02l0": {
+   "start": 9.0502,
+   "end": 16.667,
+   "take": 1,
+   "words": [
+    {
+     "text": "No",
+     "start": 9.0902,
+     "end": 9.1702,
+     "score": 0
+    },
+    {
+     "text": "TSE,",
+     "start": 9.2702,
+     "end": 9.9522,
+     "score": 0.5
+    },
+    {
+     "text": "o",
+     "start": 10.4132,
+     "end": 10.4332,
+     "score": 1
+    },
+    {
+     "text": "ministro",
+     "start": 10.4732,
+     "end": 10.8742,
+     "score": 0.95
+    },
+    {
+     "text": "André",
+     "start": 10.8942,
+     "end": 11.0742,
+     "score": 0.82
+    },
+    {
+     "text": "Mendonça",
+     "start": 11.1352,
+     "end": 11.5962,
+     "score": 0.98
+    },
+    {
+     "text": "proibiu",
+     "start": 11.6762,
+     "end": 12.0572,
+     "score": 1
+    },
+    {
+     "text": "anúncios",
+     "start": 12.1172,
+     "end": 12.4782,
+     "score": 0.98
+    },
+    {
+     "text": "pagos",
+     "start": 12.5582,
+     "end": 12.8182,
+     "score": 0.99
+    },
+    {
+     "text": "da",
+     "start": 12.8382,
+     "end": 12.9192,
+     "score": 0.9
+    },
+    {
+     "text": "campanha",
+     "start": 12.9792,
+     "end": 13.3392,
+     "score": 1
+    },
+    {
+     "text": "de",
+     "start": 13.3802,
+     "end": 13.4402,
+     "score": 1
+    },
+    {
+     "text": "Lula",
+     "start": 13.5402,
+     "end": 13.7802,
+     "score": 0.92
+    },
+    {
+     "text": "que",
+     "start": 13.8412,
+     "end": 13.9212,
+     "score": 0.98
+    },
+    {
+     "text": "dizem",
+     "start": 13.9812,
+     "end": 14.2212,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 14.2612,
+     "end": 14.3422,
+     "score": 1
+    },
+    {
+     "text": "Flávio",
+     "start": 14.4822,
+     "end": 14.8432,
+     "score": 0.94
+    },
+    {
+     "text": "é",
+     "start": 14.8832,
+     "end": 14.9032,
+     "score": 1
+    },
+    {
+     "text": "contra",
+     "start": 14.9832,
+     "end": 15.2442,
+     "score": 0.95
+    },
+    {
+     "text": "o",
+     "start": 15.2642,
+     "end": 15.2842,
+     "score": 0.57
+    },
+    {
+     "text": "fim",
+     "start": 15.3842,
+     "end": 15.4842,
+     "score": 1
+    },
+    {
+     "text": "da",
+     "start": 15.5242,
+     "end": 15.5842,
+     "score": 1
+    },
+    {
+     "text": "escala",
+     "start": 15.6242,
+     "end": 15.9252,
+     "score": 1
+    },
+    {
+     "text": "6x1.",
+     "start": 16.0652,
+     "end": 16.6072,
+     "score": 0.84
+    }
+   ]
+  },
+  "s02l1": {
+   "start": 16.887,
+   "end": 22.864,
+   "words": [
+    {
+     "text": "Já",
+     "start": 17.108,
+     "end": 17.188,
+     "score": 0.53
+    },
+    {
+     "text": "o",
+     "start": 17.248,
+     "end": 17.268,
+     "score": 0.52
+    },
+    {
+     "text": "corregedor",
+     "start": 17.348,
+     "end": 18.01,
+     "score": 0.9
+    },
+    {
+     "text": "Villas",
+     "start": 18.131,
+     "end": 18.391,
+     "score": 0.98
+    },
+    {
+     "text": "Bôas",
+     "start": 18.492,
+     "end": 18.873,
+     "score": 0.83
+    },
+    {
+     "text": "Cueva",
+     "start": 18.973,
+     "end": 19.334,
+     "score": 0.81
+    },
+    {
+     "text": "derrubou",
+     "start": 19.715,
+     "end": 20.116,
+     "score": 0.94
+    },
+    {
+     "text": "a",
+     "start": 20.136,
+     "end": 20.176,
+     "score": 1
+    },
+    {
+     "text": "suspensão",
+     "start": 20.216,
+     "end": 20.678,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 20.738,
+     "end": 20.778,
+     "score": 1
+    },
+    {
+     "text": "canal",
+     "start": 20.858,
+     "end": 21.139,
+     "score": 1
+    },
+    {
+     "text": "Exército",
+     "start": 21.239,
+     "end": 21.641,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 21.701,
+     "end": 21.741,
+     "score": 0.87
+    },
+    {
+     "text": "Lula,",
+     "start": 21.841,
+     "end": 22.082,
+     "score": 1
+    },
+    {
+     "text": "no",
+     "start": 22.162,
+     "end": 22.222,
+     "score": 1
+    },
+    {
+     "text": "WhatsApp.",
+     "start": 22.282,
+     "end": 22.784,
+     "score": 0.89
+    }
+   ]
+  },
+  "s02l2": {
+   "start": 23.084,
+   "end": 29.9462,
+   "words": [
+    {
+     "text": "Nesta",
+     "start": 23.164,
+     "end": 23.405,
+     "score": 0.99
+    },
+    {
+     "text": "segunda,",
+     "start": 23.505,
+     "end": 23.887,
+     "score": 1
+    },
+    {
+     "text": "a",
+     "start": 24.067,
+     "end": 24.087,
+     "score": 1
+    },
+    {
+     "text": "área",
+     "start": 24.168,
+     "end": 24.328,
+     "score": 0.83
+    },
+    {
+     "text": "técnica",
+     "start": 24.408,
+     "end": 24.749,
+     "score": 1
+    },
+    {
+     "text": "do",
+     "start": 24.79,
+     "end": 24.85,
+     "score": 1
+    },
+    {
+     "text": "tribunal",
+     "start": 24.91,
+     "end": 25.331,
+     "score": 1
+    },
+    {
+     "text": "não",
+     "start": 25.371,
+     "end": 25.472,
+     "score": 1
+    },
+    {
+     "text": "achou",
+     "start": 25.532,
+     "end": 25.733,
+     "score": 1
+    },
+    {
+     "text": "no",
+     "start": 25.773,
+     "end": 25.833,
+     "score": 1
+    },
+    {
+     "text": "canal",
+     "start": 25.873,
+     "end": 26.134,
+     "score": 0.99
+    },
+    {
+     "text": "as",
+     "start": 26.174,
+     "end": 26.254,
+     "score": 0.75
+    },
+    {
+     "text": "notícias",
+     "start": 26.274,
+     "end": 26.656,
+     "score": 0.99
+    },
+    {
+     "text": "falsas",
+     "start": 26.716,
+     "end": 27.037,
+     "score": 1
+    },
+    {
+     "text": "citadas",
+     "start": 27.077,
+     "end": 27.478,
+     "score": 0.97
+    },
+    {
+     "text": "por",
+     "start": 27.518,
+     "end": 27.619,
+     "score": 1
+    },
+    {
+     "text": "Flávio,",
+     "start": 27.699,
+     "end": 28.04,
+     "score": 0.99
+    },
+    {
+     "text": "mas",
+     "start": 28.381,
+     "end": 28.522,
+     "score": 1
+    },
+    {
+     "text": "apontou",
+     "start": 28.562,
+     "end": 28.903,
+     "score": 1
+    },
+    {
+     "text": "riscos",
+     "start": 28.983,
+     "end": 29.304,
+     "score": 1
+    },
+    {
+     "text": "eleitorais.",
+     "start": 29.344,
+     "end": 29.946,
+     "score": 0.83
+    }
+   ]
+  },
+  "s03l0": {
+   "start": 30.5662,
+   "end": 35.9178,
+   "take": 1,
+   "words": [
+    {
+     "text": "Lula",
+     "start": 30.7262,
+     "end": 30.9672,
+     "score": 1
+    },
+    {
+     "text": "participou",
+     "start": 31.0272,
+     "end": 31.5482,
+     "score": 0.96
+    },
+    {
+     "text": "ontem",
+     "start": 31.6682,
+     "end": 31.8892,
+     "score": 1
+    },
+    {
+     "text": "da",
+     "start": 31.9292,
+     "end": 31.9892,
+     "score": 1
+    },
+    {
+     "text": "Marcha",
+     "start": 32.0692,
+     "end": 32.3302,
+     "score": 1
+    },
+    {
+     "text": "pela",
+     "start": 32.3902,
+     "end": 32.5302,
+     "score": 1
+    },
+    {
+     "text": "Democracia,",
+     "start": 32.5902,
+     "end": 33.2722,
+     "score": 1
+    },
+    {
+     "text": "que",
+     "start": 33.5522,
+     "end": 33.6532,
+     "score": 0.85
+    },
+    {
+     "text": "ocupou",
+     "start": 33.6732,
+     "end": 33.9932,
+     "score": 0.99
+    },
+    {
+     "text": "a",
+     "start": 34.0342,
+     "end": 34.0542,
+     "score": 1
+    },
+    {
+     "text": "maior",
+     "start": 34.1142,
+     "end": 34.3542,
+     "score": 1
+    },
+    {
+     "text": "parte",
+     "start": 34.4742,
+     "end": 34.7152,
+     "score": 1
+    },
+    {
+     "text": "da",
+     "start": 34.7952,
+     "end": 34.8352,
+     "score": 1
+    },
+    {
+     "text": "Avenida",
+     "start": 34.8952,
+     "end": 35.2362,
+     "score": 1
+    },
+    {
+     "text": "Paulista.",
+     "start": 35.3362,
+     "end": 35.7972,
+     "score": 1
+    }
+   ]
+  },
+  "s03l1": {
+   "start": 36.1378,
+   "end": 40.5539,
+   "words": [
+    {
+     "text": "O",
+     "start": 36.1978,
+     "end": 36.2178,
+     "score": 1
+    },
+    {
+     "text": "ato",
+     "start": 36.3588,
+     "end": 36.5188,
+     "score": 1
+    },
+    {
+     "text": "foi",
+     "start": 36.5998,
+     "end": 36.7198,
+     "score": 1
+    },
+    {
+     "text": "organizado",
+     "start": 36.7798,
+     "end": 37.3018,
+     "score": 0.96
+    },
+    {
+     "text": "por",
+     "start": 37.3828,
+     "end": 37.4828,
+     "score": 1
+    },
+    {
+     "text": "movimentos",
+     "start": 37.5428,
+     "end": 38.0048,
+     "score": 0.97
+    },
+    {
+     "text": "sociais",
+     "start": 38.0648,
+     "end": 38.5668,
+     "score": 0.95
+    },
+    {
+     "text": "e",
+     "start": 38.6068,
+     "end": 38.6268,
+     "score": 1
+    },
+    {
+     "text": "por",
+     "start": 38.7068,
+     "end": 38.8278,
+     "score": 1
+    },
+    {
+     "text": "fandoms",
+     "start": 38.9478,
+     "end": 39.2488,
+     "score": 0.78
+    },
+    {
+     "text": "de",
+     "start": 39.2898,
+     "end": 39.3498,
+     "score": 1
+    },
+    {
+     "text": "diversos",
+     "start": 39.4098,
+     "end": 39.8718,
+     "score": 1
+    },
+    {
+     "text": "artistas.",
+     "start": 39.9118,
+     "end": 40.5138,
+     "score": 1
+    }
+   ]
+  },
+  "s03l2": {
+   "start": 40.7739,
+   "end": 44.601,
+   "words": [
+    {
+     "text": "O",
+     "start": 40.8339,
+     "end": 40.8539,
+     "score": 1
+    },
+    {
+     "text": "PT",
+     "start": 40.9539,
+     "end": 41.1549,
+     "score": 1
+    },
+    {
+     "text": "organizou",
+     "start": 41.3349,
+     "end": 41.8159,
+     "score": 0.98
+    },
+    {
+     "text": "145",
+     "start": 41.9359,
+     "end": 42.9379,
+     "score": 0.99
+    },
+    {
+     "text": "atos",
+     "start": 43.0179,
+     "end": 43.2389,
+     "score": 0.8
+    },
+    {
+     "text": "por",
+     "start": 43.2989,
+     "end": 43.3989,
+     "score": 1
+    },
+    {
+     "text": "Lula",
+     "start": 43.5189,
+     "end": 43.7399,
+     "score": 1
+    },
+    {
+     "text": "em",
+     "start": 43.7999,
+     "end": 43.8599,
+     "score": 1
+    },
+    {
+     "text": "todo",
+     "start": 43.9199,
+     "end": 44.0799,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 44.0999,
+     "end": 44.1199,
+     "score": 0.82
+    },
+    {
+     "text": "país.",
+     "start": 44.1799,
+     "end": 44.6009,
+     "score": 0.8
+    }
+   ]
+  },
+  "s04l0": {
+   "start": 45.221,
+   "end": 49.577,
+   "take": 2,
+   "words": [
+    {
+     "text": "Flávio",
+     "start": 45.341,
+     "end": 45.622,
+     "score": 0.78
+    },
+    {
+     "text": "Bolsonaro",
+     "start": 45.642,
+     "end": 46.142,
+     "score": 0.88
+    },
+    {
+     "text": "se",
+     "start": 46.202,
+     "end": 46.262,
+     "score": 1
+    },
+    {
+     "text": "reuniu",
+     "start": 46.302,
+     "end": 46.603,
+     "score": 1
+    },
+    {
+     "text": "ontem",
+     "start": 46.723,
+     "end": 46.943,
+     "score": 0.93
+    },
+    {
+     "text": "com",
+     "start": 46.983,
+     "end": 47.084,
+     "score": 0.98
+    },
+    {
+     "text": "prefeitos",
+     "start": 47.124,
+     "end": 47.484,
+     "score": 0.98
+    },
+    {
+     "text": "paulistas,",
+     "start": 47.524,
+     "end": 48.105,
+     "score": 0.98
+    },
+    {
+     "text": "no",
+     "start": 48.385,
+     "end": 48.445,
+     "score": 1
+    },
+    {
+     "text": "centro",
+     "start": 48.525,
+     "end": 48.746,
+     "score": 0.88
+    },
+    {
+     "text": "de",
+     "start": 48.766,
+     "end": 48.806,
+     "score": 1
+    },
+    {
+     "text": "São",
+     "start": 48.866,
+     "end": 48.966,
+     "score": 1
+    },
+    {
+     "text": "Paulo.",
+     "start": 49.046,
+     "end": 49.327,
+     "score": 0.99
+    }
+   ]
+  },
+  "s04l1": {
+   "start": 49.797,
+   "end": 55.378,
+   "take": 2,
+   "words": [
+    {
+     "text": "Tarcísio",
+     "start": 49.917,
+     "end": 50.459,
+     "score": 0.88
+    },
+    {
+     "text": "e",
+     "start": 50.64,
+     "end": 50.66,
+     "score": 1
+    },
+    {
+     "text": "o",
+     "start": 50.72,
+     "end": 50.741,
+     "score": 1
+    },
+    {
+     "text": "prefeito",
+     "start": 50.801,
+     "end": 51.162,
+     "score": 0.99
+    },
+    {
+     "text": "Ricardo",
+     "start": 51.242,
+     "end": 51.704,
+     "score": 1
+    },
+    {
+     "text": "Nunes",
+     "start": 51.845,
+     "end": 52.106,
+     "score": 0.81
+    },
+    {
+     "text": "confirmaram",
+     "start": 52.146,
+     "end": 52.688,
+     "score": 1
+    },
+    {
+     "text": "um",
+     "start": 52.768,
+     "end": 52.808,
+     "score": 0
+    },
+    {
+     "text": "ato",
+     "start": 52.909,
+     "end": 53.089,
+     "score": 1
+    },
+    {
+     "text": "pró-Flávio,",
+     "start": 53.19,
+     "end": 53.772,
+     "score": 0.85
+    },
+    {
+     "text": "também",
+     "start": 54.073,
+     "end": 54.314,
+     "score": 0.95
+    },
+    {
+     "text": "na",
+     "start": 54.334,
+     "end": 54.394,
+     "score": 1
+    },
+    {
+     "text": "Avenida",
+     "start": 54.434,
+     "end": 54.736,
+     "score": 0.99
+    },
+    {
+     "text": "Paulista.",
+     "start": 54.816,
+     "end": 55.278,
+     "score": 1
+    }
+   ]
+  },
+  "s05l0": {
+   "start": 55.998,
+   "end": 58.4143,
+   "words": [
+    {
+     "text": "Recorte",
+     "start": 56.038,
+     "end": 56.421,
+     "score": 1
+    },
+    {
+     "text": "Atual,",
+     "start": 56.481,
+     "end": 56.824,
+     "score": 1
+    },
+    {
+     "text": "eleições.",
+     "start": 56.944,
+     "end": 57.569,
+     "score": 1
+    },
+    {
+     "text": "Até",
+     "start": 57.79,
+     "end": 57.931,
+     "score": 1
+    },
+    {
+     "text": "amanhã.",
+     "start": 57.991,
+     "end": 58.233,
+     "score": 1
+    }
+   ]
+  }
+ },
+ "voiceEnd": 58.4143,
+ "sampleRate": 24000
+}

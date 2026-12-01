@@ -1,0 +1,61 @@
+{
+ "photos": {
+  "luiz-inacio-lula-da-silva": {
+   "file": "img/luiz-inacio-lula-da-silva.jpg",
+   "source": "Foto_oficial_de_Luiz_Inácio_Lula_da_Silva_(ombros)_denoise.jpg",
+   "author": "Ricardo Stuckert/PR",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(ombros)_denoise.jpg"
+  },
+  "flavio-bolsonaro": {
+   "file": "img/flavio-bolsonaro.jpg",
+   "source": "Foto_oficial_do_senador_Flávio_Bolsonaro_(v._AgSen)_(3x4).jpg",
+   "author": "Agência Senado",
+   "license": "Attribution",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_(v._AgSen)_(3x4).jpg"
+  }
+ },
+ "icons": {
+  "chart-bar": [
+   "M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6",
+   "M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10",
+   "M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14",
+   "M4 20h14"
+  ],
+  "chart-line": [
+   "M4 19l16 0",
+   "M4 15l4 -6l4 2l4 -5l4 4"
+  ],
+  "gavel": [
+   "M13 10l7.383 7.418c.823 .82 .823 2.148 0 2.967a2.11 2.11 0 0 1 -2.976 0l-7.407 -7.385",
+   "M6 9l4 4",
+   "M13 10l-4 -4",
+   "M3 21h7",
+   "M6.793 15.793l-3.586 -3.586a1 1 0 0 1 0 -1.414l2.293 -2.293l.5 .5l3 -3l-.5 -.5l2.293 -2.293a1 1 0 0 1 1.414 0l3.586 3.586a1 1 0 0 1 0 1.414l-2.293 2.293l-.5 -.5l-3 3l.5 .5l-2.293 2.293a1 1 0 0 1 -1.414 0"
+  ],
+  "scale": [
+   "M7 20l10 0",
+   "M6 6l6 -1l6 1",
+   "M12 3l0 17",
+   "M9 12l-3 -6l-3 6a3 3 0 0 0 6 0",
+   "M21 12l-3 -6l-3 6a3 3 0 0 0 6 0"
+  ],
+  "users": [
+   "M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0",
+   "M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2",
+   "M16 3.13a4 4 0 0 1 0 7.75",
+   "M21 21v-2a4 4 0 0 0 -3 -3.85"
+  ],
+  "cash": [
+   "M7 15h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v3",
+   "M7 10a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -8",
+   "M12 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"
+  ],
+  "checkbox": [
+   "M9 11l3 3l8 -8",
+   "M20 12v6a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h9"
+  ]
+ }
+}

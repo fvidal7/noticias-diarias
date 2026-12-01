@@ -1,0 +1,97 @@
+{
+ "photos": {
+  "papa-leao-xiv": {
+   "file": "img/papa-leao-xiv.jpg",
+   "source": "13.10.2025_–_audiência_com_sua_santidade_o_papa_leão_xiv_-_54850583467_(Leão_XIV).jpg",
+   "author": "Lula Oficial",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:13.10.2025_%E2%80%93_audi%C3%AAncia_com_sua_santidade_o_papa_le%C3%A3o_xiv_-_54850583467_(Le%C3%A3o_XIV).jpg"
+  },
+  "cirio-de-nazare": {
+   "file": "img/cirio-de-nazare.jpg",
+   "source": "Começando_a_subida_da_Presidente_Vargas_(4024003722).jpg",
+   "author": "Emerson Pardo",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Come%C3%A7ando_a_subida_da_Presidente_Vargas_(4024003722).jpg"
+  },
+  "max-verstappen": {
+   "file": "img/max-verstappen.jpg",
+   "source": "2024-08-25_Motorsport,_Formel_1,_Großer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg",
+   "author": "Steffen Prößdorf",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg"
+  },
+  "gabriel-bortoleto": {
+   "file": "img/gabriel-bortoleto.jpg",
+   "source": "Gabriel_Bortoleto_(cropped).jpg",
+   "author": "GingerTom14",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Bortoleto_(cropped).jpg"
+  },
+  "lua": {
+   "file": "img/lua.jpg",
+   "source": "FullMoon2010.jpg",
+   "author": "Gregory H. Revera",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+  },
+  "raoni-metuktire": {
+   "file": "img/raoni-metuktire.jpg",
+   "source": "Cacique_Raoni_(2013).jpg",
+   "author": "Valter Campanato/ABr",
+   "license": "CC BY 3.0 br",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Cacique_Raoni_(2013).jpg"
+  }
+ },
+ "icons": {
+  "building-hospital": [
+   "M3 21l18 0",
+   "M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16",
+   "M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4",
+   "M10 9l4 0",
+   "M12 7l0 4"
+  ],
+  "users-group": [
+   "M10 13a2 2 0 1 0 4 0a2 2 0 0 0 -4 0",
+   "M8 21v-1a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v1",
+   "M15 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0",
+   "M17 10h2a2 2 0 0 1 2 2v1",
+   "M5 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0",
+   "M3 13v-1a2 2 0 0 1 2 -2h2"
+  ],
+  "trophy": [
+   "M8 21l8 0",
+   "M12 17l0 4",
+   "M7 4l10 0",
+   "M17 4v8a5 5 0 0 1 -10 0v-8",
+   "M3 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0",
+   "M17 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+  ],
+  "rocket": [
+   "M4 13a8 8 0 0 1 7 7a6 6 0 0 0 3 -5a9 9 0 0 0 6 -8a3 3 0 0 0 -3 -3a9 9 0 0 0 -8 6a6 6 0 0 0 -5 3",
+   "M7 14a6 6 0 0 0 -3 6a6 6 0 0 0 6 -3",
+   "M14 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+  ],
+  "movie": [
+   "M4 6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12",
+   "M8 4l0 16",
+   "M16 4l0 16",
+   "M4 8l4 0",
+   "M4 16l4 0",
+   "M4 12l16 0",
+   "M16 8l4 0",
+   "M16 16l4 0"
+  ],
+  "atom": [
+   "M12 12v.01",
+   "M19.071 4.929c-1.562 -1.562 -6 .337 -9.9 4.243c-3.905 3.905 -5.804 8.337 -4.242 9.9c1.562 1.561 6 -.338 9.9 -4.244c3.905 -3.905 5.804 -8.337 4.242 -9.9",
+   "M4.929 4.929c-1.562 1.562 .337 6 4.243 9.9c3.905 3.905 8.337 5.804 9.9 4.242c1.561 -1.562 -.338 -6 -4.244 -9.9c-3.905 -3.905 -8.337 -5.804 -9.9 -4.242"
+  ]
+ }
+}

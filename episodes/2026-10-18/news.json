@@ -1,0 +1,2082 @@
+{
+ "date": "2026-10-18",
+ "collectedAt": "2026-10-18T17:02:53.669Z",
+ "windowHours": 24,
+ "status": {
+  "g1": "ok, 100 itens, 85 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "gnews_br": "ok, 34 itens, 21 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "poder360": "ok, 10 itens, 10 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "folha": "ok, 100 itens, 99 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "agenciabrasil": "ok, 10 itens, 10 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "uol": "ok, 15 itens, 13 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "gnews_world": "ok, 70 itens, 45 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "bbcbrasil": "ok, 27 itens, 10 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "fx": "ok",
+  "cnnbrasil": "ok, 60 itens, 58 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "estadao": "ok, 20 itens, 3 nas últimas 24 h (fora loteria, horóscopo etc.)",
+  "trends_br": "ok",
+  "wikipedia": "ok",
+  "selic": "FALHOU: The operation was aborted due to timeout",
+  "clima": "ok"
+ },
+ "stories": [
+  {
+   "score": 8.19,
+   "headline": "Incêndio em base militar no Canadá deixa ao menos 7 mortos, diz TV local",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 0.7,
+   "trend": null,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ],
+   "review": true,
+   "summary": "Incêndio em base militar no Canadá deixa mortos e feridos Pelo menos sete pessoas morreram em um incêndio de grandes proporções neste fim de semana em uma base militar na província de Alberta, no Canadá. A informação foi divulgada neste domingo pela emissor a pública canadense CBC News. Autoridades locais confirmaram que há mortos e feridos na Base das Forças Canadenses de Wainwright, mas ainda não divulgaram um balanço oficial de vítimas. O número de sete mortos foi obtido pela emissora a partir de fontes que não quiseram se identificar. A instalação militar, uma das maiores do país, fica a c",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Incêndio em base militar no Canadá deixa mortos e feridos; hospitais ficam sobrecarregados",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc3Vtcmc3dERURGlZUTZZcDBsVEhDOUx5azZ0eHBJQ0NQZWEwLUV5UFVUNkhORXNjQjg3WERTWk5rVkZTZEdvUFZmSWhUTW1ocWN6eU5relN4OVY2M3BCMC13ZlJ1b1hUdXNqU1RCUEw2SE12QVVQektIdzFWSjc5YzlhdWNqUGRfVWNJdFFNckg2RmtZWWJMcVpkajJUT0lOaFJDZGl5eHU4d0hMOXfSAbwBQVVfeXFMTkxFVllnTG1VZHp4VjJJc2dzRzd1aVFaNzUxeHJRM0RwTXd1b3IwcmhqTURaSnlWOFo4c1lTWS04WmRxTFVWTVNlcG5FcmNpV2wxVWFYVzVHUkNZLVhBTTg5cUZwRE9xdHBrYlRRY3ZpX05YaVRVQnd0c3lvMnY5VG1sX1BtZGpiNGROV2wxOGR0bEpxU1pxWFZfYXZnaUpHS1g2MURoM3VyeTFPSDJkR3l2eFF2TTRQWC1ZUkU?oc=5",
+     "time": "2026-10-18T02:49:46.000Z"
+    },
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Incêndio em base militar no Canadá deixa mortos e feridos; hospitais ficam sobrecarregados",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc3Vtcmc3dERURGlZUTZZcDBsVEhDOUx5azZ0eHBJQ0NQZWEwLUV5UFVUNkhORXNjQjg3WERTWk5rVkZTZEdvUFZmSWhUTW1ocWN6eU5relN4OVY2M3BCMC13ZlJ1b1hUdXNqU1RCUEw2SE12QVVQektIdzFWSjc5YzlhdWNqUGRfVWNJdFFNckg2RmtZWWJMcVpkajJUT0lOaFJDZGl5eHU4d0hMOXfSAbwBQVVfeXFMTkxFVllnTG1VZHp4VjJJc2dzRzd1aVFaNzUxeHJRM0RwTXd1b3IwcmhqTURaSnlWOFo4c1lTWS04WmRxTFVWTVNlcG5FcmNpV2wxVWFYVzVHUkNZLVhBTTg5cUZwRE9xdHBrYlRRY3ZpX05YaVRVQnd0c3lvMnY5VG1sX1BtZGpiNGROV2wxOGR0bEpxU1pxWFZfYXZnaUpHS1g2MURoM3VyeTFPSDJkR3l2eFF2TTRQWC1ZUkU?oc=5",
+     "time": "2026-10-18T02:49:46.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Incêndio em base militar no Canadá deixa ao menos 7 mortos, diz TV local",
+     "link": "https://g1.globo.com/mundo/noticia/2026/10/18/incendio-em-base-militar-no-canada-deixa-diz-tv.ghtml",
+     "time": "2026-10-18T16:19:45.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Incêndio de grandes proporções em base militar no Canadá deixa mortos e feridos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/incendio-de-grandes-proporcoes-em-base-militar-no-canada-deixa-mortos-e-feridos.shtml",
+     "time": "2026-10-18T05:16:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Incêndio em base militar do Canadá deixa vários mortos e feridos",
+     "link": "https://www.cnnbrasil.com.br/internacional/incendio-em-base-militar-do-canada-deixa-varios-mortos-e-feridos/",
+     "time": "2026-10-18T14:31:15.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Avalanche no Chile deixa quatro mortos e quatro feridos",
+     "link": "https://www.cnnbrasil.com.br/internacional/avalanche-no-chile-deixa-mortos-e-feridos/",
+     "time": "2026-10-18T14:02:05.000Z"
+    }
+   ]
+  },
+  {
+   "score": 8.14,
+   "headline": "Debate na Band no segundo turno: o que esperar do primeiro confronto entre Lula e Flávio Bolsonaro",
+   "region": "br",
+   "outlets": 8,
+   "ageHours": 1,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "O presidente Luiz Inácio Lula da Silva ( PT ) ultrapassou Flávio Bolsonaro ( PL -RJ) em popularidade digital após o primeiro turno das eleições , apesar da vantagem do senador nas urnas. Os dados são do IPD (Índice de Popularidade Digital) , desenvolvido pela empresa de pesquisa e consultoria Quaest, e foram obtidos com exclusividade pela Folha . Leia mais (10/17/2026 - 23h00)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CartaCapital",
+     "feed": "gnews_br",
+     "title": "Pesquisa Vox Brasil aponta Lula à frente de Flávio Bolsonaro no 2º turno",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFV1RmlYUktDbUpiY2NUQU8xYmJGNEJrUGttOGVMRDFUcTlhTUJGX1VYRF83WFVNRklfSVFMOU9YM0Z0Slk3MzRmbTQ4STZuMkVvNE9QQVFLa0ZvUF94XzQwMnUxMmVqNmpvd0hzWnlPNVgyQjBLREJzZ2dNUHZyZjA5SzRPN3RpcnpUaHhSamNfN1hObWEtMm5xazBsYUR3dGRQMDkzWDQ?oc=5",
+     "time": "2026-10-18T13:00:00.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Debate na Band no segundo turno: o que esperar do primeiro confronto entre Lula e Flávio Bolsonaro",
+     "link": "https://www.bbc.com/portuguese/articles/cwkg57dyvrn3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-18T15:43:01.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Flávio Bolsonaro calibra tom para atacar Lula em debate, e presidente quer explicação sobre tesouraço",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/flavio-bolsonaro-calibra-tom-para-atacar-lula-em-debate-e-presidente-quer-explicacao-sobre-tesouraco.shtml",
+     "time": "2026-10-18T02:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Lula ultrapassa Flávio Bolsonaro em índice de popularidade digital após fôlego no 2º turno",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/lula-ultrapassa-flavio-bolsonaro-em-indice-de-popularidade-digital-apos-folego-no-2o-turno.shtml",
+     "time": "2026-10-18T02:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Lula e Flávio Bolsonaro tentam mobilizar eleitores em estados sem 2º turno para governador",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/lula-e-flavio-bolsonaro-tentam-mobilizar-eleitores-em-estados-sem-2o-turno-para-governador.shtml",
+     "time": "2026-10-17T22:01:00.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Flávio diz que vai 'esfregar' crimes de Lula em debate e que Brasil está sem presidente",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/10/18/flavio-diz-que-vai-esfregar-crimes-de-lula-em-debate-e-que-brasil-esta-sem-presidente.htm",
+     "time": null
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Análise: Lula e Flávio vão a debate na TV de olho em redes sociais",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/analise-lula-e-flavio-vao-a-debate-na-tv-de-olho-em-redes-sociais/",
+     "time": "2026-10-18T16:01:26.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Lula ultrapassa Flávio em popularidade digital após 1º turno",
+     "link": "https://www.poder360.com.br/poder-eleicoes-2026/lula-ultrapassa-flavio-em-popularidade-digital-apos-1o-turno/",
+     "time": "2026-10-18T14:21:47.000Z"
+    }
+   ]
+  },
+  {
+   "score": 7.13,
+   "headline": "Ato a favor de Flávio Bolsonaro reúne apoiadores em Goiânia",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 0.3,
+   "trend": null,
+   "flags": [
+    "eleicao",
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Ato a favor de Flávio Bolsonaro reúne apoiadores em Goiânia Um ato em apoio a Flávio Bolsonaro (PL), candidato à presidência, reuniu manifestantes na Avenida Ricardo Paranhos, em Goiânia, neste domingo (18). A mobilização durou em torno de 1h30. O ato começou por volta das 9h30 e contou com uma caminhada ao longo da avenida, terminando por volta das 11h. Apoiadores também participaram do movimento em carros. O g1 questionou a Polícia Militar e a organização do ato sobre a quantidade de manifestantes, mas não obteve retorno até a última atualização desta reportagem. Manifestantes com bandeiras ",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_br",
+     "title": "'Sem bandeiras de outros países': organização de ato de Flávio na Paulista pede que apoiadores escondam bandeiras de EUA e Israel",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNYmx0NF85UW1VR1dfaHVZckJ1UGs2NHNPOUJBNnF2T015YVV2d2VxVjQ3WFN6Rlo5MjhvY3BLUTRXV21Xa1R6RkwxcEM0TkNQMG0zbnYtSWZ0aHFaajNJUHZJc1FUd1hlZFpGNEdPUUJOQ0JKN0FTd0gwNmQ5bTNUa0RxZXBMLUQxSEgtOWVZYzhvWHNXLUNhV3FHWUJhVnBHZjBJR2QzTC11V3F2OEJSaTFZaWhSXzNQZ0ROUksyZHZfeEVZZ0lkaVppZDhOZzFiNC0welk0SkZqbEpjcm9pTlhUeml3ejBuVjhZRjExS0dmNmJXYU9KdWpBUFYwTExRWnVlVktTUE9hZVRvV2N4YS1xNNIBogJBVV95cUxNdjZaNEFXemNkNnZQaV9hMGJOQ01nZ3JMWk94VDJrT0c1eUFiMVA3YU5xdmFVMDRFZU03MVRsOE5mVzF6ZEgwbHFGSFd3V195eG5IcE8yQjhHSjR0ZGVhd0hfaDRmRmo5QTZzd1hWbU5ZSmp3dFctbmlvaTJ3VGJ3M0ZfemxaaHk1bWxaZy1Cb3k0dkdJbERHQ3I5eEl4cm1OY1BQdFdCWlBDUWFLUGFCYnlVNDQ0VzF6ZF9BOFE4MFVYU3hzZXBtNW1IV2xoRHNDN0otdUJPS1JoNG82R3hMTUJRcEFOeFhpTEhJU2Q4cW12WldZdVY0bUYxODk0a2ZTbndJV1pjdFJxZnRaM05uck8zNTFJRVpPV2duQzFtTWI2QQ?oc=5",
+     "time": "2026-10-18T14:40:23.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Ato a favor de Flávio Bolsonaro reúne apoiadores em Goiânia",
+     "link": "https://g1.globo.com/go/goias/noticia/2026/10/18/ato-a-favor-de-flavio-bolsonaro-reune-apoiadores-em-goiania.ghtml",
+     "time": "2026-10-18T14:05:24.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Ato de Flávio ocupa 6 quarteirões da Paulista, 1 a menos que Lula",
+     "link": "https://www.poder360.com.br/poder-eleicoes-2026/ato-de-flavio-ocupa-6-quarteiroes-da-paulista-1-a-menos-que-lula/",
+     "time": "2026-10-18T16:42:31.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Em ato na Paulista, Flávio afirma Jair Bolsonaro colocará a faixa presidencial \"no filho dele\"",
+     "link": "https://www.redetv.uol.com.br/jornalismo/politica/em-ato-na-paulista-flavio-afirma-jair-bolsonaro-colocara-a-faixa-presidenci",
+     "time": null
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Veja imagens do ato de Flávio Bolsonaro na av. Paulista",
+     "link": "https://www.poder360.com.br/poder-eleicoes-2026/veja-imagens-do-ato-de-flavio-bolsonaro-na-av-paulista/",
+     "time": "2026-10-18T15:13:01.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Em ato na Paulista, Flávio diz que vai 'esfregar crimes de Lula' em debate",
+     "link": "https://noticias.uol.com.br/eleicoes/2026/10/18/ato-flavio-paulista.htm",
+     "time": null
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Flávio participa de ato com apoiadores na avenida Paulista",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/flavio-participa-de-ato-com-apoiadores-na-avenida-paulista/",
+     "time": "2026-10-18T15:50:46.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.89,
+   "headline": "Chefe do Exército britânico diz que população deve ser preparada para tempos de guerra",
+   "region": "br",
+   "outlets": 3,
+   "ageHours": 2,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "O chefe do Exército britânico, general Sir Roly Walker, afirmou que a população do Reino Unido precisará estar preparada para fazer sacrifícios para reforçar a defesa do país diante do que classificou como um momento de \"extremo perigo\" no cenário internacional. Leia mais (10/18/2026 - 11h48)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Estadão",
+     "feed": "gnews_world",
+     "title": "Chefe do Exército britânico diz que governo deve preparar população para tempos de guerra",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVnRBbzZRVzVyZ0UxZmcwSTdxZktYZ2M5eHdyOWhDQlhmUFVkSUJUSW0zYlhJSE14eXRhdlhfYnNTRnVseHdYTGdTazA2MjVuNTJPQnBrVldLdDg3a2VwWmN3YkhtbGxzbWRYSmpxRGZ3SE9SUW05NjZMN2FHUUQ2QjZMbTNjMVJTOFh2RXNzeW0zWmhzMnc0dk1PMWRub2ZWOHQzOWFOcUZsZFB4cnJRUkNQTXNUcmtTeFByWEZua3hCWTQ2d2E4azNIeEJBaWN20gHWAUFVX3lxTE1ZbUFLSGhtaWtvZjV4eUI1ekFTRmpoblhNdUhXVHVxeVM2Nk9LaU4xOW0wRkNWNlZLb19DemNOcGdTODJGNkhReElMaHJablh5MnZ6a1JGcmdYdTJWTEFqcVVjanhxa3p0NDVjVVB1ZWMtZVVMdmtLVzkwaVY3U1pBUlhyZ3I2RU9rUVdFakJlUHFSMnVSZ0FGWHBMaHdZTFVwM0VyZXZYNW1Cel9NUmFWNUlVNlhfZ21HUU9WVzUxbV92R09wUkFJV1FsWHJZYnoydVRyR2c?oc=5",
+     "time": "2026-10-18T12:48:00.000Z"
+    },
+    {
+     "outlet": "Estadão",
+     "feed": "gnews_br",
+     "title": "Chefe do Exército britânico diz que governo deve preparar população para tempos de guerra",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVnRBbzZRVzVyZ0UxZmcwSTdxZktYZ2M5eHdyOWhDQlhmUFVkSUJUSW0zYlhJSE14eXRhdlhfYnNTRnVseHdYTGdTazA2MjVuNTJPQnBrVldLdDg3a2VwWmN3YkhtbGxzbWRYSmpxRGZ3SE9SUW05NjZMN2FHUUQ2QjZMbTNjMVJTOFh2RXNzeW0zWmhzMnc0dk1PMWRub2ZWOHQzOWFOcUZsZFB4cnJRUkNQTXNUcmtTeFByWEZua3hCWTQ2d2E4azNIeEJBaWN20gHWAUFVX3lxTE1ZbUFLSGhtaWtvZjV4eUI1ekFTRmpoblhNdUhXVHVxeVM2Nk9LaU4xOW0wRkNWNlZLb19DemNOcGdTODJGNkhReElMaHJablh5MnZ6a1JGcmdYdTJWTEFqcVVjanhxa3p0NDVjVVB1ZWMtZVVMdmtLVzkwaVY3U1pBUlhyZ3I2RU9rUVdFakJlUHFSMnVSZ0FGWHBMaHdZTFVwM0VyZXZYNW1Cel9NUmFWNUlVNlhfZ21HUU9WVzUxbV92R09wUkFJV1FsWHJZYnoydVRyR2c?oc=5",
+     "time": "2026-10-18T12:48:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Chefe do Exército britânico diz que população deve ser preparada para tempos de guerra",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/chefe-do-exercito-britanico-diz-que-populacao-deve-ser-preparada-para-tempos-de-guerra.shtml",
+     "time": "2026-10-18T14:48:00.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Britânicos devem se preparar para sacrifícios por guerra, diz general",
+     "link": "https://www.poder360.com.br/poder-internacional/britanicos-devem-se-preparar-para-sacrificios-por-guerra-diz-general/",
+     "time": "2026-10-18T15:05:12.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.77,
+   "headline": "Missão japonesa pretende coletar amostras de lua marciana",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 0.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Uma missão espacial japonesa está prestes a ser lançada rumo a Marte . Mas ela não pousará no próprio planeta. Em vez disso, a missão Exploração das Luas de Marte (MMX, na sigla em inglês) se concentrará em Phobos, a maior das duas pequenas luas marcianas. Leia mais (10/18/2026 - 12h00)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_br",
+     "title": "Japão lança missão inédita para trazer amostras de lua de Marte",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYkxTT1ZFWFFGdGdFXzYzVEJQdXQwQ29ZQ29NR1kwa2RpVVdFalNpMzNjUVF5RFFYUl81TVhiYlpQRTlwSlNGRHIybTR1ajlRVkdJVmxTNGk0SDBpRTFUeUlvMTVGdnRMenhnd2NRNGlOWDZxUVZQbnF5UTRFeXhUNHJOMU1nN2Z5VDIzMEZWSEt1OXh0NXZJd2gxMGxyamJFU1VBeUpTSGpkVzhDaTc2elRIS1NNcUxNZm40TFFUMmxjRUpNeXJMNVBqX2MtUGgxenMw?oc=5",
+     "time": "2026-10-18T09:54:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Missão japonesa pretende coletar amostras de lua marciana",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/10/missao-japonesa-pretende-coletar-amostras-de-lua-marciana.shtml",
+     "time": "2026-10-18T15:00:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Japão lançará missão espacial inédita rumo à lua de Marte para coletar amostras e trazê-las à Terra",
+     "link": "https://www.cnnbrasil.com.br/ciencia/japao-lancara-missao-espacial-inedita-rumo-a-lua-de-marte-para-coletar-amostras-e-traze-las-a-terra/",
+     "time": "2026-10-18T16:51:20.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.7,
+   "headline": "Lua Blanco, ex-Rebelde Brasil, morre aos 39 anos em SP",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 0.3,
+   "trend": null,
+   "flags": [
+    "violencia",
+    "saude"
+   ],
+   "review": true,
+   "summary": "A atriz Lua Blanco Reprodução A atriz e cantora Lua Blanco, ex-Rebelde Brasil, morreu aos 39 anos em São Paulo. Ela lutava contra um câncer. A informação foi confirmada pela família, nas redes sociais. \"É com muita tristeza que informamos o falecimento da nossa amada irmã Lua Maria Blanco. Ela vinha lutando contra um câncer nos últimos meses de vida, e nesse tempo ela foi completamente rodeada pelo amor da família e dos amigos que estiveram com ela a vida toda\", diz o post. A postagem diz ainda que \"ela se foi em paz, preenchida de amor e com a fé plena de que ia direto pras mãos de Deus. Ela ",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Metrópoles",
+     "feed": "gnews_br",
+     "title": "Morre Lua Blanco, atriz, cantora e ex-Rebelde, aos 39 anos",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQalJwS014UUlNcjFMQUpjbmdjU3dkeVFYbWg3Rm5UTDNna0NSUU9TQkhsZk45ZjhpcnNqNXR5T3FSVFlBakxpbmk1SWtZUHkxZm9tX2pJRWxuSWE0RGJoT25XbkcwSTlxMnAyVkVBWktUMTVjTVBsNDROMDZVWExEbkpFdUw5WGRTUnZWc1hvY3duMnRhRDhDUjFXaFRhSXR3UjBmeVp2cmU?oc=5",
+     "time": "2026-10-18T16:13:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Lua Blanco, ex-Rebelde Brasil, morre aos 39 anos em SP",
+     "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/10/18/lua-blanco-ex-rebelde-brasil-morre-aos-39-anos-em-sp.ghtml",
+     "time": "2026-10-18T16:47:42.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Morre Lua Blanco, estrela de “Rebelde”, aos 39 anos após câncer",
+     "link": "https://www.cnnbrasil.com.br/pop/celebridades/morre-lua-blanco-estrela-de-rebelde-aos-39-anos-apos-cancer/",
+     "time": "2026-10-18T16:36:11.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.27,
+   "headline": "Padre morre após cruz cair sobre sua cabeça durante transmissão ao vivo de uma missa no Equador; VÍDEO",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 5.3,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Padre morre após cruz cair sobre sua cabeça durante transmissão ao vivo de uma missa no Equador; VÍDEO",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaS00NlNDT3VsOVY0TzE0WnpiTmhkX3BEMUpLQ2IyUzZ2bkpmSEpYVTFiSlJBZ3BwLTBmanlMWm5tMC1WeU9JQUlTTzdwY0ppYTNtU0psb2xXQkRvYnYtV08tX29xbHpmV3AxTDdkdm96dHJjN1ZNM3FYZmlFdDBxR2VLQkxEVFp0WVE2c25yQVNYZkdydTlKdHFJX2lTZnVsOWRGand0blYxS2JkVkQyWDlUZnN4SGJOSWJZZjQ5aGpsUW1JNlBaNDFoM3JXZkZiNjNYUVpaTnN1ZVFoUmQ2MWZrVTJuaG5N0gH3AUFVX3lxTE5pSzhtUnhVLXctMk1kMl9QMzA3dGpYYW9ZcjQ4c1hNSFFrM2FEbU44NjlZVjBMRDY2VEdkR19OUjM3a1E1MFpxaTJrdTQxRlBZWkFmWHpCRU82ckdQVTd3Z2RDc1laZVBZVWVJUmNqeWluYUFmWVlQeDBtMnFXUE9Kdy1rWTlyTlhCVDFkeEhQUzZwMzZwejd0bmF1b09wdV9OQTI4UjRDdWx6U04zU2RkOWNOTHloSlV5Wi1SdGpQYU1UMTd1Q0dwREw2RzNTQ0RmYTMySFdaRzBiVlhaSDdzSUd5dnZhRlBRQVFzT045eVQzNllEQWM?oc=5",
+     "time": "2026-10-18T11:47:15.000Z"
+    },
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Padre morre após cruz cair sobre sua cabeça durante transmissão ao vivo de uma missa no Equador; VÍDEO",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaS00NlNDT3VsOVY0TzE0WnpiTmhkX3BEMUpLQ2IyUzZ2bkpmSEpYVTFiSlJBZ3BwLTBmanlMWm5tMC1WeU9JQUlTTzdwY0ppYTNtU0psb2xXQkRvYnYtV08tX29xbHpmV3AxTDdkdm96dHJjN1ZNM3FYZmlFdDBxR2VLQkxEVFp0WVE2c25yQVNYZkdydTlKdHFJX2lTZnVsOWRGand0blYxS2JkVkQyWDlUZnN4SGJOSWJZZjQ5aGpsUW1JNlBaNDFoM3JXZkZiNjNYUVpaTnN1ZVFoUmQ2MWZrVTJuaG5N0gH3AUFVX3lxTE5pSzhtUnhVLXctMk1kMl9QMzA3dGpYYW9ZcjQ4c1hNSFFrM2FEbU44NjlZVjBMRDY2VEdkR19OUjM3a1E1MFpxaTJrdTQxRlBZWkFmWHpCRU82ckdQVTd3Z2RDc1laZVBZVWVJUmNqeWluYUFmWVlQeDBtMnFXUE9Kdy1rWTlyTlhCVDFkeEhQUzZwMzZwejd0bmF1b09wdV9OQTI4UjRDdWx6U04zU2RkOWNOTHloSlV5Wi1SdGpQYU1UMTd1Q0dwREw2RzNTQ0RmYTMySFdaRzBiVlhaSDdzSUd5dnZhRlBRQVFzT045eVQzNllEQWM?oc=5",
+     "time": "2026-10-18T11:47:15.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.24,
+   "headline": "Locais de votação no Piauí têm mudanças para o 2º turno; veja como consultar",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 1.2,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "Cabine de Votação em seção de Teresina, no Piauí (imagem ilustrativa) Aric Lages/g1 Eleitores do Piauí devem conferir o local de votação antes de sair de casa para votar no segundo turno das Eleições 2026, marcado para o dia 25 de outubro. Segundo o Tribunal Regional Eleitoral do Piauí (TRE-PI), dois locais de votação foram alterados desde o primeiro turno, nos municípios de Bom Jesus e Campinas do Piauí. As mudanças foram motivadas pela necessidade de oferecer mais conforto térmico aos eleitores. De acordo com o TRE-PI, os novos endereços ficam próximos aos anteriores, mas contam com mais áre",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "GZH",
+     "feed": "gnews_br",
+     "title": "RS tem 31 locais de votação alterados do primeiro para o segundo turno; confira se a sua seção foi mudada",
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQV1ExN1B0dlczZFNKQ3ZGTVFkemR0bTVVNVc4ZnA4MjlDRWNxdVZSS3huOERuT3lGZkxaSE5tZHhQamZ3Q1cxZWxYR1duMnNWcUZ4SHNDY0xVeEJRZFJQQlNKVnJWQ3ZkTHRjd3pnRS01T2ZFZ0JndUxZOFhvY3hKdTgyUEdfQmlOUE14NDc2VV9TQ3pEaVZsQVl1U05LUFN0bG4xR1c3YmFwUGFpQjVSMEJfbjFtaEV5NktqU1F2UXBVWU9sM0dCR0I5dVJhSUdaVmZ1WG5zYWlSTkxkOTZlTkFUSVBFNDB5OThiOEpSSTdhZ0JDcGJsbHJiX0x5cWVnaERneE5GUVM0ZGdOc2FyX1RFanptcUhzSGZ2ODloOU5SYjJwVzYwZw?oc=5",
+     "time": "2026-10-18T15:48:08.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Locais de votação no Piauí têm mudanças para o 2º turno; veja como consultar",
+     "link": "https://g1.globo.com/pi/piaui/eleicoes/2026/noticia/2026/10/18/locais-votacao-piaui-mudancas.ghtml",
+     "time": "2026-10-18T14:49:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.12,
+   "headline": "Papa Leão 14 reza o Angelus após deixar hospital e agradece orações",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 6.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_world",
+     "title": "Papa Leão 14 reza o Angelus após deixar hospital e agradece orações",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUxzbVVGZ2EyV0RYZVBOWXJnWmVJVWY5T2dCdThIVU5fZ0pqRFV6RFMzR3JHZkk2YkYwQnZzeTQ0THp4VWFIUGMzdW9HSTNpeHdacE9ZUS01bHBFNGZaMHZKU1dVX01NS2Z3MnBtTXpXWGtZQUhVUGZDRXZZdmhYdGNfQko5UV9oRkVPSGc0djZ0UXFpSjNCZG1MTW1HNXJGdzJUS3lMZ1ZERGNLaXRfenljclRGU2dLdWYxSGlRSkhuazg?oc=5",
+     "time": "2026-10-18T10:18:56.000Z"
+    },
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_br",
+     "title": "Papa Leão 14 reza o Angelus após deixar hospital e agradece orações",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUxzbVVGZ2EyV0RYZVBOWXJnWmVJVWY5T2dCdThIVU5fZ0pqRFV6RFMzR3JHZkk2YkYwQnZzeTQ0THp4VWFIUGMzdW9HSTNpeHdacE9ZUS01bHBFNGZaMHZKU1dVX01NS2Z3MnBtTXpXWGtZQUhVUGZDRXZZdmhYdGNfQko5UV9oRkVPSGc0djZ0UXFpSjNCZG1MTW1HNXJGdzJUS3lMZ1ZERGNLaXRfenljclRGU2dLdWYxSGlRSkhuazg?oc=5",
+     "time": "2026-10-18T10:18:56.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.78,
+   "headline": "Manifestantes se reúnem em atos pró-Lula neste domingo (18)",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Aliados do atual presidente se organizam para atos de apoio em cidades de diferentes regiões do país ao longo do dia; em São Paulo, por exemplo, manifestantes se reúnem no Largo da Batata, pela manhã, e, ao final do dia, no Largo da Banana",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_br",
+     "title": "A 7 dias do 2º turno, Flávio e Lula fazem 1º debate direto neste domingo",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbnl2a2RJd21NYnFHc1otdVFDQ29MUzk2am9JWGM0ZWRsbnFMMEtCMmdITkR0dUVqVURzeGo5Z2hiWGwwbGYxWEdxb2g0SHc5bVJjdnhqYkpjRnFicTVrQjJHVkUweFc4NVJjRnlqdTlIRVdqODNDN2puTV93a013SEx5VGwzNGJDamNGSUFyWFZDZWdGZDhuRTNpNHk2YS11QXBXd1pub0R1R3phLWdDa3RvLWVVczluVkYxLQ?oc=5",
+     "time": "2026-10-18T09:04:52.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Manifestantes se reúnem em atos pró-Lula neste domingo (18)",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/manifestantes-se-reunem-em-atos-pro-lula-neste-domingo-18/",
+     "time": "2026-10-18T15:51:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Motorista é preso após atropelar manifestante durante ato pró-Lula em BH",
+     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/motorista-e-preso-apos-atropelar-manifestante-durante-ato-pro-lula-em-bh/",
+     "time": "2026-10-18T13:54:36.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.74,
+   "headline": "Trump deve levar até 60 dias para avaliar sanções contra Rússia, diz Rubio",
+   "region": "world",
+   "outlets": 4,
+   "ageHours": 1.1,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Secretário de Estado americano afirmou que o presidente deve analisar o impacto da suspensão das tarifas contra Moscou; medida gerou críticas do presidente ucraniano, Volodymyr Zelenksy",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "Senadora Republicana diverge de Trump sobre sanções contra a Rússia",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjlTM0JPeDVGS3pPY2lud0N4bVVERWtJbFJqS2R5anRxd1pESTVMRDJsY0ttZFpuS2w2X2hVUjlKalFhRjBCUUVsQ3FtZmM4TDJNbk1CaUkxc1F1RllzUnFlWVZvN1owX2l3YlJ6VTE5S3RqWFdhRTNvd0JTV2xya0l3XzZQc0oxNTNfZHo2ZE4zMEkzRkoxNjg2TTJIaENHZ01NQjc3cmtmUDVWMWIzdA?oc=5",
+     "time": "2026-10-17T22:10:45.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Trump deve levar até 60 dias para avaliar sanções contra Rússia, diz Rubio",
+     "link": "https://www.cnnbrasil.com.br/internacional/trump-deve-levar-ate-60-dias-para-avaliar-sancoes-contra-russia-diz-rubio/",
+     "time": "2026-10-18T15:57:29.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.74,
+   "headline": "Ucrânia desafia Trump e lança um dos seus maiores ataques contra a Rússia",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 3.4,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Ação desafia exigência do presidente americano para interromper investidas contra infraestrutura de energia e deixou feridos em São Petersburgo",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "Ucrânia desafia Trump e lança um dos seus maiores ataques contra a Rússia",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYU82NTZCbWR2R1R3M25acW5wd3ZQRVZpaTQ3Y3pBTzZjbGE0UTVzLTBJUXVibndnWUxpQ21udm5Cb3RxMDk0U1Y0LXQzSVk4b3JodHJjQ2NPc1pLQlZHbTUwdF9zaUhCd3c2RENrdGxHZU1BbWJEM19mUFJ2MzM5RmNuRmp2V3l3ZHBWWEcwNW9DQndrQXlOMHV2SmtielpVbklnWHVHY2tXc0Q1bXNKY041VFFfc2hG?oc=5",
+     "time": "2026-10-18T10:39:06.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Ucrânia desafia Trump e lança um dos seus maiores ataques contra a Rússia",
+     "link": "https://www.cnnbrasil.com.br/internacional/ucrania-desafia-trump-e-lanca-um-dos-seus-maiores-ataques-contra-a-russia/",
+     "time": "2026-10-18T13:39:06.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.69,
+   "headline": "Paolla Oliveira dá selinho em Iza ao ser coroada rainha de bateria da Imperatriz Leopoldinense",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 4.3,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Paolla Oliveira , 44, deu um selinho em Iza , 36, neste sábado (17), ao ser coroada rainha de bateria da Imperatriz Leopoldinense , no Rio de Janeiro . A cantora, que foi quem desfilou à frente dos ritmistas da escola neste ano, foi a responsável por passar a faixa à atriz. Leia mais (10/17/2026 - 21h26)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "Paolla Oliveira é coroada rainha de bateria da Imperatriz Leopoldinense",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX3pZWjgtbXlQX2J2enZUN3RxcFljQkRGYkk2MVlVei1nOWJaRC1YYUFWcTBNRElLYmJxcnNqQ0NvRzY0eFl2Mlg4RzB6eWg1ZkMzTV81V1NOeHJUNXhMdTl2dDNHcktmY3Znc1lhRkdnRHpqQXVxOEdJN3VPbkdnQjN3RDRYYWZzWGhmcEZvWlFwQ1VMZGJLNnpTdUJoNEpjQzhnblhPd1FIVUlDZk1DOXFiQzg?oc=5",
+     "time": "2026-10-18T12:43:37.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Paolla Oliveira dá selinho em Iza ao ser coroada rainha de bateria da Imperatriz Leopoldinense",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/carnaval/2026/10/paolla-oliveira-da-selinho-em-iza-ao-ser-coroada-rainha-de-bateria-da-imperatriz-leopoldinense.shtml",
+     "time": "2026-10-18T00:26:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Paolla Oliveira é coroada rainha de bateria da Imperatriz Leopoldinense",
+     "link": "https://www.cnnbrasil.com.br/pop/carnaval/paolla-oliveira-e-coroada-rainha-de-bateria-da-imperatriz-leopoldinense/",
+     "time": "2026-10-18T12:43:37.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.32,
+   "headline": "Caminhonete capota, mulher morre e outras três pessoas ficam feridas em Fortaleza",
+   "region": "br",
+   "outlets": 3,
+   "ageHours": 1.8,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Caminhonete capota, mulher morre e outras três pessoas ficam feridas em Fortaleza O capotamento de uma caminhonete Toyota Hilux deixou uma mulher morta e três feridos, na Avenida Bernardo Manuel, no bairro Serrinha, em Fortaleza, na madrugada deste domingo (18). A identidade das vítimas não foi divulgada. Segundo o Corpo de Bombeiros Militar do Ceará (CBMCE), a caminhonete saiu da Avenida do Aeroporto pela alça que dá acesso à Avenida Bernardo Manuel quando colidiu com uma placa de sinalização e capotou, por volta de 2h40. Um homem e uma mulher foram arremessados para fora do veículo. As outra",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O POVO",
+     "feed": "gnews_br",
+     "title": "Mulher morre e três ficam feridos após capotamento de Hilux em Fortaleza",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORktCTG82ZUs0dWFncGsxUGhjaW9pSkpVSFlVMDFkZGNwQzhualpmLVd5b2dYcG1mTXNfc0kxRVZqQXd3VGhiczlCaVFqWW95TEVUc08zYXh1WDBtODVkU0JiLTBuQzFSNlBPbVItdktEOFl1X25yVlN6LVg0Njd6Wl9qdXlhT18wZlNZUFJVOERSSWtkYTVxQmVfUktaTWdkYnJieFBwMEQybWtYVkF5czdKelhmdmhKbjl6VHZB?oc=5",
+     "time": "2026-10-18T12:43:29.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Caminhonete capota, mulher morre e outras três pessoas ficam feridas em Fortaleza",
+     "link": "https://g1.globo.com/ce/ceara/noticia/2026/10/18/caminhonete-capota-mulher-morre-e-outras-tres-pessoas-ficam-feridas-em-fortaleza.ghtml",
+     "time": "2026-10-18T15:16:51.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Uma pessoa morre e 15 ficam feridas em ataque com drones ucranianos a São Petersburgo e região de Leningrado",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/10/18/uma-pessoa-morre-e-15-ficam-feridas-em-ataque-comdrones-ucranianos-a-sao-petersburgo-e-regiao-de-leningrado.htm",
+     "time": null
+    }
+   ]
+  },
+  {
+   "score": 4.29,
+   "headline": "Carro invade campo nos EUA e mata duas pessoas, incluindo criança",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 1.1,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Veículo avançou sobre torcedores durante partida infantil no Kansas atingindo adultos e crianças que acompanhavam os jogos; um menino de seis anos morreu",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "R7",
+     "feed": "gnews_world",
+     "title": "Caminhão invade campo com jogo de futebol em curso, mata dois e deixa 11 feridos nos EUA",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcDdSZkozWUktc3R5VmRzaXFPYlpQcmd3alNiOXR2d0NvcHUtMnlwbE4ybEFoSm1saVZ1WFVrRXdSWG9nTlhDYzlXZE9LdFhfUXVPU2FYWkYycFczR0pDYktWNF9MZHFtQmkxNGFvbXQtTTFvcHYzTnBtRy1ic2xyckJNMEFVUDcyQV85eGVhemdkeURaRXp1OGQ4bDVXR0hkUjJVckQ2ZnJKSGZpMHpjdDkyYlZKWlB3NmYxeUlNMkFfYW5LcmQ5emJ6MTZZa1MySG9sUzdR?oc=5",
+     "time": "2026-10-18T10:36:06.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Carro invade campo nos EUA e mata duas pessoas, incluindo criança",
+     "link": "https://www.cnnbrasil.com.br/internacional/carro-invade-campo-nos-eua-e-mata-duas-pessoas-incluindo-crianca/",
+     "time": "2026-10-18T15:54:46.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.15,
+   "headline": "Alemanha vai dar mesada de 10 euros a crianças para aliviar previdência",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Crianças nascidas ou residentes na Alemanha vão ganhar uma mesada do governo. A partir de 2027, quem fizer seis anos receberá 10 euros mensais (R$ 57) até completar 18 anos. Pais, avós ou responsáveis poderão contribuir para aumentar o bolo, assim como o beneficiário quando for adulto. Detalhe, o valor acumulado só poderá ser acessado na aposentadoria . Leia mais (10/18/2026 - 10h00)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "gnews_world",
+     "title": "Alemanha vai dar mesada de 10 euros a crianças para aliviar previdência",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYjNTQ2RpR19kZ1REQWlFYmgzclE2WVBrelFjQnI3VXhGQ1RmSzNIXzZnanpEbTViRUxTZTFSUnFKY0cwWHdtNkZjX01oRWd0Y1NRNmE4bktpN2ZkN0lva0p1TkZfSFY0emNFb08waUdEczNVTU9vQjZhclRPNnhYd3VBdVo1dzZWRXBJV3N6aEM2MXVUZkpYd3UtMDNWSkhBd2gyODY1OHotOGpJZmZwTGlBaWdjRU83ak54dFhOUm8?oc=5",
+     "time": "2026-10-18T13:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Alemanha vai dar mesada de 10 euros a crianças para aliviar previdência",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/alemanha-vai-dar-mesada-de-10-euros-a-criancas-para-aliviar-previdencia.shtml",
+     "time": "2026-10-18T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.05,
+   "headline": "Prédio que sobreviveu a 2 guerras mundiais é destruído em protestos na França",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 4.9,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Prédio que sobreviveu a 2 guerras mundiais é destruído em protestos na França",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMVFIbU4xRjdNWURBLTlnQ1dfdFZBQVh1Yy1fYmhOVktsNkx0bTduVFBySGRTMm40QW1fX0xsd2J5R3I0QnFsWms1VmQ4NXNMYldLdVRxYUZSZFJYWFJETEpfX3FXdEYyZlZySmZWSlk3bHBxR2x5WUZxSXc0Q3NXdmdhYlluVVhmWnpITlJ1RXJNV3hsamZEVTQzb0JXbEw4NVJKeU9ibVBLQVFOdklvSWIzalNsSTBOSzlmVm9PMFdmck1RMko4QtIB1wFBVV95cUxOZWtkTW9reXpnN0F6Z3JTSXlLTTJHMkFsMEJYWUg3LWlUMk9qVExqd2FhMHhJaUtLVzFzMmpxZkJDc2NlNnpWaEZsWkNWYTdjYlpQNHhXNU5Qc1BGTlh2c2t3eEZSa3NnQlNYZGYwdXN3VjBCRFI3YjBUZm5QQk9YRm1YTjlzbXlHbUhncUgycmViXzJHSVpqU0owX21RVjBYU0dWY0RUN2VZZVpodkFKVnZKd2tndHBsYzJZQ3JrUGJrSDRFelRzd0R1cXQ3aHpYRkxSTlM4SQ?oc=5",
+     "time": "2026-10-18T12:09:51.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.84,
+   "headline": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7145 (domingo, 18/10)",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 2.6,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Olhar Digital",
+     "feed": "gnews_br",
+     "title": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7145 (domingo, 18/10)",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZktHUndIUHpEaEszQ3ZncFFidUplOXJGQzF5WHBHcVB3ZENzc1N6R1hzdUo0RXo4Qmh3Qm9SLWlqcFdIc1M3bUQ0Y1lOZVc0eVQ3d0V4dmpVX243Q2VNUk9iMjNIRk5VZjZvTHY5U0hMLW82bW11WFVWb1RPWjY5UTBtSk9GVnhQcU92NngyekdzYk45MUhKTjdIOXphdU5hYklTd2JKWmdDd0FBSWs2ZF8tTU1GZnFpN25KLTVfUzBvUFdIcHVZLXh5Q2tCdHg0T2V5NWpBWEktemFvUnFtRnp3?oc=5",
+     "time": "2026-10-18T14:27:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.76,
+   "headline": "TSE nega pedido do Novo e libera atos ‘Brasil nas Ruas’ com artistas pró-Lula",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 6.1,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Jovem Pan",
+     "feed": "gnews_br",
+     "title": "TSE nega pedido do Novo e libera atos ‘Brasil nas Ruas’ com artistas pró-Lula",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkstaFJmQ0pCSjh4MU1lUll2akJuT3pZbDVEVk9nRU1CTFhEbUpRaE53WlIxNFk1ZzN3UlRFWWZDbjEyb05DRTUzek1CSEc2X2tPbGtSWFVqbWNlNjFDT3BZeEhsV2lsY09FT09paDdWNFpCYXVCTEZ0ZkFXMXZHbFJwSlpob1RheHB1Si1qblZ6VjNVQkJReTJUM0lEMjR3LWZzb2lCMWRvckwxdmc?oc=5",
+     "time": "2026-10-18T10:56:57.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.76,
+   "headline": "Iate com piscina de 50 metros e toboáguas: imagens de satélite revelam o centro de lazer secreto de Kim Jong Un",
+   "region": "world",
+   "outlets": 3,
+   "ageHours": 4.4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "A BBC analisou imagens de satélite de um iate de 80 metros de comprimento, com piscina e toboáguas, que mostra que as férias do líder norte-coreano, Kim Jong Un, seguem padrões inatingíveis para a maioria dos cidadãos norte-coreanos.",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "BBC",
+     "feed": "gnews_world",
+     "title": "Iate com piscina de 50 metros e toboáguas: imagens de satélite revelam o centro de lazer secreto de Kim Jong Un",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EZktmYmlqTWFKN0pjcEJyQkF6R1BjWHk2dk8xaE5iYTFmUVpTckV0a2VrTVJfZDFkSG1mWVc4ODZmYS03YnZIQjQ1OWozUlFRZEpqRHVaa2QwRXQ0eXBVbXp6b9IBaEFVX3lxTE5FYThjemZMQ0hmbmVjUzZ5UHdZUWVTTEh2MDBrTTdOZy1HVllEN2tHMm41RERTUm1SVlRjU0wxQVp2bkZ4RU1NOFFRQlJ5YWVLaFJlOXVxZ3VIaEFiVGQ1bVJ4SXhVdEcz?oc=5",
+     "time": "2026-10-18T12:08:08.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Iate com piscina de 50 metros e toboáguas: imagens de satélite revelam o centro de lazer secreto de Kim Jong Un",
+     "link": "https://www.bbc.com/portuguese/articles/ckgelqn9y7q9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-18T12:41:50.000Z"
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "score": 3.66,
+   "headline": "Após entrevista à CNN, deputados pedem proteção a Roberta Luchsinger",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 3.56,
+   "headline": "Derretimento dos Alpes revela esqui, estatueta e pontas de flecha milenares",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.5,
+   "headline": "O fim da escala 6x1 para 30 profissões: como ficam as jornadas das atividades que mais empregam no país",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.49,
+   "headline": "Irã mantém proposta de reabrir o Estreito de Ormuz e negociar com os EUA",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.46,
+   "headline": "Andreas quebra silêncio sobre expulsão em Athletico x Palmeiras",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.43,
+   "headline": "O que se sabe sobre o envio de tropas dos EUA à América Latina para combater o narcotráfico",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.37,
+   "headline": "Novo ministro da Defesa do Irã ameaça causar 'enormes danos' aos Estados Unidos se voltarem a atacá-los",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.2,
+   "headline": "Documentos revelam série de falhas em montanhas-russas do Six Flags nos EUA",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.18,
+   "headline": "Caminhão desgovernado mata 13 pessoas em festival hindu na Índia",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.99,
+   "headline": "EUA pedem para Israel combater ataques de colonos na Cisjordânia",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.92,
+   "headline": "“O tabu adoece mais que a fase em si”: 10 mulheres abrem o jogo sobre a menopausa",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.84,
+   "headline": "Protestos também ocorrem na Itália com incêndio em frente à catedral de Milão e confrontos com policiais; vídeo",
+   "outlets": 5,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 2.79,
+   "headline": "Trump culpa assessores por estratégia dos republicanos para eleição",
+   "outlets": 5,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 2.76,
+   "headline": "Motorista é preso após atropelar idoso durante ato pró-Lula em Belo Horizonte",
+   "outlets": 3,
+   "flags": []
+  },
+  {
+   "score": 2.75,
+   "headline": "Cuba busca ajuda da ONU contra \"castigo coletivo\" imposto pelos EUA",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.7,
+   "headline": "Avalanche em estação de esqui deixa mortos no Chile",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.7,
+   "headline": "Em entrevista exclusiva, María Corina Machado prepara tentativa de voltar à Venezuela e cobra eleições: 'data da libertação'",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.55,
+   "headline": "Ex-namorada de Musk recebeu oferta de US$ 40 milhões para não falar nada sobre ele, mas decidiu abrir o jogo. Entenda",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.55,
+   "headline": "Brasil não atinge meta de vacinação para a maioria das vacinas da rede pública",
+   "outlets": 5,
+   "flags": [
+    "saude"
+   ]
+  },
+  {
+   "score": 2.47,
+   "headline": "Por que os EUA estão retomando o pelotão de fuzilamento como método de execução",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.42,
+   "headline": "O que as imagens de uma elefanta carregando um filhote morto revelam sobre o luto dos animais",
+   "outlets": 6,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.3,
+   "headline": "Tubarões atacam sobreviventes de barco que virou no México; 11 pessoas estão desaparecidas",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2.29,
+   "headline": "Doações de Elon Musk para beneficiar partido de Trump reacendem debate sobre financiamento de campanha",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.28,
+   "headline": "Polícia solta líder do Partido das Baratas na Índia após detenção por convocar protesto",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.17,
+   "headline": "Milly Lacombe: Vem da Argentina o emocionante e icônico registro da luta de nossas vidas",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.03,
+   "headline": "IA ajuda historiadores a decifrar enigma napoleônico de mais de 200 anos e papiros carbonizados",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2,
+   "headline": "Protestos contra Trump pedem voto antecipado nos EUA antes das eleições de meio de mandato",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 1.99,
+   "headline": "Diamante rosa roubado em 1920 e escondido em maçã é exibido pela 1ª vez após 100 anos",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 1.94,
+   "headline": "Dona de creche é condenada à prisão perpétua após tentar envenenar 200 crianças na China",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 1.84,
+   "headline": "Objecto não identificado entrou no espaço aéreo da Lituânia",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.83,
+   "headline": "Isabela Garcia reflete sobre estar solteira há 16 anos: 'Tô em paz. Gosto de dormir sozinha na minha cama'",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.79,
+   "headline": "Após dois anos parado devido a danos graves, Boeing 737 retorna à ativa",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.79,
+   "headline": "Cratera se abre em rua e faz caminhão de lixo tombar em Osasco",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.79,
+   "headline": "Donald Trump declara apoio a Netanyahu na eleição de Israel",
+   "outlets": 2,
+   "flags": [
+    "eleicao",
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.78,
+   "headline": "Coreia do Norte x Coreia do Sul: países rivais avançam na corrida por mísseis hipersônicos",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.78,
+   "headline": "Partidos de esquerda em Berlim avançam com plano para expropriar 160 mil imóveis",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 1.78,
+   "headline": "Adolescente de 12 anos é encontrado morto no Piauí",
+   "outlets": 2,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.76,
+   "headline": "China propõe controlar exportações de tecnologias para equipamentos solares",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.76,
+   "headline": "São Paulo terá tempo nublado durante ato na Paulista neste domingo (18)",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.73,
+   "headline": "O caso da herdeira alemã acusada de ordenar sequestro dos próprios filhos que levou a escândalo de espionagem",
+   "outlets": 2,
+   "flags": [
+    "violencia"
+   ]
+  }
+ ],
+ "trendsWithoutStory": [
+  {
+   "term": "eagles x panthers",
+   "traffic": 200,
+   "news": [
+    "Quem é o 'brasileiro' que fará estreia em temporada na NFL após lesão de astro",
+    "Quarterback dos Eagles tem coágulo na panturrilha e está fora do jogo contra os Panthers",
+    "Horário e onde assistir ao vivo Philadelphia Eagles x Carolina Panthers, pela NFL"
+   ]
+  },
+  {
+   "term": "kelly piquet",
+   "traffic": 200,
+   "news": [
+    "Kelly Piquet mostra fotos com Max Verstappen durante Prêmio de Singapura de F1",
+    "Com direito a beijão, Kelly Piquet divide momentos românticos com Max Verstappen em Singapura"
+   ]
+  },
+  {
+   "term": "milan fc",
+   "traffic": 200,
+   "news": [
+    "Tuttosport: Why Cisse is not guaranteed to start against Atalanta despite hat-trick",
+    "Christian Pulisic could block Alphadjo Cisse's start against Atalanta — Milan Vs Atalanta selection call has real bite",
+    "Milan, Amorim consider a controversial move: Pulisic out against Atalanta, Rabiot as attacking midfielder"
+   ]
+  },
+  {
+   "term": "adolfo sachsida",
+   "traffic": 100,
+   "news": [
+    "Como pensa Adolfo Sachsida, economista da campanha de Flávio",
+    "Bolsonaro quer Sachsida na Fazenda em eventual governo de Flávio",
+    "Cotado a ministro, Sachsida já entregou pacote de 200 propostas econômicas a Flávio"
+   ]
+  },
+  {
+   "term": "thunderpick world championship",
+   "traffic": 100,
+   "news": [
+    "Aurora beat Falcons to take third place at Thunderpick World Championship 2026",
+    "BetBoom make it two in a row against Falcons eliminating them from Malta",
+    "FURIA advanced to the Grand final of Thunderpick WC 2026"
+   ]
+  },
+  {
+   "term": "málaga real sociedad 18/10/2026",
+   "traffic": 200,
+   "news": [
+    "La Real busca recuperar la sonrisa en Málaga",
+    "Málaga vs Real Sociedad: realidades opuestas, misma necesidad",
+    "Alineación del partido Malaga vs Sociedad | LaLiga · 18 oct. 2026"
+   ]
+  },
+  {
+   "term": "browns x ravens",
+   "traffic": 200,
+   "news": [
+    "Lamar Jackson and Three Other Ravens Ruled Out vs. Browns",
+    "What KC Concepcion Really Thinks About the Hit That Knocked Him Out of Last Week's Game",
+    "Lamar Jackson’s ankle injury, Ravens key focal point for Bengals"
+   ]
+  },
+  {
+   "term": "patriots x jets",
+   "traffic": 200,
+   "news": [
+    "[NFL] O que a história diz sobre o 3-2 do vice-campeão New England",
+    "Horário e onde assistir ao vivo New England Patriots x New York Jets, pela NFL",
+    "Sob o comando de Drake Maye, Patriots atropelam Raiders e vencem segundo jogo consecutivo"
+   ]
+  },
+  {
+   "term": "borussia mönchengladbach",
+   "traffic": 100,
+   "news": [
+    "Borussias Frauen siegen in Frankfurt",
+    "U20: Klare Heimniederlage gegen Gladbach",
+    "Starker Beginn als Schlüssel: Borussia-Frauen verschaffen sich gegen Frankfurt Luft zum Tabellenkeller"
+   ]
+  },
+  {
+   "term": "larissa manoela",
+   "traffic": 100,
+   "news": [
+    "Larissa Manoela encanta ao apostar em look com camisa polo e minissaia xadrez",
+    "Larissa Manoela e André Luiz Frambach vivem casal em espetáculo",
+    "Larissa Manoela celebra novo papel do marido, André Luiz Frambach: 'Um dos maiores'"
+   ]
+  }
+ ],
+ "curiosities": {
+  "onThisDay": [
+   {
+    "year": 1989,
+    "text": "O orbitador  Atlantis lança a Sonda Galileu (representação artística) com o objetivo de chegar a Júpiter.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Orbitador",
+      "extract": "Orbitador é uma nave espacial orbital reutilizável do programa do ônibus espacial da NASA, a agência espacial dos Estados Unidos. Com asas e impulsionada por foguetes, a nave pode transportar tripulantes e carga à órbita terrestre, realizar operações orbitais e reentrar na atmosfera, planando até o pouso.",
+      "url": "https://pt.wikipedia.org/wiki/Orbitador",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/STS-121-DiscoveryEnhanced.jpg/330px-STS-121-DiscoveryEnhanced.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Atlantis (ônibus espacial)",
+      "extract": "O ônibus(pt-BR) ou vaivém(pt-PT?) espacial Atlantis (OV-104), foi o quarto deste tipo a ser construído pela NASA. Recebeu o nome de Atlantis em honra do primeiro navio de pesquisa oceanográfica dos Estados Unidos, com o mesmo nome.",
+      "url": "https://pt.wikipedia.org/wiki/Atlantis_(%C3%B4nibus_espacial)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/STS132_Atlantis_undocking2.jpg/330px-STS132_Atlantis_undocking2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1912,
+    "text": "Os reinos da Bulgária, Grécia e Sérvia formam uma aliança contra a Turquia na Primeira Guerra Balcânica.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bulgária",
+      "extract": "Bulgária, oficialmente República da Bulgária, é um país do sudeste da Europa. Faz fronteira com a Romênia a norte, a Sérvia e a Macedônia do Norte a oeste, a Grécia e a Turquia a sul, e o Mar Negro a leste. A capital e maior cidade é Sófia; outras grandes cidades são Plovdiv, Varna e Burgas. Com um território de 110 994 km², a Bulgária é o 16.º maior país da Europa.",
+      "url": "https://pt.wikipedia.org/wiki/Bulg%C3%A1ria",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/langpt-330px-Flag_of_Bulgaria.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Grécia",
+      "extract": "Grécia ), oficialmente República Helênica (português brasileiro) ou Helénica (português europeu) e historicamente conhecida como Hélade, é um país localizado no sul da Europa. De acordo com dados do censo de 2011, a população grega é de cerca de 11 milhões de pessoas. Atenas é a capital e a maior cidade do país.",
+      "url": "https://pt.wikipedia.org/wiki/Gr%C3%A9cia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/langpt-330px-Flag_of_Greece.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1217,
+    "text": "Conquista definitiva da cidade de Alcácer do Sal, durante a Reconquista, por um exército comandado pelo bispo de Lisboa D. Soeiro Viegas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Cerco de Alcácer do Sal (1217)",
+      "extract": "O Cerco de Alcácer do Sal deu-se no ano de 1217. O castelo de Alcácer do Sal era uma fortalesa muito importante para os Almoadas pois servia para controlar as ofensivas Muçulmanas em direcção a Lisboa assim como impedia o avanço cristão em direcção ao sul. Para Lisboa era um perigo ter os inimigos ali tão perto. D. Afonso II decidiu reconquistar Alcácer do Sal para assim abrir caminho para o Algarve. A iniciativa contou com o apoio dos militares da 5.ª Cruzada, que subiram o rio Sado, enquanto as tropas portuguesas avançaram por terra.",
+      "url": "https://pt.wikipedia.org/wiki/Cerco_de_Alc%C3%A1cer_do_Sal_(1217)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Tomada_de_Alc%C3%A1cer_-_Hist%C3%B3ria_de_Portugal%2C_popular_e_ilustrada.png/330px-Tomada_de_Alc%C3%A1cer_-_Hist%C3%B3ria_de_Portugal%2C_popular_e_ilustrada.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Reconquista",
+      "extract": "A Reconquista é um dos termos pelos quais é conhecido o processo histórico de um período de quase oitocentos anos ao longo do qual os reinos cristãos da Península Ibérica procuraram recuperar progressivamente os territórios ocupados pelos reinos mouros muçulmanos durante o período de Alandalus. Tal processo decorreu entre 718 ou 722 e 1492, com a conquista do Emirado de Granada pelos reinos cristãos. O controlo progressivo da península possibilitou a fundação de novos reinos cristãos, como o Reino de Portugal e o Reino de Castela, precursores de Portugal e de Espanha.[carece de fontes]?",
+      "url": "https://pt.wikipedia.org/wiki/Reconquista",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg/330px-La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "events": [
+   {
+    "year": 1825,
+    "text": "O Reino Unido da Grã-Bretanha e Irlanda reconhece a independência do Brasil.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Reino Unido da Grã-Bretanha e Irlanda",
+      "extract": "O Reino Unido da Grã-Bretanha e Irlanda, ou simplesmente Reino Unido, foi um estado soberano no noroeste da Europa que foi estabelecido pela união em 1801 do Reino da Grã-Bretanha e do Reino da Irlanda. O estabelecimento do Estado Livre Irlandês em 1922 levou o restante a ser renomeado para Reino Unido da Grã-Bretanha e Irlanda do Norte em 1927.",
+      "url": "https://pt.wikipedia.org/wiki/Reino_Unido_da_Gr%C3%A3-Bretanha_e_Irlanda",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/langpt-330px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Independência do Brasil",
+      "extract": "Independência do Brasil foi o processo histórico de separação política entre o Reino do Brasil e o Reino de Portugal e Algarves, ocorrido entre 1821 e 1825, no contexto das transformações políticas do mundo atlântico provocadas pelas revoluções liberais e pelas guerras napoleônicas. O processo envolveu disputas políticas, militares e diplomáticas entre grupos favoráveis à manutenção do vínculo com Portugal e defensores da autonomia brasileira, culminando na formação do Império do Brasil.",
+      "url": "https://pt.wikipedia.org/wiki/Independ%C3%AAncia_do_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_cores_ajustadas.jpg/330px-Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_cores_ajustadas.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1917,
+    "text": "O navio cargueiro Macau foi atacado próximo do litoral da Espanha, evento que causou a entrada do Brasil na Primeira Guerra Mundial.",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Macau (navio)",
+      "extract": "O Macau foi um navio mercante a vapor brasileiro pertencente ao Loide Brasileiro. O navio foi construído em 1912, em Flensburgo, na Alemanha, e empreendeu viagens comerciais entre os anos de 1912 e 1914. Chegou ao Brasil em agosto de 1914, denominado então como Palatia sob bandeira alemã, e foi apreendido pelo governo brasileiro em 1 de junho de 1917, como recompensa devido ao torpedeamento do navio Paraná, ocorrido poucos meses antes.",
+      "url": "https://pt.wikipedia.org/wiki/Macau_(navio)",
+      "thumb": null
+     },
+     {
+      "title": "Espanha",
+      "extract": "Espanha ), oficialmente Reino de Espanha, é um país principalmente localizado na Península Ibérica na Europa. Seu território também inclui dois arquipélagos: as ilhas Canárias, na costa da África, e as ilhas Baleares, no mar Mediterrâneo. Os enclaves africanos de Ceuta e Melilla fazem da Espanha o único país europeu a ter uma fronteira terrestre com um país africano (Marrocos). Várias pequenas ilhas no mar de Alborão também fazem parte do território espanhol. A Espanha continental é limitada a sul e a leste pelo Mediterrâneo, exceto por uma pequena fronteira terrestre com Gibraltar; a norte e a nordeste pela França, por Andorra e pelo Golfo da Biscaia; e a oeste e noroeste por Portugal e pelo Oceano Atlântico. Com uma área de 505 990 km2, a Espanha é o maior país da Europa Meridional, o segundo maior país da Europa Ocidental e da União Europeia (UE) e o quarto maior país de todo o continente europeu. Também é o sexto país mais populoso da Europa e o quarto da UE. A capital e maior cidade é Madri; outras grandes áreas urbanas incluem Barcelona, Valência, Sevilha, Málaga, Bilbau e Granada. O território espanhol inclui ainda as cidades de Ceuta e Melilla, no norte de África, e várias pequenas ilhas no mar de Alborão.",
+      "url": "https://pt.wikipedia.org/wiki/Espanha",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/langpt-330px-Flag_of_Spain.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2019,
+    "text": "Astronautas da NASA, Jessica Meir e Christina Koch, participam da primeira caminhada espacial exclusivamente feminina ao saírem da Estação Espacial Internacional para substituir um controlador de energia.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "NASA",
+      "extract": "Administração Nacional da Aeronáutica e Espaço é uma agência do governo federal dos Estados Unidos responsável pela pesquisa e desenvolvimento de tecnologias e programas de exploração espacial. Sua missão oficial é \"fomentar o futuro na pesquisa, descoberta e exploração espacial\". A NASA foi criada em 29 de julho de 1958, substituindo seu antecessor, do Comitê Consultivo Nacional para a Aeronáutica.",
+      "url": "https://pt.wikipedia.org/wiki/NASA",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/langpt-330px-NASA_seal.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Jessica Meir",
+      "extract": "Jessica Ulrika Meir é uma fisiologista e astronauta norte-americana.",
+      "url": "https://pt.wikipedia.org/wiki/Jessica_Meir",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jessica_Meir_official_portrait_in_an_EMU.jpg/330px-Jessica_Meir_official_portrait_in_an_EMU.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2019,
+    "text": "Protestos na capital do Chile, Santiago, se transformam em batalhas abertas, com ataques relatados em quase todas as 164 estações de metrô da cidade. O presidente Sebastián Piñera anuncia posteriormente um estado de emergência de 15 dias na capital.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Protestos no Chile em 2019–2020",
+      "extract": "Protestos no Chile em 2019 foram uma série de protestos civis em várias cidades do Chile, a favor da extrema esquerda. Os protestos começaram na capital —Santiago — como uma campanha coordenada de estudantes do ensino médio para evitar pagar o metrô de Santiago em resposta a recentes aumentos de preços, levando a confrontos abertos com a polícia nacional (Carabineros). Em 18 de outubro, a situação piorou quando grupos organizados de manifestantes se rebelaram em toda a cidade, confiscando muitos terminais da rede do metrô de Santiago e desativando-os com extensos danos à infraestrutura. A rede Metro foi totalmente desativada.",
+      "url": "https://pt.wikipedia.org/wiki/Protestos_no_Chile_em_2019%E2%80%932020",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Protestas_en_Chile_20191022_07.jpg/330px-Protestas_en_Chile_20191022_07.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Metropolitano de Santiago",
+      "extract": "Metrô de Santiago ou Metropolitano de Santiago é o sistema de transporte metropolitano de Santiago, capital do Chile. Atualmente é composto por sete linhas, 143 estações e uma rede de 149 quilômetros de extensão.",
+      "url": "https://pt.wikipedia.org/wiki/Metropolitano_de_Santiago",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/NS_93%2C_Metro_de_Santiago.jpg/330px-NS_93%2C_Metro_de_Santiago.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2003,
+    "text": "O presidente Gonzalo Sánchez de Lozada é forçado ao exílio pela Guerra do Gás.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Gonzalo Sánchez de Lozada",
+      "extract": "Gonzalo Sánchez de Lozada Bustamante também conhecido como Gonzalo Sánchez de Lozada ou pelo apelido de Goni, é um político e empresário boliviano-estadunidense que ocupou o cargo de presidente da Bolívia por duas vezes: seu primeiro mandato foi de 1993 a 1997 e o segundo de 2002 até sua renúncia em 2003. Membro do Movimento Nacionalista Revolucionário (MNR), anteriormente atuou como ministro do Planejamento e Coordenação no governo de Víctor Paz Estenssoro e o sucedeu como líder do MNR em 1990.",
+      "url": "https://pt.wikipedia.org/wiki/Gonzalo_S%C3%A1nchez_de_Lozada",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Gonzalo_S%C3%A1nchez_de_Lozada.png/330px-Gonzalo_S%C3%A1nchez_de_Lozada.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Guerra do Gás",
+      "extract": "A Guerra do Gás é o nome popular a uma disputa social na Bolívia centrada na exploração das reservas de gás natural situadas no departamento de Tarija, descobertas em meados dos anos 1990 e as segundas maiores da América do Sul.",
+      "url": "https://pt.wikipedia.org/wiki/Guerra_do_G%C3%A1s",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/288._Uyuni_%2822%29.JPG/330px-288._Uyuni_%2822%29.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1992,
+    "text": "O voo 5601 da Merpati Nustantara Airlines cai no Monte Papandayan perto da cidade de Garut, em Java Ocidental, Indonésia, matando 31 pessoas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Merpati Nusantara Airlines",
+      "extract": "A Merpati Nusantara Airlines foi uma companhia aérea da Indonésia fundada em 1962, sendo a principal e importante empresa aérea daquele país até o encerramento das suas atividades em 2014.",
+      "url": "https://pt.wikipedia.org/wiki/Merpati_Nusantara_Airlines",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Merpati_Boeing_737-300_Prasertwit-1.jpg/330px-Merpati_Boeing_737-300_Prasertwit-1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Monte Papandayan",
+      "extract": "Monte Papandayan é um estratovulcão complexo, localizado na Regência Garut, a sudeste da cidade de Bandung, em Java Ocidental, na Indonésia. Está a cerca de quinze quilômetros a sudoeste da cidade de Garut. No topo, existem quatro grandes crateras que contêm campos de fumarolas ativos. Uma erupção em 1772 provocou o colapso do flanco nordeste, produzindo uma avalanche catastrófica de detritos que destruiu 40 aldeias e matou cerca de 3.000 pessoas. A erupção transformou o vulcão em uma forma ampla com dois picos e uma área plana de 1,1 km de largura com a cratera Alun-Alun no meio, fazendo a montanha parecer um vulcão gêmeo; um dos picos é chamado de Papandayan e o outro de Monte Puntang.",
+      "url": "https://pt.wikipedia.org/wiki/Monte_Papandayan",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Indonesia_-_papandayan_4.jpg/330px-Indonesia_-_papandayan_4.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1991,
+    "text": "O Conselho Supremo do Azerbaijão adota uma declaração de independência da União Soviética.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Azerbaijão",
+      "extract": "Azerbaijão, oficialmente República do Azerbaijão, é um país transcontinental na região do Cáucaso, situado no cruzamento entre o Leste Europeu e o Sudoeste Asiático. É delimitado pelo Mar Cáspio ao leste, a Rússia ao norte, a Geórgia a noroeste, Armênia no oeste e o Irã ao sul. O exclave de Naquichevão é delimitado pela Armênia a norte e leste, pelo Irã ao sul e oeste, e possui uma pequena fronteira com a Turquia a noroeste.",
+      "url": "https://pt.wikipedia.org/wiki/Azerbaij%C3%A3o",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Azerbaijan.svg/langpt-330px-Flag_of_Azerbaijan.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1989,
+    "text": "O ônibus espacial Atlantis é lançado na STS-34 com a sonda espacial Galileo com destino a Júpiter.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Atlantis (ônibus espacial)",
+      "extract": "O ônibus(pt-BR) ou vaivém(pt-PT?) espacial Atlantis (OV-104), foi o quarto deste tipo a ser construído pela NASA. Recebeu o nome de Atlantis em honra do primeiro navio de pesquisa oceanográfica dos Estados Unidos, com o mesmo nome.",
+      "url": "https://pt.wikipedia.org/wiki/Atlantis_(%C3%B4nibus_espacial)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/STS132_Atlantis_undocking2.jpg/330px-STS132_Atlantis_undocking2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "STS-34",
+      "extract": "A STS-34 foi uma missão da NASA que utilizou o ônibus espacial Atlantis. Esta foi a trigésima primeira missão a utilizar um ônibus espacial, e o quinto voo do Atlantis. A missão transportou a sonda Galileu, que foi enviada rumo a Júpiter.",
+      "url": "https://pt.wikipedia.org/wiki/STS-34",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Sts-34-patch.png/330px-Sts-34-patch.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1954,
+    "text": "A empresa estadunidense Texas Instruments anuncia o Regency TR-1, o primeiro rádio transistorizado.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Texas Instruments",
+      "extract": "Texas Instruments Incorporated, ou TI, é uma empresa multinacional estadunidense de semicondutores, com sede em Dallas, no Texas. Está entre as dez maiores empresas de semicondutores do mundo em volume de vendas. Concentra suas atividades no desenvolvimento de circuitos analógicos e processadores para sistemas embarcados, que geram mais de 80% de sua receita. Também produz tecnologia de processamento digital de luz, conhecida pela sigla DLP, e produtos de tecnologia educacional, além de calculadoras, microcontroladores e processadores multinúcleo.",
+      "url": "https://pt.wikipedia.org/wiki/Texas_Instruments",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/TI_signboard_Dallas.png/330px-TI_signboard_Dallas.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Regency TR-1",
+      "extract": "Regency TR-1 foi o primeiro rádio transistorizado de bolso da história.",
+      "url": "https://pt.wikipedia.org/wiki/Regency_TR-1",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d3/RegencyTR1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 1945,
+    "text": "O programa nuclear soviético recebe planos de bomba atômica de Nagasaki por espiões atômicos.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Nagasaki",
+      "extract": "Nagasaki ou Nagasáqui, é a capital e maior cidade da Prefeitura de Nagasaki, na Ilha Kyushu, Japão. Nagasaki foi um centro de influência colonial portuguesa entre os séculos XVI e XIX, e igrejas e locais cristãos em Nagasaki foram propostos para inscrição na Lista de Patrimônios Mundiais da UNESCO. Durante várias décadas foi considerada a capital do catolicismo nesse país. Parte de Nagasaki foi base da Marinha Imperial Japonesa durante a Primeira Guerra Sino-Japonesa e a Guerra Russo-japonesa.",
+      "url": "https://pt.wikipedia.org/wiki/Nagasaki",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/View_of_Nagasaki_from_Mt._Nabekammuri_Observatory%2C_20240814_1642_3517.jpg/330px-View_of_Nagasaki_from_Mt._Nabekammuri_Observatory%2C_20240814_1642_3517.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Espiões atômicos",
+      "extract": "Os Espiões atômicos foram pessoas dos Estados Unidos, Grã-Bretanha e Canadá, conhecidas por terem dado ilegalmente informações sobre a produção de armas nucleares e design delas para a União Soviética durante a Segunda Guerra Mundial e Guerra Fria. O conteúdo exato da informação e a lista completa de espiões continua sendo uma questão de debate acadêmico, e em alguns casos é sabido que vários testemunhos ou confissões foram falsificados. A atividade desses espiões constitui o melhor caso documentado e conhecido de espionagem nuclear na história do armamento atômico.",
+      "url": "https://pt.wikipedia.org/wiki/Espi%C3%B5es_at%C3%B4micos",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Klaus_Fuchs_ID_badge.png/330px-Klaus_Fuchs_ID_badge.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1945,
+    "text": "Um grupo das Forças Armadas venezuelanas, liderado por Mario Vargas, Marcos Pérez Jiménez e Carlos Delgado Chalbaud, dá um golpe de Estado contra o presidente Isaías Medina Angarita, que é derrubado no final do dia.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Força Armada Nacional Bolivariana da Venezuela",
+      "extract": "A Força Armada Nacional da República Bolivariana da Venezuela é a força militar da Venezuela. A FANB é controlada pelo Presidente na capacidade de Comandante-em-Chefe, pelo Ministro da Defesa e pelo Comando Estratégico Operacional (CEOFANB). A sua missão oficial é constituir um corpo \"essencialmente patriótico popular e anti-imperialista\" para defender a independência e soberania nacionais sob a doutrina militar bolivariana.",
+      "url": "https://pt.wikipedia.org/wiki/For%C3%A7a_Armada_Nacional_Bolivariana_da_Venezuela",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Caracas%2C_Canciller_Ricardo_Pati%C3%B1o_particip%C3%B3_en_los_actos_de_conmemoraci%C3%B3n_de_la_muerte_de_Hugo_Ch%C3%A1vez_%2812960720885%29.jpg/330px-Caracas%2C_Canciller_Ricardo_Pati%C3%B1o_particip%C3%B3_en_los_actos_de_conmemoraci%C3%B3n_de_la_muerte_de_Hugo_Ch%C3%A1vez_%2812960720885%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Marcos Pérez Jiménez",
+      "extract": "Marcos Evangelista Pérez Jiménez GCBDO foi um militar e ditador da Venezuela entre 1950 e 1958, governando como membro da junta militar de 1950 a 1952 e como presidente de 1952 a 1958. Participou do golpe de Estado de 1948, passando a integrar a junta militar que assumiu o poder. Candidatou-se às eleições de 1952, mas a junta cancelou o processo eleitoral quando os resultados preliminares indicaram a vitória da oposição, declarando Jiménez como presidente provisório. Em 1953, promulgou uma nova constituição que lhe conferia poderes ditatoriais. Em 12 de agosto de 1955 foi agraciado com a Grã-Cruz da Banda das Duas Ordens, tendo sido o último agraciado.",
+      "url": "https://pt.wikipedia.org/wiki/Marcos_P%C3%A9rez_Jim%C3%A9nez",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Foto_Ex_Dictador_Marcos_Perez_Jimenez_%281957%29.jpg/330px-Foto_Ex_Dictador_Marcos_Perez_Jimenez_%281957%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1944,
+    "text": "Segunda Guerra Mundial: a União Soviética inicia a libertação da Tchecoslováquia da Alemanha Nazista.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Segunda Guerra Mundial",
+      "extract": "Segunda Guerra Mundial foi um conflito militar global que durou de 1939 a 1945, envolvendo a maioria das nações do mundo — incluindo todas as grandes potências — organizadas em duas alianças militares opostas: os Aliados e o Eixo. Foi a guerra mais abrangente da história, com mais de 100 milhões de militares mobilizados. Em estado de \"guerra total\", os principais envolvidos dedicaram toda sua capacidade econômica, industrial e científica a serviço dos esforços de guerra, deixando de lado a distinção entre recursos civis e militares. Marcado por um número significante de ataques contra civis, incluindo o Holocausto e a única vez em que armas nucleares foram utilizadas em combate, foi o conflito mais letal da história da humanidade, que resultou na morte de 50-70 milhões de pessoas.",
+      "url": "https://pt.wikipedia.org/wiki/Segunda_Guerra_Mundial",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/NRAWanjialing1.jpg/330px-NRAWanjialing1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "União Soviética",
+      "extract": "União Soviética, oficialmente União das Repúblicas Socialistas Soviéticas (URSS), foi um Estado socialista localizado no norte da Eurásia que se estendeu desde os mares Báltico e Negro até o Oceano Pacífico, criada em 30 de dezembro de 1922 e durou até o seu desmantelamento em 26 dezembro de 1991. Uma união de várias repúblicas soviéticas subnacionais, a URSS era­­­­­­­­­­­­­­­ governada num regime unipartidário comandado pelo Partido Comunista da União Soviética e tinha como sua capital a cidade de Moscou.",
+      "url": "https://pt.wikipedia.org/wiki/Uni%C3%A3o_Sovi%C3%A9tica",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/langpt-330px-Flag_of_the_Soviet_Union.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1921,
+    "text": "A República Autônoma Socialista Soviética da Crimeia é formada como parte da República Socialista Federativa Soviética Russa.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "República Autônoma Socialista Soviética da Crimeia",
+      "extract": "República Autônoma Socialista Soviética da Crimeia era uma república socialista soviética autônoma da República Socialista Federativa Soviética da Rússia situada na península da Crimeia.",
+      "url": "https://pt.wikipedia.org/wiki/Rep%C3%BAblica_Aut%C3%B4noma_Socialista_Sovi%C3%A9tica_da_Crimeia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Flag_of_the_Crimean_ASSR_%281938%29.svg/langpt-330px-Flag_of_the_Crimean_ASSR_%281938%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "República Socialista Federativa Soviética da Rússia",
+      "extract": "A República Socialista Federativa Soviética da Rússia ou República Socialista Federativa Soviética Russa, também conhecida como Rússia Soviética foi a república constituinte da União Soviética. A RSFS da Rússia consistia em 16 repúblicas autônomas, cinco oblasts autônomos, dez okrugs autônomos, seis krais e quarenta oblasts. Sua capital era Moscou, tendo como centros urbanos mais importantes Leningrado, Novosibirsk, Ecaterimburgo, Níjni Novgorod e Samara.",
+      "url": "https://pt.wikipedia.org/wiki/Rep%C3%BAblica_Socialista_Federativa_Sovi%C3%A9tica_da_R%C3%BAssia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_%281954%E2%80%931991%29.svg/langpt-330px-Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_%281954%E2%80%931991%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1914,
+    "text": "O Movimento Católico de Schoenstatt é fundado na Alemanha.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Movimento de Schoenstatt",
+      "extract": "Movimento Apostólico Internacional de Schoenstatt é um movimento mariano fundado em Schoenstatt, na Alemanha, em 18 de outubro 1914 pelo Padre José Kentenich.",
+      "url": "https://pt.wikipedia.org/wiki/Movimento_de_Schoenstatt",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Schoenstatt_Logo.svg/langpt-330px-Schoenstatt_Logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1912,
+    "text": "Os reinos da Bulgária, Grécia e Sérvia, se unem contra o império da Turquia na primeira guerra dos Bálcãs.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bulgária",
+      "extract": "Bulgária, oficialmente República da Bulgária, é um país do sudeste da Europa. Faz fronteira com a Romênia a norte, a Sérvia e a Macedônia do Norte a oeste, a Grécia e a Turquia a sul, e o Mar Negro a leste. A capital e maior cidade é Sófia; outras grandes cidades são Plovdiv, Varna e Burgas. Com um território de 110 994 km², a Bulgária é o 16.º maior país da Europa.",
+      "url": "https://pt.wikipedia.org/wiki/Bulg%C3%A1ria",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/langpt-330px-Flag_of_Bulgaria.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Grécia",
+      "extract": "Grécia ), oficialmente República Helênica (português brasileiro) ou Helénica (português europeu) e historicamente conhecida como Hélade, é um país localizado no sul da Europa. De acordo com dados do censo de 2011, a população grega é de cerca de 11 milhões de pessoas. Atenas é a capital e a maior cidade do país.",
+      "url": "https://pt.wikipedia.org/wiki/Gr%C3%A9cia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/langpt-330px-Flag_of_Greece.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "births": [
+   {
+    "year": 1990,
+    "text": "Gabriel Diniz, cantor e compositor brasileiro (m. 2019).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Gabriel Diniz",
+      "extract": "José Gabriel de Souza Diniz, mais conhecido como Gabriel Diniz, foi um cantor, compositor e multi-instrumentista brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Gabriel_Diniz",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gabriel_Diniz_-_Aparecida_%C3%A9_Show_-_maio_de_2019.png/330px-Gabriel_Diniz_-_Aparecida_%C3%A9_Show_-_maio_de_2019.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2019",
+      "extract": "2019 foi um ano comum do século XXI que começou numa terça-feira, segundo o calendário gregoriano. A sua letra dominical foi F. A terça-feira de Carnaval ocorreu a 5 de março e o domingo de Páscoa a 21 de abril. Segundo o horóscopo chinês, foi o ano do Porco, começando a 5 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2019",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/AnoF.jpg/330px-AnoF.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1983,
+    "text": "Tatyane Goulart, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Tatyane Goulart",
+      "extract": "Tatyane Fontinhas Goulart é uma atriz e dubladora brasileira. Tatyane iniciou sua carreira artística em 1991, interpretando Bia na telenovela Felicidade, pela qual recebeu o Troféu Antena de Ouro. Em 1994, teve destaque em Quatro por Quatro no papel de Ângela.",
+      "url": "https://pt.wikipedia.org/wiki/Tatyane_Goulart",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Tatyane_Goulart_1996.jpg/330px-Tatyane_Goulart_1996.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1978,
+    "text": "Raniery Paulino, político brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Raniery Paulino",
+      "extract": "Roberto Raniery de Aquino Paulino é um bacharel em direito, empresário e político brasileiro, filiado ao Republicanos. Atualmente exerce o cargo de deputado federal pela Paraíba.",
+      "url": "https://pt.wikipedia.org/wiki/Raniery_Paulino",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Raniery_Paulino_-_Plen%C3%A1rio_do_Senado_%2821492301215%29_%28cropped%29.jpg/330px-Raniery_Paulino_-_Plen%C3%A1rio_do_Senado_%2821492301215%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1970,
+    "text": "Alex Barros, ex-motociclista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Alex Barros",
+      "extract": "Alexandre Abrahão Coelho de Barros ou Alex Barros é um piloto brasileiro de motociclismo.",
+      "url": "https://pt.wikipedia.org/wiki/Alex_Barros",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Barros_Motegi2004.jpg/330px-Barros_Motegi2004.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1944,
+    "text": "Nelson Freire, pianista brasileiro (m. 2021).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Nelson Freire",
+      "extract": "Nelson José Pinto Freire, 18 de outubro de 1944 - 1 de novembro de 2021) foi um pianista clássico brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Nelson_Freire",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/SCAN_FIP_ARCHIVE_RM014.jpg/330px-SCAN_FIP_ARCHIVE_RM014.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2021",
+      "extract": "2021 foi um ano comum do século XXI que começou numa sexta-feira, segundo o calendário gregoriano. A sua letra dominical foi C. A terça-feira de Carnaval ocorreu a 16 de fevereiro e o domingo de Páscoa a 4 de abril. Segundo o horóscopo chinês, foi o ano do Boi, começando a 12 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2021",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1939,
+    "text": "Ted Boy Marino, ator e lutador de luta livre profissional ítalo-brasileiro (m. 2012).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ted Boy Marino",
+      "extract": "Ted Boy Marino, nome artístico de Mario Marino, foi um ator, halterofilista, apresentador e lutador de luta-livre profissional ítalo-brasileiro. De origem italiana, ganhou destaque nacional nas décadas de 1960 e 1970 como um dos grandes astros do programa Telecatch, onde desempenhava lutas encenadas ao lado de outras personalidades da época, como os lutadores Aquiles, Fantomas e Rasputim Barba Vermelha. Sua personificação de mocinho que derrotava os \"vilões\" nos torneios se popularizou entre as crianças da época.",
+      "url": "https://pt.wikipedia.org/wiki/Ted_Boy_Marino",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/8/8e/Tedboymarino.jpg/330px-Tedboymarino.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2012",
+      "extract": "2012 foi um ano bissexto do século XXI que começou num domingo, segundo o calendário gregoriano. As suas letras dominicais foram AG. A terça-feira de Carnaval ocorreu a 21 de fevereiro e o domingo de Páscoa a 8 de abril. Segundo o horóscopo chinês, foi o ano do Dragão, começando a 23 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2012",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/AnoAG.jpg/330px-AnoAG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1923,
+    "text": "Paulo Amaral, técnico de futebol e preparador físico brasileiro (m. 2008).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Paulo Amaral",
+      "extract": "Paulo Lima Amaral, mais conhecido como Paulo Amaral, foi um preparador físico, futebolista e treinador brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Paulo_Amaral",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/4/4e/Paulo_Amaral.jpg/330px-Paulo_Amaral.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2008",
+      "extract": "2008 foi um ano bissexto do século XXI que começou numa terça-feira, segundo o calendário gregoriano. As suas letras dominicais foram FE. A terça-feira de Carnaval ocorreu a 5 de fevereiro e o domingo de Páscoa a 23 de março. Segundo o horóscopo chinês, foi o ano do Rato, começando a 7 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2008",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AnoFE.jpg/330px-AnoFE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1919,
+    "text": "Orlando Drummond, ator brasileiro (m. 2021).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Orlando Drummond",
+      "extract": "Orlando Drummond Cardoso foi um ator, dublador, comediante e radialista brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Orlando_Drummond",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/f/f4/Orlando_Drummond.png/330px-Orlando_Drummond.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2021",
+      "extract": "2021 foi um ano comum do século XXI que começou numa sexta-feira, segundo o calendário gregoriano. A sua letra dominical foi C. A terça-feira de Carnaval ocorreu a 16 de fevereiro e o domingo de Páscoa a 4 de abril. Segundo o horóscopo chinês, foi o ano do Boi, começando a 12 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2021",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1915,
+    "text": "Grande Otelo, ator e compositor brasileiro (m. 1993).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Grande Otelo",
+      "extract": "Sebastião Bernardes de Souza Prata, mais conhecido como Grande Otelo, foi um proeminente e multifacetado ator, comediante, cantor, produtor e compositor brasileiro. Considerado um dos maiores ícones da cultura popular brasileira do século XX, Otelo transcendeu os palcos dos cassinos cariocas e do efervescente teatro de revista para se consagrar no cinema e na televisão, marcando sua presença indelével na história do entretenimento nacional. Sua trajetória artística é indissociável das chanchadas, gênero cinematográfico do qual foi um dos expoentes máximos, notadamente em sua memorável parceria com Oscarito nas décadas de 1940 e 1950. Posteriormente, demonstrou sua versatilidade e profundidade dramática em filmes aclamados como a versão cinematográfica de Macunaíma (1969), consolidando sua posição como um dos mais importantes e reverenciados atores da história do Brasil.",
+      "url": "https://pt.wikipedia.org/wiki/Grande_Otelo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Grande_Otelo%2C_sem_data.tif/lossy-page1-330px-Grande_Otelo%2C_sem_data.tif.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1993",
+      "extract": "1993 foi um ano comum do século XX que começou numa sexta-feira, segundo o calendário gregoriano. A sua letra dominical foi C. A terça-feira de Carnaval ocorreu a 23 de fevereiro e o domingo de Páscoa a 11 de abril. Segundo o horóscopo chinês, foi o ano do Galo, começando a 23 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1993",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1875,
+    "text": "Frederico Benício de Sousa Costa, sacerdote católico brasileiro (m. 1948).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Frederico Benício de Sousa Costa",
+      "extract": "Frederico Benício de Sousa Costa foi um bispo brasileiro, primeiro prelado de Santarém e segundo bispo do Amazonas.",
+      "url": "https://pt.wikipedia.org/wiki/Frederico_Ben%C3%ADcio_de_Sousa_Costa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Dom_Frederico_Costa.jpg/330px-Dom_Frederico_Costa.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1948",
+      "extract": "1948 foi um ano bissexto do século XX que começou numa quinta-feira, segundo o calendário gregoriano. As suas letras dominicais foram DC. A terça-feira de Carnaval ocorreu a 10 de fevereiro e o domingo de Páscoa a 28 de março. Segundo o horóscopo chinês, foi o ano do Rato, começando a 10 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1948",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/AnoDC.jpg/330px-AnoDC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1836,
+    "text": "Benjamin Constant, educador e militar brasileiro (m. 1891).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Benjamin Constant (militar)",
+      "extract": "Benjamin Constant Botelho de Magalhães foi um militar, engenheiro, professor, político brasileiro. Adepto do positivismo filosófico e religioso, cujas ideias difundiu entre a jovem oficialidade do Exército brasileiro, foi um dos principais articuladores do levante republicano de 1889 que aboliu o Império do Brasil. Foi nomeado Ministro da Guerra e, depois, Ministro da Instrução Pública no governo provisório. Na última função, promoveu uma importante reforma curricular.",
+      "url": "https://pt.wikipedia.org/wiki/Benjamin_Constant_(militar)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Benjamin_Constant.tif/lossy-page1-330px-Benjamin_Constant.tif.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1891",
+      "extract": "1891 foi um ano comum do século XIX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi D, totalizando 53 semanas, com início a uma quinta-feira e terminou também a uma quinta-feira.",
+      "url": "https://pt.wikipedia.org/wiki/1891",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/AnoD.jpg/330px-AnoD.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1827,
+    "text": "Joaquim da Cunha Freire, político brasileiro. (m. 1907)",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Joaquim da Cunha Freire (Barão de Ibiapaba)",
+      "extract": "Joaquim da Cunha Freire, primeiro e único Barão de Ibiapaba, foi um político brasileiro. Dedicando-se à carreira comercial, soube acumular uma grande fortuna, tendo colaborado com o melhoramento da economia de Fortaleza.",
+      "url": "https://pt.wikipedia.org/wiki/Joaquim_da_Cunha_Freire_(Bar%C3%A3o_de_Ibiapaba)",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Bar%C3%A3o_da_Ibiapaba.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1907",
+      "extract": "1907 foi um ano comum do século XX que começou numa terça-feira, segundo o calendário gregoriano. A sua letra dominical foi F. A terça-feira de Carnaval ocorreu a 12 de fevereiro e o domingo de Páscoa a 31 de março. Segundo o horóscopo chinês, foi o ano da Cabra, começando a 13 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1907",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/AnoF.jpg/330px-AnoF.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1762,
+    "text": "Manuel da Costa Ataíde, pintor barroco brasileiro (m. 1830).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Mestre Ataíde",
+      "extract": "Manuel da Costa Ataíde, mais conhecido como Mestre Ataíde, foi um professor, pintor e decorador brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Mestre_Ata%C3%ADde",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ata%C3%ADde_-_NSPorci%C3%BAncula_2.jpg/330px-Ata%C3%ADde_-_NSPorci%C3%BAncula_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1830",
+      "extract": "1830 foi um ano comum do século XIX do atual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi C, teve 52 semanas, início a uma sexta-feira e terminou também a uma sexta-feira.",
+      "url": "https://pt.wikipedia.org/wiki/1830",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1979,
+    "text": "Luciano Ratinho, futebolista brasileiro.",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Luciano Ratinho",
+      "extract": "Luciano Ferreira Gabriel, mais conhecido como Luciano Ratinho, é um ex-futebolista brasileiro que atuava como meia.",
+      "url": "https://pt.wikipedia.org/wiki/Luciano_Ratinho",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1965,
+    "text": "Maria Ceiça, atriz brasileira.",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Maria Ceiça",
+      "extract": "Maria Ceiça, nome artístico de Maria da Conceição Justino de Paula, é uma atriz brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Maria_Cei%C3%A7a",
+      "thumb": null
+     }
+    ]
+   }
+  ],
+  "deaths": [
+   {
+    "year": 2026,
+    "text": "Lua Blanco, atriz e cantora brasileira (n. 1987)",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Lua Blanco",
+      "extract": "Lua Maria Blanco foi uma atriz, cantora, compositora e escritora brasileira. Ficou bastante conhecida após interpretar Roberta Messi, uma das seis protagonistas da telenovela Rebelde em 2011 e 2012 na Record.",
+      "url": "https://pt.wikipedia.org/wiki/Lua_Blanco",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Lua_Blanco_2017.jpg/330px-Lua_Blanco_2017.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1987",
+      "extract": "1987 foi um ano comum do século XX que começou numa quinta-feira, segundo o calendário gregoriano. A sua letra dominical foi D. A terça-feira de Carnaval ocorreu a 3 de março e o domingo de Páscoa a 19 de abril. Segundo o horóscopo chinês, foi o ano do Coelho, começando a 29 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1987",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/AnoD.jpg/330px-AnoD.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1954,
+    "text": "Roquette-Pinto, médico, antropólogo e ensaísta brasileiro (n. 1884).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Roquette-Pinto",
+      "extract": "Edgard Roquette-Pinto, foi um médico legista, professor, escritor, antropólogo, etnólogo e ensaísta brasileiro.[carece de fontes]? Membro da Academia Brasileira de Letras, é considerado o pai da radiodifusão no Brasil. Foi criador da Rádio Sociedade do Rio de Janeiro, com o intuito de difundir a educação por este meio, por volta de 1923.",
+      "url": "https://pt.wikipedia.org/wiki/Roquette-Pinto",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Manuel_Bandeira%2C_Alceu_Amoroso_Lima%2C_H%C3%A9lder_C%C3%A2mara%2C_Louren%C3%A7o_Filho%2C_Roquette_Pinto_e_Gustavo_Capanema.jpg/330px-Manuel_Bandeira%2C_Alceu_Amoroso_Lima%2C_H%C3%A9lder_C%C3%A2mara%2C_Louren%C3%A7o_Filho%2C_Roquette_Pinto_e_Gustavo_Capanema.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1884",
+      "extract": "1884 foi um ano bissexto do século XIX do actual Calendário Gregoriano, da Era de Cristo, e as suas letras dominicais foram F e E, teve início a uma terça-feira e terminou a uma quarta-feira.",
+      "url": "https://pt.wikipedia.org/wiki/1884",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AnoFE.jpg/330px-AnoFE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1860,
+    "text": "Casimiro de Abreu, poeta brasileiro (n. 1837).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Casimiro de Abreu",
+      "extract": "Casimiro José Marques de Abreu foi um poeta, dramaturgo, romancista e ensaísta brasileiro, identificado com a segunda geração do romantismo no Brasil. Foi um dos poetas mais populares no Brasil durante o século XIX, conhecido pelo seu lirismo ingênuo, pueril e musical. É o patrono da cadeira número seis da Academia Brasileira de Letras, fundada por Teixeira de Melo.",
+      "url": "https://pt.wikipedia.org/wiki/Casimiro_de_Abreu",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Casimiro_de_Abreu_%28Iconogr%C3%A1fico%29.jpg/330px-Casimiro_de_Abreu_%28Iconogr%C3%A1fico%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1837",
+      "extract": "1837 foi um ano comum do século XIX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi A, teve início a um domingo e terminou também a um domingo.",
+      "url": "https://pt.wikipedia.org/wiki/1837",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/AnoA.jpg/330px-AnoA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1739,
+    "text": "António José da Silva, dramaturgo luso-brasileiro (n. 1705).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "António José da Silva",
+      "extract": "António José da Silva Coutinho foi um escritor e dramaturgo luso-brasileiro, nascido no Brasil Colônia. Formado na Universidade de Coimbra, escreveu o conjunto da sua obra em Portugal entre 1725 e 1739. Apelidado \"O Judeu\", foi torturado, esquartejado e queimado na fogueira pela Inquisição portuguesa, num auto de fé. É hoje considerado um dos maiores dramaturgos portugueses de todos os tempos e o precursor da modinha.",
+      "url": "https://pt.wikipedia.org/wiki/Ant%C3%B3nio_Jos%C3%A9_da_Silva",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Ant%C3%B3nio_Jos%C3%A9_da_Silva.jpg/330px-Ant%C3%B3nio_Jos%C3%A9_da_Silva.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1705",
+      "extract": "1705 foi um ano comum do século XVIII do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi D, totalizando 53 semanas, com início a uma quinta-feira e terminou também a uma quinta-feira.",
+      "url": "https://pt.wikipedia.org/wiki/1705",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/AnoD.jpg/330px-AnoD.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2008,
+    "text": "Nildon Carlos Braga Veloso, futebolista brasileiro (n. 1943).",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Nildon Carlos Braga Veloso",
+      "extract": "Nildon Carlos Braga Veloso, conhecido por Nildo Birro-Doido foi um futebolista brasileiro que atuava como zagueiro.",
+      "url": "https://pt.wikipedia.org/wiki/Nildon_Carlos_Braga_Veloso",
+      "thumb": null
+     },
+     {
+      "title": "1943",
+      "extract": "1943 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi C, teve 52 semanas, início a uma sexta-feira e terminou também a uma sexta-feira. Segundo o horóscopo chinês, foi o ano da Cabra, começando e 5 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1943",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "text": "Chen Ning Yang, físico chinês (n. 1922)",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Chen Ning Yang",
+      "extract": "Chen Ning Yang foi um físico chinês.",
+      "url": "https://pt.wikipedia.org/wiki/Chen_Ning_Yang",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/CNYang.jpg/330px-CNYang.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1922",
+      "extract": "1922 foi um ano comum do século XX que começou num domingo, segundo o calendário gregoriano. A sua letra dominical foi A. A terça-feira de Carnaval ocorreu a 28 de fevereiro e o domingo de Páscoa a 16 de abril. Segundo o horóscopo chinês, foi o ano do Cão, começando a 28 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1922",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/AnoA.jpg/330px-AnoA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2008,
+    "text": "Dave McKenna, pianista estadunidense (n. 1930).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Dave McKenna",
+      "extract": "Dave McKenna foi um pianista de jazz estadunidense. Conhecido principalmente por seus solos e seu estilo \"de três mãos\", foi uma figura significativa na evolução do jazz.",
+      "url": "https://pt.wikipedia.org/wiki/Dave_McKenna",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/Dave_McKenna.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1930",
+      "extract": "1930 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi E, teve início a uma quarta-feira e terminou também a uma quarta-feira. Segundo o horóscopo chinês, foi o ano do Cavalo, começando a 30 de janeiro.",
+      "url": "https://pt.wikipedia.org/wiki/1930",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/AnoE.jpg/330px-AnoE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2007,
+    "text": "Lucky Dube, cantor sul-africano (n. 1964).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Lucky Dube",
+      "extract": "Lucky Philip Dube foi um cantor de reggae sul-africano.",
+      "url": "https://pt.wikipedia.org/wiki/Lucky_Dube",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Legendary_Lucky_Dube.jpg/330px-Legendary_Lucky_Dube.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1964",
+      "extract": "1964 foi um ano bissexto do século XX que começou numa quarta-feira, segundo o calendário gregoriano. As suas letras dominicais foram ED. A terça-feira de Carnaval ocorreu a 11 de fevereiro e o domingo de Páscoa a 29 de março. Segundo o horóscopo chinês, foi o ano do Dragão, começando a 13 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1964",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/AnoED.jpg/330px-AnoED.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "holidays": [
+   {
+    "year": null,
+    "text": "Dia Mundial da Menopausa.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Menopausa",
+      "extract": "Menopausa é o momento na vida de maior parte das mulheres em que os períodos menstruais cessam de forma permanente, deixando assim de poder engravidar. A menopausa ocorre geralmente entre os 49 e 52 anos de idade. Os profissionais de saúde muitas vezes definem menopausa como a situação em que a mulher não apresenta qualquer hemorragia vaginal durante pelo menos um ano. Pode também ser definida por uma diminuição da produção de hormonas nos ovários. Em mulheres foram submetidas a uma cirurgia para remoção do útero, mas que ainda possuem ovários, pode-se definir menopausa como tendo ocorrido no momento da cirurgia ou no momento em que os níveis hormonais diminuem. Quando o útero é removido, os sintomas geralmente manifestam-se mais cedo, em média aos 45 anos de idade.",
+      "url": "https://pt.wikipedia.org/wiki/Menopausa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Perimenopause.jpg/330px-Perimenopause.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Internacional das Leggings.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Legging",
+      "extract": "Leggings são diversos tipos de calças que variaram ao longo dos anos. Seu uso moderno, a partir da década de 1960, passou a se referir a peças de vestuário elásticas, justas e de cintura alta, usadas tipicamente por mulheres e em práticas de atividades físicas.",
+      "url": "https://pt.wikipedia.org/wiki/Legging",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/CNU_Christopher_Newport_University_Captains_Washington_%26_Lee_Generals_Virginia_women%27s_lacrosse_NCAA_college_%2815927505494%29_%28cropped%29.jpg/330px-CNU_Christopher_Newport_University_Captains_Washington_%26_Lee_Generals_Virginia_women%27s_lacrosse_NCAA_college_%2815927505494%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia do Pintor",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Pintura",
+      "extract": "A pintura refere-se genericamente à técnica de aplicar pigmento em forma pastosa, líquida ou em pó a uma superfície, a fim de colori-la, atribuindo-lhe matizes, tons e texturas.",
+      "url": "https://pt.wikipedia.org/wiki/Pintura",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Rembrandt_The_Artist_in_his_studio.jpg/330px-Rembrandt_The_Artist_in_his_studio.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia do Médico",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Médico",
+      "extract": "Médico é um profissional da saúde autorizado pelo Estado a exercer a medicina; se ocupa da saúde humana, prevenindo, diagnosticando, tratando e curando as doenças, o que requer conhecimento detalhado de determinadas disciplinas da biologia, como a anatomia e a fisiologia, amplo entendimento por detrás das doenças e de tratamento e também da sua prática aplicada.",
+      "url": "https://pt.wikipedia.org/wiki/M%C3%A9dico",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Woman_doctor_urges_women_be_allowed_to_serve_in_U.S._Army_on_equal_basis_as_men._Washington%2C_D.C.%2C_Dec._13._If_Congress_acts_favorably_on_resolution_recently_adopted_by_the_American_Medical_LCCN2016874536.jpg/330px-thumbnail.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia do Estivador",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Estivador",
+      "extract": "O estivador é o técnico responsável pela colocação, retirada e/ou arrumação de cargas nos porões ou sobre o convés de embarcações principais e auxiliares, autopropulsadas ou não. Utiliza-se, para tanto, de vários recursos técnicos disponíveis sendo habilitado para operar todos os equipamentos de movimentação de carga presentes na embarcação.",
+      "url": "https://pt.wikipedia.org/wiki/Estivador",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Dockworker_lashing_a_container.jpg/330px-Dockworker_lashing_a_container.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia das Comunicações e Eletrônica da Marinha",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Marinha",
+      "extract": "A marinha constitui — no seu sentido lato — o conjunto de instituições, pessoas, embarcações, portos e outros recursos dedicados às atividades marítimas. O termo \"marinha\" é também frequentemente aplicado em sentido restrito, como referência à específica à marinha de guerra.",
+      "url": "https://pt.wikipedia.org/wiki/Marinha",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Meuble_h%C3%A9raldique_Ancre_02.svg/langpt-330px-Meuble_h%C3%A9raldique_Ancre_02.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário do município de Neópolis, Sergipe.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Neópolis",
+      "extract": "Neópolis é um município brasileiro do leste do estado de Sergipe. Banhado pelas águas do Rio São Francisco, é conhecido popularmente como a \"Capital Sergipana do Frevo\" ou \"Terra do Frevo\", pelo tradicional carnaval de rua que preserva. Teve origem em uma freguesia surgida no final do século XVII, sendo elevada à categoria de Vila no século seguinte e finalmente em Cidade no século XX.",
+      "url": "https://pt.wikipedia.org/wiki/Ne%C3%B3polis",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Band_neopolis.png/330px-Band_neopolis.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Sergipe",
+      "extract": "Sergipe é uma das 27 unidades federativas do Brasil. Está situado na Região Nordeste e tem por limites o oceano Atlântico a leste e os estados da Bahia, a oeste e a sul, e de Alagoas, a norte, do qual está separado pelo Rio São Francisco. Está dividido em 75 municípios e é o menor dos estados brasileiros, ocupando uma área total de 21 910 km², tornando-o pouco maior que El Salvador. Em 2021, sua população foi recenseada em 2,3 milhões de habitantes. Sua capital e cidade mais populosa é Aracaju, sendo sede da Região Metropolitana de Aracaju, que inclui os municípios de Barra dos Coqueiros, Nossa Senhora do Socorro e São Cristóvão.",
+      "url": "https://pt.wikipedia.org/wiki/Sergipe",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bandeira_de_Sergipe.svg/langpt-330px-Bandeira_de_Sergipe.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Lucas, o Evangelista",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Lucas, o Evangelista",
+      "extract": "São Lucas, o Evangelista, é venerado pela tradição cristã como o autor do Evangelho segundo São Lucas e dos Atos dos Apóstolos, o terceiro e o quinto livros do Novo Testamento, respectivamente.",
+      "url": "https://pt.wikipedia.org/wiki/Lucas%2C_o_Evangelista",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/St_Luke_the_Evangelist.jpg/330px-St_Luke_the_Evangelist.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "mostRead": [],
+  "imageOfDay": {
+   "title": "File:Grandes Heures Anne de Bretagne Saint Luc.jpg",
+   "description": "Imagem de São Lucas, miniatura de Jean Bourdichon nas Grandes horas de Ana da Bretanha, rainha consorte da França (1477-1514).",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Grandes_Heures_Anne_de_Bretagne_Saint_Luc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "artist": "Jean Bourdichon",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Grandes_Heures_Anne_de_Bretagne_Saint_Luc.jpg"
+  }
+ },
+ "numbers": {
+  "fx": [
+   {
+    "code": "USD",
+    "name": "Dólar Americano",
+    "bid": 5.0627,
+    "change": -0.692429,
+    "at": "2026-10-16 18:01:12"
+   },
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "bid": 5.7041,
+    "change": -0.195967,
+    "at": "2026-10-16 18:09:29"
+   },
+   {
+    "code": "BTC",
+    "name": "Bitcoin",
+    "bid": 412098,
+    "change": -0.127,
+    "at": "2026-10-18 13:58:38"
+   }
+  ],
+  "weather": [
+   {
+    "city": "São Paulo",
+    "max": 23.9,
+    "min": 14.8,
+    "rain": 57,
+    "sky": "garoa"
+   },
+   {
+    "city": "Rio de Janeiro",
+    "max": 25.1,
+    "min": 20.7,
+    "rain": 100,
+    "sky": "pancadas"
+   },
+   {
+    "city": "Brasília",
+    "max": 28.1,
+    "min": 19.1,
+    "rain": 96,
+    "sky": "pancadas"
+   },
+   {
+    "city": "Salvador",
+    "max": 29.2,
+    "min": 25.1,
+    "rain": 94,
+    "sky": "pancadas"
+   },
+   {
+    "city": "Manaus",
+    "max": 30.3,
+    "min": 25.5,
+    "rain": 74,
+    "sky": "trovoadas"
+   },
+   {
+    "city": "Porto Alegre",
+    "max": 17.9,
+    "min": 11.4,
+    "rain": 18,
+    "sky": "garoa"
+   }
+  ]
+ }
+}

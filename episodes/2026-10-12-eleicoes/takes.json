@@ -1,0 +1,56 @@
+{
+ "s02l0": {
+  "say": "No TSE, o ministro André Mendonça proibiu anúncios pagos da campanha de Lula que dizem que Flávio é contra o fim da escala 6x1.",
+  "take": 1,
+  "manual": true
+ },
+ "s03l0": {
+  "say": "Lula participou ontem da Marcha pela Democracia, que ocupou a maior parte da Avenida Paulista.",
+  "take": 1,
+  "manual": true
+ },
+ "s04l0": {
+  "say": "Flávio Bolsonaro se reuniu ontem com prefeitos paulistas, no centro de São Paulo.",
+  "take": 2,
+  "manual": true
+ },
+ "s04l1": {
+  "say": "Tarcísio e o prefeito Ricardo Nunes confirmaram um ato pró-Flávio, também na Avenida Paulista.",
+  "take": 2,
+  "manual": true
+ },
+ "s00l0": {
+  "say": "Eleições 2026. Os recortes desta segunda-feira.",
+  "take": 0,
+  "manual": true
+ },
+ "s01l0": {
+  "say": "Faltam 13 dias para o segundo turno, marcado para 25 de outubro.",
+  "take": 0,
+  "manual": true
+ },
+ "s02l1": {
+  "say": "Já o corregedor Villas Bôas Cueva derrubou a suspensão do canal Exército do Lula, no WhatsApp.",
+  "take": 0,
+  "manual": true
+ },
+ "s03l1": {
+  "say": "O ato foi organizado por movimentos sociais e por fandoms de diversos artistas.",
+  "take": 0,
+  "manual": true
+ },
+ "s03l2": {
+  "say": "O PT organizou 145 atos por Lula em todo o país.",
+  "take": 0,
+  "manual": true
+ },
+ "s05l0": {
+  "say": "Recorte Atual, eleições. Até amanhã.",
+  "take": 0,
+  "manual": true
+ },
+ "s02l2": {
+  "say": "Nesta segunda, a área técnica do TSE não achou no canal as notícias falsas citadas por Flávio, mas apontou riscos eleitorais.",
+  "take": 0
+ }
+}

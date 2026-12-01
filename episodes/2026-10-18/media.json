@@ -1,0 +1,110 @@
+{
+ "photos": {
+  "hotel-de-ville-de-limoges-campanile-jpg": {
+   "file": "img/hotel-de-ville-de-limoges-campanile-jpg.jpg",
+   "source": "Hôtel de ville de Limoges, campanile.jpg",
+   "author": "Lucas Destrem",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_ville_de_Limoges,_campanile.jpg"
+  },
+  "lua-blanco-jpg": {
+   "file": "img/lua-blanco-jpg.jpg",
+   "source": "Lua Blanco.JPG",
+   "author": "Renatha Marques",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lua_Blanco.JPG"
+  },
+  "phobos-colour-2008-jpg": {
+   "file": "img/phobos-colour-2008-jpg.jpg",
+   "source": "Phobos colour 2008.jpg",
+   "author": "NASA / JPL-Caltech / University of Arizona",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg"
+  },
+  "grandes-heures-anne-de-bretagne-saint-luc-jpg": {
+   "file": "img/grandes-heures-anne-de-bretagne-saint-luc-jpg.jpg",
+   "source": "Grandes Heures Anne de Bretagne Saint Luc.jpg",
+   "author": "Jean Bourdichon",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Grandes_Heures_Anne_de_Bretagne_Saint_Luc.jpg"
+  }
+ },
+ "icons": {
+  "lock": [
+   "M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6",
+   "M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0",
+   "M8 11v-4a4 4 0 1 1 8 0v4"
+  ],
+  "flag": [
+   "M5 5a5 5 0 0 1 7 0a5 5 0 0 0 7 0v9a5 5 0 0 1 -7 0a5 5 0 0 0 -7 0v-9",
+   "M5 21v-7"
+  ],
+  "music": [
+   "M3 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0",
+   "M13 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0",
+   "M9 17v-13h10v13",
+   "M9 8h10"
+  ],
+  "microphone": [
+   "M9 5a3 3 0 0 1 3 -3a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3a3 3 0 0 1 -3 -3l0 -5",
+   "M5 10a7 7 0 0 0 14 0",
+   "M8 21l8 0",
+   "M12 17l0 4"
+  ],
+  "device-tv": [
+   "M3 9a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -9",
+   "M16 3l-4 4l-4 -4"
+  ],
+  "movie": [
+   "M4 6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12",
+   "M8 4l0 16",
+   "M16 4l0 16",
+   "M4 8l4 0",
+   "M4 16l4 0",
+   "M4 12l16 0",
+   "M16 8l4 0",
+   "M16 16l4 0"
+  ],
+  "ball-football": [
+   "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+   "M12 7l4.76 3.45l-1.76 5.55h-6l-1.76 -5.55l4.76 -3.45",
+   "M12 7v-4m3 13l2.5 3m-.74 -8.55l3.74 -1.45m-11.44 7.05l-2.56 2.95m.74 -8.55l-3.74 -1.45"
+  ],
+  "clock": [
+   "M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0",
+   "M12 7v5l3 3"
+  ],
+  "rocket": [
+   "M4 13a8 8 0 0 1 7 7a6 6 0 0 0 3 -5a9 9 0 0 0 6 -8a3 3 0 0 0 -3 -3a9 9 0 0 0 -8 6a6 6 0 0 0 -5 3",
+   "M7 14a6 6 0 0 0 -3 6a6 6 0 0 0 6 -3",
+   "M14 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+  ],
+  "planet": [
+   "M18.816 13.58c2.292 2.138 3.546 4 3.092 4.9c-.745 1.46 -5.783 -.259 -11.255 -3.838c-5.47 -3.579 -9.304 -7.664 -8.56 -9.123c.464 -.91 2.926 -.444 5.803 .805",
+   "M5 12a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+  ],
+  "trees": [
+   "M16 5l3 3l-2 1l4 4l-3 1l4 4h-9",
+   "M15 21l0 -3",
+   "M8 13l-2 -2",
+   "M8 12l2 -2",
+   "M8 21v-13",
+   "M5.824 16a3 3 0 0 1 -2.743 -3.69a3 3 0 0 1 .304 -4.833a3 3 0 0 1 4.615 -3.707a3 3 0 0 1 4.614 3.707a3 3 0 0 1 .305 4.833a3 3 0 0 1 -2.919 3.695h-4l-.176 -.005"
+  ],
+  "plant-2": [
+   "M2 9a10 10 0 1 0 20 0",
+   "M12 19a10 10 0 0 1 10 -10",
+   "M2 9a10 10 0 0 1 10 10",
+   "M12 4a9.7 9.7 0 0 1 2.99 7.5",
+   "M9.01 11.5a9.7 9.7 0 0 1 2.99 -7.5"
+  ],
+  "map-pin": [
+   "M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0",
+   "M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0"
+  ]
+ }
+}

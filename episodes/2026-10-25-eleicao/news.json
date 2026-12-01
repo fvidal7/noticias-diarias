@@ -1,0 +1,2753 @@
+{
+ "date": "2026-10-25",
+ "collectedAt": "2026-10-25T16:11:59.320Z",
+ "windowHours": 30,
+ "status": {
+  "g1": "ok, 100 itens, 97 nas últimas 30 h (fora loteria, horóscopo etc.)",
+  "agenciabrasil": "ok, 10 itens, 10 nas últimas 30 h (fora loteria, horóscopo etc.)",
+  "estadao": "ok, 20 itens, 6 nas últimas 30 h (fora loteria, horóscopo etc.)",
+  "gnews_br": "ok, 34 itens, 26 nas últimas 30 h (fora loteria, horóscopo etc.)",
+  "folha": "ok, 100 itens, 100 nas últimas 30 h (fora loteria, horóscopo etc.)",
+  "poder360": "ok, 10 itens, 10 nas últimas 30 h (fora loteria, horóscopo etc.)",
+  "gnews_world": "ok, 70 itens, 44 nas últimas 30 h (fora loteria, horóscopo etc.)",
+  "uol": "ok, 15 itens, 15 nas últimas 30 h (fora loteria, horóscopo etc.)",
+  "fx": "ok",
+  "selic": "ok",
+  "bbcbrasil": "ok, 32 itens, 16 nas últimas 30 h (fora loteria, horóscopo etc.)",
+  "cnnbrasil": "ok, 60 itens, 60 nas últimas 30 h (fora loteria, horóscopo etc.)",
+  "trends_br": "ok",
+  "clima": "ok",
+  "wikipedia": "ok"
+ },
+ "stories": [
+  {
+   "score": 12.44,
+   "headline": "Eleições 2026: últimas notícias de Flávio Bolsonaro e Lula e a votação no Brasil e no exterior no 2º turno",
+   "region": "br",
+   "outlets": 9,
+   "ageHours": 0.2,
+   "trend": {
+    "term": "g1 bahia",
+    "traffic": 100
+   },
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "Acompanhe a cobertura do 2º turno das eleições 2026 no Amazonas O g1 acompanha os principais acontecimentos da eleição neste domingo (25), que define o presidente da República e o governador do Amazonas. A votação ocorre das 7h às 16h em Manaus e na maior parte do estado. Nos 11 municípios amazonenses que seguem o fuso horário do Acre, as urnas funcionam das 6h às 15h. Saiba mais aqui.. Em Manaus, os ônibus do transporte coletivo têm passe livre das 4h às 18h. A gratuidade vale para toda a população e não exige apresentação de título de eleitor.. Para votar, basta apresentar um documento ofici",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Votação no exterior: Lula vence na Nova Zelândia e Austrália; Flávio Bolsonaro vence no Japão e no Catar",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTzJBSHFYWHVMTWdFdVpqY2ZfME1EWjk4ZTRqbTZEZzZYOGR5WXgwaDV2ZC1yR3Jsb0g3a0FWZmRIbUx3T1FXUjlWaGxtMWh0ZnRKRFVjYkw1LXhSTzZvQlVmS0FmeFBxdFJHazBxTXdZMjYxRk5Eek5UWWxzOWwwNW5DU24xUHNZRXRoUFdla1BlcFNJRDlqY1NJdG1vNFZ0LVFsT2xVUkp1cHpaeHo0MWE1ZXBpQU01UXNzeXpFVi1TOGFLdGFmeGJWQXdxMFhT0gHfAUFVX3lxTE91bi12SnhWNmdSZENWZEpJak40U3B6NVNvOFNDeFhrWkJSMDlyZnAyaFNWY2RpZjJ6QTMzWmd4TElZZndnQVhldEZHMnhVUzRxeE5aaDNzRFp4OTZteFU2RmtTQWRkc3hRMHJoMFZkOGN6SkNyeDNMRDZodEswaVFvejc5bkJmY3RrLXN3MXU2MFdjaVhzLTAxOS1pRjBreUF3X3FzWDBoTGtEODBDaTlNTFpfOC1kY2VDVlByTGxLa2l0cmcyUUo1Wm5yNll0eUZWVzJGdXVxa1NSTHNoWFk?oc=5",
+     "time": "2026-10-25T03:00:06.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_world",
+     "title": "Lula vence em 5 países e Flávio em 7; acompanhe votação no exterior",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWlpM1VNS3dVYVV6SDBNcklHb3NaempTWEltYW9vbHA1MmZ6SWo5MG9DV2pmUDd4VUlBSDMwZ01KeHhpTjBWbGxkTW1QUktRWklVZWNLQXJpRmxhazFES1E1UF91eWhHVjFvQW1oMDJ3M3VrSFhxYlEtQVBRMzJ5QjQ0NDBISHV5aHgxMGNCNXZpa1dK?oc=5",
+     "time": "2026-10-25T14:29:47.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Eleições 2026: últimas notícias de Flávio Bolsonaro e Lula e a votação no Brasil e no exterior no 2º turno",
+     "link": "https://www.bbc.co.uk/portuguese/live/c6vg0rrxzx13t?at_medium=RSS&at_campaign=rss",
+     "time": null
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Voto no exterior: veja os resultados por país e a apuração de Lula x Flávio no 2º turno das eleições 2026",
+     "link": "https://www.bbc.com/portuguese/articles/cw5yn34exenno?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-25T15:56:39.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Quem está à frente nas pesquisas para presidente no 2º turno das Eleições 2026? Veja Lula x Flávio Bolsonaro no agregador da BBC",
+     "link": "https://www.bbc.com/portuguese/articles/cvrly555knx9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-25T12:18:43.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Que horas saem os resultados do 2º turno das eleições e como acompanhar a apuração?",
+     "link": "https://www.bbc.com/portuguese/articles/cqm26v3llpgdo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-25T15:51:05.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Eleições 2026: acompanhe a cobertura do 2º turno na região de Piracicaba",
+     "link": "https://g1.globo.com/sp/piracicaba-regiao/eleicoes/2026/ao-vivo/cobertura-apuracao-votacao-2-turno-piracicaba.ghtml",
+     "time": "2026-10-25T16:00:44.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Segundo turno das Eleições 2026 em Santa Catarina: votação, apuração e resultados",
+     "link": "https://g1.globo.com/sc/santa-catarina/eleicoes/2026/ao-vivo/segundo-turno-das-eleicoes-2026-santa-catarina-votacao-apuracao-resultados.ghtml",
+     "time": "2026-10-25T15:45:31.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Região de Campinas tem manhã de votação tranquila no 2º turno; ACOMPANHE",
+     "link": "https://g1.globo.com/sp/campinas-regiao/eleicoes/2026/ao-vivo/cobertura-apuracao-votacao-2-turno-campinas.ghtml",
+     "time": "2026-10-25T15:41:21.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Acompanhe a cobertura do 2º turno das eleições 2026 no Amazonas",
+     "link": "https://g1.globo.com/am/amazonas/eleicoes/2026/ao-vivo/cobertura-apuracao-votacao-2-turno-amazonas.ghtml",
+     "time": "2026-10-25T15:30:42.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Lula aumenta vantagem sobre Flávio Bolsonaro em popularidade digital na véspera do segundo turno",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/lula-aumenta-vantagem-sobre-flavio-bolsonaro-em-popularidade-digital-na-vespera-do-segundo-turno.shtml",
+     "time": "2026-10-25T13:22:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Eleições 2026: Acompanhe a cobertura do 2º turno em São Carlos, Araraquara e região",
+     "link": "https://g1.globo.com/sp/sao-carlos-regiao/eleicoes/2026/ao-vivo/cobertura-apuracao-votacao-2-turno-em-sao-carlos-araraquara-e-regiao.ghtml",
+     "time": "2026-10-25T15:25:50.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Conheça cidade do TO onde Lula e Flávio Bolsonaro empataram no 1º turno",
+     "link": "https://g1.globo.com/to/tocantins/eleicoes/2026/noticia/2026/10/25/conheca-cidade-do-to-onde-lula-e-flavio-bolsonaro-empataram-no-1o-turno.ghtml",
+     "time": "2026-10-25T15:15:08.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Augusto Cury vota no 2º turno e diz esperar que Flávio Bolsonaro acabe com a reeleição caso seja eleito",
+     "link": "https://g1.globo.com/sp/ribeirao-preto-franca/eleicoes/2026/noticia/2026/10/25/augusto-cury-vota-no-2o-turno-das-eleicoes-2026-no-interior-de-sp.ghtml",
+     "time": "2026-10-25T15:10:16.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Voto em trânsito tem queda de 5,96% nos pedidos na Baixada Santista no 2º turno das Eleições 2026",
+     "link": "https://g1.globo.com/sp/santos-regiao/eleicoes/2026/noticia/2026/10/25/voto-em-transito-queda-pedidos-baixada-santista-eleicoes-2026.ghtml",
+     "time": "2026-10-25T15:09:30.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Eleição mais acirrada desde a redemocratização opõe Flávio Bolsonaro a Lula com 158 milhões aptos a votar",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/eleicao-mais-acirrada-desde-a-redemocratizacao-opoe-flavio-bolsonaro-a-lula-com-158-milhoes-aptos-a-votar.shtml",
+     "time": "2026-10-25T03:02:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "VÍDEOS: 2º turno das Eleições Gerais de 2026 no Sul de Minas",
+     "link": "https://g1.globo.com/mg/sul-de-minas/eleicoes/2026/edicao/2026/10/25/videos-2-turno-das-eleicoes-gerais-de-2026-no-sul-de-minas.ghtml",
+     "time": "2026-10-25T14:40:31.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Eleições 2026: Anderson Farias (PSD) e Sérgio Victor (Novo) votam durante a manhã no 2º turno",
+     "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/eleicoes/2026/noticia/2026/10/25/eleicoes-2026-anderson-farias-psd-e-sergio-victor-novo-votam-durante-a-manha-no-2o-turno.ghtml",
+     "time": "2026-10-25T14:29:08.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Lula tenta virada inédita após prometer benesses e acirrar discurso contra Flávio Bolsonaro",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/lula-tenta-virada-inedita-apos-prometer-benesses-e-acirrar-discurso-contra-flavio-bolsonaro.shtml",
+     "time": "2026-10-25T02:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Promessas de Lula e Flávio às vésperas do 2º turno ampliam risco de colapso fiscal do Brasil",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/promessas-de-lula-e-flavio-as-vesperas-do-2o-turno-ampliam-risco-de-colapso-fiscal-do-brasil.shtml",
+     "time": "2026-10-25T02:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Lula e Flávio Bolsonaro escolherão chefe da Fazenda sob cenário de desconfiança",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/lula-e-flavio-bolsonaro-escolherao-chefe-da-fazenda-sob-cenario-de-desconfianca.shtml",
+     "time": "2026-10-25T02:00:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Governador do Maranhão, Carlos Brandão (MDB), vota em Colinas no 2º turno das Eleições 2026",
+     "link": "https://g1.globo.com/ma/maranhao/eleicoes/2026/noticia/2026/10/25/governador-do-maranhao-carlos-brandao-mdb-vota-em-colinas.ghtml",
+     "time": "2026-10-25T14:15:44.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Ações no TSE devem prolongar disputa entre Lula e Flávio Bolsonaro com ares de 'terceiro turno'",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/acoes-no-tse-devem-prolongar-disputa-entre-lula-e-flavio-bolsonaro-com-ares-de-terceiro-turno.shtml",
+     "time": "2026-10-25T02:00:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Eleições 2026: acompanhe a cobertura do 2º turno de votação em Petrópolis, Nova Friburgo, Teresópolis e região",
+     "link": "https://g1.globo.com/rj/regiao-serrana/eleicoes/2026/ao-vivo/cobertura-apuracao-votacao-2-turno-petropolis-nova-friburgo-teresopolis-cidades-regiao-serrana.ghtml",
+     "time": "2026-10-25T14:14:42.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Foco de Lula e Flávio Bolsonaro nas eleições, MEI exigirá ajustes para afastar bomba para a Previdência",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/foco-de-lula-e-flavio-bolsonaro-nas-eleicoes-mei-exigira-ajustes-para-afastar-bomba-para-a-previdencia.shtml",
+     "time": "2026-10-25T02:00:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Eleições 2026: acompanhe a cobertura do 2º turno de votação em Cabo Frio e outras cidades da Região dos Lagos",
+     "link": "https://g1.globo.com/rj/regiao-dos-lagos/eleicoes/2026/ao-vivo/cobertura-apuracao-votacao-2-turno-cabo-frio-buzios-marica-cidades-regiao-dos-lagos.ghtml",
+     "time": "2026-10-25T14:13:29.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Eleições 2026: Acompanhe a cobertura do 2º turno em Roraima",
+     "link": "https://g1.globo.com/rr/roraima/eleicoes/2026/ao-vivo/eleicoes-2026-acompanhe-a-cobertura-do-2-turno-em-roraima.ghtml",
+     "time": "2026-10-25T14:13:17.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Eleições 2026: seis cidades do Sul de MG têm urnas eletrônicas substituídas",
+     "link": "https://g1.globo.com/mg/sul-de-minas/eleicoes/2026/noticia/2026/10/25/urnas-substituidas-segundo-turno.ghtml",
+     "time": "2026-10-25T14:12:18.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Eleições 2026: até que horas é possível votar no segundo turno?",
+     "link": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/25/eleicoes-2026-ate-que-horas-e-possivel-votar-no-segundo-turno-1.ghtml",
+     "time": "2026-10-25T14:09:45.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Eleições 2026: 2º turno tem manhã tranquila de votação no Sul do Rio e Costa Verde",
+     "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/eleicoes/2026/ao-vivo/cobertura-apuracao-votacao-2-turno-sul-do-rio-e-costa-verde.ghtml",
+     "time": "2026-10-25T14:05:58.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Acompanhe a cobertura do segundo turno das eleições em Petrolina e Região",
+     "link": "https://g1.globo.com/pe/petrolina-regiao/eleicoes/2026/ao-vivo/acompanhe-como-foi-o-segundo-turno-em-petrolina-e-regiao.ghtml",
+     "time": "2026-10-25T14:04:22.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Eleições 2026: Veja FOTOS do segundo turno em São Carlos, Araraquara e região",
+     "link": "https://g1.globo.com/sp/sao-carlos-regiao/eleicoes/2026/noticia/2026/10/25/eleicoes-2026-veja-fotos-do-segundo-turno-em-sao-carlos-araraquara-e-regiao.ghtml",
+     "time": "2026-10-25T14:03:31.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Apuração das Eleições 2026: acompanhe os resultados em tempo real",
+     "link": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/25/apuracao-das-eleicoes-2026-acompanhe-os-resultados-em-tempo-real.ghtml",
+     "time": "2026-10-25T14:03:05.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Após votar em SP, Tarcísio diz que Flávio Bolsonaro será 'presidente da pacificação' caso vença a eleição",
+     "link": "https://g1.globo.com/sp/sao-paulo/eleicoes/2026/noticia/2026/10/25/reeleito-governador-de-sp-tarcisio-de-freitas-vota-no-segundo-turno-da-eleicao-presidencial-na-capital.ghtml",
+     "time": "2026-10-25T13:58:46.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Horário da virada de Lula sobre Bolsonaro na apuração do segundo turno em 2022",
+     "link": "https://noticias.uol.com.br/eleicoes/2026/10/25/horario-da-virada-de-lula-sobre-bolsonaro-na-apuracao-do-segundo-turno-em-2022.ghtm",
+     "time": null
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Alfredo Gaspar, vice de Flávio, vota no 2º turno em Alagoas",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-alfredo-gaspar-vice-de-flavio-vota-em-alagoas/",
+     "time": "2026-10-25T15:28:14.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Eleições 2026: Alckmin vota em São Paulo no 2º turno",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-alckmin-vota-em-sao-paulo-no-2o-turno/",
+     "time": "2026-10-25T15:15:28.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Eleições 2026: Cleitinho Azevedo vota em Minas Gerais neste domingo (25)",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-cleitinho-azevedo-vota-em-minas-gerais-neste-domingo-25/",
+     "time": "2026-10-25T14:42:07.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Eleições 2026: Candidatos ao governo do Amazonas votam neste domingo (25)",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-candidatos-ao-governo-do-amazonas-votam-neste-domingo-25/",
+     "time": "2026-10-25T14:28:24.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Famosos votam no 2º turno das eleições de 2026; veja",
+     "link": "https://www.cnnbrasil.com.br/pop/celebridades/famosos-votam-no-2o-turno-das-eleicoes-de-2026-veja/",
+     "time": "2026-10-25T14:18:28.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Michelle vota e diz que Bolsonaro está “esperançoso” com 2° turno",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/michelle-vota-e-diz-que-bolsonaro-esta-esperancoso-com-2-turno/",
+     "time": "2026-10-25T14:09:30.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Eleições 2026: Candidatos ao governo do Acre votam neste domingo (25)",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-candidatos-ao-governo-do-acre-votam-neste-domingo-25/",
+     "time": "2026-10-25T14:07:21.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Eleições 2026: Jerônimo, governador reeleito da Bahia, vota neste domingo",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-jeronimo-governador-da-bahia-vota-neste-domingo-25/",
+     "time": "2026-10-25T13:57:31.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Tarcísio vota no 2º turno e diz que “missão é ajudar Flávio”",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/tarcisio-de-freitas-governador-reeleito-de-sp-vota-no-2o-turno/",
+     "time": "2026-10-25T13:51:20.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Governador eleito no PR, Sergio Moro vota no 2º turno em Curitiba",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/governador-eleito-no-pr-sergio-moro-vota-no-2o-turno-em-curitiba/",
+     "time": "2026-10-25T13:36:01.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Eleições 2026: Candidatos ao governo do Tocantins votam neste domingo (25)",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-candidatos-ao-governo-do-tocantins-votam-neste-domingo-25/",
+     "time": "2026-10-25T13:31:31.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Eleições 2026: Elmano de Freitas, governador do Ceará, vota neste domingo",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-elmano-de-freitas-governador-do-ceara-vota-neste-domingo/",
+     "time": "2026-10-25T13:27:13.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Eleições 2026: Douglas Ruas vota no RJ neste domingo (25)",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-douglas-ruas-vota-no-rj-neste-domingo-25/",
+     "time": "2026-10-25T13:07:11.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Eleições 2026: Candidatos ao governo do RN votam neste domingo (25)",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-candidatos-ao-governo-do-rn-votam-neste-domingo-25/",
+     "time": "2026-10-25T12:57:11.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Eleições 2026: Candidatos ao governo do ES votam neste domingo (25)",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-candidatos-ao-governo-do-es-votam-neste-domingo-25/",
+     "time": "2026-10-25T12:21:57.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Governador eleito no RS, Luciano Zucco vota no 2º turno em Porto Alegre",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/governador-eleito-no-rs-luciano-zucco-vota-no-2o-turno-em-porto-alegre/",
+     "time": "2026-10-25T12:20:24.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Lula agradece eleitores e diz que “nunca viu” segundo turno como esse",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/lula-agradece-eleitores-e-diz-que-nunca-viu-segundo-turno-como-esse/",
+     "time": "2026-10-25T12:12:59.000Z"
+    }
+   ]
+  },
+  {
+   "score": 9.35,
+   "headline": "Eleitores do DF acordam cedo para garantir voto no segundo turno",
+   "region": "br",
+   "outlets": 8,
+   "ageHours": 0.7,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "Neste domingo (25), eleitores do Distrito Federal chegaram cedo às zonas eleitorais para garantir o direito ao voto neste segundo turno das Eleições de 2026 . Na Cidade Estrutural, antes mesmo das 8h, as filas nos locais de votação reuniam dezenas de pessoas. A dona de casa Luciana Cândida da Silva acordou às 5h30 para garantir que seria uma das primeiras. “Estou morando em Corumbá 4, em Goiás. Como é longe, eu saí de lá cedinho. Cheguei aqui e fui a terceira a votar.” O pedreiro José Omar da silva foi de bicicleta ao local de votação. Fabio Rodrigues-Pozzebom/ Agência Brasil Notícias relacion",
+   "image": {
+    "url": "https://imagens.ebc.com.br/PrL87im_y3sx6gub7hfzK_-iGjs=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/25/pzzb8774.jpg?itok=mxPXLdg0",
+    "license": "CC BY 4.0 só quando o crédito é Agência Brasil/EBC (Foto: <autor>/Agência Brasil); fotos de Reuters, AFP, AP etc. republicadas por ela não"
+   },
+   "sources": [
+    {
+     "outlet": "Estadão",
+     "feed": "gnews_br",
+     "title": "Ao vivo | Segundo turno das eleições: eleitores vão às urnas neste domingo para eleger o próximo presidente do País",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcUlWNjU1aV9sdmVpVTVINTNTeFdhRzl6XzBaYjh3dmhkamhBSVYxRVQtWTJVYUgteHQ4aUdLc0VoaklDMVh4TjlfMXREMzNWV1NLdVJYU19mYk1qQWtCa2NNMGVoa3ZvUDNDa1p5RTdTWldkNE0tRkRsOTZoR1BPYlY2czBsRk41dUtNQWc2ZkctaTFfMFBZMTlMUlQ?oc=5",
+     "time": "2026-10-25T13:05:00.000Z"
+    },
+    {
+     "outlet": "Agência Brasil",
+     "feed": "agenciabrasil",
+     "title": "Eleitores do DF acordam cedo para garantir voto no segundo turno",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/eleitores-do-df-acordam-cedo-para-garantir-voto-no-segundo-turno",
+     "time": "2026-10-25T15:15:00.000Z"
+    },
+    {
+     "outlet": "Agência Brasil",
+     "feed": "agenciabrasil",
+     "title": "Presidente do TRE-RJ pede aos eleitores que compareçam às urnas",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/presidente-do-tre-rj-pede-aos-eleitores-que-comparecam-urnas",
+     "time": "2026-10-25T13:42:00.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Como justificar seu voto no segundo turno e o que acontece se você não votar",
+     "link": "https://www.bbc.com/portuguese/articles/c9e8lz52dg70o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-25T14:35:10.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Guia das Eleições 2026: ônibus e metrô de graça para votar e tudo o que você precisa saber no 2º turno",
+     "link": "https://www.bbc.com/portuguese/articles/c8ly033zpr1wo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-25T12:50:39.000Z"
+    },
+    {
+     "outlet": "Estadão",
+     "feed": "estadao",
+     "title": "Segundo turno: eleitores poderão enfrentar temporal e ventos de até 100 km/hora, alerta INMET",
+     "link": "https://www.estadao.com.br/brasil/previsao-tempo-votacao-segundo-turno/",
+     "time": "2026-10-25T12:23:56.000Z"
+    },
+    {
+     "outlet": "Estadão",
+     "feed": "estadao",
+     "title": "Chuva e frio marcam segundo turno das eleições; saiba como fica o tempo no País",
+     "link": "https://www.estadao.com.br/brasil/chuva-e-frio-marcam-segundo-turno-das-eleicoes-saiba-como-fica-o-tempo-no-pais-npr/",
+     "time": "2026-10-24T12:00:43.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Chefe da missão da OEA pede que eleitores 'respeitem e aceitem vontade cidadã expressa nas urnas'",
+     "link": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/25/chefe-da-missao-da-oea-pede-que-eleitores-respeitem-e-aceitem-a-vontade-cidada-expressa-nas-urnas.ghtml",
+     "time": "2026-10-25T15:27:55.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Famosos vão às urnas para votar no segundo turno das eleições; veja fotos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/10/famosos-vao-as-urnas-para-votar-no-segundo-turno-das-eleicoes-veja-fotos.shtml",
+     "time": "2026-10-25T12:48:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.12,
+   "headline": "Ao votar no segundo turno, Flávio explora medo e endividamento, e Lula atribui atos de rua ao povo",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 1.5,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "O candidato à Presidência Flávio Bolsonaro ( PL -RJ) afirmou neste domingo (25), após votar no Rio de Janeiro, que a campanha de segundo turno foi limpa. Ele também voltou a citar os temas de endividamento e segurança pública contra seu adversário, o presidente Lula (PT) Leia mais (10/25/2026 - 08h52)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_br",
+     "title": "“Esperança virou medo”, diz Flávio Bolsonaro após votar no Rio",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX0xQZmp0T2UtQklLQVNuMXAycFlMdVZNbkpzX3lUM1hXU3hkV2xramZiVFhPVEpKNW4xUmR5UkkxYV9nc19aWlJ5Yk1kcjRGTklGb1BVZTY3OS1ZQjl1R09saVNNMWdHdnNlbXdlbF8xQk9naHF2VFo5UlFMb2ZWQjNub2gtSkg4SnVmanlIY2FDRHY2Z0k4eVZiUWNOMmN0T3FCQUJldnZBT2tZeU9B?oc=5",
+     "time": "2026-10-25T14:37:10.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Ao votar no segundo turno, Flávio explora medo e endividamento, e Lula atribui atos de rua ao povo",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/ao-votar-no-segundo-turno-flavio-explora-medo-e-endividamento-e-lula-atribui-atos-de-rua-ao-povo.shtml",
+     "time": "2026-10-25T13:52:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Ao votar, Flávio Bolsonaro cita endividamento, segurança pública e diz que campanha foi limpa",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/ao-votar-flavio-bolsonaro-cita-endividamento-e-seguranca-publica-e-diz-que-campanha-foi-limpa.shtml",
+     "time": "2026-10-25T11:52:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Ao votar, Flávio fala em não insistir no erro; Lula enaltece atos nas ruas",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/ao-votar-flavio-fala-em-nao-insistir-no-erro-lula-enaltece-atos-nas-ruas/",
+     "time": "2026-10-25T14:42:01.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Lula vota em SP e diz que atos visavam a defesa de “conquistas” do povo",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/eleicoes-2026-lula-vota-no-abc-paulista-no-2o-turno/",
+     "time": "2026-10-25T13:01:43.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.04,
+   "headline": "Neymar é expulso por Lei Vini Jr. após discussão com meia do Bahia",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 4.7,
+   "trend": {
+    "term": "g1 bahia",
+    "traffic": 100
+   },
+   "flags": [],
+   "review": false,
+   "summary": "O atacante Neymar foi expulso com base na Lei Vinicius Junior no intervalo do jogo em que o Santos empatou por 1 a 1 com o Bahia, na noite deste sábado (24), na Vila Belmiro, pela 32ª rodada do Campeonato Brasileiro . Leia mais (10/24/2026 - 22h48)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "ESPN Brasil",
+     "feed": "gnews_br",
+     "title": "Rogerio Ceni abre o jogo sobre empurrão de Neymar e expulsão do astro por 'Lei Vini Jr.': 'Tem que se policiar'",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOcnBqSzhUNVdVSHNrZThXd0VaQm5VQV9OZVVrMzV2alhWbXAybXh3WDhnbGNTMHRuajBxZkdHTnVXUnVLMk15ZWFMdlFOeWgwaGFJVFNTdkoyM2lQLThHVU1hZWxoSWpFeE9BbDNKWGhHdW1zZXJCalpYRDNWRHRBZ2hCR1ZTZ3BhOEpLd19sbkVvNVB2SWtac0NSaUlRTmFGeEVzUEp5ZXNHTEhpX3ZwNEhnWVE2cHdjclcycTJPamk0N1hFZGJ3ekdfbGt4d3RZbGJVekk3WUp4TVpGVjA0OGRjaHdkVmVZZTF0dEczR2M0dG1hRm9FZnNOZ090ZlZ2LVZpOVk4UUgxczY3NkdqQlVlQQ?oc=5",
+     "time": "2026-10-25T11:31:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Neymar é expulso por Lei Vini Jr. após discussão com meia do Bahia",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/10/neymar-e-expulso-por-lei-vini-jr-apos-discussao-com-meia-do-bahia.shtml",
+     "time": "2026-10-25T01:48:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6,
+   "headline": "Após ridicularizar voto antecipado, Trump vota 10 dias antes nas eleições parlamentares nos EUA",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 0.6,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Presidente dos Estados Unidos, Donald Trump, conversa com jornalistas após votar antecipadamente nas midterms na Flórida, nos Estados Unidos, em 25 de outubro de 2026. REUTERS/Umit Bektas O presidente dos Estados Unidos, Donald Trump, votou no sábado (24) de forma antecipada nas eleições de meio de mandato, as midterms, após críticas à modalidade de votação. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Trump estava acompanhado da primeira-dama Melania Trump quando compareceu a um local de votação em West Palm Beach, na Flórida, para dar seu voto. O líder norte-americano falou co",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "gnews_world",
+     "title": "Trump vota antecipado em eleições para o Congresso dos EUA e volta a falar em fraude, sem provas",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaDltYUF5aTMzbllDTWxLUXVtTEw3c1pSQ1QzTXZmYUpfc1BMQ2wtb0FaT3ZnSEx2Nkk0MjEyZF8yVjJJQ3VCRFVLdV9YcnppbW82MDM5LU0tS0ZtSlg2YlRESHVRXzJnTGhyWTA2d0xQX2l3SGFsVWt6T0s4bzExWVk4MkVUTmdfYXNUTHE5UWQ3XzhjcWlsbXFGY2NkQUZUTXA2R3hhQ2tNSVZlcm9SaW8td0NTdnJxZTgtcDVVYm1WT0tDTV84bGRBaHlDM2VCYVN1Y3pRang0UjYtM0E?oc=5",
+     "time": "2026-10-25T14:30:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Após ridicularizar voto antecipado, Trump vota 10 dias antes nas eleições parlamentares nos EUA",
+     "link": "https://g1.globo.com/mundo/noticia/2026/10/25/apos-ridicularizar-voto-antecipado-trump-vota-midterms-eleicoes-parlamentares.ghtml",
+     "time": "2026-10-25T15:38:53.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Trump vota antecipado em eleições para o Congresso dos EUA e volta a falar em fraude, sem provas",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/trump-vota-antecipado-em-eleicoes-para-o-congresso-dos-eua-e-volta-a-falar-em-fraude-sem-provas.shtml",
+     "time": "2026-10-25T14:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.27,
+   "headline": "Papa: não se pode amar a Deus sem que esse amor transborde ao nosso irmão",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 4.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Vatican News",
+     "feed": "gnews_world",
+     "title": "Papa: não se pode amar a Deus sem que esse amor transborde ao nosso irmão",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX1ZjS0tlVzN5TTVVZG93NTh6WWNvd3NaRU9NaWtQZmpYVktJYzZYNlo5Wk5Hak5CTV9JRllLa1hTWU5yX1dLbXY1N1RxMTg5TWFjbFkzT3VPbzhGSk45VFU0dURRMTBQbFBMUF90d3JmazRhVG9abG1QUzdtdWhBN3Y5R2VoRFN2U1BZX0xJLTBsUzdw?oc=5",
+     "time": "2026-10-25T11:17:59.000Z"
+    },
+    {
+     "outlet": "Vatican News",
+     "feed": "gnews_br",
+     "title": "Papa: não se pode amar a Deus sem que esse amor transborde ao nosso irmão",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX1ZjS0tlVzN5TTVVZG93NTh6WWNvd3NaRU9NaWtQZmpYVktJYzZYNlo5Wk5Hak5CTV9JRllLa1hTWU5yX1dLbXY1N1RxMTg5TWFjbFkzT3VPbzhGSk45VFU0dURRMTBQbFBMUF90d3JmazRhVG9abG1QUzdtdWhBN3Y5R2VoRFN2U1BZX0xJLTBsUzdw?oc=5",
+     "time": "2026-10-25T11:17:59.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.27,
+   "headline": "Lula vota e enaltece mobilização popular: \"nunca vi nada igual\"",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 2.2,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "O presidente Luiz Inácio Lula da Silva (PT), candidato à reeleição nas eleições de 2026, votou na manhã deste domingo (25) na Escola Estadual João Firmino Correia de Araújo, em São Bernardo do Campo, no ABC paulista. Lula chegou ao colégio às 10h acompanhado da primeira-dama Janja, do vice-presidente Geraldo Alckmin (PSB), e dos ex-ministros Marina Silva, Simone Tebet e Fernando Haddad. Notícias relacionadas: Eleitores vão às urnas hoje para escolher o presidente do país. Consulte o local de votação antes de sair de casa; saiba como. Confira horário de votação neste domingo, segundo turno das ",
+   "image": {
+    "url": "https://imagens.ebc.com.br/CnEUusLcLZ6FIRLDaDYhiltsJRg=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/25/2026-10-25t133057z_1_lynxnpem9o0cy_rtroptp_4_brazil-election.jpg?itok=Qs5qOgFJ",
+    "license": "CC BY 4.0 só quando o crédito é Agência Brasil/EBC (Foto: <autor>/Agência Brasil); fotos de Reuters, AFP, AP etc. republicadas por ela não"
+   },
+   "sources": [
+    {
+     "outlet": "Agência Brasil",
+     "feed": "gnews_br",
+     "title": "Lula vota e enaltece mobilização popular: \"nunca vi nada igual\"",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZGU0ejdaSGRaaEpYeVNKTmZKWllNUkYxNUp6azVzS3lFN1VOR2FoN0VrX0NtOEgyZS1UZnJIYW5WRlc4RjRkVGFmVHR1Tm1DcUN6ZjJUV182cnFBSkxETU1PMWotX1B3d0FXc2cwZG42TmRlbFM0X3pEZVVTZW9vVGVORkUwZVFwaVcwOUFFTUtfdHlHdmktS0pscXVKd2hoMWpKbDRpakxzLWRSaDM5VWR4eGJzRHA0WXc?oc=5",
+     "time": "2026-10-25T14:02:00.000Z"
+    },
+    {
+     "outlet": "Agência Brasil",
+     "feed": "agenciabrasil",
+     "title": "Lula vota e enaltece mobilização popular: \"nunca vi nada igual\"",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/presidente-lula-vota-no-2o-turno-em-sao-bernardo-do-campo-sp",
+     "time": "2026-10-25T14:02:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.8,
+   "headline": "Trump chama Obama de “muito incompetente” após críticas",
+   "region": "world",
+   "outlets": 6,
+   "ageHours": 3.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Trump também repetiu críticas anteriores ao ex-presidente Democrata, incluindo a alegação de que ele “pagou bilhões ao Irã e deu ao país um caminho para obter uma arma nuclear”",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O Dia",
+     "feed": "gnews_world",
+     "title": "Obama critica 'caos e crueldade' de Trump durante comício democrata",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFhfb3BJRUFqOG1ZYVEtSUpDeEtSV3FoZHdqY1pYSVU0Vjd4cUdkMm91TXotTW1BWlZvanZUdG55N0pndERkUURwRDB2aU16bnByZzZJMWFVcGgwTTVKQ2JyTkpnWnZGVW5ZQkE3VlNpSjJIUVBYOU9QVllkNU1OQll6Qkt1RGFVM1NrYWRxamhlTndtM1JhdkZVTXNVc2NLbVoxeDNrV1VCR3hoT0pRdExLVDBNN2tiR2dDamZVaC1oaUXSAcgBQVVfeXFMTk9CQ0NXd0pycXdFdFFPYVo2UkE4MnM3SWtsQkswS2xKQUxZTktOTXpGVG1qZmNNQnRFaXN1c0JQRm9tcEZneThNZzBwcjc4NjZwVVhwb2lzNzA4MlNmZERWTnJJcXFGTFJyUklSZVNmUzBzYU9WX0ZVeGlkTFRYT2lnaE5HWXFyRDBIaWRCdmNhdTBKQmxoYXhadzA0cmJ2UDM3cnd2UHBDa3ROZnJNWTI5M0s3Q3FfY3dNb1N6MHh2eXd3N21OX2Q?oc=5",
+     "time": "2026-10-25T10:42:15.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Trump chama Obama de “muito incompetente” após críticas",
+     "link": "https://www.cnnbrasil.com.br/internacional/trump-chama-obama-de-muito-incompetente-apos-criticas/",
+     "time": "2026-10-25T13:02:37.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.62,
+   "headline": "Jovem de 19 anos morre ao cair de caminhão em carreata por Flávio",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 0.8,
+   "trend": null,
+   "flags": [
+    "eleicao",
+    "violencia",
+    "tragedia"
+   ],
+   "review": true,
+   "summary": "O jovem Matheus Henrique Oliveira Silva, 19, morreu após cair de um caminhão durante uma carreata de apoio a Flávio Bolsonaro (PL), em Goianésia (GO).",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "NSC Total",
+     "feed": "gnews_world",
+     "title": "Jovem de 18 anos morre ao cair de brinquedo em parque de diversões",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY3d0aFQtNk1ldVZlckRxcHk3Z1RnbTBEY19IYjV5QWhHT1J5b2NyWS1zR2FjR2J5aUFRZElkY3RRRmxkc25icE1wcmZHaklpNHhKS3k5NGhPb2Mya2JHYVYxSGFPREpGclFmZ1k4SGVPajVGQnFGaTlPcGtydmpMRmFGQzZZOERyTzFMQmM0STRkelBrTWR4YnZVa1pvbWc5U2RWd0dJUQ?oc=5",
+     "time": "2026-10-24T21:50:49.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Jovem de 19 anos morre ao cair de caminhão em carreata por Flávio",
+     "link": "https://www.poder360.com.br/poder-brasil/jovem-de-19-anos-morre-ao-cair-de-caminhao-em-carreata-por-flavio/",
+     "time": "2026-10-25T15:22:37.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Filho de empresário morre após acidente em carreata pró-Flávio Bolsonaro",
+     "link": "https://noticias.uol.com.br/eleicoes/2026/10/25/jovem-morre-em-carreata-por-flavio-policia-apura-atropelamento.ghtm",
+     "time": null
+    }
+   ]
+  },
+  {
+   "score": 4.61,
+   "headline": "Desempenho na trave dá a Flávia Saraiva bronze no Mundial de ginástica",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "A carioca Flávia Saraiva obteve a terceira colocação na prova da trave de equilíbrio no Mundial de ginástica artística . No domingo (25), último dia de competições em Roterdã, na Holanda, a carioca fez uma boa apresentação e deu ao Brasil sua segunda medalha. Leia mais (10/25/2026 - 11h46)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL",
+     "feed": "gnews_br",
+     "title": "Flávia Saraiva conquista o bronze na final da trave no Mundial de Ginástica",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNGZtd1hFclAtQkQ3RUUybGR1WXQwWXl2SWtpcDZQUkY4N3JHNW43MlpJYjRwY251ck1kaDUwZXZkTE9iUXI1V25wb2ZqNUxoUFlZMFQ5UGpsZEgwNnU5WXhhYW13bndzU0FJNVFVM0ZQd0Q3TXRjRlJjUXQ4TmZfNml3VWZ4LUxmbXF3WWo3MVpsMHQ0UEg0TDk2bkNjNmk5RDd1ajFzemxRcmFUUDFSYmpnR0ZoSVVDamJyRHVzWmN2UFlUZEw0LU1JV0Njbk5abUxFS296ZWZMSWtacS02UQ?oc=5",
+     "time": "2026-10-25T14:37:24.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Desempenho na trave dá a Flávia Saraiva bronze no Mundial de ginástica",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/10/desempenho-na-trave-da-a-flavia-saraiva-bronze-no-mundial-de-ginastica.shtml",
+     "time": "2026-10-25T14:46:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Flávia Saraiva conquista medalha de bronze na trave no Mundial de Ginástica",
+     "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/flavia-saraiva-consegue-medalha-de-bronze-na-trave-no-mundial-de-ginastica/",
+     "time": "2026-10-25T14:35:06.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.54,
+   "headline": "André Mendonça vota no 2º turno e cita “início de novo ciclo no país”",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 2.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Ministro registrou seu voto no Lago Sul, região nobre da capital federal; outros cinco ministros do Supremo Tribunal Federal também votam em Brasília",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_br",
+     "title": "Ao votar, Mendonça diz que eleições marcam “novo ciclo” no país",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHNuc2JWbThTOEZWZmZnaXpSQmZRVmlXS2Zpckg3a05YVXJicVU1R1hyWVotT0NTSTd3YjcwamNaTDYyRzBFZjJLamEwT1o0VFFDdThfdng2bFp2R1REYmNCM1Q3bWxZdV91bEMyWTU1eVRBYklNelN2TTFvWUpjSGhnUVVPc1hKRm8xbUM3d0tkYk4xd3V1V2M2RF9adlB4S0psb1hHYnRULVNyZlE?oc=5",
+     "time": "2026-10-25T13:17:04.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "André Mendonça vota no 2º turno e cita “início de novo ciclo no país”",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/andre-mendonca-ministro-do-stf-e-do-tse-vota-no-2o-turno-em-brasilia/",
+     "time": "2026-10-25T12:47:43.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.17,
+   "headline": "Quem Ama Cuida: Adriana desmascara Pilar por tentar matá-la, e reação surpreende",
+   "region": "br",
+   "outlets": 8,
+   "ageHours": 4.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Notícias da TV",
+     "feed": "gnews_br",
+     "title": "Quem Ama Cuida: Adriana desmascara Pilar por tentar matá-la, e reação surpreende",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTUtjcmZ4b1YtQXVzNTZWVzJsNjh6UDVXMU1lb2ZQYXhEQnA3Tmx0M0ZfS2Vqc0NpRGZxSk9EX3R2RFRiRzloS3lfMERiRlpLMnVqdXNmUnAwUGpaemlXMEI0WnhOTWZtNDdoN3RsLWdwaGwxbkh4cko5OEJ6cWhQTEl5UjBGa1B1czJ6SW5aSTllWEs2akt5WUJVMVRWSDBwTGpOdXNKejVIZVE2WWpMdUtKdUZGU2pPc3A2RVZRYy1aYlJkSVdBdk5HSnlhZ9IB3AFBVV95cUxQTXpIbzlKcXEtRWhoTVo5VzN0cmVmNVFlUHFleFROb2dicFBTbm43cFB1NkNqR1FVT3BfbEtCdVkwQjFua05fUzVWcTJwQ1lKdFljYmk2Q2kwOWdHYnNQRjlpbHJJWno3dkdTbjBXRW50bno4OFBpcW1Uc0J6eHhMbm4tTlhfenFiSkx3QU10ZHd5T2dCX252SG5JdW5MT0JmdGE4ZnNRVklDT0RUZW5yQjNnV0FreWN0ZEdVX2k1bHJkNmZQcHJzaTZVSk53ZW9PMkpTNzRWRGxubEJP?oc=5",
+     "time": "2026-10-25T11:15:00.000Z"
+    },
+    {
+     "outlet": "Gshow",
+     "feed": "gnews_br",
+     "title": "Quem Ama Cuida: Adriana invade mansão e dá tapa na cara de Pilar",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdHVpMGU5cFAtdXZOLU4xS3I5T1ptQ0F5aUxZdEViRXB6OGtXc2lEZ08xRVRVaVlUMmJUaEx3NEFtS1lQeVBDMVdndlJBemJfaWR4Q0N3RXBhSm5JS1JyOG9FOG9tYWZ6eUdZR3E0UzVLNHFGNWJRcWszWFYzc3dGWVBqVmtwQWhuendCdndJdGdhX3N4QV9EQkZmcXg2V0Fab3lyQ2paQ2ppOTV2cTlDVWQyRlBYLUFIeUE3QnFJTWgwNWFSSi1tMTZKZnZlNks00gHfAUFVX3lxTE1HblR3a2JsYmM3M1dWQ094LXRRdzJHU2lyTFlDSE5WbTFIekRWeTFSWElfRXJFeVRkSU1qTWRLNnVkUTRrZ2tydk1LWkR0TUdfTWxMLU1iS2lPMVdiT1ZOcTZRWWJnVUxoMmZHenBJdGFPTzJwMEsyQ05yazF6eVNOeF85ODVUenhveV9Md191aFVOZHBVRnNmOUdsblNVdnZ5UTIwQm1UM1VjejVDbUZoQ2JJckt6dlFnaHFOZUV3WlpkUDRQR0RXZE1ZQWx5dHhUUS12eDJyS08taW1wRmM?oc=5",
+     "time": "2026-10-25T08:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.13,
+   "headline": "Vacina para câncer de pele renova fé na genômica",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 4.7,
+   "trend": null,
+   "flags": [
+    "violencia",
+    "saude"
+   ],
+   "review": true,
+   "summary": "A empresa Moderna, que salvou milhões de vidas com vacinas de mRNA contra Covid, anunciou novo imunizante com essa tecnologia que reduz em 42% o risco de retorno do câncer de pele melanoma e de pacientes morrerem com ele ao longo de 25 meses, duração do ensaio clínico até aqui. Os dados foram apresentados em Madri, num congresso de oncologia. Leia mais (10/25/2026 - 08h30)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "gnews_br",
+     "title": "Opinião - Marcelo Leite: Vacina para câncer de pele renova fé na genômica",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU2h2N2VEY0RrWllHUldtZFBGT205b3NfWUFlb0t6aVBWX2ZUcHN6S0JMdDZ6UmZydGVkN19tSVNlRUVuQk9hWXFuTWNWWVlFb1c5LUFPaXdmdjdQSjRWWlJKRHh1VG4xQ1kxMVUtNlZkRVY0VnJXRzVkTVdSSi1kY09Fd1dpckFZQ2FITkNza1ZRT3JOOWVJREp2MVpYeVJVaWJMUDNSamZWWlZJM3FsQ3RnVQ?oc=5",
+     "time": "2026-10-25T11:30:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Vacina para câncer de pele renova fé na genômica",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/marceloleite/2026/10/vacina-para-cancer-de-pele-renova-fe-na-genomica.shtml",
+     "time": "2026-10-25T11:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.1,
+   "headline": "Bolsonaristas atacam carreata do PT em MG e atingem vereadora com tijolada",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 3.4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Brasil de Fato",
+     "feed": "gnews_br",
+     "title": "Bolsonaristas atacam carreata do PT em MG e atingem vereadora com tijolada",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN0F1WmdCWjM3MHh0STllYWpHeDdobElBMU9Nc3NyLWpmWTZCc1g1QVRuQ1NUZFBZZDlaR3hsM2tPblFyZEIwWWZnbl9TaFNxVTRLbU5SSkRrWkNjbDV0TzBqaFh0MXotcmgzVW9uTEJieFdLcXQwZklsZnYwSEp3TjUtcDNESDNCeXpQWGNzekE2a0hqX0RFSTFpRTl3dVNOS1lNY3JkWS1fdVVpUGJ6dmo0UUlMNGZ4LXc?oc=5",
+     "time": "2026-10-25T12:50:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.04,
+   "headline": "Eventual vitória de Flávio consolidaria 'onda azul' da direita, diz jornal La Nación",
+   "region": "br",
+   "outlets": 1,
+   "ageHours": 3.5,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Terra",
+     "feed": "gnews_world",
+     "title": "Eventual vitória de Flávio consolidaria 'onda azul' da direita, diz jornal La Nación",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdzV3QUVJT0RkVkxPVl9aY0lmQ05jWHdtM25mWmktRklOMTZaT2o0UU04QkN5V0FLbmFETWEzZ0JPUU5ESVppVnN1ZXNETDdzWkZJZHdLXzRSLUlPdVhPclVuQUV3UklhN1Y2dHBHWUh6UmtCTXFFV042ejFlWVJSNi15c0dLMHNpMmMzS0ZuNHZpSTBBSm54ZnJ2SlFVVV8xeDhNOURSMjZvRTR6eWczRVVjUkVLbmtEbnFkZFA5emMtam5LbUxtNk00dFYtejdYbXpWRXlXRll6YVZ2TGxIblV2QlZQRjEzVFVFbk56ZTdVeGNjWnRCQVd2bXJtaWs?oc=5",
+     "time": "2026-10-25T12:40:00.000Z"
+    },
+    {
+     "outlet": "Terra",
+     "feed": "gnews_br",
+     "title": "Eventual vitória de Flávio consolidaria 'onda azul' da direita, diz jornal La Nación",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdzV3QUVJT0RkVkxPVl9aY0lmQ05jWHdtM25mWmktRklOMTZaT2o0UU04QkN5V0FLbmFETWEzZ0JPUU5ESVppVnN1ZXNETDdzWkZJZHdLXzRSLUlPdVhPclVuQUV3UklhN1Y2dHBHWUh6UmtCTXFFV042ejFlWVJSNi15c0dLMHNpMmMzS0ZuNHZpSTBBSm54ZnJ2SlFVVV8xeDhNOURSMjZvRTR6eWczRVVjUkVLbmtEbnFkZFA5emMtam5LbUxtNk00dFYtejdYbXpWRXlXRll6YVZ2TGxIblV2QlZQRjEzVFVFbk56ZTdVeGNjWnRCQVd2bXJtaWs?oc=5",
+     "time": "2026-10-25T12:40:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.92,
+   "headline": "Quem é Jean-Luc Mélenchon, líder da esquerda radical acusada de alimentar a violência na França",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 17.3,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Gazeta do Povo",
+     "feed": "gnews_world",
+     "title": "Quem é Jean-Luc Mélenchon, líder da esquerda radical acusada de alimentar a violência na França",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMkx3d082Um5CS0psMTZBNGFoSmU2RFl0aG1zUk90T1VncGxNaHU2OVZ3X3BLaVdDVHRDczIwcUFUMWluOG9YekdCdTNWT2N2OFk0NWpDaUJ3d3pQMjFrWS1nV0VGcVhjUjNZbkdsaEhTMVNuZVhTbnUzZjdBYXJ2SXNMUVk3UG5ybVBiVTZ3OERiQ01sVWhUdzlWMWd2VDM1YmpyRkkxcmZ5Qnpsb0tqREstbkY5MzhHYWVmNl9nSXhWQ083LTFMcTIyMFZjQQ?oc=5",
+     "time": "2026-10-24T22:54:00.000Z"
+    },
+    {
+     "outlet": "Gazeta do Povo",
+     "feed": "gnews_br",
+     "title": "Quem é Jean-Luc Mélenchon, líder da esquerda radical acusada de alimentar a violência na França",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMkx3d082Um5CS0psMTZBNGFoSmU2RFl0aG1zUk90T1VncGxNaHU2OVZ3X3BLaVdDVHRDczIwcUFUMWluOG9YekdCdTNWT2N2OFk0NWpDaUJ3d3pQMjFrWS1nV0VGcVhjUjNZbkdsaEhTMVNuZVhTbnUzZjdBYXJ2SXNMUVk3UG5ybVBiVTZ3OERiQ01sVWhUdzlWMWd2VDM1YmpyRkkxcmZ5Qnpsb0tqREstbkY5MzhHYWVmNl9nSXhWQ083LTFMcTIyMFZjQQ?oc=5",
+     "time": "2026-10-24T22:54:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.88,
+   "headline": "Corpos encontrados no Haiti podem ser de soldados de El Salvador, diz jornal",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 9.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Médicos examinaram restos mortais carbonizados encontrados no sábado (24) para determinar se eram os corpos de quatro militares salvadorenhos que desapareceram após serem enviados ao Haiti em uma missão internacional de combate às gangues, segundo quatro pessoas próximas à missão. Leia mais (10/25/2026 - 04h00)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "gnews_world",
+     "title": "Corpos encontrados no Haiti podem ser de soldados de El Salvador, diz jornal",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbUl2M1IyQTlqdmRiTkJ0bWhxbU5Xa1YxZjdrZmRnRnB0RTBBWXZDZGRjV3NQdl8xUUZNZ25tem5ic3h2Rk5wc21PNkVNc3ZsSHY4Zi1TTnhLSzl3QUNaVVRwOVRTYjJ0WkZvYzhFUWNmazhYNS1OdGJQVzBLUVJRckNPMGYxUkhNUUUtSTNybHg3ZzEtTE1iQlJqZjVxN1V4SldRYnpmNmJGX1E0OFpNVXFRNVA2VHNZZDhjXzZfTndmeXM?oc=5",
+     "time": "2026-10-25T07:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Corpos encontrados no Haiti podem ser de soldados de El Salvador, diz jornal",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/corpos-encontrados-no-haiti-podem-ser-de-soldados-de-el-salvador-diz-jornal.shtml",
+     "time": "2026-10-25T07:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.85,
+   "headline": "Rei da Jordânia ordena resposta com \"mão de ferro\" ao ataque em igreja",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 25.7,
+   "trend": {
+    "term": "jordania",
+    "traffic": 200
+   },
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_world",
+     "title": "Rei da Jordânia ordena resposta com \"mão de ferro\" ao ataque em igreja",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR19VcjVQTjV2YkVKeEJtenhEQVprLTl6MzZERHF6VlFqeE1sQzN2Y201LVhtdjE5T3Zpb19KczllOFJLM1Vsc3BGWXFsSGh4QkV5TzNCSTRsSmhtZnhyOXJtTDNyUU55ZUFnUlFWZVlxZU5YYXpuWkx1NDJBUlpRbWNOWks2NUx2VmVLV2Y5UThQSDM2QXBIRzBMd0JQOEVxdk5DYXJzdEJublp0ckJfRjB6eFE2ZUFSZ0ExN25IVF90RGhNQmhkMXB3eHFVa1E1OHkwSjVxV0M?oc=5",
+     "time": "2026-10-24T14:31:20.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.82,
+   "headline": "Quase todos os recifes de coral de águas rasas do mundo podem colapsar em 50 anos",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 8.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Quase todos os recifes de coral de águas rasas do mundo, famosos por seu colorido e biodiversidade exuberante, estão classificados como criticamente ameaçados, mostra um relatório publicado na última quinta-feira (22) sobre o colapso de ecossistemas. Leia mais (10/25/2026 - 05h00)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "gnews_world",
+     "title": "Quase todos os recifes de coral de águas rasas do mundo podem colapsar em 50 anos",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdlRkSGt0bGIxb19rUXU0N2VsSkU3M0tsTWRoLVF1LUdDcHNwQnZUQ01XWGk1UFA2bzkyX0RycGl2Vm12dWx0ekVxQVo2X1B1WW1CcHM4TnUwX0xNdWlqVXFGZGg0RThoalF2VWRYZWlYSGNSeUEzOUhIQ2NfUzVkWHVwcGdnR2dGSFlFYmVFbWFrd3N4Um9IektWRTBvblYtb2lHSnZfY3c5a0hXcEd3ZGJBbEZoMm9lYkFGanUySlNxLWRiWTVzZVRhdjV3SW8?oc=5",
+     "time": "2026-10-25T08:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Quase todos os recifes de coral de águas rasas do mundo podem colapsar em 50 anos",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/10/quase-todos-os-recifes-de-coral-de-aguas-rasas-do-mundo-podem-colapsar-em-50-anos.shtml",
+     "time": "2026-10-25T08:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.76,
+   "headline": "Vacinação global contra sarampo caiu após Covid, com aumento de casos e mortalidade em 2023",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 9.2,
+   "trend": null,
+   "flags": [
+    "violencia",
+    "saude"
+   ],
+   "review": true,
+   "summary": "De 2020 a 2023, a cobertura vacinal de crianças de até cinco anos contra o sarampo em todo o mundo caiu, o que provocou um aumento na incidência de casos e mortes pela doença , segundo pesquisa. Leia mais (10/25/2026 - 04h00)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "gnews_br",
+     "title": "Vacinação global contra sarampo caiu após Covid, com aumento de casos e mortalidade em 2023",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVGwxVk9oY190eWphUTJPNWNEcHBmZ2t5em1fR3hvVE9mQzRWSURQaEdLbVpYUlNIZmxQaFFsV2hpaFM5UEZnRU4yWGRTbUtIaHNESUZoWUFYZzFqZkxpMldmeVozdHN6R1FZVnJ0Q0h5QUdudU00NUdDNHZmLVlfdldDRjJfcWV3a1M5MUh0SUUwdGN0LVZpcksxeGttU1RVZXFLNFk3djJDYUdOUGRGQk80anB6bDB1M2JpYUhSNGZFbzdjc2JHVUFQM2VGWktxc2drdk5yQTJoanVaWUNTM1Bxckw0QQ?oc=5",
+     "time": "2026-10-25T07:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Vacinação global contra sarampo caiu após Covid, com aumento de casos e mortalidade em 2023",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/10/vacinacao-global-contra-sarampo-caiu-apos-covid-com-aumento-de-casos-e-mortalidade-em-2023.shtml",
+     "time": "2026-10-25T07:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.66,
+   "headline": "É hoje: confira o que levar e como se preparar para votar",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 6.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Tribunal Superior Eleitoral",
+     "feed": "gnews_br",
+     "title": "É hoje: confira o que levar e como se preparar para votar",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjl2cmNtajI1UEZEYlBvTm1NMHBtdlBHcGJ2NDNneXlyNmdsOE1aTEx1UElUVHpvVXNxYkRUaHp6emthWkw4SmFkeTNUSm1OV21HdFU3ZlVHZHQ0RUhUYUlUcDBLMGJjXy1xMF93VmtEcU45XzJoem5ZNnFrMHItQUwwek1ZWlUwU0ZwZmdVNVNKaVlwcDdFcWtYSXVLdkNlcmI3anJfZm5ZMjM3Zi1ucktlbw?oc=5",
+     "time": "2026-10-25T09:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.66,
+   "headline": "Trump diz que ficou com Groenlândia e Venezuela \"de graça\"",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 3.4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_world",
+     "title": "Trump diz que ficou com Groenlândia e Venezuela \"de graça\"",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ0xUeGFpamxZRWxkWHlBSXBGSkNYeF96UDdPTFF2WURaNUZpZ21ROE1QTV9iNDlTZnA0ajBuRDRPZGxiSWxzQnRvdnUyTXJHSXpySnNlenQwalpCc2xEMDRoN1RZa2RueHl2TzZEeC0wSmhMWXJjR1UtQmljUzlKQXhQWnBBZ1ZkdFV0NmV4elpicGNqb3ZNb0RaWklmRWxLQTdudWtRbF8?oc=5",
+     "time": "2026-10-25T12:48:51.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.45,
+   "headline": "Presidente eleito tem encontro marcado com dívida crescente e risco de colapso na máquina pública",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 7.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Estadão",
+     "feed": "gnews_br",
+     "title": "Presidente eleito tem encontro marcado com dívida crescente e risco de colapso na máquina pública",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ1ZJX0VqZ0xoM3luMmhoTk5SS0xBcTFtY3BwZmROWm9iRFRaQktTa2wtdWM4NlJ2U1p5WVRkMlgtSXQ2WHpONVpjZ3QxT09VYWhRQTViSmgwYjhWWFA1dzFrcmZMZTFkU3pkTGpxd2lMRVNTSFM2TzhIMjhRYmRPQV9NaFJVSzZUZ3hEWlhQQ0FFTmRVQ002dFFtY0lwTGs5OU1wLUt1Q1gzZXFEaFh6bmc5cTFxMWRsckFUX1RvcTBmdVRYdTd3ZjdzUEluazTSAdQBQVVfeXFMT18zTWlEVG9xMDhFdXFRbXRrZjU1TERjZ0pGU2UzczlrejIwS3k2RlZfenVtNC1tZVFDSXRvMzhwRW01d3IzYUhQOUJZNUVvZDBGT196UkRSNXRMdVdGYXZDWUdlbmxONEFYQndxcENCekRMa0pfM0tLemxFcXByNmo0S2lQRmdfeExpcWRtb2toUjhtSHdubUdPMFlOTGdtenh3SWQ0QmwwWjZoM21RMHVwNVBSaWh0REF6WU1Cb201MlpNWmFDTktLcDJ5Vm9OcHZ4Smc?oc=5",
+     "time": "2026-10-25T08:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.34,
+   "headline": "Segundo turno tem 14 ocorrências registradas como crimes eleitorais no Acre",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 0.7,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "Eleições 2026 - Rio Branco (AC): Sejusp acompanha locais de votação através de câmeras de videomonitoramento em diversas cidades do estado Arquivo/Sejusp-AC O segundo turno das eleições no Acre é acompanhado por uma operação integrada de segurança que já identificou 14 ocorrências registradas como crimes eleitorais ou relacionadas a esse tipo de infração. Até o fechamento do balanço parcial, divulgado às 9h30 deste domingo (25), a Secretaria de Estado de Justiça e Segurança Pública (Sejusp) contabilizava 67 ocorrências na capital e no interior. Os números seguem sendo atualizados ao longo do d",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Segundo turno tem 14 ocorrências registradas como crimes eleitorais no Acre",
+     "link": "https://g1.globo.com/ac/acre/eleicoes/2026/noticia/2026/10/25/ocorrencias-sejusp-segundo-turno-acre.ghtml",
+     "time": "2026-10-25T15:28:30.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "2º turno: Ministério da Justiça registra 58 possíveis crimes eleitorais; TSE já trocou mais de 900 urnas",
+     "link": "https://g1.globo.com/politica/eleicoes/2026/ao-vivo/apuracao-eleicoes-2026-resultados-segundo-turno.ghtml",
+     "time": "2026-10-25T15:24:22.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Ministério da Justiça registra 58 casos de possíveis crimes eleitorais neste domingo",
+     "link": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/25/pf-registra-casos-de-possiveis-crimes-eleitorais-neste-domingo-pessoas-foram-conduzidas.ghtml",
+     "time": "2026-10-25T14:15:49.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "TSE troca 900 urnas eletrônicas até as 12h no 2º turno",
+     "link": "https://www.poder360.com.br/poder-eleicoes-2026/tse-troca-900-urnas-eletronicas-ate-as-12h-no-2o-turno/",
+     "time": "2026-10-25T15:32:25.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "TSE informa que 900 urnas foram substituídas, 0,16% do total, até às 12h",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/10/25/tse-informa-que-900-urnas-foram-substituidas-016-do-total-ate-as-12h.htm",
+     "time": null
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "TSE já substituiu 467 urnas no 2º turno, número é 0,09% do total",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/tse-ja-substituiu-467-urnas-no-2o-turno-numero-e-009-do-total/",
+     "time": "2026-10-25T14:20:16.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.3,
+   "headline": "Por que Zelensky insiste que não é pessoal com Trump — mesmo que seja",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 11.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "R7",
+     "feed": "gnews_world",
+     "title": "Por que Zelensky insiste que não é pessoal com Trump — mesmo que seja",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDRyekt5WGQta2NWNlY0bTE3cEJiaXJJZF9OMWNsZ0d0Z292QzZ5MXBucEhYZjlUYkcwUzBXMzVsNlZLQkt0Vmp5Z3JjVEg1UktIa2hJQ0hMWTU2QmFpNmZXdnp3czA1UmU1NlFNQUFDTVpLU3dHbDBSZDE5VlBMaDNRTU11SmhQWHloQWRob3NlV0pjNHJ1OUN2QXFFc3U5T2xnRnpuM2Yza253WUhocTVLaVhrZw?oc=5",
+     "time": "2026-10-25T05:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.2,
+   "headline": "Protestos contra custo de vida levam multidões às ruas em cinco países da Europa",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 14.1,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Diário do Centro do Mundo",
+     "feed": "gnews_world",
+     "title": "Protestos contra custo de vida levam multidões às ruas em cinco países da Europa",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDlkcFpZRjlIYVVuOE5tM1R2cGltUkQyb3FfbU1VM05tLUtkby1nYzBzT005U1VrQUpVWVp5c0Z1a1YtZkJZNUQ0cmFxLXZYS2ZHSHNuaG5YUDgyOWU2M2F6NHdua0xuejNQSG1yRVYtaVJhS0ZOckVWcjJLV0FXVGMwbHFTRnRDcElsVnM4VXFTVlUzb01EVTdn?oc=5",
+     "time": "2026-10-25T02:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.17,
+   "headline": "Passageiros protestam após GOL cancelar voo na véspera da eleição",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 15.1,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_br",
+     "title": "Passageiros protestam após GOL cancelar voo na véspera da eleição",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc09ITi0tYzdxUlhxQ25fYnVJa1dZem4zX2lZc0Rxc1ZyWXFFVVZmVUpvVmxfWUlDZlVOR0FhbTFxRWFNQkR6bzYzdTFwLXZobzdER0pLRkZFVGFPRG8zc1NiWXNYM2diUmxVT0RadlJNM3h6eEtOdnZfX1ItZlVwZ2hlNE1VXy1XZi1kMjByODlDdWtjdWFMbVdldFduUUxZeXpLZmtrWWhfb1Y5TXNsdFVyYTQ?oc=5",
+     "time": "2026-10-25T01:08:48.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.1,
+   "headline": "Jogo que simula invasão norte-coreana lidera vendas na Coreia do Sul",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 10.4,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_br",
+     "title": "Jogo que simula invasão norte-coreana lidera vendas na Coreia do Sul",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWURFNlBmcEFCT0k5alk5S1lLQkhKb1BpSTJGZFVUUENEbFFXLTlWNGk3MURhVElvb0xBcU5NTFVyU0RTbzNLcDFkdlpnSy1yTmQ5RHVKaHk3Y1VLV0MwRVM5UVM5RGU5aDVHXzRHMGM2UElPZ1AydTFobGNTOVUzWWt1SGZ5cGkyNUp0S1hEejM0UVZQaDRZaUVublhXeHF2N1A5MVlIcGltdGM4enJVaWR6MUFxRXRyVlpRaXdpMVNjUdIB0AFBVV95cUxOaVZWczlOd2VPeFQwbFhVNWZuM0oxZzNySVNYR3FpVTZhdWsydmdjNXpwTVBSeHE0RkF4U3hPRHJSaDRsRzE5d3RTZEVvS0dvWmhVNUNFbFRpMFJ4RzJ4MFdEcGJOdS1DdFp4YUltV1hQeXUydG9wd2JNZzlSbkY4TmdXVkNfSmFZczJqQTJMZGFiSkM2TTBmdkVsdlhzRWZMVnRGU0NfSjVhNUl5b2owVy1uUG1tN0NqYTFheU1MaUJ2Si1nTHNGbE4xNzd3Zk41?oc=5",
+     "time": "2026-10-25T05:49:46.000Z"
+    }
+   ]
+  },
+  {
+   "score": 2.98,
+   "headline": "Do corredor da morte a uma execução malsucedida e de volta: uma linha do tempo do caso de Christa Pike",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 11.2,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "R7",
+     "feed": "gnews_world",
+     "title": "Do corredor da morte a uma execução malsucedida e de volta: uma linha do tempo do caso de Christa Pike",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQODl2RTNzYVk2ZEdMby14cFBTYTZCNmhMMnZfRVlVbVFZVzhPUmY2cDNWMW4ya19mc0NHaHFZeUNjR3Y4QmtmcVJ2X0VkUVRXSUVTNjZZTWNqOHU1NmplN3MxUFhrelNKTWRPVXFpbzZUbGNJaTZKVVhnR2VWWWVwVGJDSVl3YldQUHdCQ1hwMGxDWVZqanB5NTV0cDBEMDFEN2x4eF82bFpTNUVqWDBGaENzdDhFTEF3cGszSE83cmxybGhxRWlXM2V4STRhZWVfOU90dDdMQ25SLTYxUVlUMDFwcw?oc=5",
+     "time": "2026-10-25T05:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 2.98,
+   "headline": "Quatro minutos de exercício por dia melhoram força após os 65, diz estudo",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 7.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL",
+     "feed": "gnews_br",
+     "title": "Quatro minutos de exercício por dia melhoram força após os 65, diz estudo",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0NZcExidHhQX3FJVjVMcGNNMUh6TU9XUHhkU3VJZWlmc05YTjlmamF0VWhqelRySmk0b3F4QXpOdXpvVDl0QmdScFRJM3VfdHZTVEpPb3hhMDhYMkhORjV3MFJDU01pQVhOZ29fLWQ4UlMwSTBaRlBhSGNBNU9hbFhmenNWdml2YWliQmxFcEU0SE5BZXZwLTU2d2UweC1uSG93OUM1RXFaTFlIUlpRdW0xQnFmZmlQQjBHRS1jSXh0VHM?oc=5",
+     "time": "2026-10-25T08:30:00.000Z"
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "score": 2.93,
+   "headline": "Irã afirma ter abatido drone dos EUA em cidade portuária no sul do país",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.92,
+   "headline": "Terremoto de magnitude 6,16 atinge ilhas de Vanuatu no Oceano Pacífico",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.92,
+   "headline": "Sargento da PM que morreu após passar mal enquanto aguardava para votar na Bahia estava na corporação há 23 anos",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.91,
+   "headline": "Resultado da Quina de hoje: veja números e ganhadores do concurso 7151 (sábado, 24/10)",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.86,
+   "headline": "Ucrânia diz que Starlink voltou a funcionar; Elon Musk acusa país de usar sistema para ataques",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.86,
+   "headline": "Motorista é preso com uma tonelada de maconha em caminhão na Bahia",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2.85,
+   "headline": "Protesto em Barcelona termina com 100 presos, lojas saqueadas e incêndios",
+   "outlets": 5,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 2.8,
+   "headline": "Chuva altera local de votação em Itapevi, no interior paulista",
+   "outlets": 3,
+   "flags": [
+    "eleicao",
+    "violencia",
+    "tragedia"
+   ]
+  },
+  {
+   "score": 2.69,
+   "headline": "Incêndio atinge residência de Hitler; suspeito é detido",
+   "outlets": 5,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 2.64,
+   "headline": "Kim Jong-un encerra visita à China em gesto de aproximação com Pequim",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 2.62,
+   "headline": "Irã intensifica esforços para atacar funcionários dos EUA, aponta documento",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.62,
+   "headline": "Corinthians sofre virada do Vasco nos minutos finais e entra no Z4 em estreia de Seedorf",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.61,
+   "headline": "Após morte de visitante, parque Six Flags anuncia instalação de cintos de segurança em montanhas-russas",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.6,
+   "headline": "Ucrânia ataca fábricas e alvos militares em diferentes regiões da Rússia",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.51,
+   "headline": "Satélite registra o ciclone mais intenso do ano no mundo",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.42,
+   "headline": "Dois aviões de treinamento militar das Filipinas colidem em voo e acidente deixa quatro mortos",
+   "outlets": 5,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ]
+  },
+  {
+   "score": 2.35,
+   "headline": "República Democrática do Congo inicia teste de vacina contra ebola",
+   "outlets": 5,
+   "flags": [
+    "saude"
+   ]
+  },
+  {
+   "score": 2.3,
+   "headline": "Rancho do Fazendeiro tem definição de alvos para a Roça e churrasquinho de rival: ‘Psicopata’",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 2.26,
+   "headline": "Atuações do Mirassol: time desperdiça chances, falha na defesa e só empata com o São Paulo; dê suas notas",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 2.16,
+   "headline": "Apesar das fortes chuvas, eleições seguem tranquilas em São Paulo",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 2.16,
+   "headline": "Flávio Bolsonaro: o herdeiro de Jair tenta levar o clã de volta ao Planalto",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 2.13,
+   "headline": "China pede que EUA interrompam novas restrições à investimento estrangeiro",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.12,
+   "headline": "Os (insuportáveis) suportes ao consumidor estão com os dias contados",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2.12,
+   "headline": "Nas duas primeiras horas de votação, 467 urnas foram substituídas",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 2.08,
+   "headline": "Papa a \"Jesus Youth\" da Índia: testemunhar com coragem a fé e promover o matrimônio",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.08,
+   "headline": "Por que o uso de canetas emagrecedoras está afetando as vendas de produtos de beleza, segundo a L'Oreal",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 2.05,
+   "headline": "Ex-funcionários do FBI são acusados de mentir em caso envolvendo filho de Biden",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.02,
+   "headline": "Trump tenta barrar certificação de eleição no Alasca",
+   "outlets": 5,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 2.01,
+   "headline": "Vítimas de abuso sexual aprovam acordo de US$ 800 milhões com a Arquidiocese de Nova York",
+   "outlets": 5,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 1.99,
+   "headline": "Defesa Civil de BH emite alerta severo de chuvas intensas no domingo de eleição",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.97,
+   "headline": "Lula aos 80 anos: a 'última dança' do presidente em sua eleição mais difícil",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.96,
+   "headline": "Homem morre e outro fica ferido a tiros após carreata de Flávio Bolsonaro em MS",
+   "outlets": 2,
+   "flags": [
+    "eleicao",
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.94,
+   "headline": "Gol nega cancelamento de voos em massa para o Nordeste",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.93,
+   "headline": "Britânica diz ter ido dormir com enxaqueca e, ao acordar, perdeu capacidade de fazer xixi",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 1.87,
+   "headline": "Allan Souza Lima conta que quase apanhou na rua por causa de 'Quem ama cuida': 'Nunca recebi tanto hate'",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.82,
+   "headline": "Ataques sauditas no Iêmen deixam ao menos 16 mortos, diz emissora",
+   "outlets": 5,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.79,
+   "headline": "Rua comercial mais famosa de Londres proíbe veículos na tentativa de recuperar prestígio",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.79,
+   "headline": "Nova exposição no Palácio Capanema revela bastidores dos murais de Portinari",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.79,
+   "headline": "María Corina Machado anuncia volta à Venezuela após quase um ano fora",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.78,
+   "headline": "'Guerra espiritual' vira trunfo bolsonarista em campanha com menos pautas morais clássicas",
+   "outlets": 2,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ]
+  },
+  {
+   "score": 1.75,
+   "headline": "Presidente do TSE diz que eleições estão dentro do esperado e estima resultado até 21h",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.56,
+   "headline": "Veja truque caseiro para conservar as bananas e prevenir que escureçam",
+   "outlets": 3,
+   "flags": []
+  },
+  {
+   "score": 1.55,
+   "headline": "Brasileiro lança CLT, jogo inspirado em GTA que se passa em Santa Catarina! Veja preço e onde jogar",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.55,
+   "headline": "Mulheres dominam a lista de baixas no alto escalão do governo Trump",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.54,
+   "headline": "Câmera flagra homem pulando cerca para espionar universitária em Los Angeles",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.38,
+   "headline": "Ex-jogador é preso após pendurar pug pela pata em El Salvador",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.19,
+   "headline": "Mala com sangue encontrada em lixeira leva a corpo de jovem assassinada em apartamento na Argentina",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.17,
+   "headline": "Vontade das urnas precisa ser respeitada, afirma Fachin após votar",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.17,
+   "headline": "Como a vitória da direita radical na Colômbia provocou mudanças na campanha de Lula no 2º turno",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.12,
+   "headline": "Eleições: indígenas e quilombolas têm transporte garantido",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.11,
+   "headline": "TRE-SP substitui 52 urnas que apresentaram problemas no estado",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.09,
+   "headline": "Votos do Nordeste demoram mais para chegar ao TSE? Tudo para acompanhar a apuração",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.05,
+   "headline": "Em quais Estados haverá eleição para governador no 2º turno e quais são os candidatos?",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 0.99,
+   "headline": "Corpo de adolescente morto a tiros na porta de casa é velado neste domingo em BH; caso é investigado pela Polícia Civil",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 0.99,
+   "headline": "Lucas Pinheiro Braathen vence 1ª etapa da Copa do Mundo de esqui alpino",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "Eleições 2026: TRE registra 1 urna substituída em balanço parcial",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 0.99,
+   "headline": "Um em cada quatro adultos com diabetes tem perda auditiva, aponta estudo",
+   "outlets": 1,
+   "flags": [
+    "saude"
+   ]
+  },
+  {
+   "score": 0.99,
+   "headline": "Famoso Quem: Descubra quem é essa artista famosa internacionalmente",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "Homem morre e outras pessoas ficam feridas em batida entre dois carros na MG-050",
+   "outlets": 1,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ]
+  },
+  {
+   "score": 0.99,
+   "headline": "Foragido do 8 de janeiro, vilão do BBB 1 hostiliza eleitores petistas na Polônia",
+   "outlets": 1,
+   "flags": []
+  }
+ ],
+ "trendsWithoutStory": [
+  {
+   "term": "campeonato francês",
+   "traffic": 500,
+   "news": [
+    "Todos os jogos deste domingo (25) pelo Campeonato Francês",
+    "Todos os jogos deste sábado (24) pelo Campeonato Francês",
+    "Cenário repetido para Dembélé na cerimônia da Bola de Ouro, e revelada a posição de Mbappé sobre o comparecimento"
+   ]
+  },
+  {
+   "term": "rennes x rc strasbourg",
+   "traffic": 200,
+   "news": [
+    "Strasbourg : Martial Godo de retour à Rennes en Ligue 1, Ismaël Doukouré encore forfait",
+    "Stade Rennais FC-Racing (J8) : focus sur l’adversaire",
+    "Ligue 1 : Stade Rennais – RC Strasbourg, les compos probables"
+   ]
+  },
+  {
+   "term": "bournemouth x",
+   "traffic": 100,
+   "news": [
+    "Estrangeiros reagem à atuação de Rayan após goleada: 'É claro'",
+    "Bournemouth x Milan pela Europa League: onde assistir ao vivo, horário e escalação",
+    "Mike Maignan pede desculpas sinceras à torcida do Milan após ser expulso contra o Bournemouth"
+   ]
+  },
+  {
+   "term": "sunderland x leeds",
+   "traffic": 500,
+   "news": [
+    "Sunderland x Leeds United: onde assistir ao vivo e horário | Premier League 2026/27",
+    "Farke: último lugar do Sunderland é enganador",
+    "Sunderland x Leeds AO VIVO, jogo em tempo real pela Premier League"
+   ]
+  },
+  {
+   "term": "ligue 1",
+   "traffic": 1000,
+   "news": [
+    "Monaco 1-1 Lille, Ligue 1 : Pas de vainqueur dans ce choc",
+    "« Je suis un jeune entraîneur » : Davide Ancelotti fait son auto-évaluation avant AS Monaco - LOSC",
+    "Ligue 1 : rebond monégasque attendu avec Camara en leader"
+   ]
+  },
+  {
+   "term": "dandara couto",
+   "traffic": 200,
+   "news": [
+    "Modelo Dandara Couto mostra marcas pelo corpo após ficar três dias desaparecida: 'Não aguentava mais'",
+    "Modelo Dandara Couto relata dias sem dormir e comer após desaparecimento",
+    "‘De uma modelo, eu fui ser ninguém’: Dandara Couto faz novo relato sobre seu desaparecimento"
+   ]
+  },
+  {
+   "term": "olympique x le havre ac",
+   "traffic": 200,
+   "news": [
+    "Ligue 1: pas de report pour OM-Le Havre, le match maintenu à son horaire initial",
+    "@![EN[DIRECT]! Marseille-Le Havre AC en direct et gratuit - Supercoupe Finale, 25 octobre 2026",
+    "Bruno Genesio change huit joueurs face au Havre : l'OM démarrera avec Igor Paixao et Pierre-Emile Höjbjerg"
+   ]
+  },
+  {
+   "term": "reboot",
+   "traffic": 200,
+   "news": [
+    "Jessica Biel explica como pretender MODERNIZAR o reboot da clássica série ‘Sétimo Céu’",
+    "Maldição de ‘Glee’: mortes trágicas, acusações criminais e vício em drogas rondam elenco",
+    "Disney+ e Hulu oficializam nova versão de 'Glee' desenvolvida por Ryan Murphy"
+   ]
+  }
+ ],
+ "curiosities": {
+  "onThisDay": [
+   {
+    "year": 2007,
+    "text": "O Airbus A380 realiza seu voo comercial inaugural entre Singapura e Sydney.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Airbus A380",
+      "extract": "O Airbus A380 é uma aeronave widebody quadrimotor a jato para o transporte de passageiros, fabricada pela Airbus. É o maior avião comercial do mundo. Os aeroportos em que opera tiveram suas instalações adaptadas para acomodá-lo com segurança. Inicialmente foi chamado de Airbus A3XX e projetado para desafiar o monopólio da Boeing no mercado de grandes aeronaves. O A380 fez seu primeiro voo em 27 de abril de 2005 e entrou em serviço comercial em outubro de 2007, com a Singapore Airlines.",
+      "url": "https://pt.wikipedia.org/wiki/Airbus_A380",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A6-EDY_A380_Emirates_31_jan_2013_jfk_%288442269364%29_%28cropped%29.jpg/330px-A6-EDY_A380_Emirates_31_jan_2013_jfk_%288442269364%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Avião comercial",
+      "extract": "Um avião comercial é uma grande aeronave de asa fixa, cuja função primária é transportar passageiros pagantes, geralmente operada por uma linha aérea, a qual é proprietária ou arrendatária do veículo.",
+      "url": "https://pt.wikipedia.org/wiki/Avi%C3%A3o_comercial",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pan_Am_Boeing_747-121_N732PA_Bidini.jpg/330px-Pan_Am_Boeing_747-121_N732PA_Bidini.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1983,
+    "text": "Estados Unidos e aliados no Caribe invadem Granada, seis dias após a execução de líderes do país.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Estados Unidos",
+      "extract": "Estados Unidos da América, ou simplesmente Estados Unidos ou América, são uma república constitucional federal composta por 50 estados e um distrito federal. A maior parte do país situa-se na região central da América do Norte, formada por 48 estados e o Distrito de Colúmbia, o distrito federal da capital. Banhado pelos oceanos Pacífico e Atlântico, faz fronteira com o Canadá ao norte e com o México ao sul. O estado do Alasca está no noroeste do continente, fazendo fronteira com o Canadá no leste e com a Rússia a oeste, através do estreito de Bering. O estado do Havaí é um arquipélago no Pacífico Central. O país também possui vários outros territórios no Caribe e no Oceano Pacífico. Com 9,37 milhões de km² de área e uma população de mais de 330 milhões de habitantes, o país é o quarto maior em área total, o quinto maior em área contígua e o terceiro em população. Os Estados Unidos são uma das nações mais multiculturais e etnicamente diversas do mundo, produto da forte imigração vinda de muitos países. Sua geografia e sistemas climáticos também são extremamente diversificados, com desertos, planícies, florestas e montanhas que abrigam uma grande variedade de espécies.",
+      "url": "https://pt.wikipedia.org/wiki/Estados_Unidos",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/langpt-330px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Caribe",
+      "extract": "Caribe (português brasileiro e português europeu), também chamado Caraíbas (apenas em português europeu) e América Caribenha, é uma região do continente americano formada pelo mar do Caribe, suas ilhas e Estados insulares. Também é chamado de Antilhas ou Índias Ocidentais, nome originado pela crença inicial europeia de que o continente americano fosse a Índia. Os nascidos nas ilhas do Caribe são denominados caribenhos.",
+      "url": "https://pt.wikipedia.org/wiki/Caribe",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Caribbean_%28orthographic_projection%29.svg/langpt-330px-Caribbean_%28orthographic_projection%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1147,
+    "text": "Termina o cerco de Lisboa (imagem), com a conquista da cidade aos mouros pelas forças de D. Afonso Henriques.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Cerco de Lisboa (1147)",
+      "extract": "O Cerco de Lisboa teve início a 1 de julho de 1147 e durou até 25 de outubro, integrou a Reconquista cristã da Península Ibérica, culminando na conquista desta cidade aos mouros pelas forças do rei D. Afonso Henriques, com o auxílio de Cruzados que se dirigiam para a Terra Santa. Foi o único sucesso da Segunda Cruzada.",
+      "url": "https://pt.wikipedia.org/wiki/Cerco_de_Lisboa_(1147)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Conquista_de_Lisboa_%28Roque_Gameiro%2C_Quadros_da_Hist%C3%B3ria_de_Portugal%2C_1917%29.png/330px-Conquista_de_Lisboa_%28Roque_Gameiro%2C_Quadros_da_Hist%C3%B3ria_de_Portugal%2C_1917%29.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Cidade",
+      "extract": "Cidade é um grande assentamento humano. Pode ser definida como um lugar permanente e densamente povoado com limites administrativamente definidos cujos membros trabalham principalmente em tarefas não agrícolas. As cidades geralmente têm amplos sistemas de habitação, transporte, saneamento, serviços públicos, uso do solo, produção de bens e comunicação. Sua densidade facilita a interação entre pessoas, órgãos governamentais e empresas, às vezes beneficiando diferentes partes do processo, como melhorar a eficiência da distribuição de bens e serviços.",
+      "url": "https://pt.wikipedia.org/wiki/Cidade",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg/330px-Tokyo_Shibuya_Scramble_Crossing_2018-10-09.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "events": [
+   {
+    "year": 1964,
+    "text": "Ditadura militar no Brasil: os governadores da Guanabara, Carlos Lacerda e de Minas Gerais, Magalhães Pinto, civis que apoiaram os golpistas, rompem com o presidente Humberto Castelo Branco.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ditadura militar brasileira",
+      "extract": "Ditadura militar brasileira foi um regime autoritário e nacionalista instaurado em 1 de abril de 1964, que perdurou até 15 de março de 1985, sendo conduzido por sucessivos governos militares. Teve início com o golpe de Estado de 1964, que depôs o governo João Goulart, eleito democraticamente. A ditadura terminou formalmente em 1985, quando José Sarney assumiu a presidência, marcando o início da chamada Nova República.",
+      "url": "https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Flag_of_Brazil_%281968%E2%80%931992%29.svg/langpt-330px-Flag_of_Brazil_%281968%E2%80%931992%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Guanabara",
+      "extract": "Guanabara foi um estado do Brasil de 1960 a 1975, que existiu no território correspondente à atual localização do município do Rio de Janeiro. Em sua área, esteve situado o antigo Distrito Federal. A palavra guanabara tem sua origem no tupi. Sua sigla era GB e seu gentílico era guanabarino(a).",
+      "url": "https://pt.wikipedia.org/wiki/Guanabara",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bandeira_do_estado_da_Guanabara_%281960%E2%80%931975%29.svg/langpt-330px-Bandeira_do_estado_da_Guanabara_%281960%E2%80%931975%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1927,
+    "text": "O navio de luxo italiano SS Principessa Mafalda afunda na costa do Brasil, matando 314 pessoas.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "SS Principessa Mafalda",
+      "extract": "SS Principessa Mafalda foi um transatlântico italiano, batizado com este nome em homenagem à segunda filha do Rei Vítor Emanuel III, Mafalda de Saboia.",
+      "url": "https://pt.wikipedia.org/wiki/SS_Principessa_Mafalda",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Principessa_Mafalda.jpg/330px-Principessa_Mafalda.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Litoral do Brasil",
+      "extract": "O litoral do Brasil tem 10 959,52 quilômetros de extensão, o que o torna o 13.º maior litoral nacional do mundo. Toda a costa encontra-se ao lado do Oceano Atlântico. Um número considerável de características geográficas podem ser encontradas nas áreas costeiras brasileiras, como ilhas, arrecifes e baías. As praias do Brasil são famosas no mundo todo e recebem um grande número de turistas.",
+      "url": "https://pt.wikipedia.org/wiki/Litoral_do_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Muro_Alto-002.jpg/330px-Muro_Alto-002.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1636,
+    "text": "João Maurício de Nassau parte do porto de Texel nos Países Baixos em direção ao Brasil.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "João Maurício de Nassau",
+      "extract": "João Maurício de Nassau-Siegen, cognominado \"o Brasileiro\", foi um nobre alemão-neerlandês, conde e após 1674 príncipe de Nassau-Siegen, um Estado do Sacro Império Romano-Germânico, localizado nas cercanias das cidades de Wiesbaden e Coblença. Foi governador da colônia neerlandesa no Recife.",
+      "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Maur%C3%ADcio_de_Nassau",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/QT_-_Johann_Moritz_1937.PNG/330px-QT_-_Johann_Moritz_1937.PNG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Texel",
+      "extract": "Texel é um município dos Países Baixos e a maior das Ilhas Frísias, na província de Holanda do Norte.",
+      "url": "https://pt.wikipedia.org/wiki/Texel",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Texel_wapen.svg/langpt-330px-Texel_wapen.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2015,
+    "text": "Passagem do cometa 22P/Kopff pelo seu periélio.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "22P/Kopff",
+      "extract": "O Cometa Kopff ou 22P/Kopff é um cometa periódico do nosso Sistema Solar. Descoberto em 1906. O cometa foi perdido em seu retorno em novembro de 1912, mas foi recuperado em sua passagem em junho de 1919. O cometa não foi mais perdido desde o seu retorno em 1919 e sua última passagem pelo seu periélio ocorreu em 25 de maio de 2009. Devido as abordagens com Júpiter em 1938 e 1943 diminuiu a distância do seu periélio e período orbital. A última passagem de 22P/Kopff pelo periélio foi no dia 25 de outubro de 2015.",
+      "url": "https://pt.wikipedia.org/wiki/22P%2FKopff",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Comet_22P_Kopff.jpg/330px-Comet_22P_Kopff.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Periélio",
+      "extract": "Em astronomia, o periélio, que vem de peri e hélio (Sol), é o ponto da órbita de um corpo, seja ele planeta, planeta anão, asteroide ou cometa, que está mais próximo do Sol. Quando um corpo se encontra no periélio, ele tem a maior velocidade de translação de toda a sua órbita. Quando o corpo em questão estiver orbitando qualquer outro objeto celeste que não o Sol, utiliza-se o nome genérico periastro para identificar esse ponto.",
+      "url": "https://pt.wikipedia.org/wiki/Peri%C3%A9lio",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 2007,
+    "text": "Airbus A380 faz o seu voo inaugural entre Singapura e Sydney.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Airbus A380",
+      "extract": "O Airbus A380 é uma aeronave widebody quadrimotor a jato para o transporte de passageiros, fabricada pela Airbus. É o maior avião comercial do mundo. Os aeroportos em que opera tiveram suas instalações adaptadas para acomodá-lo com segurança. Inicialmente foi chamado de Airbus A3XX e projetado para desafiar o monopólio da Boeing no mercado de grandes aeronaves. O A380 fez seu primeiro voo em 27 de abril de 2005 e entrou em serviço comercial em outubro de 2007, com a Singapore Airlines.",
+      "url": "https://pt.wikipedia.org/wiki/Airbus_A380",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A6-EDY_A380_Emirates_31_jan_2013_jfk_%288442269364%29_%28cropped%29.jpg/330px-A6-EDY_A380_Emirates_31_jan_2013_jfk_%288442269364%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Singapura",
+      "extract": "Singapura, oficialmente República de Singapura, é uma cidade-Estado insular localizada na ponta sul da Península Malaia, no Sudeste Asiático, 137 quilômetros ao norte do equador. Constituído por 63 ilhas, Singapura é separado da Malásia pelo Estreito de Jor, ao norte, e das Ilhas Riau (Indonésia) pelo Estreito de Singapura, ao sul. O país é o que apresenta o maior Índice de Desenvolvimento Humano (IDH) dos países asiáticos. O seu território é altamente urbanizado, mas quase metade dele é coberto por vegetação. No entanto, mais terras estão sendo criadas para o desenvolvimento por meio do processo de aterramento marítimo.",
+      "url": "https://pt.wikipedia.org/wiki/Singapura",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/langpt-330px-Flag_of_Singapore.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2002,
+    "text": "As Forças de Defesa de Israel ocupam novamente a cidade de Jenin, na Cisjordânia.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Forças de Defesa de Israel",
+      "extract": "As Forças de Defesa de Israel, conhecidas comumente no país pelo acrônimo hebraico Tzahal (צה\"ל), são as forças armadas de Israel, que englobam suas forças terrestres, bem como a sua Marinha e Força Aérea, e foram formadas durante a Independência do país.",
+      "url": "https://pt.wikipedia.org/wiki/For%C3%A7as_de_Defesa_de_Israel",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Badge_of_the_Israeli_Defense_Forces_2022_version.svg/langpt-330px-Badge_of_the_Israeli_Defense_Forces_2022_version.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Jenim",
+      "extract": "Jenim, ou Jenin, é a terceira maior cidade da Cisjordânia e um importante centro agrícola do Estado da Palestina. A cidade serve como centro administrativo da província de Jenim, e é um importante centro para as cidades vizinhas. Em 2007, a cidade tinha 39 004 habitantes — além da população do campo de refugiados adjacente, estabelecido pela ONU em 1953 e também chamado Jenim, onde viviam 10 371 pessoas. Embora a cidade esteja formalmente sob a administração da Autoridade Nacional Palestiniana, foi invadida por militares israelenses durante a Operação Escudo Defensivo, em 2002. O Tzahal realiza incursões regulares ao local desde então.",
+      "url": "https://pt.wikipedia.org/wiki/Jenim",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jenin-new.jpg/330px-Jenin-new.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2001,
+    "text": "A Microsoft lança o Windows XP.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Microsoft",
+      "extract": "Microsoft Corporation (NASDAQ: MSFT) é uma empresa transnacional de tecnologia dos Estados Unidos com sede em Redmond, Washington, que desenvolve, fabrica, licencia, apoia e vende softwares de computador, produtos eletrônicos, computadores e serviços pessoais. Entre seus produtos de software mais conhecidos estão as linhas de sistemas operacionais Windows e a rede social LinkedIn, a linha de aplicativos para escritório Office e o navegador Microsoft Edge. Entre seus principais produtos de hardware estão os consoles de jogos eletrônicos Xbox, a série de tablets Surface e os Smartphones Microsoft Lumia, antiga Nokia. É a maior produtora de softwares do mundo por faturamento, e a empresa mais valiosa do mundo, recentemente tendo superado a Apple com 3 trilhões em valor de mercado, sendo maior que o PIB do Brasil e equivalente ao PIB da França em 2023.",
+      "url": "https://pt.wikipedia.org/wiki/Microsoft",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aerial_Microsoft_West_Campus_August_2009.jpg/330px-Aerial_Microsoft_West_Campus_August_2009.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Windows XP",
+      "extract": "O Windows XP foi uma versão do Microsoft Windows, uma série de sistemas operacionais desenvolvidos pela Microsoft para computadores pessoais, incluindo computadores residenciais e de escritório, notebooks, tablets e media centers. O nome \"XP\" deriva de eXPerience. O Windows XP é o sucessor de ambos os Windows 2000 e Windows ME e é o primeiro sistema operacional para consumidores produzido pela Microsoft construído em nova arquitetura e núcleo. O Windows XP foi lançado no dia 25 de outubro de 2001 e mais de 400 milhões de cópias estavam em uso em janeiro de 2006, de acordo com estimativas feitas naquele mês pela empresa de estatísticas IDC. Foi sucedido pelo Windows Vista 2.0 lançado para pré-fabricantes no dia 8 de Novembro de 2007 e para o público em geral em 30 de Janeiro de 2008. Suas vendas cessaram no dia 30 de Junho de 2009, porém ainda era possível adquirir novas licenças com os desenvolvedores do sistema até 31 de Janeiro de 2009 ou comprando e instalando as edições Ultimate ou Business do Windows Vista e então realizando o downgrade para o Windows XP.",
+      "url": "https://pt.wikipedia.org/wiki/Windows_XP",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1999,
+    "text": "Toma posse em Portugal o XIV Governo Constitucional, um segundo governo de maioria relativa do Partido Socialista chefiado pelo primeiro-ministro António Guterres.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "XIV Governo Constitucional de Portugal",
+      "extract": "O XIV Governo Constitucional de Portugal tomou posse a 25 de outubro de 1999, sendo chefiado por António Guterres e constituído pelo Partido Socialista, com base nos resultados das eleições de 10 de outubro de 1999. Terminou o seu mandato a 6 de abril de 2002, devido à demissão do Primeiro-Ministro na sequência de um mau resultado do Partido Socialista nas eleições autárquicas de 2001.",
+      "url": "https://pt.wikipedia.org/wiki/XIV_Governo_Constitucional_de_Portugal",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ant%C3%B3nio_Guterres_2013.jpg/330px-Ant%C3%B3nio_Guterres_2013.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Partido Socialista (Portugal)",
+      "extract": "Partido Socialista (PS) é um partido político português de centro-esquerda. Foi fundado a 19 de abril de 1973 por ex-membros da Acção Socialista Portuguesa (ASP).",
+      "url": "https://pt.wikipedia.org/wiki/Partido_Socialista_(Portugal)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/c/ce/Partido_Socialista_%28Portugal%29.png/330px-Partido_Socialista_%28Portugal%29.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1997,
+    "text": "Após uma breve guerra civil, Denis Sassou Nguesso se proclama presidente da República do Congo.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Guerra Civil na República do Congo (1997–1999)",
+      "extract": "A Segunda Guerra Civil na República do Congo ou Guerra Civil no Congo-Brazavile, que durou de junho de 1997 até dezembro de 1999, foi travada entre os partidários dos dois candidatos presidenciais, que terminou em uma invasão das forças angolanas e instalação de Denis Sassou Nguesso ao poder. No Congo é comumente conhecida como a Guerra de 5 de Junho.",
+      "url": "https://pt.wikipedia.org/wiki/Guerra_Civil_na_Rep%C3%BAblica_do_Congo_(1997%E2%80%931999)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Location_Republic_of_the_Congo_AU_Africa.svg/langpt-330px-Location_Republic_of_the_Congo_AU_Africa.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Denis Sassou Nguesso",
+      "extract": "Denis Sassou Nguesso GColIH é um político brazavile-congolês e o atual presidente da República do Congo, desde 1997, anteriormente ocupou o cargo de 1979 até 1992, quando perdeu a primeira eleição contra múltiplos partidos.",
+      "url": "https://pt.wikipedia.org/wiki/Denis_Sassou_Nguesso",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Denis_Sassou_Nguesso_2014.png/330px-Denis_Sassou_Nguesso_2014.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1993,
+    "text": "Investigadores da Universidade George Washington, Estados Unidos, realizam a primeira clonagem de embriões humanos.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Universidade George Washington",
+      "extract": "A Universidade George Washington é uma universidade privada de pesquisa constituída por carta do Congresso dos Estados Unidos, em Washington, D.C., nos Estados Unidos. Criada originalmente com o nome de Columbian College, recebeu sua carta em 1821 e foi a primeira universidade fundada sob a jurisdição de Washington, D.C. É uma das seis universidades dos Estados Unidos constituídas por carta federal.",
+      "url": "https://pt.wikipedia.org/wiki/Universidade_George_Washington",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/George_Washington_University_wordmark.svg/langpt-330px-George_Washington_University_wordmark.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Clonagem humana",
+      "extract": "Clonagem humana é o processo de produzir uma cópia geneticamente idêntica de um ser humano. O termo é empregado para se referir à clonagem de humanos produzida artificialmente, sendo que ele não é empregado para se referir ao nascimento de gêmeos idênticos, cultura de tecidos ou a cultura de células humanas.",
+      "url": "https://pt.wikipedia.org/wiki/Clonagem_humana",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Cloning_-Twins_1990.jpg/330px-Cloning_-Twins_1990.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1990,
+    "text": "Colapso da União Soviética: A República Socialista Soviética do Cazaquistão declara a sua soberania da União Soviética. No ano seguinte obteria a sua independência.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Dissolução da União Soviética",
+      "extract": "A União Soviética foi formalmente dissolvida como Estado soberano e sujeito de direito internacional em 26 de dezembro de 1991, por meio da Declaração n.º 142-Н do Soviete das Repúblicas do Soviete Supremo da União Soviética. Isso também pôs fim ao governo federal da União Soviética e ao esforço do secretário-geral do PCUS, Mikhail Gorbachev, de reformar o sistema político e econômico soviético em uma tentativa de interromper um período de impasse político e retrocesso econômico.",
+      "url": "https://pt.wikipedia.org/wiki/Dissolu%C3%A7%C3%A3o_da_Uni%C3%A3o_Sovi%C3%A9tica",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mapa_da_URSS_com_os_nomes_das_RSS.svg/langpt-330px-Mapa_da_URSS_com_os_nomes_das_RSS.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "República Socialista Soviética Cazaque",
+      "extract": "A República Socialista Soviética Cazaque, também conhecida como Cazaquistão Soviético, foi uma das repúblicas constituintes da União Soviética. Foi criada em 5 de dezembro de 1936, sucedendo à República Socialista Soviética Autônoma Cazaque, que fazia parte da República Socialista Federativa Soviética Russa.",
+      "url": "https://pt.wikipedia.org/wiki/Rep%C3%BAblica_Socialista_Sovi%C3%A9tica_Cazaque",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_the_Kazakh_Soviet_Socialist_Republic_%281953%E2%80%931991%29%3B_Flag_of_Kazakhstan_%281991%E2%80%931992%29.svg/langpt-330px-Flag_of_the_Kazakh_Soviet_Socialist_Republic_%281953%E2%80%931991%29%3B_Flag_of_Kazakhstan_%281991%E2%80%931992%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1983,
+    "text": "Os Estados Unidos e seus aliados do Caribe invadem Granada, seis dias após o primeiro-ministro Maurice Bishop e vários de seus apoiadores serem executados em um golpe de Estado.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Invasão de Granada",
+      "extract": "A Invasão de Granada foi uma operação militar iniciada nas primeiras horas do dia 25 de outubro de 1983, quando forças dos Estados Unidos e um pequeno contingente de países caribenhos invadiram a nação insular de Granada, a 100 milhas (160 km) ao norte de Venezuela, com o objetivo de derrubar o governo liderado por Bernard Coard, que, em 14 de outubro de 1983, havia deposto e fuzilado o então primeiro-ministro Maurice Bishop e outros membros do seu gabinete.",
+      "url": "https://pt.wikipedia.org/wiki/Invas%C3%A3o_de_Granada",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/US_Army_Rangers_parachute_into_Grenada_during_Operation_Urgent_Fury.jpg/330px-US_Army_Rangers_parachute_into_Grenada_during_Operation_Urgent_Fury.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Maurice Bishop",
+      "extract": "Maurice Rupert Bishop foi um advogado e político granadino.",
+      "url": "https://pt.wikipedia.org/wiki/Maurice_Bishop",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1980,
+    "text": "Descoberto em Cádis o teatro romano mais antigo de Espanha.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Cádis",
+      "extract": "Cádis é um município e cidade do sul da Espanha, na província homónima na comunidade autónoma da Andaluzia. O município tem 12,3 km² de área e em 2021 tinha 114 244 habitantes. É o terceiro município mais populoso da província, a seguir a Jerez de la Frontera e a Algeciras.",
+      "url": "https://pt.wikipedia.org/wiki/C%C3%A1dis",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bandera_de_C%C3%A1diz.svg/langpt-330px-Bandera_de_C%C3%A1diz.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Teatro Romano de Cádis",
+      "extract": "O Teatro Romano de Cádis é uma estrutura antiga em Cádiz, Andaluzia no sul da Espanha. Os restos foram descobertos em 1980. O teatro, que provavelmente foi construído durante o século I a.C. e foi um dos maiores já construídos no Império Romano, foi abandonado no século IV e, no século XIII, uma fortaleza foi construída sobre suas ruínas por ordem do rei Alfonso X de Castela.",
+      "url": "https://pt.wikipedia.org/wiki/Teatro_Romano_de_C%C3%A1dis",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Teatro_Romano_de_C%C3%A1diz_-_Grader%C3%ADo_retouched.JPG/330px-Teatro_Romano_de_C%C3%A1diz_-_Grader%C3%ADo_retouched.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1977,
+    "text": "Lançamento do computador VAX por Digital Equipment Corporation.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Computador",
+      "extract": "Computador é uma máquina que pode ser programada para realizar automaticamente sequências de operações aritméticas ou lógicas (computação). Os computadores eletrônicos digitais modernos podem executar conjuntos genéricos de operações conhecidos como programas, que permitem que os computadores executem uma ampla gama de tarefas. Os termos sistema de computador ou sistema computacional podem se referir a um computador nominalmente completo que inclui hardware, sistema operacional, software e equipamento periférico necessário e usado para operação completa; ou a um grupo de computadores vinculados e que funcionam juntos, como uma rede de computadores ou cluster de computadores.",
+      "url": "https://pt.wikipedia.org/wiki/Computador",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/ENIAC-changing_a_tube.jpg/330px-ENIAC-changing_a_tube.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "VAX/VMS",
+      "extract": "VAX é uma arquitectura de computadores de 32 bits que suporta um conjunto de instruções ortogonais e endereçamento virtual. Foi desenvolvido em meados dos anos 1970 pela Digital Equipment Corporation (DEC). A DEC foi posteriormente adquirida pela Compaq que, por sua vez, foi comprada pela Hewlett-Packard.",
+      "url": "https://pt.wikipedia.org/wiki/VAX%2FVMS",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1971,
+    "text": "A República Popular da China substitui a República da China nas Nações Unidas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "China",
+      "extract": "República Popular da China, também conhecida simplesmente como China, é o maior país da Ásia Oriental e o segundo país mais populoso do mundo, com mais de 1,4 bilhão de habitantes, quase um quinto da população da Terra, superado apenas pela Índia. É uma república popular socialista unipartidária. Na constituição, descreve-se como um sistema multipartidário de cooperação e consulta política sob a liderança do Partido Comunista da China e como uma \"ditadura democrática popular liderada pela classe trabalhadora e baseada na aliança de trabalhadores e camponeses\". Tem jurisdição sobre vinte e duas províncias, cinco regiões autônomas, quatro municípios e duas Regiões Administrativas Especiais com relativa autonomia. A capital da RPC é Pequim.",
+      "url": "https://pt.wikipedia.org/wiki/China",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langpt-330px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "China e as Nações Unidas",
+      "extract": "A China é membro fundador da Organização das Nações Unidas e um dos cinco membros permanentes de seu Conselho de Segurança.",
+      "url": "https://pt.wikipedia.org/wiki/China_e_as_Na%C3%A7%C3%B5es_Unidas",
+      "thumb": null
+     }
+    ]
+   }
+  ],
+  "births": [
+   {
+    "year": 1999,
+    "text": "Bianca Borges, dirigente estudantil brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Bianca Borges",
+      "extract": "Bianca Borges dos Santos é uma dirigente estudantil brasileira, presidenta da União Nacional dos Estudantes (UNE) desde 2025.",
+      "url": "https://pt.wikipedia.org/wiki/Bianca_Borges",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bianca_Borges.jpg/330px-Bianca_Borges.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1990,
+    "text": "Fiuk, ator e cantor brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Fiuk",
+      "extract": "Filipe Kartalian Ayrosa Galvão, mais conhecido como Fiuk é um ator, cantor e compositor brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Fiuk",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Fiuk-2020.png/330px-Fiuk-2020.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1988,
+    "text": "Robson Conceição, pugilista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Robson Conceição",
+      "extract": "Robson Donato Conceição é um pugilista brasileiro. Foi campeão olímpico da categoria peso-leve e é o atual campeão superpena pelo Conselho Mundial de Boxe (CMB).",
+      "url": "https://pt.wikipedia.org/wiki/Robson_Concei%C3%A7%C3%A3o",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/RobsonConcei%C3%A7%C3%A3o.png/330px-RobsonConcei%C3%A7%C3%A3o.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1977,
+    "text": "Luciele di Camargo, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Luciele Di Camargo",
+      "extract": "Maria Luciele de Camargo Araújo é uma ex-atriz brasileira. É irmã da dupla Zezé Di Camargo & Luciano.",
+      "url": "https://pt.wikipedia.org/wiki/Luciele_Di_Camargo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Luciele_di_Camargo_1.jpg/330px-Luciele_di_Camargo_1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1977,
+    "text": "Fernanda Baronne, atriz e dubladora brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Fernanda Baronne",
+      "extract": "Fernanda Baronne, nome artístico de Fernanda Fernandes Saddy, é uma atriz, dubladora e diretora de dublagem brasileira. É conhecida por dublar as atrizes Scarlett Johansson, Anna Paquin, Jennifer Garner e Eva Green em seus filmes, bem como séries animadas de sucesso como Kim Possible, X-Men: Evolution e Digimon.",
+      "url": "https://pt.wikipedia.org/wiki/Fernanda_Baronne",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Fernanda_baronne.jpg/330px-Fernanda_baronne.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1976,
+    "text": "Rafael Cortez, jornalista e humorista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Rafael Cortez",
+      "extract": "Rafael de Faria Cortez é um palestrante, mestre de cerimônias, humorista, jornalista, apresentador, cantor e youtuber brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Rafael_Cortez",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rafael-cortez-2024.jpg/330px-Rafael-cortez-2024.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1974,
+    "text": "Paulo Baier, ex-futebolista e treinador de futebol brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Paulo Baier",
+      "extract": "Paulo César Baier é um treinador e ex-futebolista brasileiro que atuava como meio-campista. Atualmente está sem clube.",
+      "url": "https://pt.wikipedia.org/wiki/Paulo_Baier",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Paulo_Baier.png/330px-Paulo_Baier.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1973,
+    "text": "Ana Lucia Villela, pedagoga e ativista social brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ana Lucia Villela",
+      "extract": "Ana Lucia de Mattos Barretto Villela é uma pedagoga e ativista social. É membro do conselho de administração do Itaú, em razão de herança de seu bisavô, Alfredo Egídio de Sousa Aranha. É também cofundadora e presidente do 'Instituto Alana'.",
+      "url": "https://pt.wikipedia.org/wiki/Ana_Lucia_Villela",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/ONU_Brasil%2C_Aruanas%2C_Ana_L%C3%BAcia_Villela_%281%29.jpg/330px-ONU_Brasil%2C_Aruanas%2C_Ana_L%C3%BAcia_Villela_%281%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1969,
+    "text": "Inês Brasil, cantora e dançarina brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Inês Brasil",
+      "extract": "Inês Tânia Lima da Silva, mais conhecida como Inês Brasil, é uma cantora, dançarina, personalidade de televisão e youtuber brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/In%C3%AAs_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/In%C3%AAs_Brasil_-_Lady_Night_2024.png/330px-In%C3%AAs_Brasil_-_Lady_Night_2024.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1969,
+    "text": "Benjamin Back, jornalista e apresentador de televisão brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Benjamin Back",
+      "extract": "Benjamin Back, também conhecido como Benja, é um apresentador e jornalista esportivo brasileiro de origem judaica, descendente de judeus alemães e poloneses. Atualmente é apresentador do podcasts Papo Reto, Benja Me Mucho e B3+1.",
+      "url": "https://pt.wikipedia.org/wiki/Benjamin_Back",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Benjamin_Back_%2825602748625%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 1967,
+    "text": "Narcisa Tamborindeguy, advogada, escritora e jornalista brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Narcisa",
+      "extract": "Narcisa Cláudia Saldanha Tamborindeguy é uma socialite, advogada, escritora, jornalista e personalidade da televisão brasileira, conhecida por sua exuberância, estilo de vida luxuoso e frases de efeito como \"Ai, que loucura!\".",
+      "url": "https://pt.wikipedia.org/wiki/Narcisa",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Narcisa_-_Lady_Night_2024.png/330px-Narcisa_-_Lady_Night_2024.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1965,
+    "text": "José Carlos Oliveira, político e administrador brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "José Carlos Oliveira (político)",
+      "extract": "José Carlos Oliveira, também conhecido como Ahmed Mohamad Oliveira é um técnico de seguro social, administrador e político brasileiro. Ex-presidente do Instituto Nacional do Seguro Social (INSS), entre 10 de novembro de 2021 e 30 de março de 2022, foi ministro do Trabalho e Previdência do governo Jair Bolsonaro até 31 de dezembro de 2022.",
+      "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Carlos_Oliveira_(pol%C3%ADtico)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ministro_Trabalho_e_Previd%C3%AAncia_Jos%C3%A9_Carlos_Oliveira.jpg/330px-Ministro_Trabalho_e_Previd%C3%AAncia_Jos%C3%A9_Carlos_Oliveira.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1950,
+    "text": "Fernando Arêas Rifan, sacerdote brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Fernando Arêas Rifan",
+      "extract": "Dom Fernando Arêas Rifan é um bispo católico brasileiro, atual ordinário da Administração Apostólica Pessoal São João Maria Vianney e bispo-titular de Cedamusa. Por alguns anos antes de 2001, ele foi membro da União Sacerdotal São João Maria Vianney quando suas relações com a Santa Sé estavam irregulares. Ele ajudou a negociar a reconciliação da União Sacerdotal com a Santa Sé em 2001.",
+      "url": "https://pt.wikipedia.org/wiki/Fernando_Ar%C3%AAas_Rifan",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Dom_Rifan_distributing_Holy_Communion.jpg/330px-Dom_Rifan_distributing_Holy_Communion.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1948,
+    "text": "Jorge Bittar, político brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Jorge Bittar",
+      "extract": "Jorge Ricardo Bittar é um político brasileiro. Possui formação superior em engenharia eletrônica e é filiado ao Partido dos Trabalhadores (PT) desde 1980. Foi candidato a prefeito do Rio de Janeiro em 1988 e 2004 e a governador do Rio de Janeiro em 1990 e 1994.",
+      "url": "https://pt.wikipedia.org/wiki/Jorge_Bittar",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Audi%C3%AAncia_com_o_deputado_federal_Jorge_Bittar_%28PT-RJ%29._%2816155243340%29_%28cropped%29.jpg/330px-Audi%C3%AAncia_com_o_deputado_federal_Jorge_Bittar_%28PT-RJ%29._%2816155243340%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1947,
+    "text": "Carlos Dafé, cantor, compositor e músico brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Carlos Dafé",
+      "extract": "José Carlos de Sousa, mais conhecido como Carlos Dafé, é um Cantor, compositor e instrumentista de soul. Seu maior sucesso foi o samba-soul \"Pra que Vou Recordar o que Chorei\", faixa do álbum Pra que Vou Recordar, de 1977, lançado pela WEA. Recebeu de Nelson Motta o apelido de \"Príncipe do Soul\".",
+      "url": "https://pt.wikipedia.org/wiki/Carlos_Daf%C3%A9",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Instituto_%2A_tim_maia_racional_%40_festival_3%C2%BA_contato_%284007050440%29.jpg/330px-Instituto_%2A_tim_maia_racional_%40_festival_3%C2%BA_contato_%284007050440%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "deaths": [
+   {
+    "year": 2024,
+    "text": "Zé Carlos, futebolista brasileiro (n. 1968).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "José Carlos de Almeida",
+      "extract": "José Carlos de Almeida, conhecido como Zé Carlos, foi um futebolista brasileiro que atuou como lateral-direito.",
+      "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Carlos_de_Almeida",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/b/b7/Ze-carlos-brasil-1998.jpg/330px-Ze-carlos-brasil-1998.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1968",
+      "extract": "1968 foi um ano bissexto do século XX que começou numa segunda-feira, segundo o calendário gregoriano. As suas letras dominicais foram GF. A terça-feira de Carnaval ocorreu a 27 de fevereiro e o domingo de Páscoa a 14 de abril. Segundo o horóscopo chinês, foi o ano do Macaco, começando a 30 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1968",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/AnoGF.jpg/330px-AnoGF.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2016,
+    "text": "Carlos Alberto Torres, futebolista e treinador de futebol brasileiro (n. 1944).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Carlos Alberto Torres",
+      "extract": "Carlos Alberto Torres foi um futebolista, treinador e comentarista esportivo brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Carlos_Alberto_Torres",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Carlos_Alberto_1970_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1944",
+      "extract": "1944 foi um ano bissexto, de 366 dias, do Calendário Gregoriano, as suas letras dominicais foram B e A, totalizando 52 semanas, com início a um sábado e término a um domingo. A terça-feira de Carnaval ocorreu em 22 de fevereiro e o domingo de Páscoa em 9 de abril. Segundo o horóscopo chinês, foi o ano do Macaco, começando a 25 de janeiro.",
+      "url": "https://pt.wikipedia.org/wiki/1944",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AnoBA.jpg/330px-AnoBA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1975,
+    "text": "Vladimir Herzog, jornalista brasileiro (n. 1937).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Vladimir Herzog",
+      "extract": "Vladimir Herzog, nascido Vlado Herzog, foi um jornalista, professor universitário e dramaturgo brasileiro de origem croata-judaica, nascido na atual Croácia.",
+      "url": "https://pt.wikipedia.org/wiki/Vladimir_Herzog",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/pt/thumb/4/45/VHerzog.jpg/330px-VHerzog.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1937",
+      "extract": "1937 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi C, teve 52 semanas, início a uma sexta-feira e terminou também a uma sexta-feira. Segundo o horóscopo chinês, foi o ano do Boi, começando a 11 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1937",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2013,
+    "text": "Paulinho Tapajós, compositor, escritor e arquiteto brasileiro (n. 1945).",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Paulinho Tapajós",
+      "extract": "Paulo \"Paulinho\" Tapajós Gomes Filho foi um compositor, cantor, produtor musical, escritor e arquiteto brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Paulinho_Tapaj%C3%B3s",
+      "thumb": null
+     },
+     {
+      "title": "1945",
+      "extract": "1945 foi um ano comum do século XX que começou numa segunda-feira, segundo o calendário gregoriano. A sua letra dominical foi G. A terça-feira de Carnaval ocorreu a 13 de fevereiro e o domingo de Páscoa a 1 de abril. Segundo o horóscopo chinês, foi o ano do Galo, começando a 13 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1945",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/AnoG.jpg/330px-AnoG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2008,
+    "text": "Max Rosenmann, empresário e político brasileiro (n. 1944).",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Max Rosenmann",
+      "extract": "Max Rosenmann foi um empresário, advogado e político brasileiro. Deputado Federal pelo Paraná com seis mandatos consecutivos de 1987 a 2008.",
+      "url": "https://pt.wikipedia.org/wiki/Max_Rosenmann",
+      "thumb": null
+     },
+     {
+      "title": "1944",
+      "extract": "1944 foi um ano bissexto, de 366 dias, do Calendário Gregoriano, as suas letras dominicais foram B e A, totalizando 52 semanas, com início a um sábado e término a um domingo. A terça-feira de Carnaval ocorreu em 22 de fevereiro e o domingo de Páscoa em 9 de abril. Segundo o horóscopo chinês, foi o ano do Macaco, começando a 25 de janeiro.",
+      "url": "https://pt.wikipedia.org/wiki/1944",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AnoBA.jpg/330px-AnoBA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2025,
+    "text": "Björn Andrésen, ator sueco (n. 1955).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Björn Andrésen",
+      "extract": "Björn Johan Andrésen foi um ator sueco, famoso principalmente pelo seu trabalho no filme ítalo-francês Morte em Veneza, de 1971, realizado pelo diretor de cinema italiano Luchino Visconti, com roteiro baseado no livro homónimo de Thomas Mann.",
+      "url": "https://pt.wikipedia.org/wiki/Bj%C3%B6rn_Andr%C3%A9sen",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Bj%C3%B6rn_Andr%C3%A9sen_dans_Mort_%C3%A0_Venise.jpg/330px-Bj%C3%B6rn_Andr%C3%A9sen_dans_Mort_%C3%A0_Venise.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1955",
+      "extract": "1955 foi um ano comum do século XX que começou num sábado, segundo o calendário gregoriano. A sua letra dominical foi B. A terça-feira de Carnaval ocorreu a 22 de fevereiro e o domingo de Páscoa a 10 de abril. Segundo o horóscopo chinês, foi o ano da Cabra, começando a 24 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1955",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/AnoB.jpg/330px-AnoB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2014,
+    "text": "Jack Bruce, baixista, cantor e compositor britânico (n. 1943).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Jack Bruce",
+      "extract": "John Symon Asher \"Jack\" Bruce foi um baixista, tecladista, cantor e compositor britânico nascido na Escócia.",
+      "url": "https://pt.wikipedia.org/wiki/Jack_Bruce",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Jack_Bruce-2_1972.jpg/330px-Jack_Bruce-2_1972.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1943",
+      "extract": "1943 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi C, teve 52 semanas, início a uma sexta-feira e terminou também a uma sexta-feira. Segundo o horóscopo chinês, foi o ano da Cabra, começando e 5 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1943",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2013,
+    "text": "Arthur Danto, filósofo e crítico de arte estadunidense (n. 1924).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Arthur Danto",
+      "extract": "Arthur Coleman Danto foi um filósofo e crítico de arte estadunidense. Professor emérito de filosofia da Universidade Columbia desde 1951, foi também crítico de arte da revista The Nation. Sua visão do desenvolvimento da arte inspirava-se na dialética histórica de Hegel.",
+      "url": "https://pt.wikipedia.org/wiki/Arthur_Danto",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Arthur_Danto%2C_2012.jpg/330px-Arthur_Danto%2C_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1924",
+      "extract": "1924 foi um ano bissexto do século XX que começou numa terça-feira, segundo o calendário gregoriano. As suas letras dominicais foram FE. A terça-feira de Carnaval ocorreu a 4 de março e o domingo de Páscoa a 20 de abril. Segundo o horóscopo chinês, foi o ano do Rato, começando a 5 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1924",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AnoFE.jpg/330px-AnoFE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "holidays": [
+   {
+    "year": null,
+    "text": "Aniversário dos municípios de Itaparica, São Felix e Jequié — Bahia.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Itaparica",
+      "extract": "Itaparica é um município brasileiro do estado da Bahia. Fica localizado na Ilha de Itaparica, na Baía de Todos os Santos. Teve sua fama inicial como balneário de repouso e de saúde devido às suas bonitas praias e à sua água mineral que jorra da Fonte da Bica, localizada dentro da cidade, na costa oeste.",
+      "url": "https://pt.wikipedia.org/wiki/Itaparica",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Itaparicadrone.jpg/330px-Itaparicadrone.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "São Félix (Bahia)",
+      "extract": "São Félix é um município brasileiro do estado da Bahia, implantado à margem direita do Rio Paraguaçu, a uma distância de 110 km de Salvador, capital do estado. Localiza-se à latitude 12º36'17\" sul e à longitude 38º58'20\" oeste, com altitude de 45 metros. Sua população estimada em 2024 pelo IBGE era de 11 198 habitantes, distribuídos em 95,97,1 km² de área.",
+      "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_F%C3%A9lix_(Bahia)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Vista_%C3%A1erea_frontal_de_S%C3%A3o_F%C3%A9lix.JPG/330px-Vista_%C3%A1erea_frontal_de_S%C3%A3o_F%C3%A9lix.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário dos municípios de Penápolis e Flórida Paulista — São Paulo",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Penápolis",
+      "extract": "Penápolis é um município brasileiro do estado de São Paulo. Sua população estimada em 2024 era de 63 317 habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Pen%C3%A1polis",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Santu%C3%A1rio_S%C3%A3o_Francisco_de_Assis_1.jpg/330px-Santu%C3%A1rio_S%C3%A3o_Francisco_de_Assis_1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Flórida Paulista",
+      "extract": "Flórida Paulista é um município brasileiro do estado de São Paulo. Sua população estimada em 2025 era de 13.175 habitantes. O município é formado pela sede e pelos distritos de Atlântida e Indaiá do Aguapeí.",
+      "url": "https://pt.wikipedia.org/wiki/Fl%C3%B3rida_Paulista",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/71/Bandeira_de_Fl%C3%B3rida_Paulista.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário do município de Miguel Pereira — Rio de Janeiro",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Miguel Pereira",
+      "extract": "Miguel Pereira é um município brasileiro do estado do Rio de Janeiro, Região Sudeste do País. Localizado no Centro-Sul Fluminense, é uma estância climática situada a 618 metros acima do nível do mar.",
+      "url": "https://pt.wikipedia.org/wiki/Miguel_Pereira",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Miguel_pereira.JPG/330px-Miguel_pereira.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Rio de Janeiro (estado)",
+      "extract": "Rio de Janeiro é uma das 27 unidades federativas do Brasil. Encontra-se situado a sudeste da Região Sudeste do país e possui divisas, ao norte e noroeste, com Minas Gerais; a nordeste, com o Espírito Santo; a leste e ao sul, com o Oceano Atlântico e a sudoeste, com São Paulo. Tem uma superfície de 43 750,425 km², equivalente à da Dinamarca, e abriga uma população de mais de 16 milhões de pessoas, correspondente à do Camboja. Os naturais do estado do Rio de Janeiro são chamados de fluminenses. A cidade do Rio de Janeiro é sua capital.",
+      "url": "https://pt.wikipedia.org/wiki/Rio_de_Janeiro_(estado)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bandeira_do_estado_do_Rio_de_Janeiro.svg/langpt-330px-Bandeira_do_estado_do_Rio_de_Janeiro.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia do Dentista",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Dentista",
+      "extract": "Dentista, cirurgião-dentista, médico dentista, médico-orofacial, odontólogo ou odontologista é um profissional da saúde especializado em odontologia, responsável pelo diagnóstico, prevenção e tratamento das doenças do sistema estomatognático e estruturas anexas. A atividade pode ser executada em consultório próprio ou em âmbito público.",
+      "url": "https://pt.wikipedia.org/wiki/Dentista",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Dental_surgery_aboard_USS_Eisenhower%2C_January_1990.JPEG/330px-Dental_surgery_aboard_USS_Eisenhower%2C_January_1990.JPEG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia do Sapateiro",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Sapateiro",
+      "extract": "Sapateiro é a pessoa que se dedica a fazer, consertar ou vender sapatos.",
+      "url": "https://pt.wikipedia.org/wiki/Sapateiro",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/EliseuVisconti-P585-O_aprendiz_de_sapateiro.jpg/330px-EliseuVisconti-P585-O_aprendiz_de_sapateiro.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia do Engenheiro Civil",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Engenharia civil",
+      "extract": "A engenharia civil é o setor da engenharia que planeja, projeta, executa e faz a gestão de obras de infraestrutura e empreendimentos. A engenharia civil transforma e adapta a natureza, com o objetivo de otimizar a qualidade de vida das pessoas. Desta forma, esta área dedica-se à construção de edifícios, pontes, túneis, usinas geradoras de energia, indústrias e inúmeros outros tipos de estrutura, utilizando como ferramentas as ciências, a matemática, instrumentos, tecnologias e técnicas diversas, experiências anteriores, o cabedal normativo e as práticas locais, levando em conta os contextos social, econômico e ambiental.",
+      "url": "https://pt.wikipedia.org/wiki/Engenharia_civil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pulsefront.jpg/330px-Pulsefront.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Nacional do Macarrão",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Macarrão",
+      "extract": "Macarrão é um tipo de massa alimentícia com o formato de tubos curtos, em que se incluem os penne e os cotovelos. No entanto, em algumas regiões do Brasil, o termo \"macarrão\" é usado para se referir a qualquer tipo de massa alimentícia, desde o espaguete, parafuso às letras e outras formas usadas em vários cozidos e sopas.",
+      "url": "https://pt.wikipedia.org/wiki/Macarr%C3%A3o",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/The_Plaza_Bistro_-_July_2024_-_Sarah_Stierch.jpg/330px-The_Plaza_Bistro_-_July_2024_-_Sarah_Stierch.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Nacional da Democracia",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Democracia",
+      "extract": "Democracia é um sistema de governo no qual o poder do Estado é investido no povo ou em sua população em geral. Numa definição minimalista de democracia, os governantes são eleitos através de eleições justas e competitivas, enquanto definições mais abrangentes associam também a democracia às garantias de liberdades civis e direitos humanos. Contrasta com formas de governo em que o poder não é investido na população geral, como em sistemas autoritários. A opinião pública do mundo ocidental é fortemente favorável aos sistemas democráticos de governo. De acordo com os Índices de Democracia V-Dem e The Economist Democracy Index, menos de metade da população mundial vivia numa democracia em 2022.",
+      "url": "https://pt.wikipedia.org/wiki/Democracia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Discurso_funebre_pericles.PNG/330px-Discurso_funebre_pericles.PNG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "mostRead": [],
+  "imageOfDay": {
+   "title": "File:Дорога до церкви.jpg",
+   "description": "Neblina durante a madrugada na Skole Beskydy, uma cadeia montanhosa nos Cárpatos Ucranianos, parte dos Besquides Orientais. No cume fica a igreja mais alta da Ucrânia.",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%B4%D0%BE_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "artist": "Михайло Пецкович",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%B4%D0%BE_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8.jpg"
+  }
+ },
+ "numbers": {
+  "fx": [
+   {
+    "code": "USD",
+    "name": "Dólar Americano",
+    "bid": 4.9652,
+    "change": -1.723967,
+    "at": "2026-10-23 18:30:08"
+   },
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "bid": 5.5617,
+    "change": -1.871978,
+    "at": "2026-10-23 18:29:29"
+   },
+   {
+    "code": "BTC",
+    "name": "Bitcoin",
+    "bid": 402801,
+    "change": 0.734,
+    "at": "2026-10-25 13:02:13"
+   }
+  ],
+  "selic": {
+   "value": 13.75,
+   "date": "04/11/2026"
+  },
+  "weather": [
+   {
+    "city": "São Paulo",
+    "max": 23.4,
+    "min": 16.1,
+    "rain": 100,
+    "sky": "trovoadas"
+   },
+   {
+    "city": "Rio de Janeiro",
+    "max": 24,
+    "min": 21.9,
+    "rain": 100,
+    "sky": "pancadas"
+   },
+   {
+    "city": "Brasília",
+    "max": 29.4,
+    "min": 21.5,
+    "rain": 96,
+    "sky": "garoa"
+   },
+   {
+    "city": "Salvador",
+    "max": 32.3,
+    "min": 24.4,
+    "rain": 0,
+    "sky": "nublado"
+   },
+   {
+    "city": "Manaus",
+    "max": 35.8,
+    "min": 27.8,
+    "rain": 49,
+    "sky": "garoa"
+   },
+   {
+    "city": "Porto Alegre",
+    "max": 18,
+    "min": 13.3,
+    "rain": 100,
+    "sky": "pancadas"
+   }
+  ]
+ }
+}

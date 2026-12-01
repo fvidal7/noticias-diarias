@@ -1,0 +1,2385 @@
+{
+ "date": "2026-10-12",
+ "collectedAt": "2026-10-12T16:13:13.492Z",
+ "windowHours": 16,
+ "status": {
+  "g1": "ok, 100 itens, 90 nas últimas 16 h (fora loteria, horóscopo etc.)",
+  "poder360": "ok, 10 itens, 10 nas últimas 16 h (fora loteria, horóscopo etc.)",
+  "folha": "ok, 100 itens, 100 nas últimas 16 h (fora loteria, horóscopo etc.)",
+  "gnews_br": "ok, 34 itens, 23 nas últimas 16 h (fora loteria, horóscopo etc.)",
+  "bbcbrasil": "ok, 27 itens, 11 nas últimas 16 h (fora loteria, horóscopo etc.)",
+  "agenciabrasil": "ok, 10 itens, 4 nas últimas 16 h (fora loteria, horóscopo etc.)",
+  "fx": "ok",
+  "uol": "ok, 15 itens, 15 nas últimas 16 h (fora loteria, horóscopo etc.)",
+  "gnews_world": "ok, 70 itens, 23 nas últimas 16 h (fora loteria, horóscopo etc.)",
+  "cnnbrasil": "ok, 60 itens, 57 nas últimas 16 h (fora loteria, horóscopo etc.)",
+  "selic": "ok",
+  "estadao": "ok, 20 itens, 8 nas últimas 16 h (fora loteria, horóscopo etc.)",
+  "clima": "ok",
+  "trends_br": "ok",
+  "wikipedia": "ok"
+ },
+ "stories": [
+  {
+   "score": 10.74,
+   "headline": "Nossa Senhora Aparecida: por que a santa envolvida em polêmica eleitoral é a padroeira do Brasil?",
+   "region": "br",
+   "outlets": 11,
+   "ageHours": 0.5,
+   "trend": null,
+   "flags": [
+    "eleicao",
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Em 1717, Domingos Garcia, João Alves e Felipe Pedroso navegavam pelo Rio Paraíba do Sul, no estado de São Paulo. Após diversas tentativas frustradas de pesca, os homens encontraram uma imagem de barro que estava submersa. Ao retirá-la da água, perceberam que se tratava de uma imagem da Virgem Maria, mais precisamente, da Imaculada Conceição. Passaram a chamá-la, então, de Aparecida. O achado foi um marco na vida dos pescadores, que começaram a relatar graças e milagres atribuídos à intercessão da Virgem. A fama da imagem se espalhou, atraindo devotos que vinham em romarias de diversas partes d",
+   "image": {
+    "url": "https://imagens.ebc.com.br/UIurum06zu3fepZycCYQXOagoA0=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/12/0d9a2137.jpg?itok=zjTZFjBL",
+    "license": "CC BY 4.0 só quando o crédito é Agência Brasil/EBC (Foto: <autor>/Agência Brasil); fotos de Reuters, AFP, AP etc. republicadas por ela não"
+   },
+   "sources": [
+    {
+     "outlet": "BBC",
+     "feed": "gnews_br",
+     "title": "Dia de Nossa Senhora Aparecida: por que santa é a padroeira do Brasil e 12 de outubro, feriado?",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Sa2VuSjktUzdOMS1UY1RiS2JieTRNMTYySFhjdUZwanpONDV4VFlvVTlTU2tlX2VpYzlwOXNiOVpJcUFWRGJhaUhXUXNXampmZFUxeEFCWVB4cTl4TzIzcTc2a9IBaEFVX3lxTE02b09zMTVsQ19TSXpoV0s3bmp0X3FLODBVakRCUmZjWmVqQlFocGRRUFYtckVtdmVvRnB4cTFJdjVOa2JicE5uX2tKNW8xX25XWExneEc5NkV5R3FzV09VeHFST1RJWE1l?oc=5",
+     "time": "2026-10-12T08:01:05.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Nossa Senhora Aparecida: por que a santa envolvida em polêmica eleitoral é a padroeira do Brasil?",
+     "link": "https://www.bbc.com/portuguese/articles/cmzxlkk9wqvko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-12T07:47:52.000Z"
+    },
+    {
+     "outlet": "Agência Brasil",
+     "feed": "agenciabrasil",
+     "title": "Nossa Senhora Aparecida: 95 anos da padroeira do Brasil; entenda",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-10/nossa-senhora-aparecida-95-anos-da-padroeira-do-brasil-entenda",
+     "time": "2026-10-12T11:00:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "'Não nos amedronta’, diz arcebispo de Aparecida sobre risco de Nossa Senhora Aparecida perder título de Padroeira do Brasil",
+     "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/festa-da-padroeira/noticia/2026/10/12/nao-nos-amedronta-diz-arcebispo-de-aparecida-sobre-risco-de-nossa-senhora-aparecida-perder-titulo-de-padroeira-do-brasil.ghtml",
+     "time": "2026-10-12T15:37:10.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Alckmin acompanha missa em Aparecida após polêmica eleitoral com santa padroeira",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/alckmin-acompanha-missa-em-aparecida-apos-polemica-eleitoral-com-santa-padroeira.shtml",
+     "time": "2026-10-12T13:06:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Em Aparecida, Alckmin defende liberdade religiosa após polêmica eleitoral com imagem da santa",
+     "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/festa-da-padroeira/noticia/2026/10/12/em-aparecida-alckmin-defende-liberdade-religiosa-apos-polemica-eleitoral-com-imagem-da-santa.ghtml",
+     "time": "2026-10-12T15:22:15.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Como Daniel e Ana Castela, confira famosos devotos de Nossa Senhora Aparecida",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/10/como-daniel-e-ana-castela-confira-famosos-devotos-de-nossa-senhora-aparecida.shtml",
+     "time": "2026-10-12T09:00:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Dia da Padroeira do Brasil: musical relembra história de Nossa Senhora Aparecida em Montes Claros",
+     "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/10/12/dia-da-padroeira-do-brasil-musical-relembra-historia-de-nossa-senhora-aparecida-em-montes-claros.ghtml",
+     "time": "2026-10-12T14:45:31.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Devotas atribuem cura a Nossa Senhora Aparecida e retribuem com apoio a romeiros",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/10/devotas-atribuem-cura-a-nossa-senhora-aparecida-e-retribuem-com-apoio-a-romeiros.shtml",
+     "time": "2026-10-12T02:15:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "De quem é Nossa Senhora?",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/bianca-santana/2026/10/de-quem-e-nossa-senhora.shtml",
+     "time": "2026-10-12T02:00:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Guerra jurídica no 1º turno teve Nossa Senhora, debate e ao menos 470 ações de Lula e Flávio",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/guerra-juridica-no-1o-turno-teve-nossa-senhora-debate-e-mais-vitorias-de-lula.shtml",
+     "time": "2026-10-12T02:00:00.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Lula pede respeito à fé depois de missa de Nossa Senhora Aparecida",
+     "link": "https://www.poder360.com.br/poder-eleicoes/lula-pede-respeito-a-fe-depois-de-missa-de-nossa-senhora-aparecida/",
+     "time": "2026-10-12T15:45:26.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Em missa no Alvorada, Lula diz que Aparecida é ofendida por alguns religiosos",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/10/12/em-missa-no-alvorada-lula-diz-que-aparecida-e-ofendida-por-alguns-religiosos.htm",
+     "time": null
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "De Ana Castela a Daniel: veja famosos devotos de Nossa Senhora Aparecida",
+     "link": "https://www.cnnbrasil.com.br/pop/celebridades/de-ana-castela-a-daniel-veja-famosos-devotos-de-nossa-senhora-aparecida/",
+     "time": "2026-10-12T15:32:28.000Z"
+    }
+   ]
+  },
+  {
+   "score": 9.3,
+   "headline": "Os argumentos de Kássio Nunes para mandar TSE investigar canal de WhatsApp 'Exército de Lula'",
+   "region": "br",
+   "outlets": 8,
+   "ageHours": 0.4,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "O relatório da equipe técnica do Tribunal Superior Eleitoral (TSE), feito por determinação do presidente da Corte, Nunes Marques, aponta que não foram encontradas publicações com informações falsas no canal “Exército do Lula”, no WhatsApp. \"Não foram localizadas novas publicações que reproduzam os conteúdos examinados nos autos ressalvando o conteúdo de vídeos que, pela urgência, não foram transcritos\", diz o relatório. Apesar disso, o chefe da Assessoria de Enfrentamento à Desinformação do TSE, Frederico Alvim, aponta preocupação com a disseminação em massa de mensagens às vésperas do segundo",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Nunes Marques determina que área técnica do TSE faça análise sobre canal 'Exército do Lula'",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTkpZYWRXR1NYQ2VmdVB0SURhd1NvdjdtZDZ3VHhiQWRuYzNhUm4wS0Y5Zy1BUklPU2stWjItRkgwcDI2SWMxc0E2cEgwdEU3QzNIU1V2ZV9YNUpULWhaOVdJM0RlcEZpX2M0Tno0eTdpcVBpa2Zsb3RBdGtoYTl6WXA4Sml6WmVnMzdXQjJFaU1DNG5wWjBOQmU3bk0tVGJrWUtfUEI0dHM0dmQ0UFdNdDBaekFPQjk1WmdUZXQ0VGdla3pxZmgxS3BUSjZBM21ETWppcWxSTG5qNmVqTHhJ0gHuAUFVX3lxTE8xSGFCSktvVFRmTGY3ZUpBSDRVWUdzb2EtelMxQTdtbEZDbmV5RnhhNUNKTWdFcDNvSmpyNkVYdTM5SjBDTE5jLW5HRTY3Ukk3TUZKOWhRVEZwcUxFOW9qYWhNY2k3WFZ5YkYtYkMwUzh0M3JiRGNFZFhrUXF6SVYxUGM1MDc3R1V3WnF3WEtCWUpCYUJrcnlkWDRfdHdZQmNmblRwRTFiemtnMjhDNkh5TG9xYy16MV84ZGJYUnltc2k1QzFXSHZYT0dBdjA5RTdyQlBjZ3JocEV3Y1RmS0Fzc2U4dUhGcWhIZHNnZWc?oc=5",
+     "time": "2026-10-12T10:58:10.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Os argumentos de Kássio Nunes para mandar TSE investigar canal de WhatsApp 'Exército de Lula'",
+     "link": "https://www.bbc.com/portuguese/articles/cwn8dre9yg7no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-12T15:50:35.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Área técnica do TSE diz a Kassio não ter achado conteúdo citado por Flávio em canal de Janones",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/area-tecnica-do-tse-diz-a-kassio-nao-ter-achado-conteudo-citado-por-flavio-em-canal-de-janones.shtml",
+     "time": "2026-10-12T14:58:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Lula cobra Kassio e diz que presidente do TSE 'não pode ter lado'",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/lula-cobra-kassio-e-diz-que-presidente-do-tse-nao-pode-ter-lado.shtml",
+     "time": "2026-10-12T14:15:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Kassio Nunes manda investigar conteúdo de canal de Janones pró-Lula após censura ser derrubada",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/kassio-nunes-manda-investigar-conteudo-de-canal-pro-lula-apos-censura-ser-derrubada.shtml",
+     "time": "2026-10-12T13:24:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Área técnica do TSE diz que não encontrou notícias falsas citadas por Flávio no canal 'Exército do Lula', mas aponta riscos eleitorais",
+     "link": "https://g1.globo.com/politica/noticia/2026/10/12/area-tenica-do-tse-nao-encontra-conteudos-falsos-investigados-pela-corte-no-canal-exercito-do-lula-mas-aponta-riscos-eleitorais.ghtml",
+     "time": "2026-10-12T14:29:42.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Decisões de Kassio contra Lula e a favor de Flávio incomodam ala do TSE e geram críticas",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/decisoes-de-kassio-contra-lula-e-a-favor-de-flavio-incomodam-ala-do-tse-e-geram-criticas.shtml",
+     "time": "2026-10-12T02:00:00.000Z"
+    },
+    {
+     "outlet": "Poder360",
+     "feed": "poder360",
+     "title": "Lula diz que TSE “extrapolou” e que Nunes Marques não pode ter lado",
+     "link": "https://www.poder360.com.br/poder-eleicoes-2026/lula-diz-que-tse-extrapolou-e-que-nunes-marques-nao-pode-ter-lado/",
+     "time": "2026-10-12T15:12:08.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Equipe técnica do TSE não encontra fake news no canal 'Exército do Lula'",
+     "link": "https://noticias.uol.com.br/eleicoes/2026/10/12/equipe-tecnica-do-tse-nao-encontra-fake-news-no-canal-exercito-do-lula.ghtm",
+     "time": null
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Presidente do TSE não pode ter lado, diz Lula",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/presidente-do-tse-nao-pode-ter-lado-diz-lula/",
+     "time": "2026-10-12T14:21:40.000Z"
+    }
+   ]
+  },
+  {
+   "score": 8.46,
+   "headline": "Moraes autoriza Flávio Bolsonaro a visitar o pai, preso em casa",
+   "region": "br",
+   "outlets": 7,
+   "ageHours": 0.5,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes autorizou o senador Flávio Bolsonaro a visitar o pai, Jair Bolsonaro, preso em regime domiciliar. As visitas de Flávio estavam proibidas desde julho , quando ele postou nas redes sociais uma carta escrita pelo pai em apoio à candidatura do filho à presidência da República. Notícias relacionadas: União estável não formalizada: como provar e entrar no inventário . Derrubar canal com eleitores limita mobilização, dizem especialistas. TSE barra anúncios de Lula acusando Flávio de ser contra escala 6x1. A divulgação da carta descumpri",
+   "image": {
+    "url": "https://imagens.ebc.com.br/U6JxeQexWt1OxhHOn5upYX1OpGY=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/stf_1908200973.jpg?itok=iutWhAO0",
+    "license": "CC BY 4.0 só quando o crédito é Agência Brasil/EBC (Foto: <autor>/Agência Brasil); fotos de Reuters, AFP, AP etc. republicadas por ela não"
+   },
+   "sources": [
+    {
+     "outlet": "Poder360",
+     "feed": "gnews_br",
+     "title": "Moraes autoriza retomada das visitas de Flávio a Jair Bolsonaro",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVldtbnpmRnE4WWhGYmZCU1lJVFV3Qng4dm1iVHJEVFB0U05NQTFyZjZqQ1dLckpERGNzR2ZqS291UVliMXRxQ3NJZzVBejltVFFWUEV1X2c5c0pWTU5Ka2VzT0hPd2xCYUstNVp3NF8zMElES0dmM2NxZXEtanlSakhaUjNlR1JkcTg1ZnNpVHYxdXk5cEU1aWVrdmhrLXRHWjhXQmctSW14bUxsSk9FTXZR?oc=5",
+     "time": "2026-10-12T14:36:34.000Z"
+    },
+    {
+     "outlet": "Agência Brasil",
+     "feed": "agenciabrasil",
+     "title": "Moraes autoriza Flávio Bolsonaro a visitar o pai, preso em casa",
+     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-10/moraes-autoriza-flavio-bolsonaro-visitar-o-pai-preso-em-casa",
+     "time": "2026-10-12T14:38:00.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Por que Alexandre de Moraes decidiu autorizar visitas de Flávio a Jair Bolsonaro após 3 meses de proibição",
+     "link": "https://www.bbc.com/portuguese/articles/cjly0z0kldqxo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-12T14:02:47.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Flávio comemora liberação para visitas a Jair Bolsonaro e diz que se encontrará com o pai nesta terça",
+     "link": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/12/flavio-nossa-senhora-aparecida.ghtml",
+     "time": "2026-10-12T15:28:24.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Moraes autoriza Flávio Bolsonaro a retomar visitas ao pai e mantém veto a declarações políticas",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/moraes-autoriza-flavio-bolsonaro-a-retomar-visitas-ao-pai-e-mantem-veto-a-declaracoes-politicas.shtml",
+     "time": "2026-10-12T13:08:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Flávio confirma visita a Bolsonaro na terça: “Ansioso para dar um abraço”",
+     "link": "https://www.cnnbrasil.com.br/eleicoes/flavio-confirma-visita-a-bolsonaro-na-terca-ansioso-para-dar-um-abraco/",
+     "time": "2026-10-12T15:46:04.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.57,
+   "headline": "Houthis atacam aeroporto da Arábia Saudita pelo 2º dia; veja o que se sabe",
+   "region": "world",
+   "outlets": 6,
+   "ageHours": 1.3,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Após ser alvejado duas vezes no fim de semana por rebeldes houthis do Iêmen , o aeroporto da capital da Arábia Saudita ficará fechado pelo menos até o próximo sábado (17). Novos ataques com drones e mísseis atingiram o reino nesta segunda-feira (12), mas até aqui não há relato de danos ou vítimas. Leia mais (10/12/2026 - 11h58)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Arábia Saudita reage a ataques com drones e mísseis após prometer 'resposta firme' a bombardeio em aeroporto",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWEVvczhSQW5QR0YyR1dkVjFTWFpSUUUzQldZdHZyWFFUcmFRX3V5RERHZm0xRGV1VUVDdS1UMTk5aUtOemNqdzFONTJmd1lZV0UwOHdCcy00bDRYbElfNFpkZnZWYTZMZ1JTVkdjd3FVSmZ6OUlrUmhPdExGVzR4VzJzNzhoeGhPZU1ORzhlN2EyWm5MZld6Q0w1M2VxcFhyeVZHQzI3Wk8tN1pPbTFyYjF4TVZRYzJqUm42US04NGxaOHg1R3NRM3Z3bXV4NUprX0t2ZjRRbFhxQjI4dlhub3ZxUFhsN1VhWHRoSVJuVdIB_gFBVV95cUxNMm9Mb0VUMXo2Yl9kdUQ1WlJLVFF4dHpyRVNlcnNJbUM5bFozNXBsQU1uUnlHa2NsS3dnRlg3MHc1d2xpcVdTSkNNQV9iS09NTHk1SWFKVEZGLUxBNDlDSzAyeTZPY1dkSkFLb3BPVnFDRHJoM0xJVVY4Q2hHbXdUUXZGUTFnYTEyVTEwMkZlZkNPMlFEX2xDSS1iMHRFM2FQWGtUYm9nUmw1eUE4QTk4WDAxQkd3b1FHaWRGTXNDRzNMQkpKTC16UzYtUjJ3NXJWN0Q4djFqdzFUNWhvblV1b2N0ekxwY3BjTnNZcEg0Q1dNaDRLLXFqdnFyQjZ1QQ?oc=5",
+     "time": "2026-10-12T13:55:37.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Houthis atacam aeroporto da Arábia Saudita pelo 2º dia; veja o que se sabe",
+     "link": "https://www.bbc.com/portuguese/articles/cqx29xxyl8zro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-12T09:21:51.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Aeroporto da capital saudita fecha após ataques houthis; veja vídeo",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/aeroporto-da-capital-saudita-fecha-apos-ataques-houthis-veja-video.shtml",
+     "time": "2026-10-12T14:58:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Arábia Saudita relata novos ataques com mísseis e drones dos houthis",
+     "link": "https://www.cnnbrasil.com.br/internacional/arabia-saudita-relata-novos-ataques-com-misseis-e-drones-dos-houthis/",
+     "time": "2026-10-12T13:23:27.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.51,
+   "headline": "Quem são Robert E. Hall e Michael Woodford, vencedores do Nobel de Economia 2026",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 2.8,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Os americanos Robert E. Hall e Michael Woodford, vencedores do Nobel de Economia de 2026, anunciado nesta segunda-feira (12) , dedicaram suas carreiras a responder perguntas centrais da macroeconomia. Leia mais (10/12/2026 - 10h28)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "InfoMoney",
+     "feed": "gnews_world",
+     "title": "Nobel de Economia 2026 premia Robert E. Hall e Michael Woodford",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2otYVViWDN0b3lzZVc3XzRTTndWWGRtTlNnQ3piSlM2a0ZObU1WLVR4c2o4dlU1ZTlzSkNRRU9mVW9ac3dWc3M2OGR6SmF4WlJMako5TkhyMC1zYzFmZnMyOGdJSy1ONUF5a2QyQkdDZkFSTDU3UV9sNllaT2ViaHV2c2EycEt4aWliMEFKQUVmWmU3X2w5RVlpT3EyRWlrTnJn0gGoAUFVX3lxTFBxelV1Q2hzeFI3WXlZMGFqNzJIWk1QMjhiY0RJbElSSUkwUFYwTlZEWG5xVk14U2RuLVZ4VVlhMTI3ek1sLVhtQjBmbHl2NHVjTDlETGpMRDJUTXRFRXNzWVJ2eGd3YWRxOXV1eS1JR0VQMVY1aDZmcHJ2ZGxRbnJoS3llRWtJNkZMSFRqRklndHQxUEVjbzlrSmpMOXY2OW13ekNwU0pMag?oc=5",
+     "time": "2026-10-12T11:09:24.000Z"
+    },
+    {
+     "outlet": "InfoMoney",
+     "feed": "gnews_br",
+     "title": "Nobel de Economia 2026 premia Robert E. Hall e Michael Woodford",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2otYVViWDN0b3lzZVc3XzRTTndWWGRtTlNnQ3piSlM2a0ZObU1WLVR4c2o4dlU1ZTlzSkNRRU9mVW9ac3dWc3M2OGR6SmF4WlJMako5TkhyMC1zYzFmZnMyOGdJSy1ONUF5a2QyQkdDZkFSTDU3UV9sNllaT2ViaHV2c2EycEt4aWliMEFKQUVmWmU3X2w5RVlpT3EyRWlrTnJn0gGoAUFVX3lxTFBxelV1Q2hzeFI3WXlZMGFqNzJIWk1QMjhiY0RJbElSSUkwUFYwTlZEWG5xVk14U2RuLVZ4VVlhMTI3ek1sLVhtQjBmbHl2NHVjTDlETGpMRDJUTXRFRXNzWVJ2eGd3YWRxOXV1eS1JR0VQMVY1aDZmcHJ2ZGxRbnJoS3llRWtJNkZMSFRqRklndHQxUEVjbzlrSmpMOXY2OW13ekNwU0pMag?oc=5",
+     "time": "2026-10-12T11:09:24.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Quem são Robert E. Hall e Michael Woodford, vencedores do Nobel de Economia 2026",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/quem-sao-robert-e-hall-e-michael-woodford-vencedores-do-nobel-de-economia-2026.shtml",
+     "time": "2026-10-12T13:28:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.16,
+   "headline": "O que Flávio Bolsonaro e Lula propõem sobre concursos públicos e o funcionalismo",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 0.5,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "O presidente do TSE (Tribunal Superior Eleitoral), Kassio Nunes Marques , convocou para uma reunião nesta terça-feira (13) as equipes jurídicas das campanhas de Lula ( PT ) e Flávio Bolsonaro ( PL ), após o lado petista questionar decisões do ministro que beneficiaram o candidato do PL. Leia mais (10/12/2026 - 12h25)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "BBC",
+     "feed": "gnews_br",
+     "title": "O que Flávio Bolsonaro e Lula propõem sobre concursos públicos e o funcionalismo",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZ1ZIUkFfNTlDQmh2UmxSMnFzOGJNQ0s0cHFlSWVOZ29nY1hoM25iMHJWaTE2c2FnellKLUtOY1lnV2pxTm41RThyQVViS0VXSExpOXVzbEtxbXFmMzd4MklaTQ?oc=5",
+     "time": "2026-10-12T11:18:57.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "O que Flávio Bolsonaro e Lula propõem sobre concursos públicos e o funcionalismo",
+     "link": "https://www.bbc.com/portuguese/articles/c6ev3gn2k39zo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-12T08:16:33.000Z"
+    },
+    {
+     "outlet": "BBC News Brasil",
+     "feed": "bbcbrasil",
+     "title": "Quem está à frente nas pesquisas do 2º turno? Veja Lula x Flávio Bolsonaro no agregador da BBC",
+     "link": "https://www.bbc.com/portuguese/articles/cm1dlv13yql9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-10-12T15:43:08.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Kassio receberá equipes jurídicas das campanhas após Lula questionar decisões do TSE favoráveis a Flávio Bolsonaro",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/10/kassio-recebera-equipes-juridicas-das-campanhas-apos-lula-questionar-decisoes-do-tse-favoraveis-a-flavio-bolsonaro.shtml",
+     "time": "2026-10-12T15:25:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "O que Flávio Bolsonaro e Lula propõem sobre o funcionalismo público",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/o-que-flavio-bolsonaro-e-lula-propoem-sobre-o-funcionalismo-publico.shtml",
+     "time": "2026-10-12T13:44:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 6.15,
+   "headline": "Trump enfrenta resistência de republicanos a acordo sobre diesel com a Rússia",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 0.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "O acordo de Donald Trump com Vladimir Putin para a compra de diesel irritou integrantes de seu próprio partido, que se uniram aos democratas para afirmar que a medida era ilegal. Leia mais (10/12/2026 - 09h44)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "gnews_world",
+     "title": "Trump enfrenta resistência de republicanos a acordo sobre diesel com a Rússia",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQkhvRlFRd1FleUE4ZHhUdzdON0JUcmdZTWNuMTVjbDcxdDhvMHBVOFhIUmZoaUpsdnhNc2dNc3pJelVQSV91dktHWlFISFJtbFY1VkttTkxVUk9rY05EQ1I0MC1VVU1Rc0d2TEtXaFl5R3ZfVl9MY2J5aVhVUTRDaEI4Y3NDaENZcGlSZy0yZjl1S3p6NGZxNWowcmk1UkNVem9DUGVTTGdTX2lyX01OSWhJSE5nNVJ6Q29sb0lMNFVWNDBnZjlqMw?oc=5",
+     "time": "2026-10-12T12:44:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Trump enfrenta resistência de republicanos a acordo sobre diesel com a Rússia",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/trump-enfrenta-resistencia-de-republicanos-a-acordo-sobre-diesel-com-a-russia.shtml",
+     "time": "2026-10-12T12:44:00.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Merz critica acordo EUA-Rússia sobre diesel e descarta apoio europeu",
+     "link": "https://www.cnnbrasil.com.br/economia/merz-critica-acordo-eua-russia-de-exportacao-de-diesel-e-descarta-apoio-europeu/",
+     "time": "2026-10-12T15:58:40.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.26,
+   "headline": "Quaest divulga nesta quarta primeira pesquisa presidencial do 2º turno; Datafolha sai na quinta",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 1.9,
+   "trend": null,
+   "flags": [
+    "eleicao"
+   ],
+   "review": true,
+   "summary": "Flávio Bolsonaro (PL) e Lula (PT), que disputam o segundo turno presidencial no dia 25 de outubro. Wilton Junior/Estadão Conteúdo e Diego Herculano/Reuters A Quaest divulgará na próxima quarta-feira (14) sua primeira pesquisa de intenção de voto para o segundo turno das eleições presidenciais de 2026. O levantamento foi encomendado pela Globo e pelo jornal O Globo. 📋Segundo os dados registrados no Tribunal Superior Eleitoral (TSE), serão entrevistadas 2.154 pessoas de 16 anos ou mais, entre os dias 10 e 13 de outubro. A margem de erro é de dois pontos percentuais, para mais ou para menos, e o",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "Quaest divulga nesta quarta primeira pesquisa presidencial do 2º turno; Datafolha sai na quinta",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ283U0dwSU5PcDVFUUF5Y3JaaWYteUpES29vUTAxbmVWQmhVZ041ZmFIaG94cjAtVDNvMTRqYVBNcDRxWUVFMEExeTZWSENsd25qc083MVhvSjhXa281Q2xITWtmNldDMS1LOXFtWDlaYTFhSmxfTjFnVlE0OGwxLV9CYVctYzVESmVXWERQcjdmeTdhc1pJU19URU42OF9fQnN0RlJkTHNEWlhjMWFZdUNPVmVIRjRONHc3NVdxZzNycHpMdWg0a01IN2YxVEg0WlHSAeABQVVfeXFMTnk1X0hQc2NmbGtXRHJiQW1jV2ZkTTJRS3c0Si1VYnVBMlY0WkdqTWxOT0ZvNDZWSkFwQ2NHVkZrbzB0MnlRX3hqMGYyTXpBQ1BDYi01cTl3VS1rLVJtb3JwY0kxZ000R0l5bkxnUWRtZlp4a2huU2pmUjlmdmV4c25KdE5jQzY2Q1hFODVrN0lnWWRTYlEtVlVNUGZ3ZV9Zel9MdUgwWUNoNkhJVlByTDRjRWc0Y04yMzBGVE1oNEhTWldibkdsRjhnb283NjRZQTJhWUJkSmItOXNHQzBxVDc?oc=5",
+     "time": "2026-10-12T14:19:41.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Quaest divulga nesta quarta primeira pesquisa presidencial do 2º turno; Datafolha sai na quinta",
+     "link": "https://g1.globo.com/politica/eleicoes/2026/pesquisa-eleitoral/noticia/2026/10/12/veja-quando-saem-quaest-e-datafolha-nesta-semana.ghtml",
+     "time": "2026-10-12T14:19:41.000Z"
+    }
+   ]
+  },
+  {
+   "score": 5.01,
+   "headline": "'Evangelho não nos autoriza a odiar quem pensa diferente nem a matar inimigos', diz arcebispo de Aparecida",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 2.8,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "O arcebispo da Arquidiocese de Aparecida (SP), dom Mário Antônio da Silva, disse nesta segunda-feira (12), dia da padroeira do Brasil, que \"o evangelho não nos autoriza a odiar quem pensa diferente nem a matar os inimigos\". Leia mais (10/12/2026 - 10h27)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "gnews_br",
+     "title": "'Evangelho não nos autoriza a odiar quem pensa diferente nem a matar inimigos', diz arcebispo de Aparecida",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZ0tQSG9IeVYwY2FZYV9ZTnRaU29zX1Z4MlFtMUNJOHczRHVZVlZnR3ZiaXltbENudUE4VWkyYlFiVms3WTRmY00tNXV3aW10Rm5aYXUwd2ZHR3hiWDFQeERLc0ZfNWRYN2FNREVGNVBGUnc4Q0t4bmZwZ1daRGtyQkpTU0l4T0NtVXlqTDU2Yjh3YUVzbDRPQlRsZzZmNTBKTGNPOFV2aXM1OWp4VGVPT3FBWS1LcjV2OU84SEdub1RlOFFIMlpuUXpVNms5X2JCa3Y3Uko0bFZ4TWF4NVhJMFR3M01vWlNFbG1sWUZn?oc=5",
+     "time": "2026-10-12T13:27:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "'Evangelho não nos autoriza a odiar quem pensa diferente nem a matar inimigos', diz arcebispo de Aparecida",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/10/evangelho-nao-nos-autoriza-a-odiar-quem-pensa-diferente-nem-a-matar-inimigos-diz-arcebispo-de-aparecida.shtml",
+     "time": "2026-10-12T13:27:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.85,
+   "headline": "Premiê britânico diz que Rússia interferiu no brexit e que vai reabrir debate sobre retorno à União Europeia",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 3.1,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "O primeiro-ministro britânico, Andy Burnham , dirá ao Parlamento, nesta segunda-feira (12), que o Reino Unido deve se reaproximar da União Europeia e que um novo acordo pós- brexit com o bloco poderia impulsionar o crescimento e ajudar a controlar a imigração. Leia mais (10/12/2026 - 10h07)",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "gnews_world",
+     "title": "Premiê britânico diz que Rússia interferiu no brexit e que vai reabrir debate sobre retorno à União Europeia",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcGVISHY2MGE0b0tlYkc0OUxXbE91RGIyUmFYTXZhTHJIRFdUTVN0VENNd2dpOE9HbG9mb2NhTnJNM3JvbURKM3VXcHJDdDdPV0xLVkVuQ0ZZLXVyVjRfd2xCTWNUdnJWcVk4UWFEbmhlV1hCdHhlaWpsUDIyMUxSa0UtU0RMYjk5RXhZaXdCMFpGVzNqTFpuQm9WTHE3bTV1R1A1TnVaenZWT0lPSWZiN2xCVGJMVjNzdjRNNFRaTExnOTdUT1VUMDJ5RF85RmRYb3FvS2h6X2xQLTVpVTRkQlVmZEdiQVdNWEkzRU9XZw?oc=5",
+     "time": "2026-10-12T13:07:00.000Z"
+    },
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Premiê britânico diz que Rússia interferiu no brexit e que vai reabrir debate sobre retorno à União Europeia",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/premie-britanico-diz-que-russia-interferiu-no-brexit-e-que-vai-reabrir-debate-sobre-retorno-a-uniao-europeia.shtml",
+     "time": "2026-10-12T13:07:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.81,
+   "headline": "Alunos bloqueiam escola na França devido a preocupações com mofo e amianto",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 0.3,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Manifestantes criticam falta de verbas na educação no país europeu e preveem atos para esta terça-feira (13) e para dia 17 de outubro",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Aluno de 14 anos abre fogo em escola na França e deixa feridos",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTF6UHYzVEtYWWR2NUNzRkF2bkJDNVpTQ3BsMlZIMlBMRUkxNE5WQzZIcFZEOGdnVXZEeDdDLUkza2RESmRjX0lWWGkzMDE1NGU3S2hlX0dQNkxsWFZwUEw3MC1NclZmUUhrTC1oOUJoOGt5T3B0cTQzRFhQQ3dYRkVHZkpiT2hnVURqb0JTOHQ5QdIBoAFBVV95cUxQMXM3T0VZazZQXzZUejdzY1BZOHZkNUh5MGtrZnJlSGdSWDhUd0p1N2JVOFdjd0JsSUtWeUhGRFRTOE5QRVJZYkdqTy01c2pOS0cxOUczcVFNTDJnOHNKQ3ZoMXNqdjJhT04wTmNtSHVBaldoZGxrbzYtU2NBN0F1TEI5ZE02SGhtQVZWQS1sYWRycjFsNndyTHdRTEVNb25x?oc=5",
+     "time": "2026-10-12T09:25:38.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Alunos bloqueiam escola na França devido a preocupações com mofo e amianto",
+     "link": "https://www.cnnbrasil.com.br/internacional/alunos-bloqueiam-escola-na-franca-devido-a-preocupacoes-com-mofo-e-amianto/",
+     "time": "2026-10-12T15:53:54.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.77,
+   "headline": "Advogados de Christa Pike iniciam batalha legal após execução falha",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 2.7,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "Uma semana após sobreviver a uma execução fracassada, Pike tem equipe jurídica preparando argumentos para impedir nova tentativa de pena de morte.",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "Advogados de Christa Pike iniciam batalha legal após execução falha",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWFhRFFGOUNRRnRfU3hMR3JKNUVKQUhxenFiSFltaVQzVUs4Vk1DZXVhUUZ3eGdoZUcxNV95OVNaNUhJTmF0ZTdEUWprSC1jc1lYajVBN2V1V1lUNHZsNVNRVjZWa2Z3U1NVNHo5aHNRYWRUTXN4LVlZZkQzTmI4V25TYUc0ZG5MV3hWQ2haQnc3M0J2bmpsUFhLTEUtbEFvTVIzZFZGRDN3S29HRDlfSA?oc=5",
+     "time": "2026-10-12T13:29:31.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Advogados de Christa Pike iniciam batalha legal após execução falha",
+     "link": "https://www.cnnbrasil.com.br/internacional/advogados-de-christa-pike-iniciam-batalha-legal-apos-execucao-falha/",
+     "time": "2026-10-12T13:29:31.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.59,
+   "headline": "Pelotão de fuzilamento: como funciona método de execução que EUA pretendem usar",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 11.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "R7",
+     "feed": "gnews_world",
+     "title": "Pelotão de fuzilamento: como funciona método de execução que EUA pretendem usar",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZno5R1JWVzNoVVpVb1NybGh6bERWSGotV05QWF9rMi1FdGZ2V04xZW1FdURreWFqR3JPdTZGeWt2VHFKNnBXZWZ0OV9LRE5uQXVJU0Z0cXpqYnBjYVVxR2ZlV3h2VkZtNEQ3cDFKMXliWFpaNUg4RXZZRVl5TVdIbzNOWk1tUERVLWhOS1JoUmVaZEtxYWpFU0RWQnZKTGIxWkZ3VHRjRG5kUksyWjBwYldvNnZHUFRBbDNmRnFYLWtTSExG?oc=5",
+     "time": "2026-10-12T05:00:00.000Z"
+    },
+    {
+     "outlet": "R7",
+     "feed": "gnews_br",
+     "title": "Pelotão de fuzilamento: como funciona método de execução que EUA pretendem usar",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZno5R1JWVzNoVVpVb1NybGh6bERWSGotV05QWF9rMi1FdGZ2V04xZW1FdURreWFqR3JPdTZGeWt2VHFKNnBXZWZ0OV9LRE5uQXVJU0Z0cXpqYnBjYVVxR2ZlV3h2VkZtNEQ3cDFKMXliWFpaNUg4RXZZRVl5TVdIbzNOWk1tUERVLWhOS1JoUmVaZEtxYWpFU0RWQnZKTGIxWkZ3VHRjRG5kUksyWjBwYldvNnZHUFRBbDNmRnFYLWtTSExG?oc=5",
+     "time": "2026-10-12T05:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.5,
+   "headline": "“Putin não lê a Truth Social”, ironiza Zelensky sobre suposto cessar-fogo",
+   "region": "br",
+   "outlets": 3,
+   "ageHours": 5.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_world",
+     "title": "“Putin não lê a Truth Social”, ironiza Zelensky sobre suposto cessar-fogo",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkY5anBRaFQ5NENZS2NZcDJXX1NtekZPZ0F3VExwNWpiOWxXNElvdXlWLW9RdGVSZEc2OWZTNC1nVzFNZzFfcE5DZDRpNzI4SjZCODJwbHZfQWJTMW8xQTFJSHJXRkMwWUp1bXNoUWlSSlhTVHJ2c0xKNFFpdFBqcldRaXYzTlZWTzROal8xSzFRaUNEU203VUE4OVJ0Q0RuUlNfZVN0MWUtOWxNbnVZUVJQQ2Q?oc=5",
+     "time": "2026-10-12T10:16:26.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "“Putin não lê a Truth Social”, ironiza Zelensky sobre suposto cessar-fogo",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkY5anBRaFQ5NENZS2NZcDJXX1NtekZPZ0F3VExwNWpiOWxXNElvdXlWLW9RdGVSZEc2OWZTNC1nVzFNZzFfcE5DZDRpNzI4SjZCODJwbHZfQWJTMW8xQTFJSHJXRkMwWUp1bXNoUWlSSlhTVHJ2c0xKNFFpdFBqcldRaXYzTlZWTzROal8xSzFRaUNEU203VUE4OVJ0Q0RuUlNfZVN0MWUtOWxNbnVZUVJQQ2Q?oc=5",
+     "time": "2026-10-12T10:16:26.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.39,
+   "headline": "Carlos Alcaraz detona bolas de Xangai durante eliminação para Bergs",
+   "region": "br",
+   "outlets": 6,
+   "ageHours": 1.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "Espanhol número três do mundo foi eliminado na terceira rodada do torneio chinês pelo belga Zizou Bergs, número 39 do ranking mundial",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "ge",
+     "feed": "gnews_br",
+     "title": "Carlos Alcaraz detona bolas do Masters 1.000 de Xangai e cai diante de Zizou Bergs",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQm94ZDN4djJ3LVVwSGs3MlZ3ZWs1cXFNOHlsVGNaQ21GQ0ZmdWExalF6OE9neVNyS3hiN3BueGlReEV6SVVxc1FDR3BVS0ZaZ3ZtZ2ltRlJCRTdKM2szOFVBMzZ4WUZCUnpTRUtJbmEyLW13ZU1aejNGUlpLZDJZbDg4UnFMZ3JYTlk2TzVTdGYwSUVyRTlTVGM5eFNrTTBlSG1PTnVIalhEOUdDcVlJaXplc1Q0alpwNENqSl9n0gHMAUFVX3lxTE1mMGw0ZVNldy1uVVgtNTFKSFotbWZ5b3V1R0FxMS11RjZ3dkstcEg4WThPZnQ3d2ZsWkRFYXZBakdwNmkyTjYxUzFQNWlMRkVJZzVBVXYzT3pOMngxa3VXaGFZZ1V5OGptQ1IySU9IOWV3bU44VnRvM1hvWXNuZWlDZ2xaeTIzTEE3VnBTQkVRTHFPQ1NXdkJnSTQyLWpsamtnOGw5QlMxdzFkdUoyV1dRMXNDY0huMzhrUG85TDBjaEM3cUVVd0IzR29sVQ?oc=5",
+     "time": "2026-10-12T12:13:53.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Carlos Alcaraz detona bolas de Xangai durante eliminação para Bergs",
+     "link": "https://www.cnnbrasil.com.br/esportes/tenis/carlos-alcaraz-detona-bolas-de-xangai-durante-eliminacao-para-bergs/",
+     "time": "2026-10-12T15:03:38.000Z"
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Carlos Alcaraz é surpreendido e cai para Bergs no Masters de Xangai",
+     "link": "https://www.cnnbrasil.com.br/esportes/tenis/carlos-alcaraz-e-surpreendido-e-cai-para-bergs-no-masters-de-xangai/",
+     "time": "2026-10-12T13:24:32.000Z"
+    }
+   ]
+  },
+  {
+   "score": 4.04,
+   "headline": "Explosão deixa cerca de 20 feridos, incluindo crianças e professores, no norte de Israel",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 2.9,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Explosão deixa cerca de 20 feridos, incluindo crianças e professores, no norte de Israel",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOTBzY2tERzRkX2xsSUc4LVZxQ2xKVWNJN3U5N2NvVllVRHlpeEdjQVZNc3pKaC1yT1FwbGFYZlI4dXFfNGNlRnlXdUQ5UDl1R2g4T3lmdkR6Mko0aEpvbGN5U0xjMGk5Tm5ZSDVzZjFPc3Y4UlFsVURiR3BYM0EwYVZhWjZCQ29uY1JEZzJWbWlwTXFqRGFybjQ3amR6OWpCZTVJRlVnYzhtWGZaMUdBNzJEVlVzTFVLdXBiZ1BablZSUElNNFJ2NnpYTHFnczVhY3Jqbg?oc=5",
+     "time": "2026-10-12T13:21:09.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.93,
+   "headline": "Nelson de Sá: Brasil está prestes a passar os EUA como maior superpotência agrícola",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 3.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_br",
+     "title": "Nelson de Sá: Brasil está prestes a passar os EUA como maior superpotência agrícola",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFFvZHRWQWRNdlpaelRQVkNXSkRtcmlBM2pkZEItNjdiYUJyQUdqZVF4YUYxemVlX0lqdDloeFRwcm1FdVRMNFFzMnBsU1hQTVFSZm1jS0ctTm1XQ3E0SjlvRVVvNGVhWXBtVGIzMGlzTUVZcGdma1RjWlpsN3BqR2lDOGdNcG0tREx6aV8yaUYxU3hUYXBWUk5HTFF6My1mNGZ0c01yOVdJZ3poek9xanRfaWJZYkduSjJxbFVqQ0hyRXFDXzBHTnFab2Nudw?oc=5",
+     "time": "2026-10-12T12:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.83,
+   "headline": "Rússia está usando 'todos os recursos possíveis' em ataques híbridos e planeja assassinatos na Alemanha, diz Berlim",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 3.9,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Rússia está usando 'todos os recursos possíveis' em ataques híbridos e planeja assassinatos na Alemanha, diz Berlim",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDBCek00b2FNb1JtNWJKSWdIZEhaUWRDZ0VlOGRaSi1FX3hKRkpYUUo5dEpGS1RiV1JBeXloZ0xTV19sN09vQ2FtWnZLYnRfdGtNLWlpQnI0UXVTSXVKdEtFZFFoNFlYQ084TzJmUWxzdng4R1ZUaXI3SDVicFhWeElablByWjd2SXdDbFEtTS0tVjZpdS1mcUdJQzB0azFwNDkxSUE0WUPSAbcBQVVfeXFMTVppaDZiaHN1MVgyakVpRHdURFVzcVdYQUlva2ItdHZYRG9tSGhhX3ZGOWR2YzhfZEFtQkJhNDFKYWUwV1RSdUFCUlJKTFBFbnd0REtLNU9FaW5PLUNXLTdLZE9QUEFBRG5iUDNhRkVTMi1OX3k1NjQtSDg0ZGdhN1FBbTZaMkJYN1BTN25naFNKZXA3Um0ydFhyay1Sb295Tm5hak1vMjA1X0tobjJqWldSOFFOV1dZ?oc=5",
+     "time": "2026-10-12T12:19:17.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.81,
+   "headline": "VÍDEO mostra momento em que míssil Houthi atinge terminal de aeroporto em Riade; ataque deixou 13 mortos e 300 feridos",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 6.7,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_br",
+     "title": "VÍDEO mostra momento em que míssil Houthi atinge terminal de aeroporto em Riade; ataque deixou 13 mortos e 300 feridos",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWXB1MXdRenRaUkxvNDdVRnNYNXJlblRVTHRSbXN6VlVFTktTU1ljdktkUVBKS2plZHU1dzRJMDhmS1RDcWZQMnRqSE4tYTdvUnkxb3djUjFBQ2Z4Y25pMnFWOGxJQ19zMjFmUXVkdnQxSUdGMmpvNmJhdnJ1VG0wc3ZUdEROWFJNTnplYlBhanZjMHpRVF9BQUlwR0lLbVZVRXJad2FWeWJaMXl5dHJZMzh5SVBqanl2aDhQZlV5WTFpOHhYcEVyQl9JVWLSAdsBQVVfeXFMT0F0MlZBWWNZUjJ1TVNpczBzemV4WXh3cGZTcWN2bUFaY3RTSE85Sk01cVVFVGVSXzZ0UDVPTUpVTkswb3QySzlPeXZ5TEZncVR5Mm5DUGJjOEMycDA4Q0xTR1Q4RVJiR0pYbEhSWmpSTVpHd0o3cGNGS0pOUVNDbWozZDVyRWhNWVZ0UENaaC1ybzBJMXF2Wm41VnVrOVE5aXJpcWlfdng5Rkt2UElteDFiQ1NmdXFNQVM4bGpfMTVJS2cwaFoxZm9JdUdRZ2I0cEZBZ0kzcGkxNlJz?oc=5",
+     "time": "2026-10-12T09:30:06.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.68,
+   "headline": "Enchente deixa mais de 100 estrangeiros ilhados no Nepal",
+   "region": "world",
+   "outlets": 5,
+   "ageHours": 7.4,
+   "trend": null,
+   "flags": [
+    "tragedia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "G1",
+     "feed": "gnews_world",
+     "title": "Enchente deixa mais de 100 estrangeiros ilhados no Nepal",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRi0tTE5fUVBuUXJ3UjF1ZUlVd0pMR1JXQ3p3RTFIeEdqTC04UW5kcVRiWlc2TFNhZ3FRcURpTnl2ejJXelZyOFJ5RUxSclBxd25DRk5ibWVHaFVRSWdDX2RlTkEtZ21zWjlqYmFHaEtvQmlFdjE4ajNYbTNlTUJCX1NLYVdFR0JW0gGXAUFVX3lxTE16YUswV3VUSTVXdE03T3NKT3kzbEtKVzRaQkhPbm1hVXNsWGR1MGl1dWhSRzh1ZVU5TVFXY3ZMeXNLYjZDY3dyaHFlTmhEanpJYlVpdkx4MXVjamp1VWo5SmZlV1JIcGlIWnl1Q3lFR3hVeUhvQWZIX0w4S1pfNkV5QTlHa0tWQU8yR3liblktWDB2REhha00?oc=5",
+     "time": "2026-10-12T08:51:20.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.55,
+   "headline": "Jovem morto pela PM com 27 tiros é velado em SP",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 0.5,
+   "trend": null,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ],
+   "review": true,
+   "summary": "Familiares e amigos de Gustavo Munis de Santana, 20, se despedem do jovem nesta segunda-feira, 12, em um cemitério na zona sul de São Paulo . Abalados, os parentes pediram para a imprensa acompanhar o velório a distância. Gustavo foi morto por policiais militares na madrugada de sábado (10) na alameda dos Guaramomis, em Moema, com 27 tiros. Os autores dos disparos -45 no total- disseram na delegacia que confundiram o aparelho de celular que o rapaz segurava com uma arma. Em nota, a SSP (Secretaria da Segurança Pública), da gestão Tarcísio de Freitas (Republicanos), afirmou neste domingo (11) q",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "Folha de S.Paulo",
+     "feed": "folha",
+     "title": "Jovem morto pela PM com 27 tiros é velado em SP",
+     "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/10/jovem-morto-pela-pm-com-27-tiros-e-velado-em-sp.shtml",
+     "time": "2026-10-12T15:43:00.000Z"
+    },
+    {
+     "outlet": "g1",
+     "feed": "g1",
+     "title": "Jovem é morto a tiros e mulher fica ferida durante troca de tiros em Feira de Santana",
+     "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/10/12/jovem-e-morto-a-tiros-e-mulher-fica-ferida-durante-troca-de-tiros-em-feira-de-santana.ghtml",
+     "time": "2026-10-12T15:01:23.000Z"
+    },
+    {
+     "outlet": "UOL",
+     "feed": "uol",
+     "title": "Jovem morto pela PM com 27 tiros é velado em SP",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/10/jovem-morto-pela-pm-com-27-tiros-e-velado-em-sp.shtml",
+     "time": null
+    },
+    {
+     "outlet": "CNN Brasil",
+     "feed": "cnnbrasil",
+     "title": "Jovem morto com 27 tiros pela PM se preparava para vestibular de engenharia",
+     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/jovem-morto-com-27-tiros-pela-pm-se-preparava-para-vestibular-de-engenharia/",
+     "time": "2026-10-12T15:30:58.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.53,
+   "headline": "O que sabemos sobre incêndios que atingem mais de 30 cidades do Amazonas",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 8.6,
+   "trend": null,
+   "flags": [
+    "tragedia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "O que sabemos sobre incêndios que atingem mais de 30 cidades do Amazonas",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQm9YNmxsekhpY1pxRVY0dGdOWGRDM1gzQi1jRHA3UFd3TXpvUmNaOHY1SU5nSUFHeER6Z0pNQVVZUkt5SWVMUlBLRHNxOUFOZWhaQi1UNEVTdlFEbWFob0VLS0NTUUlQeWRadTFDdVNQMEVoWFZOR0V4T2xLLWswZnp4YW5LUk8tWFRFTUpuN0VQOVYwQzh2RzROUHNhbGUzVmVQUmdGZVhpLWIzRVk2bU45dUpaZjNjWkQ5ZA?oc=5",
+     "time": "2026-10-12T07:37:02.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.45,
+   "headline": "Internautas invadem perfil de Vini Jr. após término do namoro com Virginia Fonseca: 'Voltou ao normal'",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 5.2,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "O GLOBO",
+     "feed": "gnews_br",
+     "title": "Internautas invadem perfil de Vini Jr. após término do namoro com Virginia Fonseca: 'Voltou ao normal'",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdnlGdjRRN1VQREFaeksxeU9OS2xZUW1NSnFFbUk4RFlnVVliSTMwcjlJTFFtdEg4dmtjb2RiekU5MmNtZmZIRTlVVC15aTRSOHpSbFhLV3BfUURNbVNxRXgzdGpWTWRFVTZYTnZIMFFpWTVUTTEyS2dtX1EzdGFvWWdhMHdRMW1hZ0JRWEdWM3JnOThIQ2JBNWFxYWo0bHJZbjZaQ0dDbUJFT0N2RGVuVDBMdFRXWm93VWVZRlJFUW9tSDhJLTltRHlNdEJKU3pra3MyZUxvVUVobGRnUWhNbnpRM2ViUmVmU0hEOEdsd9IB_gFBVV95cUxNNUhhRF9jOW5XMWE5MTNXNkU5cjdyby1IcDlvY2RwVjFJNVJ3LUZNNEd6cXJYSmlHVDY1RGFIWGlNTGw4QzI0LXlOVzIxNlpXbXFiZ0VzSmg2eWpPdTV3WnBtYW9jU2pOZHNhd2lXdHJvUkM1VWJqc3NvcE10QWpSM21WOE1YT3dFbkU3RDNpVWZHb3l0TkNnQVBfYld3Vi1NRFd4empxY0x1eWVsTmEycTViWG9wMjk1OU5aSThHakZ6SVJXYVVvLXBPalBQeDZ5aGJpT2xjMWpSdG5TZUtCS09BMXhJWFVudGJnbVdKNVVleno0c0xkcE1iTDloQQ?oc=5",
+     "time": "2026-10-12T11:03:07.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.42,
+   "headline": "Edson Silva, ator de \"Laços de Família\", morre aos 95 anos",
+   "region": "br",
+   "outlets": 5,
+   "ageHours": 5.2,
+   "trend": null,
+   "flags": [
+    "violencia"
+   ],
+   "review": true,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "CNN Brasil",
+     "feed": "gnews_br",
+     "title": "Edson Silva, ator de \"Laços de Família\", morre aos 95 anos",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaE1VQUduUDhaeWQxaWtTUHpmenVYaUZQcEJxV0hvc1lUcHhvaEZ1cXgtUnpXQjZVR3VsdGFiYkVYMy1UZ1pNVDl1MGQzejZIaEVaMzdXcmtaWjdNcmozZzJyMldONk9IWk5Pcm0tTXZIRFptaGlBUUd4NHBGTnlWVWc1R2ZBSjFETzlIcWZSMzBpR0RxNjdGMVN4RlkyX1MxRnNN?oc=5",
+     "time": "2026-10-12T10:58:17.000Z"
+    }
+   ]
+  },
+  {
+   "score": 3.35,
+   "headline": "Cézar Feitoza: Master entrou em lista do governo para captar fundo após acionar ACM e Lupi",
+   "region": "br",
+   "outlets": 4,
+   "ageHours": 3.7,
+   "trend": null,
+   "flags": [],
+   "review": false,
+   "summary": "",
+   "image": null,
+   "sources": [
+    {
+     "outlet": "UOL Notícias",
+     "feed": "gnews_br",
+     "title": "Cézar Feitoza: Master entrou em lista do governo para captar fundo após acionar ACM e Lupi",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRko3SUE0YTN6YWs5LXRkOW5waHNmb0ZobVZxaTItdWdIQUFkUWpCdFY0cGdtQUttSnF4Q2NQSnlnWDM1ZUpsZ0xOVTVmZjUzSmxlZXdqeFRZTmk4TGRFSWFSSVRpdjhSczJ1anVGdG5JN1lHMHBiazRRaXIxdEd5U1FIY2ZaU1dYeHc1ZW9ZckM5TjhpZF94YzhnNjQ2elVuS0l1M016MUd5Xy0yR1Q1bmhNc2o1Qm5UYXdCbXduZlZ5NjBrNTAyU3E2SFNHSS1UcDVkWWNR?oc=5",
+     "time": "2026-10-12T12:30:00.000Z"
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "score": 3.32,
+   "headline": "O que está reduzindo a eficiência da IA? O chamado 'imposto da verificação'",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.29,
+   "headline": "Dar mesada, ensinar a poupar ou deixar gastar? Veja como falar de dinheiro com os filhos",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.23,
+   "headline": "Lavieri: 'Palmeiras encontrou uma maneira de jogar e dominou o Corinthians'",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 3.23,
+   "headline": "Nobel 2026: veja quem são os ganhadores deste ano",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.21,
+   "headline": "Flamengo de Jardim muda cenário do Fla-Flu e técnico explica segredo",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 3.18,
+   "headline": "Guerra no Irã prejudica comércio da fruta preferida dos americanos",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 3.01,
+   "headline": "Milhares de cidadãos da Espanha no exterior podem ficar impedidos de votar nas próximas eleições",
+   "outlets": 3,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 2.99,
+   "headline": "Tigre que matou invasor não será sacrificado, garante parque",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.98,
+   "headline": "Assista ao Jap2 desta segunda (12)",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2.97,
+   "headline": "'Trend' dos anos 80 no ChatGPT: o que você está entregando de graça para a IA e como se proteger",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 2.93,
+   "headline": "Coreia do Sul e Japão detectam lançamento de mísseis da Coreia do Norte em direção ao mar",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.92,
+   "headline": "Justiça de SP condena Lírio Parisotto a pagar R$ 150 mil a Luiza Brunet por agressão em Nova York",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2.87,
+   "headline": "Mônica chamou Erthal e Sergio de porcos. 🛏️ #ProvaDeFogo #Shorts #AFazenda",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.71,
+   "headline": "Verstappen passa Schumacher e se torna 2º piloto com mais vitórias por uma equipe",
+   "outlets": 4,
+   "flags": []
+  },
+  {
+   "score": 2.6,
+   "headline": "PM do Rio confunde equipe do Bope com criminosos, mata subtenente e cinco agentes são hospitalizados",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2.35,
+   "headline": "Policial do Bope é morto após PMs confundirem abordagem no Rio",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 2.32,
+   "headline": "Canetas emagrecedoras: médicos começam a indicar para tratar alcoolismo; estudos mostram a eficácia",
+   "outlets": 3,
+   "flags": []
+  },
+  {
+   "score": 2.27,
+   "headline": "Crise social ganha as ruas de diferentes países europeus",
+   "outlets": 5,
+   "flags": []
+  },
+  {
+   "score": 2.02,
+   "headline": "China impõe sanções a ministros do Paraguai e de Belize por relações com Taiwan",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 2,
+   "headline": "Carros elétricos dão mais enjoo? O que pode explicar o mal-estar de alguns passageiros",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.91,
+   "headline": "Presidente da Microsoft diz que leite é mais regulamentado que inteligência artificial",
+   "outlets": 2,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.9,
+   "headline": "DNA identifica ex-policial como responsável por assassinato de menina de oito anos há 65 anos nos EUA; entenda",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.79,
+   "headline": "Poucos conhecem a visão poética da escrita de Jay-Z, diz o produtor Rick Rubin",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.78,
+   "headline": "Chuva causa alagamentos, arrasta carros e danifica imóveis no interior de SP",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.76,
+   "headline": "Ministro diz que Lula fará ajuste das contas em 4 anos e vê 'conversa fiada' de Flávio",
+   "outlets": 2,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.75,
+   "headline": "Rússia ignora cessar-fogo energético de Trump e ataca usina na Ucrânia",
+   "outlets": 2,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.74,
+   "headline": "Arcebispo de Aparecida critica divisões no Brasil e pede ‘paz desarmada e desarmante’",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.73,
+   "headline": "Lula reúne multidão na Paulista, e esquerda replica atos pelo país em busca de onda contra Flávio",
+   "outlets": 2,
+   "flags": []
+  },
+  {
+   "score": 1.71,
+   "headline": "Incêndio destrói mercado de alimentos mais antigo de Paris",
+   "outlets": 2,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 1.65,
+   "headline": "Família pede pena de morte para australiano acusado de matar jovem",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 1.41,
+   "headline": "A decisão histórica da Igreja Católica: entenda por que Nossa Senhora não pode ser vista como \"para-raios\" da justiça divina",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.12,
+   "headline": "Pesquisas do 2º turno: quando é a 2ª rodada e outras datas importantes da reta final das eleições de 2026",
+   "outlets": 1,
+   "flags": [
+    "eleicao"
+   ]
+  },
+  {
+   "score": 1.11,
+   "headline": "Feriado tem alerta para tempestades em quase todo o país",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.1,
+   "headline": "Americanos vencem Nobel de Economia por modelo para entender decisões de famílias e empresas",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.09,
+   "headline": "Por que o Dia das Crianças é comemorado em 12 de outubro no Brasil?",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1.06,
+   "headline": "União estável não formalizada: como provar e entrar no inventário",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 1,
+   "headline": "Vídeo em que Gabriela Prioli defende Banco Master volta a circular após influenciadora sugerir voto em Lula",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "Professor de judô é condenado por injúria racial após atleta denunciar ofensas como ‘negrinha’ e ‘macaca’, no Litoral de SP",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "Velório de jovem encontrada morta dentro de casa em Taboão da Serra será nesta terça-feira; namorado é o principal suspeito pela morte",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 0.99,
+   "headline": "EPTV 1 Campinas ao vivo",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "Em 50 anos de resistência, a Mostra aumentou a importância de São Paulo no mundo",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "Assista ao Gazeta Meio Dia - edição regional",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "Acidente de moto deixa dois mortos em Angra dos Reis",
+   "outlets": 1,
+   "flags": [
+    "violencia",
+    "tragedia"
+   ]
+  },
+  {
+   "score": 0.99,
+   "headline": "Declaração assinada por 60 países condena cobrança de pedágio em rotas marítimas",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "Nobel 2026: veja quem são os vencedores das seis categorias do prêmio",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "VÍDEOS: Jornal Anhanguera 1ª Edição desta segunda-feira, 12 de outubro de 2026",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "Suspeito de matar homem carbonizado é preso em Araçatuba",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  },
+  {
+   "score": 0.99,
+   "headline": "Região de Campinas tem 61,3% das cidades sem Delegacia de Defesa da Mulher; veja lista",
+   "outlets": 1,
+   "flags": []
+  },
+  {
+   "score": 0.99,
+   "headline": "Polícia investiga incêndio em igreja matriz logo após missa em SC; veja o que se sabe sobre o caso",
+   "outlets": 1,
+   "flags": [
+    "tragedia"
+   ]
+  },
+  {
+   "score": 0.99,
+   "headline": "Adolescente paraibano morre após se afogar no litoral do RN",
+   "outlets": 1,
+   "flags": [
+    "violencia"
+   ]
+  }
+ ],
+ "trendsWithoutStory": [
+  {
+   "term": "rafa kalimann",
+   "traffic": 2000,
+   "news": [
+    "Marília empoderada, mas teimosa: Para irmão, doc mostra muitos lados da cantora",
+    "Marília Mendonça ganha exposição no MIS",
+    "Mãe de Marília Mendonça revela arrependimento: ‘Não deixaria ela cantar’ #AHoraDaVenenosa #Shorts"
+   ]
+  },
+  {
+   "term": "cinema",
+   "traffic": 500,
+   "news": [
+    "News | Kinepolis expands with Showcase cinemas deal after big box office summer",
+    "Kinepolis Completes Acquisition of Showcase Cinemas, Including Seven Massachusetts Theaters",
+    "Kinepolis Completes Acquisition Of 13 Showcase Cinemas Locations"
+   ]
+  },
+  {
+   "term": "eu não era louca, era casada",
+   "traffic": 1000,
+   "news": [
+    "Fernanda Rodrigues fala de 'Eu não era louca, era casada', novo microdrama do Globoplay, e da vida com a família em Portugal",
+    "Fernanda Rodrigues nunca quis se afastar das novelas: \"Eu amo\"",
+    "Danielle Winits celebra primeira novela vertical: 'Trabalho incrível'"
+   ]
+  },
+  {
+   "term": "al wasl x al-ahli saudi",
+   "traffic": 1000,
+   "news": [
+    "Como comprar ingressos para Al-Wasl x Al Ahli: preços, informações sobre o jogo da Liga dos Campeões de Elite da AFC, vendas de última hora e mais",
+    "Al Wasl x Al Ahli AO VIVO hoje: campeão asiático entra sob pressão após tropeço e duelo promete tensão na Champions League",
+    "Ausência de peso atinge o Al Ahly antes do desafio asiático contra o Al Wasl"
+   ]
+  },
+  {
+   "term": "paok",
+   "traffic": 200,
+   "news": [
+    "Emphasis on set pieces",
+    "Work in groups",
+    "A busy morning’s work in Nea Mesimvria"
+   ]
+  },
+  {
+   "term": "cineflix",
+   "traffic": 200,
+   "news": [
+    "Cineflix Rights Sells Nordic Blue Crime Hit ‘Hildur’ to Canal+ in France, Australia’s Sbs in Multi-Territory Deal (Exclusive)",
+    "Take Two, Sagafilm Nordic crime drama Hildur sells across Europe and Australia",
+    "Cineflix Rights Sells Nordic Blue Crime Hit ‘Hildur’ to Canal+ in France, Australia’s SBS in Multi-Territory Deal (EXCLUSIVE)"
+   ]
+  },
+  {
+   "term": "mama awards",
+   "traffic": 500,
+   "news": [
+    "MAMA Awards 2026: veja todos os indicados",
+    "2026 MAMA AWARDS Announces Nominees + Fans’ Choice Voting Begins"
+   ]
+  }
+ ],
+ "curiosities": {
+  "onThisDay": [
+   {
+    "year": 1931,
+    "text": "É inaugurada a estátua do Cristo Redentor (imagem), no Rio de Janeiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Estátua",
+      "extract": "Uma estátua é uma obra de escultura criada para representar uma entidade real ou imaginária. No Catolicismo, na Igreja Ortodoxa e na Igreja Anglicana, quando uma estátua representa uma divindade, um santo, ou um anjo, é ritualmente abençoada e recebe a denominação de imagem.",
+      "url": "https://pt.wikipedia.org/wiki/Est%C3%A1tua",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Cristo_Redentor_-_Rio_de_Janeiro%2C_Brasil.jpg/330px-Cristo_Redentor_-_Rio_de_Janeiro%2C_Brasil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Cristo Redentor",
+      "extract": "Cristo Redentor é uma estátua que retrata Jesus Cristo, localizada no topo do morro do Corcovado, a 709 metros acima do nível do mar, dentro do Parque Nacional da Tijuca. Tem vista para parte considerável da cidade brasileira do Rio de Janeiro, sendo a frente da estátua voltada para a Baía de Guanabara e as costas para a Floresta da Tijuca. Feito de concreto armado e pedra-sabão, tem trinta metros de altura, sem contar os oito metros do pedestal, sendo a mais alta estátua do mundo no estilo Art Déco. Seus braços se esticam por 28 metros de largura e a estrutura pesa 1 145 toneladas.",
+      "url": "https://pt.wikipedia.org/wiki/Cristo_Redentor",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/330px-Christ_the_Redeemer_-_Cristo_Redentor.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1960,
+    "text": "Inejiro Asanuma, presidente do Partido Socialista do Japão, é assassinado enquanto discursava em um debate eleitoral televisionado.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Inejiro Asanuma",
+      "extract": "Inejiro Asanuma  foi um político do Japão, líder do Partido Socialista do Japão. Nasceu em Ilha Miyake. Serviu como secretário-geral e presidente do Partido Socialista Japonês. Devido à sua estatura imponente e voz poderosa, com as quais percorria o país em campanhas energéticas, ficou conhecido pelos apelidos «camponês orador» (演説百姓), «locomotiva humana» (人間機関車) e pelo carinhoso «Numa-san» (ヌマさん).",
+      "url": "https://pt.wikipedia.org/wiki/Inejiro_Asanuma",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Inejiro_Asanuma_Salvaged.jpg/330px-Inejiro_Asanuma_Salvaged.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Partido Socialista do Japão",
+      "extract": "O Partido Socialista do Japão  foi um importante partido político socialista, progressista e de esquerda no Japão. Estabelecido em 1945, o partido foi o principal representante da esquerda japonesa e o principal opositor do partido de direita Partido Liberal Democrata durante a maior parte da sua existência.",
+      "url": "https://pt.wikipedia.org/wiki/Partido_Socialista_do_Jap%C3%A3o",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/%E6%97%A5%E6%9C%AC%E7%A4%BE%E4%BC%9A%E5%85%9A%E3%83%AD%E3%82%B4.svg/langpt-330px-%E6%97%A5%E6%9C%AC%E7%A4%BE%E4%BC%9A%E5%85%9A%E3%83%AD%E3%82%B4.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1492,
+    "text": "Acreditando ter chegado às Índias Orientais, Cristóvão Colombo desembarca em uma ilha no Caribe, desencadeando uma série de eventos que levaram à colonização europeia das Américas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Índias Orientais (termo geral)",
+      "extract": "As Índias Orientais é um termo usado em narrativas históricas na Era dos Descobrimentos. As Índias abruptamente se referia a vários corpos de terra no Mundo Oriental ou no Hemisfério Oriental, particularmente as ilhas e porções continentais encontradas em volta do Oceano Índico por Descobrimentos portugueses, depois que a Rota do Cabo foi descoberta. Em sentido estrito, o termo foi utilizado para fazer referência ao Arquipélago Malaio, que hoje contém o Arquipélago Filipino, Arquipélago da Indonésia, Bornéu, e a Nova Guiné. Historicamente, o termo foi utilizado na Era dos Descobrimentos para referir a costas de massas terrestres consistindo no Subcontinente indiano e a Indochina junto do Arquipélago Malaio.",
+      "url": "https://pt.wikipedia.org/wiki/%C3%8Dndias_Orientais_(termo_geral)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Map_of_the_East_Indies_by_Jodocus_Hondius_in_1606.jpg/330px-Map_of_the_East_Indies_by_Jodocus_Hondius_in_1606.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Cristóvão Colombo",
+      "extract": "Cristóvão Colombo foi um navegador, explorador, cartógrafo e almirante genovês que liderou quatro viagens através do oceano Atlântico ao serviço dos monarcas Isabel I de Castela e Fernando II de Aragão. Na primeira delas, a sua frota chegou às Caraíbas a 12 de outubro de 1492, num acontecimento tradicionalmente conhecido como o descobrimento da América, quando procurava alcançar a Ásia navegando para oeste. Em viagens posteriores alcançou a costa setentrional da América do Sul e percorreu parte da costa caribenha da América Central.",
+      "url": "https://pt.wikipedia.org/wiki/Crist%C3%B3v%C3%A3o_Colombo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg/330px-Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "events": [
+   {
+    "year": 1992,
+    "text": "Morrem o político e advogado brasileiro Ulysses Guimarães e sua esposa, D. Mora, de acidente de helicóptero no largo de Angra dos Reis, Rio de Janeiro. O corpo do político, no entanto, nunca foi encontrado.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ulysses Guimarães",
+      "extract": "Ulysses Silveira Guimarães foi um político e advogado brasileiro, um dos principais opositores à ditadura militar. Foi o presidente da Assembleia Nacional Constituinte de 1987–1988, que inaugurou a nova ordem democrática, após 21 anos sob a ditadura militar. Ulysses nasceu na vila de Itaqueri da Serra, atual distrito do município de Itirapina, que à época era parte do município de Rio Claro no interior do estado de São Paulo.",
+      "url": "https://pt.wikipedia.org/wiki/Ulysses_Guimar%C3%A3es",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ulysses_nas_Diretas_J%C3%A1.jpg/330px-Ulysses_nas_Diretas_J%C3%A1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Helicóptero",
+      "extract": "Helicóptero é um tipo de aeronave de asas diagonais, mais pesada que o ar (aeródino), propulsada por um ou mais rotores horizontais maiores (propulsores) que, quando girados pelo motor, criam sustentação e propulsão necessárias para o voo. Devido ao fato de as pás do rotor girarem em torno de um mastro, são classificados como aeronave de asa rotativa, o que os distingue das aeronaves de asa fixa convencional (avião).",
+      "url": "https://pt.wikipedia.org/wiki/Helic%C3%B3ptero",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/LAPD_Bell_206_Jetranger.jpg/330px-LAPD_Bell_206_Jetranger.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1931,
+    "text": "Inauguração do Monumento do Cristo Redentor, no Rio de Janeiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Cristo Redentor",
+      "extract": "Cristo Redentor é uma estátua que retrata Jesus Cristo, localizada no topo do morro do Corcovado, a 709 metros acima do nível do mar, dentro do Parque Nacional da Tijuca. Tem vista para parte considerável da cidade brasileira do Rio de Janeiro, sendo a frente da estátua voltada para a Baía de Guanabara e as costas para a Floresta da Tijuca. Feito de concreto armado e pedra-sabão, tem trinta metros de altura, sem contar os oito metros do pedestal, sendo a mais alta estátua do mundo no estilo Art Déco. Seus braços se esticam por 28 metros de largura e a estrutura pesa 1 145 toneladas.",
+      "url": "https://pt.wikipedia.org/wiki/Cristo_Redentor",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/330px-Christ_the_Redeemer_-_Cristo_Redentor.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Rio de Janeiro",
+      "extract": "Rio de Janeiro, simplesmente referido como Rio, é a capital do estado brasileiro do Rio de Janeiro. Um dos maiores destinos turísticos internacionais no Brasil, na América Latina e também do Hemisfério Sul, é uma das primeiras cidades do país. É a segunda maior metrópole do Brasil, a sétima maior da América e a décima oitava do mundo. Sua população segundo o censo de 2022 do IBGE era 6 211 223 habitantes. Tem o epíteto de Cidade Maravilhosa, e os que nela nascem são chamados cariocas.",
+      "url": "https://pt.wikipedia.org/wiki/Rio_de_Janeiro",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/330px-Cidade_Maravilhosa.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1901,
+    "text": "O brasileiro Santos Dumont, com seu Balão nº 6, dá a volta em torno da Torre Eiffel, percorrendo onze quilômetros.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Santos Dumont",
+      "extract": "Alberto Santos Dumont foi um aeronauta, esportista, autodidata e inventor brasileiro. Santos Dumont projetou, construiu e voou os primeiros balões dirigíveis com motor a gasolina. Esse mérito lhe é garantido internacionalmente pela conquista do Prêmio Deutsch em 1902, quando em um voo contornou a Torre Eiffel com o seu dirigível Nº 6, transformando-se em uma das pessoas mais famosas do mundo durante o século XX.",
+      "url": "https://pt.wikipedia.org/wiki/Santos_Dumont",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Alberto_Santos-Dumont_portrait.jpg/330px-Alberto_Santos-Dumont_portrait.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Torre Eiffel",
+      "extract": "Torre Eiffel é uma torre de treliça de ferro forjado no Champ de Mars, em Paris, França. Tem o nome do engenheiro Gustave Eiffel, cuja empresa projetou e construiu a torre.",
+      "url": "https://pt.wikipedia.org/wiki/Torre_Eiffel",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Eiffel_Tower_from_Champ-de-Mars%2C_7_August_2017.jpg/330px-Eiffel_Tower_from_Champ-de-Mars%2C_7_August_2017.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1835,
+    "text": "Diogo Feijó assume a regência do Império do Brasil.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Diogo Antônio Feijó",
+      "extract": "Diogo Antônio Feijó, também conhecido como Regente Feijó ou Padre Feijó, foi um filósofo, sacerdote católico e estadista brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Diogo_Ant%C3%B4nio_Feij%C3%B3",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Oscar_Pereira_da_Silva_-_Retrato_do_Padre_Diogo_Ant%C3%B4nio_Feij%C3%B3%2C_Acervo_do_Museu_Paulista_da_USP_%28cropped%29.jpg/330px-Oscar_Pereira_da_Silva_-_Retrato_do_Padre_Diogo_Ant%C3%B4nio_Feij%C3%B3%2C_Acervo_do_Museu_Paulista_da_USP_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Período regencial (Brasil)",
+      "extract": "Período Regencial foi denominado o decênio de 1831 a 1840 na História do Brasil, compreendido entre a abdicação de Pedro I e a \"Declaração da Maioridade\", quando seu filho Pedro II teve a maioridade proclamada e iniciou o segundo reinado.",
+      "url": "https://pt.wikipedia.org/wiki/Per%C3%ADodo_regencial_(Brasil)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Juramento_da_Reg%C3%AAncia_Trina.jpg/330px-Juramento_da_Reg%C3%AAncia_Trina.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1825,
+    "text": "Guerra da Cisplatina: Batalha de Sarandi do Império do Brasil contra rebeldes separatistas na Província da Cisplatina (hoje Uruguai).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Guerra da Cisplatina",
+      "extract": "A Guerra da Cisplatina (1825–1828), denominada na historiografia argentina e uruguaia como Guerra do Brasil ou Guerra argentino-brasileira, foi um conflito armado entre o Império do Brasil e as Províncias Unidas do Rio da Prata, com a participação de forças políticas e militares da Banda Oriental, pela posse da Província Cisplatina, território correspondente em grande parte ao atual Uruguai. Inseriu-se no contexto das disputas pela reorganização do espaço platino após a crise dos impérios ibéricos e pela definição do equilíbrio de poder na bacia do rio da Prata nas primeiras décadas do século XIX.",
+      "url": "https://pt.wikipedia.org/wiki/Guerra_da_Cisplatina",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Argentina_Brasil.jpg/330px-Argentina_Brasil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Batalha de Sarandi",
+      "extract": "A batalha de Sarandi, em 12 de outubro de 1825, ocorreu nas costas do arroio Sarandi, afluente do rio Yi, lugar atual do Departamento de Flores, uma cidade no Uruguai.",
+      "url": "https://pt.wikipedia.org/wiki/Batalha_de_Sarandi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Battle_of_Sarandi%2C_Juan_Manuel_Blanes.jpg/330px-Battle_of_Sarandi%2C_Juan_Manuel_Blanes.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1822,
+    "text": "O Brasil oficialmente declara sua independência de Portugal e Pedro de Alcântara de Bragança é coroado Imperador do Brasil com o nome régio de Pedro I do Brasil.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Brasil",
+      "extract": "Brasil, oficialmente República Federativa do Brasil, é o maior país da América do Sul e da região da América Latina, sendo o quinto maior do mundo em área territorial, com cerca de 8,5 milhões de quilômetros quadrados, e o sétimo em população. É o único país na América onde se fala majoritariamente a língua portuguesa e o maior país lusófono do planeta, além de ser uma das nações mais multiculturais e etnicamente diversas, em decorrência da forte imigração oriunda de variados locais do mundo. Sua atual constituição, promulgada em 1988, concebe o Brasil como uma república federativa presidencialista, formada pela união de 26 estados, do Distrito Federal e dos 5 571 municípios.",
+      "url": "https://pt.wikipedia.org/wiki/Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langpt-330px-Flag_of_Brazil.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Independência",
+      "extract": "Independência é a desassociação de um ser em relação a outro, do qual dependia ou era por ele dominado. É o estado de quem ou do que tem liberdade ou autonomia.Antónimo de dependência.",
+      "url": "https://pt.wikipedia.org/wiki/Independ%C3%AAncia",
+      "thumb": null
+     }
+    ]
+   },
+   {
+    "year": 1808,
+    "text": "O príncipe-regente D. João Maria de Bragança funda o Banco do Brasil.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "João VI de Portugal",
+      "extract": "João VI, cognominado \"O Clemente\", foi o rei do Reino Unido de Portugal, Brasil e Algarves, de 1816 a 1822, ano em que ocorre a Independência do Brasil e que resulta na extinção do imperial Reino Unido ora existente. De 1822 em diante, foi rei de Portugal e Algarves até à sua morte, em 1826. Pelo Tratado do Rio de Janeiro, de 1825, que reconhecia a independência do Brasil do restante Império Português, também foi o imperador do Brasil, embora tenha sido o seu filho, D. Pedro, o imperador, de facto.",
+      "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_VI_de_Portugal",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Retrato_D._Joao_%28Henri-Fran%C3%A7ois_Riesener%29.jpg/330px-Retrato_D._Joao_%28Henri-Fran%C3%A7ois_Riesener%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Banco do Brasil",
+      "extract": "Banco do Brasil (BB) é uma instituição financeira brasileira, sendo também o banco tradicional mais antigo do país, fundado em 1808. É um dos cinco bancos estatais do governo brasileiro, que conta com participação em 50% das ações.",
+      "url": "https://pt.wikipedia.org/wiki/Banco_do_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Fachada_do_edif%C3%ADcio_sede_do_Banco_do_Brasil_em_Bras%C3%ADlia.jpg/330px-Fachada_do_edif%C3%ADcio_sede_do_Banco_do_Brasil_em_Bras%C3%ADlia.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2019,
+    "text": "O tufão Hagibis atinge o Japão, matando ao menos 70 pessoas, causando graves inundações e forçando a evacuação de um milhão de pessoas.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Tufão Hagibis",
+      "extract": "O tufão Hagibis, foi um grande e caro ciclone tropical que causou destruição generalizada no Japão. A trigésima oitava depressão, nono tufão e terceiro supertufão da temporada de tufões do Pacífico de 2019, foi o tufão mais forte a atingir o Japão continental em décadas e um dos maiores tufões já registrados, com um diâmetro máximo de força de vendaval de 825 nmi. O tufão chamou a atenção da mídia global, pois afetou muito a Copa do Mundo de Rugby de 2019, sediada no Japão. Hagibis também foi o tufão mais mortífero a atingir o Japão desde o tufão Fran em 1976.",
+      "url": "https://pt.wikipedia.org/wiki/Tuf%C3%A3o_Hagibis",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hagibis_2019-10-07_0600Z.jpg/330px-Hagibis_2019-10-07_0600Z.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2019,
+    "text": "Eliud Kipchoge, do Quênia, se torna a primeira pessoa a correr uma maratona em menos de duas horas com o tempo de 1h59min40s em Viena.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Eliud Kipchoge",
+      "extract": "Eliud Kipchoge é um fundista queniano, bicampeão olímpico e campeão mundial especializado em provas de pista de longas distâncias e na maratona, e vencedor das maratonas de Londres, Chicago, Berlim, Roterdã e Tóquio. Ex-recordista mundial da maratona, é considerado o maior maratonista de todos os tempos, com apenas três derrotas nesta distância.",
+      "url": "https://pt.wikipedia.org/wiki/Eliud_Kipchoge",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Eliud_Kipchoge_in_Berlin_-_2015_%28cropped%29.jpg/330px-Eliud_Kipchoge_in_Berlin_-_2015_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2017,
+    "text": "Os Estados Unidos anunciam sua decisão de se retirar da UNESCO. Israel imediatamente segue.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Estados Unidos",
+      "extract": "Estados Unidos da América, ou simplesmente Estados Unidos ou América, são uma república constitucional federal composta por 50 estados e um distrito federal. A maior parte do país situa-se na região central da América do Norte, formada por 48 estados e o Distrito de Colúmbia, o distrito federal da capital. Banhado pelos oceanos Pacífico e Atlântico, faz fronteira com o Canadá ao norte e com o México ao sul. O estado do Alasca está no noroeste do continente, fazendo fronteira com o Canadá no leste e com a Rússia a oeste, através do estreito de Bering. O estado do Havaí é um arquipélago no Pacífico Central. O país também possui vários outros territórios no Caribe e no Oceano Pacífico. Com 9,37 milhões de km² de área e uma população de mais de 330 milhões de habitantes, o país é o quarto maior em área total, o quinto maior em área contígua e o terceiro em população. Os Estados Unidos são uma das nações mais multiculturais e etnicamente diversas do mundo, produto da forte imigração vinda de muitos países. Sua geografia e sistemas climáticos também são extremamente diversificados, com desertos, planícies, florestas e montanhas que abrigam uma grande variedade de espécies.",
+      "url": "https://pt.wikipedia.org/wiki/Estados_Unidos",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg/langpt-330px-Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Organização das Nações Unidas para a Educação, a Ciência e a Cultura",
+      "extract": "Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO) — é uma agência especializada das Nações Unidas (ONU) com sede em Paris, fundada em 16 de novembro de 1945 com o objetivo de contribuir para a paz e segurança no mundo mediante a educação, ciências naturais, ciências sociais/humanas e comunicações/informação.",
+      "url": "https://pt.wikipedia.org/wiki/Organiza%C3%A7%C3%A3o_das_Na%C3%A7%C3%B5es_Unidas_para_a_Educa%C3%A7%C3%A3o%2C_a_Ci%C3%AAncia_e_a_Cultura",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_UNESCO.svg/langpt-330px-Flag_of_UNESCO.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2012,
+    "text": "A União Europeia ganha o Prêmio Nobel da Paz de 2012.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "União Europeia",
+      "extract": "União Europeia (UE) é uma união económica e política de 27 Estados-membros independentes situados principalmente na Europa. A UE tem as suas origens na Comunidade Europeia do Carvão e do Aço (CECA) e na Comunidade Económica Europeia (CEE), formadas por seis países em 1957. Nos anos que se seguiram, o território da UE foi aumentando de dimensão através da adesão de novos Estados-membros, ao mesmo tempo que aumentava a sua esfera de influência através da inclusão de novas competências políticas. O Tratado de Maastricht instituiu a União Europeia com o nome atual em 1993. A última revisão significativa aos princípios constitucionais da UE, o Tratado de Lisboa, entrou em vigor em 2009. Bruxelas é a capital de facto da União Europeia.",
+      "url": "https://pt.wikipedia.org/wiki/Uni%C3%A3o_Europeia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/langpt-330px-Flag_of_Europe.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Prêmio Nobel da Paz",
+      "extract": "O Nobel da Paz é um dos cinco prémios Nobel estabelecidos pela vontade do industrial, inventor e fabricante de armamentos sueco Alfred Nobel, junto com os prêmios de Química, Física, Fisiologia ou Medicina e Literatura. Desde março de 1901, é concedido anualmente àqueles que \"fizeram o melhor trabalho pela fraternidade entre as nações, pela abolição ou redução de exércitos permanentes e pela realização e promoção de congressos de paz\".",
+      "url": "https://pt.wikipedia.org/wiki/Pr%C3%AAmio_Nobel_da_Paz",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/President_Jimmy_Carter%27s_2002_Nobel_Peace_Prize_-_Bronze_Medal_-_At_Visitor%27s_Center_-_Plains_-_Georgia_-_USA_%2834208881752%29.jpg/330px-President_Jimmy_Carter%27s_2002_Nobel_Peace_Prize_-_Bronze_Medal_-_At_Visitor%27s_Center_-_Plains_-_Georgia_-_USA_%2834208881752%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2005,
+    "text": "É lançado o segundo voo espacial tripulado chinês, Shenzhou 6, transportando dois taikonautas em órbita por cinco dias.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Shenzhou 6",
+      "extract": "Shenzhou 6 foi a segunda missão tripulada da China, lançada ao espaço em 12 de outubro de 2005, levando a bordo os taikonautas Fei Junlong e Nie Haisheng para quatro dias em órbita terrestre, no primeiro voo com dois tripulantes do programa espacial chinês.",
+      "url": "https://pt.wikipedia.org/wiki/Shenzhou_6",
+      "thumb": "https://upload.wikimedia.org/wikipedia/pt/5/5c/Shenzhou-6_%28patch%29.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 2002,
+    "text": "Terroristas detonam bombas no Sari Club em Bali, Indonésia, matando 202 pessoas e ferindo mais de 300.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Atentados em Bali em outubro de 2002",
+      "extract": "Os atentados em Bali em outubro de 2002 ocorreram ao final do dia 12 de Outubro de 2002 na zona turística de Kuta, em Bali, Indonésia. O ataque terrorista foi o ato mais mortífero da história da Indonésia, com um total de 202 pessoas assassinadas, das quais 164 eram estrangeiros e 38 cidadãos indonésios. 209 outras pessoas ficaram feridas nos atentados.",
+      "url": "https://pt.wikipedia.org/wiki/Atentados_em_Bali_em_outubro_de_2002",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Bali_kuta_blast_monument_ag1.jpg/330px-Bali_kuta_blast_monument_ag1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Indonésia",
+      "extract": "Indonésia, oficialmente República da Indonésia, é um país localizado entre o Sudeste Asiático e a Austrália, sendo o maior arquipélago do mundo, composto pelas Ilhas de Sonda, a metade ocidental da Nova Guiné e compreendendo no total 17 508 ilhas. Por ser um arquipélago, tem fronteiras terrestres com a parte oriental da Malásia, Timor-Leste e Papua-Nova Guiné ; e marítimas com as Filipinas, Malásia, Singapura, Palau, Austrália e com o território indiano de Andamão e Nicobar. A localização entre dois continentes — Ásia e Oceania — faz da Indonésia uma nação transcontinental. O país é uma república, com poder legislativo e presidente eleitos por sufrágio universal, sendo sua capital a cidade de Jacarta, com uma população de cerca de 10 milhões de pessoas. É um dos membros fundadores da Associação de Nações do Sudeste Asiático (ASEAN) e membro do G20. A economia indonésia é a décima sexta maior economia do mundo e a sétima maior em paridade do poder de compra.",
+      "url": "https://pt.wikipedia.org/wiki/Indon%C3%A9sia",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/langpt-330px-Flag_of_Indonesia.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2000,
+    "text": "A fragata USS Cole da Marinha dos Estados Unidos é alvo de um atentado terrorista, a explosão causada por dois homem-bomba mata 17 e fere pelo menos 39 tripulantes do navio, além de causar sérios danos.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "USS Cole (DDG-67)",
+      "extract": "O USS Cole (DDG-67) é um contratorpedeiro da classe Arleigh Burke pertencente a Marinha de Guerra dos Estados Unidos.",
+      "url": "https://pt.wikipedia.org/wiki/USS_Cole_(DDG-67)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/USN_Arleigh_Burke_Class_Destroyer.JPEG/330px-USN_Arleigh_Burke_Class_Destroyer.JPEG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Marinha dos Estados Unidos",
+      "extract": "A Marinha dos Estados Unidos é o ramo de defesa marítima das Forças Armadas dos Estados Unidos e um dos oito serviços uniformizados dos Estados Unidos. É a maior e mais poderosa marinha do mundo, com a tonelagem estimada de sua frota de batalha ativa excedendo as próximas 13 marinhas combinadas, incluindo 11 aliados ou nações parceiras dos Estados Unidos em 2009. Possui a maior tonelagem combinada da frota de batalha e a maior frota de porta-aviões do mundo, com 11 em serviço, dois novos porta-aviões em construção e cinco outros porta-aviões planejados. Com 336 978 funcionários na ativa e 101 583 na Reserva da Marinha dos Estados Unidos, a Marinha é o terceiro maior ramo do serviço militar dos Estados Unidos em termos de pessoal. Possui 299 navios de combate destacáveis ​​e cerca de 4.012 aeronaves operacionais em 18 de julho de 2023.",
+      "url": "https://pt.wikipedia.org/wiki/Marinha_dos_Estados_Unidos",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Emblem_of_the_United_States_Navy.svg/langpt-330px-Emblem_of_the_United_States_Navy.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1999,
+    "text": "Pervez Musharraf toma o poder no Paquistão de Nawaz Sharif através de um golpe sem derramamento de sangue.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Pervez Musharraf",
+      "extract": "Syed Pervez Musharraf, (em urdu پرويز مشرف); foi um general do exército e político paquistanês. Foi presidente de seu país, de 20 de junho de 2001 até 18 de agosto de 2008, quando renunciou ao cargo, depois de uma campanha pelo seu impeachment ter sido lançada pelos partidos de oposição.",
+      "url": "https://pt.wikipedia.org/wiki/Pervez_Musharraf",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Pervez_Musharraf_-_World_Economic_Forum_Annual_Meeting_Davos_-_2008_%28cropped%29.jpg/330px-Pervez_Musharraf_-_World_Economic_Forum_Annual_Meeting_Davos_-_2008_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Paquistão",
+      "extract": "Paquistão, oficialmente República Islâmica do Paquistão, é um país soberano do Sul da Ásia. Com uma população superior a 200 milhões de pessoas, é o quinto país mais populoso do mundo e, com uma área de 796 095 quilômetros quadrados, é a 35ª maior nação do planeta em área territorial. O Paquistão tem um litoral com 1 046 km de extensão ao longo do Mar da Arábia e do Golfo de Omã. O país asiático faz fronteira com a Índia a leste, com o Afeganistão a oeste e norte, com o Irã a sudoeste e com a República Popular da China no extremo nordeste. O Paquistão não tem fronteira com o Tajiquistão, pois estão separados pelo estreito Corredor de Wakhan, pertencente ao Afeganistão, no norte. Também compartilha uma fronteira marítima com Omã.",
+      "url": "https://pt.wikipedia.org/wiki/Paquist%C3%A3o",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/langpt-330px-Flag_of_Pakistan.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "births": [
+   {
+    "year": 1996,
+    "text": "Vitória Strada, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Vitória Strada",
+      "extract": "Vitória Longaray Strada é uma atriz e modelo brasileira.",
+      "url": "https://pt.wikipedia.org/wiki/Vit%C3%B3ria_Strada",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Vit%C3%B3ria_Strada_-_Big_Show_2025.png/330px-Vit%C3%B3ria_Strada_-_Big_Show_2025.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1993,
+    "text": "Pipo Derani, automobilista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Pipo Derani",
+      "extract": "Luís Felipe Derani, mais conhecido como Pipo Derani é um automobilista brasileiro que é piloto de fábrica da Genesis Magma Racing. Recentemente competiu na IMSA SportsCar Championship, estreando na categoria em 2016 e sendo campeão em 2021 e 2023. Foi vencedor das 24 Horas de Daytona de 2016, e das 12 Horas de Sebring, nas edições de 2016, 2018, 2019 e 2023.",
+      "url": "https://pt.wikipedia.org/wiki/Pipo_Derani",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Luis_Felipe_Derani_-_Cadillac_V-Series.R_Hybrid_during_the_pitwalk_at_the_2023_Le_Mans_%2853467918076%29.jpg/330px-Luis_Felipe_Derani_-_Cadillac_V-Series.R_Hybrid_during_the_pitwalk_at_the_2023_Le_Mans_%2853467918076%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1989,
+    "text": "Paulo Henrique Ganso, futebolista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Paulo Henrique Ganso",
+      "extract": "Paulo Henrique de Chagas Lima, mais conhecido como Paulo Henrique Ganso ou simplesmente Ganso, é um futebolista brasileiro que atua como meio-campista. Joga pelo Fluminense. Paraense de Ananindeua, região metropolitana de Belém, Ganso começou sua trajetória no futebol na capital paraense, passando pelas bases da Tuna Luso Brasileira e do Paysandu até chegar na base do Santos, clube onde foi revelado em 2009 e no mesmo ano indicado como jogador Revelação do Campeonato Brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Paulo_Henrique_Ganso",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Ganso_%28cropped%29.jpg/330px-Ganso_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1985,
+    "text": "Ilsinho, ex-futebolista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ilsinho",
+      "extract": "Ilson Pereira Dias Júnior, mais conhecido como Ilsinho, é um ex-futebolista brasileiro que atuava como meio-campista e lateral-direito.",
+      "url": "https://pt.wikipedia.org/wiki/Ilsinho",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/ILSINHO_FC_Shakhtar_Donetsk_%28small%29.JPG/330px-ILSINHO_FC_Shakhtar_Donetsk_%28small%29.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1973,
+    "text": "Márcio Araújo, jogador de vôlei de praia brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Márcio Araújo (voleibolista de praia)",
+      "extract": "Márcio Henrique Barroso Araújo é um jogador de voleibol de praia brasileiro. Em parceria com Benjamin Insfran, ganhou a medalha de bronze no Campeonato Mundial de 2003, no Rio de Janeiro. Formando dupla com Fábio Luiz Magalhães, ganhou a medalha de ouro no Campeonato Mundial de 2005, em Berlim, e a de prata nos Jogos Olímpicos de 2008, em Pequim. Araújo também representou o Brasil nos Jogos Olímpicos de 2004, em Atenas.",
+      "url": "https://pt.wikipedia.org/wiki/M%C3%A1rcio_Ara%C3%BAjo_(voleibolista_de_praia)",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/Marcio_Ara%C3%BAjo.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 1970,
+    "text": "Cláudia Abreu, atriz brasileira.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Cláudia Abreu",
+      "extract": "Cláudia Abreu é uma atriz, produtora e roteirista brasileira. Uma das atrizes mais consagradas do país, iniciou sua carreira nos palcos do Tablado e ganhou notoriedade na televisão e no cinema. Abreu é ganhadora de vários prêmios, incluindo dois Prêmios APCA e dois Prêmios Qualidade Brasil, além de ter sido indicada a dois Grandes Otelo, quatro Prêmios Guarani e dois Troféus Imprensa.",
+      "url": "https://pt.wikipedia.org/wiki/Cl%C3%A1udia_Abreu",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cl%C3%A1udia_Abreu.jpg/330px-Cl%C3%A1udia_Abreu.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1969,
+    "text": "Beto Monteiro, automobilista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Beto Monteiro",
+      "extract": "Alberto Luiz Evaristo Monteiro Neto, ou simplesmente Beto Monteiro é um piloto automobilístico brasileiro. atualmente competindo na Copa Truck e na Stock Car. É tetracampeão da categoria em 2004, 2013, 2019 e 2020.",
+      "url": "https://pt.wikipedia.org/wiki/Beto_Monteiro",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Beto_Monteiro_em_2021_%28cropped%29.png/330px-Beto_Monteiro_em_2021_%28cropped%29.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1955,
+    "text": "Sérgio Mallandro, apresentador, ator, cantor e humorista brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Sérgio Mallandro",
+      "extract": "Sérgio Neiva Cavalcanti, mais conhecido como Sérgio Mallandro, é um apresentador, humorista, ator, cantor e podcaster brasileiro. Conhecido por seu jeito excêntrico e pelas famosas pegadinhas, a imagem de Mallandro se popularizou a partir da década de 1980, quando foi jurado de vários programas de calouros no SBT e apresentou programas memoráveis, como o Oradukapeta (1987–1990) e Festa do Mallandro (1997–2002).",
+      "url": "https://pt.wikipedia.org/wiki/S%C3%A9rgio_Mallandro",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/S%C3%A9rgio_Mallandro.jpg/330px-S%C3%A9rgio_Mallandro.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1939,
+    "text": "Fúlvio Stefanini, ator brasileiro.",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Fúlvio Stefanini",
+      "extract": "Fúlvio Stefanini é um ator brasileiro. Conhecido por papéis em telenovelas como Gabriela (1975), Estrela de Fogo (1998), Suave Veneno (1999), Chocolate com Pimenta (2003), Alma Gêmea (2005), Pé na Jaca (2006), e Caras e Bocas (2009).",
+      "url": "https://pt.wikipedia.org/wiki/F%C3%BAlvio_Stefanini",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ab/F%C3%BAlvio_Stefanini.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": 1937,
+    "text": "Alberto Goldman, político brasileiro (m. 2019).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Alberto Goldman",
+      "extract": "Alberto Goldman foi um político brasileiro filiado ao PSDB. Foi vice-governador de São Paulo entre 2007 e 2010, na chapa de José Serra, governador de São Paulo entre abril e dezembro de 2010, ministro de Estado do ex-presidente Itamar Franco e exerceu, na interinidade, a presidência nacional do PSDB. Também já foi filiado ao PCB, MDB e PMDB.",
+      "url": "https://pt.wikipedia.org/wiki/Alberto_Goldman",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Albertogoldman.jpeg/330px-Albertogoldman.jpeg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2019",
+      "extract": "2019 foi um ano comum do século XXI que começou numa terça-feira, segundo o calendário gregoriano. A sua letra dominical foi F. A terça-feira de Carnaval ocorreu a 5 de março e o domingo de Páscoa a 21 de abril. Segundo o horóscopo chinês, foi o ano do Porco, começando a 5 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2019",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/AnoF.jpg/330px-AnoF.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1934,
+    "text": "Cláudio Lembo, político, advogado e escritor brasileiro (m. 2025).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Cláudio Lembo",
+      "extract": "Cláudio Salvador Lembo ComMM foi um professor, advogado, escritor e político brasileiro. Foi Governador do estado de São Paulo entre 31 de março de 2006 a 1 de janeiro de 2007. Formou-se em Ciências Jurídicas e Sociais pela Faculdade de Direito da Universidade de São Paulo e doutorou-se em Direito pela Faculdade de Direito da Universidade Presbiteriana Mackenzie.",
+      "url": "https://pt.wikipedia.org/wiki/Cl%C3%A1udio_Lembo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Claudiolembo2006.jpg/330px-Claudiolembo2006.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2025",
+      "extract": "2025 foi um ano comum do século XXI que começou numa quarta-feira, segundo o calendário gregoriano. A sua letra dominical foi E. A terça-feira de Carnaval ocorreu a 4 de março e o domingo de Páscoa a 20 de abril. Segundo o horóscopo chinês, foi o ano da Serpente, começando a 29 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2025",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/AnoE.jpg/330px-AnoE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1923,
+    "text": "Fernando Sabino, escritor e jornalista brasileiro (m. 2004).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Fernando Sabino",
+      "extract": "Fernando Tavares Sabino foi um escritor, cronista, jornalista e editor brasileiro. Foi um dos autores literários brasileiros mais populares e influentes do século XX. Seu romance O Encontro Marcado é apelidado de \"o romance de uma geração\" por retratar a vida de um jovem mineiro entre as décadas de 40 e 50.",
+      "url": "https://pt.wikipedia.org/wiki/Fernando_Sabino",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Fernando_Sabino.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "2004",
+      "extract": "2004 foi um ano bissexto do século XXI que começou numa quinta-feira, segundo o calendário gregoriano. As suas letras dominicais foram DC. A terça-feira de Carnaval ocorreu a 24 de fevereiro e o domingo de Páscoa a 11 de abril. Segundo o horóscopo chinês, foi o ano do Macaco, começando a 22 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2004",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/AnoDC.jpg/330px-AnoDC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1922,
+    "text": "Hernâni Donato, escritor, historiador, jornalista, tradutor e roteirista brasileiro (m. 2012).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Hernâni Donato",
+      "extract": "Hernâni Donato foi um escritor, historiador, jornalista, professor, tradutor e roteirista brasileiro. Ocupou a cadeira n°1 da Academia Sul-Mato-Grossense de Letras e, desde 1972, a cadeira 20 da Academia Paulista de Letras.",
+      "url": "https://pt.wikipedia.org/wiki/Hern%C3%A2ni_Donato",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hern%C3%A2ni_Donato_%281975-1979%29.jpg/330px-Hern%C3%A2ni_Donato_%281975-1979%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "2012",
+      "extract": "2012 foi um ano bissexto do século XXI que começou num domingo, segundo o calendário gregoriano. As suas letras dominicais foram AG. A terça-feira de Carnaval ocorreu a 21 de fevereiro e o domingo de Páscoa a 8 de abril. Segundo o horóscopo chinês, foi o ano do Dragão, começando a 23 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/2012",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/AnoAG.jpg/330px-AnoAG.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1810,
+    "text": "Nísia Floresta, educadora, escritora e poetisa brasileira (m. 1885).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Nísia Floresta (escritora)",
+      "extract": "Nísia Floresta Brasileira Augusta, pseudônimo de Dionísia Gonçalves Pinto, foi uma educadora, escritora e poetisa brasileira. Primeira na educação feminista no Brasil, com protagonismo nas letras, no jornalismo e nos movimentos sociais. Defensora de ideais abolicionistas, republicanos e principalmente feministas, posicionamentos inovadores na época, influenciou a prática educacional brasileira, rompendo limites do lugar social destinado à mulher. Capaz de estabelecer um diálogo entre ideias europeias e o contexto brasileiro no qual viveu, dedicou obras e ensinos sobre a condição feminina e foi considerada pioneira do feminismo no Brasil, além de denunciar injustiças contra escravos e indígenas brasileiros.",
+      "url": "https://pt.wikipedia.org/wiki/N%C3%ADsia_Floresta_(escritora)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nizia_Floresta_Augusta_%28Mulheres_illustres_do_Brazil%29.jpg/330px-Nizia_Floresta_Augusta_%28Mulheres_illustres_do_Brazil%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1885",
+      "extract": "1885 foi um ano comum do século XIX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi D, teve início a uma quinta-feira e terminou também a uma quinta-feira.",
+      "url": "https://pt.wikipedia.org/wiki/1885",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Faj%C3%A3_do_Ouvidor%2C_a_grandiosidade_das_fal%C3%A9sias%2C_Norte_Grande%2C_Velas%2C_ilha_de_S%C3%A3o_Jorge.JPG/330px-Faj%C3%A3_do_Ouvidor%2C_a_grandiosidade_das_fal%C3%A9sias%2C_Norte_Grande%2C_Velas%2C_ilha_de_S%C3%A3o_Jorge.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1798,
+    "text": "Pedro I do Brasil & IV de Portugal (m. 1834).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Pedro I do Brasil",
+      "extract": "Pedro I & IV, cognominado \"o Libertador\", \"Pai da Pátria\" e \"o Rei Soldado\", foi o primeiro Imperador do Brasil como Pedro I de 1822 até sua abdicação em 1831, e também Rei de Portugal e Algarves como Pedro IV entre março e maio de 1826. Foi o quarto filho do rei João VI e de sua esposa, a rainha Carlota Joaquina da Espanha, e portanto, membro da Casa de Bragança. Pedro viveu seus primeiros anos de vida em Portugal até que as tropas francesas invadiram o país em 1807, forçando a transferência da família real para o Brasil.",
+      "url": "https://pt.wikipedia.org/wiki/Pedro_I_do_Brasil",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/DpedroI-brasil-full.jpg/330px-DpedroI-brasil-full.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1834",
+      "extract": "1834 foi um ano comum do século XIX do calendário gregoriano, da Era de Cristo, e a sua letra dominical foi E, teve início a uma quarta-feira e terminou também a uma quarta-feira.",
+      "url": "https://pt.wikipedia.org/wiki/1834",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/AnoE.jpg/330px-AnoE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "deaths": [
+   {
+    "year": 2007,
+    "text": "Paulo Autran, ator brasileiro (n. 1922).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Paulo Autran",
+      "extract": "Paulo Paquet Autran foi um ator brasileiro de teatro, cinema e televisão.",
+      "url": "https://pt.wikipedia.org/wiki/Paulo_Autran",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/27/Paulo_Autran.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     },
+     {
+      "title": "1922",
+      "extract": "1922 foi um ano comum do século XX que começou num domingo, segundo o calendário gregoriano. A sua letra dominical foi A. A terça-feira de Carnaval ocorreu a 28 de fevereiro e o domingo de Páscoa a 16 de abril. Segundo o horóscopo chinês, foi o ano do Cão, começando a 28 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1922",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/AnoA.jpg/330px-AnoA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1992,
+    "text": "Severo Gomes, político brasileiro (n. 1924).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Severo Gomes",
+      "extract": "Severo Fagundes Gomes foi um político e empresário brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Severo_Gomes",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Senador_Severo_Gomes_%2815505800206%29.jpg/330px-Senador_Severo_Gomes_%2815505800206%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1924",
+      "extract": "1924 foi um ano bissexto do século XX que começou numa terça-feira, segundo o calendário gregoriano. As suas letras dominicais foram FE. A terça-feira de Carnaval ocorreu a 4 de março e o domingo de Páscoa a 20 de abril. Segundo o horóscopo chinês, foi o ano do Rato, começando a 5 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1924",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AnoFE.jpg/330px-AnoFE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1992,
+    "text": "Ulysses Guimarães, político brasileiro (n. 1916).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Ulysses Guimarães",
+      "extract": "Ulysses Silveira Guimarães foi um político e advogado brasileiro, um dos principais opositores à ditadura militar. Foi o presidente da Assembleia Nacional Constituinte de 1987–1988, que inaugurou a nova ordem democrática, após 21 anos sob a ditadura militar. Ulysses nasceu na vila de Itaqueri da Serra, atual distrito do município de Itirapina, que à época era parte do município de Rio Claro no interior do estado de São Paulo.",
+      "url": "https://pt.wikipedia.org/wiki/Ulysses_Guimar%C3%A3es",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ulysses_nas_Diretas_J%C3%A1.jpg/330px-Ulysses_nas_Diretas_J%C3%A1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1916",
+      "extract": "1916 foi um ano bissexto do século XX que começou num sábado, segundo o calendário gregoriano. As suas letras dominicais foram BA. A terça-feira de Carnaval ocorreu a 7 de março e o domingo de Páscoa a 23 de abril. Segundo o horóscopo chinês, foi o ano do Dragão, começando a 3 de fevereiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1916",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/AnoBA.jpg/330px-AnoBA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 1983,
+    "text": "Peregrino Júnior, médico e escritor brasileiro (n. 1898).",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Peregrino Júnior",
+      "extract": "João Peregrino da Rocha Fagundes Júnior foi um jornalista, médico e escritor brasileiro, membro da Academia Brasileira de Letras.",
+      "url": "https://pt.wikipedia.org/wiki/Peregrino_J%C3%BAnior",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Peregrino_Jr_by_Koehne_for_CC.jpg/330px-Peregrino_Jr_by_Koehne_for_CC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1898",
+      "extract": "1898 foi um ano comum do século XIX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi B, teve início a um sábado e terminou também a um sábado.",
+      "url": "https://pt.wikipedia.org/wiki/1898",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/AnoB.jpg/330px-AnoB.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2024,
+    "text": "Ary Toledo, humorista brasileiro (n. 1937).",
+    "brazil": true,
+    "photo": false,
+    "pages": [
+     {
+      "title": "Ary Toledo",
+      "extract": "Ary Christoni de Toledo foi um humorista, cantor, músico, compositor, teatrólogo e ator brasileiro.",
+      "url": "https://pt.wikipedia.org/wiki/Ary_Toledo",
+      "thumb": null
+     },
+     {
+      "title": "1937",
+      "extract": "1937 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi C, teve 52 semanas, início a uma sexta-feira e terminou também a uma sexta-feira. Segundo o horóscopo chinês, foi o ano do Boi, começando a 11 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1937",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2020,
+    "text": "Conchata Ferrell, atriz estadunidense (n. 1943).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Conchata Ferrell",
+      "extract": "Conchata Galen Ferrell foi uma atriz e comediante americana, mais conhecida pela sua interpretação da personagem Berta, a governanta da série Two and a Half Men (2003–2015), papel que lhe deu uma indicação ao prêmio Emmy Award em 2005 como melhor atriz (coadjuvante/secundária) em uma série de comédia.",
+      "url": "https://pt.wikipedia.org/wiki/Conchata_Ferrell",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Conchata_Ferrell_2016.png/330px-Conchata_Ferrell_2016.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1943",
+      "extract": "1943 foi um ano comum do século XX do actual Calendário Gregoriano, da Era de Cristo, e a sua letra dominical foi C, teve 52 semanas, início a uma sexta-feira e terminou também a uma sexta-feira. Segundo o horóscopo chinês, foi o ano da Cabra, começando e 5 de fevereiro.",
+      "url": "https://pt.wikipedia.org/wiki/1943",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/AnoC.jpg/330px-AnoC.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2011,
+    "text": "Dennis Ritchie, cientista da computação estadunidense (n. 1941).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Dennis Ritchie",
+      "extract": "Dennis MacAlistair Ritchie foi um cientista da computação norte-americano. Criou, em colaboração com o seu amigo de longa data Ken Thompson, o sistema operacional Unix, e as linguagens de programação B e C.",
+      "url": "https://pt.wikipedia.org/wiki/Dennis_Ritchie",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dennis_Ritchie_2011.jpg/330px-Dennis_Ritchie_2011.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1941",
+      "extract": "1941 foi um ano comum, de 365 dias, do Calendário Gregoriano, a sua letra dominical foi E, teve 52 semanas, início a uma quarta-feira, terminou também a uma quarta-feira. Segundo o horóscopo chinês, foi o ano da Serpente, começando a 27 de janeiro.",
+      "url": "https://pt.wikipedia.org/wiki/1941",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/AnoE.jpg/330px-AnoE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": 2009,
+    "text": "Frank Vandenbroucke, ciclista belga (n. 1974).",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Frank Vandenbroucke",
+      "extract": "Frank Vandenbroucke foi um ciclista profissional belga. Participou nos Jogos Olímpicos de 1996, realizados na cidade de Atlanta, Estados Unidos, onde terminou em 25º na prova de estrada individual.",
+      "url": "https://pt.wikipedia.org/wiki/Frank_Vandenbroucke",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Franck_VANDENBROUCKE.jpg/330px-Franck_VANDENBROUCKE.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "1974",
+      "extract": "1974 foi um ano comum do século XX que começou numa terça-feira, segundo o calendário gregoriano. A sua letra dominical foi F. A terça-feira de Carnaval ocorreu a 26 de fevereiro e o domingo de Páscoa a 14 de abril. Segundo o horóscopo chinês, foi o ano do Tigre, começando a 23 de janeiro.\n",
+      "url": "https://pt.wikipedia.org/wiki/1974",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/AnoF.jpg/330px-AnoF.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "holidays": [
+   {
+    "year": null,
+    "text": "Solenidade de Nossa Senhora Aparecida, padroeira do Brasil",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Nossa Senhora da Conceição Aparecida",
+      "extract": "Nossa Senhora da Conceição Aparecida, popularmente chamada Nossa Senhora Aparecida, é um dos títulos da Virgem Maria, mãe de Jesus Cristo, referente a sua aparição a três pescadores no Rio Paraíba do Sul, em outubro de 1717. É reconhecida oficialmente como a Padroeira do Brasil.",
+      "url": "https://pt.wikipedia.org/wiki/Nossa_Senhora_da_Concei%C3%A7%C3%A3o_Aparecida",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8a/NS_Aparecida.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário dos municípios de Tupã, Guaraçaí e Presidente Bernardes - São Paulo",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Tupã (São Paulo)",
+      "extract": "Tupã é um município brasileiro situado no interior do estado de São Paulo. Fica distante 435,9 km a Oeste-noroeste da capital São Paulo em linha reta e 514 km por via rodoviária, sendo uma das mais importantes cidades da antiga Zona da Mata paulista, atualmente chamada Alta Paulista, região que tradicionalmente se refere como a faixa de terras situada entre os rios Aguapeí e do Peixe, onde foi construído o Tronco Oeste da antiga Companhia Paulista de Estradas de Ferro. Sua população estimada pelo IBGE em 2024 era de 65.416 habitantes, e se mantém como o segundo mais populoso da região Alta Paulista. O município é formado pela sede e pelos distritos de Parnaso, Universo e Varpa.",
+      "url": "https://pt.wikipedia.org/wiki/Tup%C3%A3_(S%C3%A3o_Paulo)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Tup%C3%A3_sp.jpg/330px-Tup%C3%A3_sp.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Guaraçaí (São Paulo)",
+      "extract": "Guaraçaí é um município brasileiro do estado de São Paulo. Sua população estimada em 2025 era de 7.453 habitantes.",
+      "url": "https://pt.wikipedia.org/wiki/Guara%C3%A7a%C3%AD_(S%C3%A3o_Paulo)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bandeira_de_Guara%C3%A7ai.png/330px-Bandeira_de_Guara%C3%A7ai.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário dos municípios de Mutuípe e São Sebastião do Passé - Bahia",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Mutuípe",
+      "extract": "Mutuípe é um município brasileiro no interior do estado da Bahia, na Região Nordeste do país. É uma das principais cidades que compõem o Vale do Jiquiriçá, e está situado a 230 quilômetros da capital estadual. De acordo com a estimativa populacional do IBGE de 2025, sua população é de 20 590 habitantes e possui uma área de 275,854 km². Foi elevado de distrito à município em 1926, quando se emancipou de Jiquiricá.",
+      "url": "https://pt.wikipedia.org/wiki/Mutu%C3%ADpe",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/II_Cavalgada_das_Cachoeiras._Mutu%C3%ADpe._Foto-_Rita_Barreto_-_Setur.jpg/330px-II_Cavalgada_das_Cachoeiras._Mutu%C3%ADpe._Foto-_Rita_Barreto_-_Setur.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "São Sebastião do Passé",
+      "extract": "São Sebastião do Passé é um município brasileiro da Região Metropolitana de Salvador, Bahia. Sua população estimada em 2024 pelo IBGE era de 42 936 habitantes, numa área de 538,32 km² e uma altitude de 37 metros.",
+      "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Sebasti%C3%A3o_do_Pass%C3%A9",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Igreja_Matriz_-_S%C3%A3o_Sebasti%C3%A3o_do_Pass%C3%A9_-_BA_-_panoramio.jpg/330px-Igreja_Matriz_-_S%C3%A3o_Sebasti%C3%A3o_do_Pass%C3%A9_-_BA_-_panoramio.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Aniversário do município de Seropédica - Rio de Janeiro",
+    "brazil": true,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Seropédica",
+      "extract": "Seropédica é um dos 13 municípios da Baixada Fluminense, no estado do Rio de Janeiro. Localiza-se a 75 quilômetros da capital do estado. Ocupa uma área de 283,634 km², e sua população foi estimada no ano de 2020 em 80.596 habitantes pelo Instituto Brasileiro de Geografia e Estatística, sendo, então, o 32º mais populoso do estado. Faz limites com os municípios do Rio de Janeiro, Nova Iguaçu, Japeri, Queimados, Itaguaí e Paracambi.",
+      "url": "https://pt.wikipedia.org/wiki/Serop%C3%A9dica",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/P1%2C_UFRRJ.jpg/330px-P1%2C_UFRRJ.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Rio de Janeiro (estado)",
+      "extract": "Rio de Janeiro é uma das 27 unidades federativas do Brasil. Encontra-se situado a sudeste da Região Sudeste do país e possui divisas, ao norte e noroeste, com Minas Gerais; a nordeste, com o Espírito Santo; a leste e ao sul, com o Oceano Atlântico e a sudoeste, com São Paulo. Tem uma superfície de 43 750,425 km², equivalente à da Dinamarca, e abriga uma população de mais de 16 milhões de pessoas, correspondente à do Camboja. Os naturais do estado do Rio de Janeiro são chamados de fluminenses. A cidade do Rio de Janeiro é sua capital.",
+      "url": "https://pt.wikipedia.org/wiki/Rio_de_Janeiro_(estado)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bandeira_do_estado_do_Rio_de_Janeiro.svg/langpt-330px-Bandeira_do_estado_do_Rio_de_Janeiro.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia Mundial da Artrite Reumatoide",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Artrite reumatoide",
+      "extract": "Artrite reumatoide é uma doença autoimune de longa duração que provoca dor e inflamação nas articulações sinoviais. A dor e rigidez muitas vezes agravam-se a seguir ao descanso. É mais comum nas articulações do pulso e das mãos, afetando geralmente as mesmas articulações dos dois lados do corpo. A doença pode também afetar outras partes do corpo e causar diminuição do número de glóbulos vermelhos, inflamação à volta dos pulmões e inflamação à volta do coração. Pode também verificar-se febre e falta de energia. Muitas vezes os sintomas começam-se a manifestar gradualmente ao longo de semanas ou meses.",
+      "url": "https://pt.wikipedia.org/wiki/Artrite_reumatoide",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Rheumatoid_Arthritis.JPG/330px-Rheumatoid_Arthritis.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia da Hispanidade - chegada de Cristóvão Colombo à América: feriado na Argentina (Día de la Raza), Espanha (Fiesta Nacional), México, Guatemala, El Salvador, Nicarágua, Honduras, Panamá, Costa Rica, Porto Rico, Cuba, República Dominicana, Colômbia, Venezuela, Equador, Chile, Peru, Bolívia, Argentina, Uruguai, Paraguai e Guiné Equatorial.",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Dia de Colombo",
+      "extract": "O Dia de Colombo ou Dia da Hispanidade é um feriado nacional que celebra a chegada de Cristóvão Colombo à América em 12 de outubro de 1492, sendo este também o dia dedicado à Nossa Senhora do Pilar, padroeira da Hispanidad. A data é comemorada em todos os países de Língua espanhola e também nos Estados Unidos. A denominação e as comemorações próprias desta data, porém, variam em cada um destes diversos países. Nos Estados Unidos dependendo do ano, pode celebrar-se entre em 8 e em 14 de outubro.",
+      "url": "https://pt.wikipedia.org/wiki/Dia_de_Colombo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Desembarco_de_Col%C3%B3n_de_Di%C3%B3scoro_Puebla.jpg/330px-Desembarco_de_Col%C3%B3n_de_Di%C3%B3scoro_Puebla.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Cristóvão Colombo",
+      "extract": "Cristóvão Colombo foi um navegador, explorador, cartógrafo e almirante genovês que liderou quatro viagens através do oceano Atlântico ao serviço dos monarcas Isabel I de Castela e Fernando II de Aragão. Na primeira delas, a sua frota chegou às Caraíbas a 12 de outubro de 1492, num acontecimento tradicionalmente conhecido como o descobrimento da América, quando procurava alcançar a Ásia navegando para oeste. Em viagens posteriores alcançou a costa setentrional da América do Sul e percorreu parte da costa caribenha da América Central.",
+      "url": "https://pt.wikipedia.org/wiki/Crist%C3%B3v%C3%A3o_Colombo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg/330px-Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia das Crianças",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Dia das Crianças",
+      "extract": "Dia das Crianças (português brasileiro) ou Dia da Criança (português europeu) é uma data comemorativa celebrada anualmente em homenagem às crianças, cujo dia efetivo varia de acordo com o país. Países como Angola, Portugal e Moçambique adotaram o dia 1 de junho. No Brasil é celebrado em 12 de outubro.",
+      "url": "https://pt.wikipedia.org/wiki/Dia_das_Crian%C3%A7as",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2011._%D0%94%D0%B5%D0%BD%D1%8C_%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D1%8B_%D0%B4%D0%B5%D1%82%D0%B5%D0%B9_%D0%B2_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D0%BA%D0%B5_175.jpg/330px-2011._%D0%94%D0%B5%D0%BD%D1%8C_%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D1%8B_%D0%B4%D0%B5%D1%82%D0%B5%D0%B9_%D0%B2_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D0%BA%D0%B5_175.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   },
+   {
+    "year": null,
+    "text": "Dia do Cirurgião Pediátrico",
+    "brazil": false,
+    "photo": true,
+    "pages": [
+     {
+      "title": "Cirurgião",
+      "extract": "Cirurgião é um médico que realiza uma cirurgia. Existem também cirurgiões em podologia, odontologia, ortodontia e medicina veterinária.",
+      "url": "https://pt.wikipedia.org/wiki/Cirurgi%C3%A3o",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Surgeon_operating%2C_Fitzsimons_Army_Medical_Center%2C_circa_1990.JPEG/330px-Surgeon_operating%2C_Fitzsimons_Army_Medical_Center%2C_circa_1990.JPEG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     },
+     {
+      "title": "Pediatria",
+      "extract": "A pediatria é a especialidade médica dedicada à assistência à criança e ao adolescente, nos seus diversos aspectos, sejam eles preventivos ou curativos.",
+      "url": "https://pt.wikipedia.org/wiki/Pediatria",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Kind_beim_arzt.JPEG/330px-Kind_beim_arzt.JPEG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+     }
+    ]
+   }
+  ],
+  "mostRead": [
+   {
+    "title": "Clarence Seedorf",
+    "extract": "Clarence Clyde Seedorf é um treinador e ex-futebolista surinamês naturalizado neerlandês que atuava como meio-campista. Comanda o Corinthians.",
+    "url": "https://pt.wikipedia.org/wiki/Clarence_Seedorf",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Clarence_Seedorf_Introductory_Press_Conferences%2C_2_June_2025_-_40_%28cropped%29.jpg/330px-Clarence_Seedorf_Introductory_Press_Conferences%2C_2_June_2025_-_40_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 83624
+   },
+   {
+    "title": "Luiz Inácio Lula da Silva",
+    "extract": "Luiz Inácio Lula da Silva, conhecido mononimamente como Lula, é um ex-metalúrgico, ex-sindicalista e político brasileiro, filiado ao Partido dos Trabalhadores (PT). É o 39.º presidente do Brasil desde 2023, tendo sido também o 35.º a ocupar o cargo, entre 2003 e 2011.",
+    "url": "https://pt.wikipedia.org/wiki/Luiz_In%C3%A1cio_Lula_da_Silva",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg/330px-Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 12383
+   },
+   {
+    "title": "Flávio Bolsonaro",
+    "extract": "Flávio Nantes Bolsonaro é um empresário, advogado e político brasileiro, filiado ao Partido Liberal (PL) e atual senador da República pelo Rio de Janeiro. É o filho mais velho do 38º presidente do Brasil, Jair Bolsonaro, e possui graduação em Direito pela Universidade Candido Mendes (UCAM) e especializações em políticas públicas pelo Instituto Universitário de Pesquisas do Rio de Janeiro (IUPERJ) e em empreendedorismo pela Fundação Getulio Vargas (FGV).",
+    "url": "https://pt.wikipedia.org/wiki/Fl%C3%A1vio_Bolsonaro",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_%28v._AgSen%29_%283x4%29.jpg/330px-Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_%28v._AgSen%29_%283x4%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 11810
+   },
+   {
+    "title": "Jair Bolsonaro",
+    "extract": "Jair Messias Bolsonaro é um ex-militar e político brasileiro, filiado ao Partido Liberal (PL). Foi o 38.º presidente do Brasil, de 1.º de janeiro de 2019 a 1.º de janeiro de 2023, tendo sido eleito pelo Partido Social Liberal (PSL) nas eleições de 2018. Anteriormente, foi deputado federal pelo Rio de Janeiro entre 1991 e 2018, eleito por diversos partidos. Nasceu em Glicério, mas passou a adolescência em Eldorado, no interior de São Paulo. Começou sua carreira militar no município fluminense de Resende após formar-se na Academia Militar das Agulhas Negras (AMAN) em 1977. Serviu nos grupos de artilharia de campanha e paraquedismo do Exército Brasileiro.",
+    "url": "https://pt.wikipedia.org/wiki/Jair_Bolsonaro",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Jair_Bolsonaro_2019_Portrait_%283x4_cropped_center%29.jpg/330px-Jair_Bolsonaro_2019_Portrait_%283x4_cropped_center%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 10614
+   },
+   {
+    "title": "Lista de presidentes do Brasil",
+    "extract": "Esta lista de presidentes do Brasil compreende todas as pessoas que exerceram a chefia de governo e de Estado no país desde a Proclamação da República, em 15 de novembro de 1889. A lista inclui também aqueles que, tendo sido eleitos, não exerceram o mandato por morte ou impedimento, bem como as duas juntas militares provisórias.",
+    "url": "https://pt.wikipedia.org/wiki/Lista_de_presidentes_do_Brasil",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Flag_of_the_President_of_Brazil.svg/langpt-330px-Flag_of_the_President_of_Brazil.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 9111
+   },
+   {
+    "title": "Trace Brasil",
+    "extract": "Trace Brasil é um canal de televisão por assinatura brasileiro que estreou no dia 25 de julho de 2020. É a versão brasileira do canal Trace Urban, mas totalmente voltado à cultura afro-brasileira, com exibição de conteúdo musical, filmes, documentários sobre a ciência e a cultura negra, além de empreendedorismo.",
+    "url": "https://pt.wikipedia.org/wiki/Trace_Brasil",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "views": 6451
+   },
+   {
+    "title": "Che Guevara",
+    "extract": "Ernesto Guevara de la Serna, mais conhecido como Che Guevara, foi um revolucionário marxista, médico, escritor, guerrilheiro, diplomata e teórico militar argentino. Uma figura importante da Revolução Cubana, seu rosto estilizado tornou-se um símbolo contracultural de rebeldia e insígnia global na cultura popular.",
+    "url": "https://pt.wikipedia.org/wiki/Che_Guevara",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/330px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 6273
+   },
+   {
+    "title": "Eduarda Campopiano",
+    "extract": "Maria Eduarda Campopiano Monteiro é uma política brasileira, filiada ao Partido Liberal (PL). Nas eleições municipais de 2024, foi eleita vereadora de Praia Grande. Nas eleições de 2026, foi eleita deputada estadual de São Paulo, com 1 956 238 votos, a maior votação em números absolutos entre os candidatos ao cargo no Brasil nessa eleição.",
+    "url": "https://pt.wikipedia.org/wiki/Eduarda_Campopiano",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2026_EDUARDA_CAMPOPIANO_CANDIDATA_DEP_ESTADUAL_%28250002536384%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "views": 6205
+   },
+   {
+    "title": "Douglas Ruas",
+    "extract": "Douglas Ruas dos Santos é um policial civil e político brasileiro, filiado ao Partido Liberal (PL). É deputado estadual do Rio de Janeiro e presidente da Assembleia Legislativa do Estado do Rio de Janeiro (ALERJ).​ É o governador eleito do estado do Rio de Janeiro, que tomará posse em 6 de janeiro de 2027. É filho do prefeito de São Gonçalo, Capitão Nelson, e de Marinete Ruas.",
+    "url": "https://pt.wikipedia.org/wiki/Douglas_Ruas",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Entrevista_do_Secretario_de_Cidades_do_RJ%2C_Douglas_Ruas_2_%28cropped%29.png/330px-Entrevista_do_Secretario_de_Cidades_do_RJ%2C_Douglas_Ruas_2_%28cropped%29.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 6095
+   },
+   {
+    "title": "Renan Santos",
+    "extract": "Renan Antônio Ferreira dos Santos é um ativista, empresário, músico e político brasileiro. Ficou conhecido por ser um dos fundadores e coordenadores do Movimento Brasil Livre (MBL), sendo uma das lideranças dos protestos contra o governo Dilma. É o atual e primeiro presidente do Partido Missão, aprovado pelo Tribunal Superior Eleitoral (TSE), no dia 4 de novembro de 2025.",
+    "url": "https://pt.wikipedia.org/wiki/Renan_Santos",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Renan_Santos.jpg/330px-Renan_Santos.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "views": 6020
+   }
+  ],
+  "imageOfDay": {
+   "title": "File:Gotland Grand National October 2023 12.jpg",
+   "description": "Gotland Grand National de 2023. O Gotland Grand National, considerado a maior competição de enduro do mundo, foi realizado pela primeira vez em 1984 na ilha de Gotlândia, na Suécia.",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Gotland_Grand_National_October_2023_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "artist": "Arild Vågen",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gotland_Grand_National_October_2023_12.jpg"
+  }
+ },
+ "numbers": {
+  "fx": [
+   {
+    "code": "USD",
+    "name": "Dólar Americano",
+    "bid": 4.9863,
+    "change": -0.110177,
+    "at": "2026-10-12 11:27:17"
+   },
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "bid": 5.5622,
+    "change": -0.276104,
+    "at": "2026-10-12 12:58:14"
+   },
+   {
+    "code": "BTC",
+    "name": "Bitcoin",
+    "bid": 415214,
+    "change": -1.337,
+    "at": "2026-10-12 12:58:22"
+   }
+  ],
+  "selic": {
+   "value": 13.75,
+   "date": "04/11/2026"
+  },
+  "weather": [
+   {
+    "city": "São Paulo",
+    "max": 24.9,
+    "min": 17.2,
+    "rain": 97,
+    "sky": "trovoadas"
+   },
+   {
+    "city": "Rio de Janeiro",
+    "max": 25.5,
+    "min": 22.7,
+    "rain": 82,
+    "sky": "garoa"
+   },
+   {
+    "city": "Brasília",
+    "max": 30.6,
+    "min": 20.2,
+    "rain": 35,
+    "sky": "pancadas"
+   },
+   {
+    "city": "Salvador",
+    "max": 28.9,
+    "min": 24.1,
+    "rain": 67,
+    "sky": "garoa"
+   },
+   {
+    "city": "Manaus",
+    "max": 35.2,
+    "min": 27.9,
+    "rain": 53,
+    "sky": "garoa"
+   },
+   {
+    "city": "Porto Alegre",
+    "max": 20,
+    "min": 13.1,
+    "rain": 71,
+    "sky": "pancadas"
+   }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+  "_doc": "Episódio de TESTE montado à mão a partir de news.json de 2026-10-11, para desenhar o template. Não publicar.",
+  "date": "2026-10-11",
+  "edition": 1,
+  "name": "Recorte Atual",
+  "theme": "oliva",
+  "test": true,
+  "voice": { "engine": "chatterbox", "voice": "assets/voices/locutor.wav", "model": "mtl-v3", "cfg": 0.3 },
+  "music": { "bpm": 92 },
+  "segments": [
+    {
+      "kind": "open",
+      "dateLine": "Domingo, 11 de outubro de 2026",
+      "items": ["Papa vai operar o pulmão", "Círio de Nazaré toma Belém", "A corrida por um reator na Lua", "Raoni narra a própria história", "Verstappen vence em Singapura"],
+      "lines": [
+        { "say": "Domingo, 11 de outubro. Os recortes de hoje.", "key": "recortes" }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Mundo",
+      "headline": "Papa fará cirurgia no pulmão",
+      "sources": ["BBC News Brasil", "Folha", "Agência Brasil", "CNN Brasil"],
+      "lines": [
+        { "say": "O papa Leão 14 vai passar por uma cirurgia para retirar um nódulo do pulmão.", "key": "cirurgia",
+          "show": [ { "type": "photo", "wiki": "Papa Leão XIV", "variant": "portrait", "focus": [0.5, 0.28], "at": "papa" },
+                    { "type": "circle", "word": "cirurgia", "at": "cirurgia" } ] },
+        { "say": "Segundo ele, o nódulo foi identificado em fase muito inicial.", "key": "fase muito inicial",
+          "show": [ { "type": "quote", "text": "Foi identificado em uma fase muito inicial e está bem localizado", "by": "Papa Leão 14, no Angelus", "at": "Segundo" },
+                    { "type": "stamp", "text": "Fase inicial", "on": "last", "at": "fase" } ] },
+        { "say": "A cirurgia deve ser nos próximos dias, em Roma.", "key": "próximos dias",
+          "show": [ { "type": "ticket", "label": "Quando", "value": "Próximos dias", "note": "Hospital Gemelli · Roma", "icon": "building-hospital", "at": "próximos" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Brasil",
+      "headline": "Círio de Nazaré toma as ruas de Belém",
+      "sources": ["g1", "Folha"],
+      "lines": [
+        { "say": "Em Belém, o Círio de Nazaré tomou as ruas neste domingo.", "key": "Círio de Nazaré",
+          "show": [ { "type": "photo", "wiki": "Círio de Nazaré", "variant": "landscape", "focus": [0.5, 0.68], "zoom": 1.6, "at": "Círio" },
+                    { "type": "map", "uf": "15", "pin": [-1.456, -48.49], "label": "Pará", "pinLabel": "Belém", "at": "ruas" } ] },
+        { "say": "A procissão costuma reunir mais de 2 milhões de pessoas.", "key": "2 milhões",
+          "show": [ { "type": "ticket", "label": "Público", "value": "+2 milhões", "count": true, "note": "de pessoas, em média", "icon": "users-group", "at": "reunir" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Ciência",
+      "headline": "Corrida por um reator nuclear na Lua",
+      "sources": ["Folha"],
+      "lines": [
+        { "say": "Estados Unidos, Rússia e China disputam quem instala primeiro um reator nuclear na Lua.", "key": "reator nuclear",
+          "show": [ { "type": "checklist", "title": "Na disputa", "items": ["Estados Unidos", "Rússia", "China"], "icon": "atom", "at": "disputam" },
+                    { "type": "photo", "wiki": "Lua", "variant": "small", "focus": [0.5, 0.5], "at": "reator" } ] },
+        { "say": "A Nasa quer o seu pronto para lançamento até 2030.", "key": "2030",
+          "show": [ { "type": "ticket", "label": "Meta da Nasa", "value": "2030", "count": true, "note": "para operar no polo sul da Lua", "icon": "rocket", "at": "Nasa" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Cultura",
+      "headline": "Raoni narra a própria história em filme",
+      "sources": ["Folha", "UOL"],
+      "lines": [
+        { "say": "O cacique Raoni, de 94 anos, narra a própria história num documentário com Leonardo DiCaprio.", "key": "Leonardo DiCaprio",
+          "show": [ { "type": "photo", "wiki": "Raoni Metuktire", "variant": "portrait", "focus": [0.5, 0.3], "at": "Raoni" },
+                    { "type": "note", "label": "No projeto", "text": "Leonardo DiCaprio", "icon": "movie", "at": "Leonardo" } ] },
+        { "say": "É a primeira vez que a trajetória dele é contada pelo próprio líder indígena.", "key": "primeira vez",
+          "show": [ { "type": "stamp", "text": "Primeira vez", "on": "last", "at": "primeira" } ] }
+      ]
+    },
+    {
+      "kind": "story",
+      "section": "Esporte",
+      "headline": "Verstappen vence em Singapura",
+      "sources": ["Folha", "UOL", "CNN Brasil"],
+      "lines": [
+        { "say": "Na Fórmula 1, Max Verstappen largou na pole e venceu em Singapura.", "key": "venceu",
+          "show": [ { "type": "photo", "wiki": "Max Verstappen", "variant": "portrait", "focus": [0.5, 0.3], "at": "Verstappen" },
+                    { "type": "checklist", "title": "Fim de semana perfeito", "items": ["Pole position", "Sprint", "Corrida"], "icon": "trophy", "at": "pole" } ] },
+        { "say": "O brasileiro Gabriel Bortoleto abandonou a prova.", "key": "abandonou",
+          "show": [ { "type": "photo", "wiki": "Gabriel Bortoleto", "variant": "small", "focus": [0.5, 0.3], "label": "Bortoleto · Audi", "at": "Gabriel" },
+                    { "type": "stamp", "text": "Abandonou", "on": "last", "at": "abandonou" } ] }
+      ]
+    },
+    {
+      "kind": "curio",
+      "label": "Neste dia",
+      "date": "11 · out",
+      "year": 1977,
+      "text": "É criado o estado de Mato Grosso do Sul",
+      "shape": "50",
+      "source": "Wikipédia",
+      "lines": [
+        { "say": "Neste dia, em 1977, era criado o estado de Mato Grosso do Sul.", "key": "1977",
+          "show": [ { "type": "stamp", "text": "49 anos", "at": "Mato" } ] }
+      ]
+    },
+    {
+      "kind": "numbers",
+      "label": "Dólar · semana",
+      "value": "R$ 4,99",
+      "delta": -4.3,
+      "deltaLabel": "na semana",
+      "series": [
+        { "d": "sex 2", "v": 5.2162 }, { "d": "seg 5", "v": 4.9988 }, { "d": "ter 6", "v": 4.9825 },
+        { "d": "qua 7", "v": 5.0221 }, { "d": "qui 8", "v": 5.0179 }, { "d": "sex 9", "v": 4.9918 }
+      ],
+      "note": "AwesomeAPI · fechamentos de 2 a 9/10",
+      "lines": [
+        { "say": "O dólar fechou a semana a 4 reais e 99, queda de mais de 4 por cento.", "key": "4 reais e 99" }
+      ]
+    },
+    {
+      "kind": "close",
+      "tagline": "As notícias do dia, recortadas.",
+      "cta": "Siga e receba todo dia",
+      "sources": ["BBC News Brasil", "Folha", "Agência Brasil", "CNN Brasil", "g1", "UOL", "Wikipédia", "Wikimedia Commons", "AwesomeAPI"],
+      "lines": [
+        { "say": "Recorte Atual. Amanhã tem mais.", "key": "Recorte Atual",
+          "show": [ { "type": "stamp", "text": "Até amanhã", "at": "Amanhã" } ] }
+      ]
+    }
+  ]
+}

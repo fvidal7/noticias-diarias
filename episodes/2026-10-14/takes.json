@@ -1,0 +1,26 @@
+{
+ "s00l0": {
+  "say": "A 6x1 no Senado, o câncer do papa e a vitória do Vasco. Os recortes desta quarta.",
+  "take": 0
+ },
+ "s02l0": {
+  "say": "A cirurgia do papa Leão 14 retirou parte do pulmão direito, e o exame confirmou um câncer.",
+  "take": 1
+ },
+ "s04l0": {
+  "say": "O Inmet tem alerta de tempestade em seis estados, com vento de até 100 quilômetros por hora.",
+  "take": 1
+ },
+ "s05l0": {
+  "say": "O barril do petróleo Brent passou hoje de 106 dólares, com novos ataques dos houthis à Arábia Saudita.",
+  "take": 1
+ },
+ "s06l0": {
+  "say": "Neste dia, em 1947, um piloto americano fez o primeiro voo confirmado mais rápido que o som.",
+  "take": 1
+ },
+ "s07l0": {
+  "say": "Os serviços caíram 0 vírgula 1 por cento em agosto. O mercado esperava alta.",
+  "take": 1
+ }
+}
